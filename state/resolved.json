@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1795906295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795909132,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 506,
@@ -221,9 +221,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372793,
-  "last_ok": 1795906824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795909132,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -2841,9 +2841,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337323,
-  "last_ok": 1795906824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795909132,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -3727,9 +3727,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1795904310,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795909132,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -3851,9 +3851,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1795904901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795909132,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4398,9 +4398,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5522768,
-  "last_ok": 1795906824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795909132,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "fails": 506,
@@ -4594,9 +4594,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.7492754,
-  "last_ok": 1795906824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795909132,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
