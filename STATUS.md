@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 356 of 535 companies (2 more waiting out a rate limit)
+Working: 358 of 535 companies
 
 
 ## Aerospace, space & defense
@@ -484,7 +484,7 @@ Working: 356 of 535 companies (2 more waiting out a rate limit)
 | Faraday Future | ✅ ok | greenhouse | 0 | cache |
 | Marelli | ✅ ok | successfactors | 0 | cache |
 | Gentherm | ✅ ok | successfactors | 3 | cache |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 | Factorial Energy | ✅ ok | greenhouse | 0 | cache |
 | Amprius | ✅ ok | workable | 0 | cache |
 | Gillig | ✅ ok | greenhouse | 0 | cache |
@@ -644,7 +644,7 @@ Working: 356 of 535 companies (2 more waiting out a rate limit)
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 19 | config |
 | Graco | ✅ ok | workday | 1 | cache |
