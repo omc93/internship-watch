@@ -1658,11 +1658,11 @@
  [
   "Industrial equipment & manufacturing",
   "Otis",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (HTTPError: HTTP Error 422: Unprocessable Entity) | workday failed (HTTPError: HTTP Error 422: Unprocessable Entity) | workday:https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway WorkdayBlocked; workday:https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -1838,11 +1838,11 @@
  [
   "Aerospace, space & defense",
   "Moog",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2702,11 +2702,11 @@
  [
   "Robotics & autonomous vehicles",
   "PROCEPT BioRobotics",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4142,11 +4142,11 @@
  [
   "Robotics & autonomous vehicles",
   "Boston Dynamics",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
