@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1795894094,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -703,9 +703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377154,
-  "last_ok": 1795894387,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -765,9 +765,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548144,
-  "last_ok": 1795894387,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -814,9 +814,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5482798,
-  "last_ok": 1795894094,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1795894093,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 500,
@@ -1777,9 +1777,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548397,
-  "last_ok": 1795894387,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -1820,9 +1820,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548324,
-  "last_ok": 1795894558,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2649,9 +2649,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5480564,
-  "last_ok": 1795894387,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 514,
@@ -2830,9 +2830,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1795894093,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3541,9 +3541,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.544381,
-  "last_ok": 1795894387,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 521,
@@ -3996,9 +3996,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3382828,
-  "last_ok": 1795894093,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4594,9 +4594,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.7492754,
-  "last_ok": 1795894093,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -4891,9 +4891,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.544384,
-  "last_ok": 1795894387,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 514,
@@ -4908,9 +4908,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5426307,
-  "last_ok": 1795894387,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795896349,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
