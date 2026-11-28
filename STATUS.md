@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 269 of 535 companies (90 more waiting out a rate limit)
+Working: 270 of 535 companies (89 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -516,7 +516,7 @@ Working: 269 of 535 companies (90 more waiting out a rate limit)
 | Kairos Power | ✅ ok | greenhouse | 5 | cache |
 | Radiant Industries | ✅ ok | ashby | 0 | cache |
 | Whirlpool | ✅ ok | eightfold | 4 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Daikin Comfort Technologies | ✅ ok | ukg | 0 | config |
 | Mitsubishi Power Americas | ✅ ok | successfactors | 2 | cache |
