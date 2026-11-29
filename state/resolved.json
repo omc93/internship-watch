@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548147,
-  "last_ok": 1795970199,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795972527,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -3088,9 +3088,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372343,
-  "last_ok": 1795969691,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795972527,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [

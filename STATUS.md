@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 338 of 535 companies (20 more waiting out a rate limit)
+Working: 340 of 535 companies (18 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -554,7 +554,7 @@ Working: 338 of 535 companies (20 more waiting out a rate limit)
 |---|---|---|---|---|
 | Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Northrop Grumman | ✅ ok | workday | 0 | config |
 | Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -603,7 +603,7 @@ Working: 338 of 535 companies (20 more waiting out a rate limit)
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | General Motors | ✅ ok | workday | 0 | config |
 | BorgWarner | ✅ ok | workday | 0 | config |
-| Aptiv | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Aptiv | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Allison Transmission | ✅ ok | workday | 0 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
