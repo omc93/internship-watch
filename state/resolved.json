@@ -1575,9 +1575,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372931,
-  "last_ok": 1795932088,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795934821,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 532,
@@ -1693,9 +1693,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.820717,
-  "last_ok": 1795932088,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795934821,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -2830,9 +2830,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1795932088,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795934821,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3692,9 +3692,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1795932088,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795934821,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 518,
