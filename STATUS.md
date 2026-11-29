@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 276 of 535 companies (84 more waiting out a rate limit)
+Working: 277 of 535 companies (83 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -375,7 +375,7 @@ Working: 276 of 535 companies (84 more waiting out a rate limit)
 | Brinc | ✅ ok | ashby | 0 | cache |
 | Flock Safety | ✅ ok | ashby | 0 | cache |
 | Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Abbott | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | BD | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
