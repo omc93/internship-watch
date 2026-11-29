@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1795990903,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795993475,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1795991053,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795993475,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 546,
@@ -3692,9 +3692,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1795990903,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795993475,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 546,
@@ -4432,9 +4432,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1795990903,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795993475,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4594,9 +4594,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.7492754,
-  "last_ok": 1795991053,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795993475,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
