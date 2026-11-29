@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1795909132,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795911623,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 507,
@@ -1693,9 +1693,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.820717,
-  "last_ok": 1795908777,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795911623,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1704,9 +1704,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5468745,
-  "last_ok": 1795908777,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795911623,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
