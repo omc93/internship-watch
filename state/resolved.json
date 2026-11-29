@@ -1138,9 +1138,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381436,
-  "last_ok": 1795974122,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795976079,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1166,9 +1166,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5413136,
-  "last_ok": 1795974122,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795976079,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1682,9 +1682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484064,
-  "last_ok": 1795974122,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795976079,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -2893,9 +2893,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443776,
-  "last_ok": 1795974122,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795976079,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 552,
@@ -3088,9 +3088,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372343,
-  "last_ok": 1795974122,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795976079,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3692,9 +3692,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1795974122,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795976079,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 538,
