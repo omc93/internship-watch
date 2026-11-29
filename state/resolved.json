@@ -1704,9 +1704,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5468745,
-  "last_ok": 1795961278,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795964230,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -3918,9 +3918,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87971,
-  "last_ok": 1795959909,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795964230,
+  "note": "config",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 553,
