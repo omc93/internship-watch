@@ -954,9 +954,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5481405,
-  "last_ok": 1795984938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795989280,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -4398,9 +4398,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5522768,
-  "last_ok": 1795984938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795989280,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "fails": 544,
@@ -4499,9 +4499,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337271,
-  "last_ok": 1795984938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795989280,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
