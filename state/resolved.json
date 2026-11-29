@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337713,
-  "last_ok": 1795942906,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795944495,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [

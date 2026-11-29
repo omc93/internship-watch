@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 278 of 535 companies (82 more waiting out a rate limit)
+Working: 279 of 535 companies (81 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -580,7 +580,7 @@ Working: 278 of 535 companies (82 more waiting out a rate limit)
 | Woodward | ✅ ok | workday | 0 | cache |
 | AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Axiom Space | ✅ ok | workday | 0 | cache |
 | Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
