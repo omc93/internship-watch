@@ -1531,9 +1531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795846487.548755,
-  "last_ok": 1795974122,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795976032,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -3885,9 +3885,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414069,
-  "last_ok": 1795974122,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795976032,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -4880,9 +4880,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1795974122,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795976032,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
