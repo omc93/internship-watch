@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1795993475,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795995415,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1188,9 +1188,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541547,
-  "last_ok": 1795993154,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795995415,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -4183,9 +4183,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381698,
-  "last_ok": 1795993154,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795995415,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 568,
