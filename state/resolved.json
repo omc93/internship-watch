@@ -1531,9 +1531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795846487.548755,
-  "last_ok": 1795942368,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795944447,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -3996,9 +3996,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3382828,
-  "last_ok": 1795941737,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795944447,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4089,9 +4089,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372955,
-  "last_ok": 1795940533,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795944447,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -4891,9 +4891,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.544384,
-  "last_ok": 1795942368,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795944447,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 537,
