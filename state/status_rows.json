@@ -1856,11 +1856,11 @@
  [
   "Aerospace, space & defense",
   "Sierra Space",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  2,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2369,11 +2369,11 @@
  [
   "Aerospace, space & defense",
   "Draper",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -3152,11 +3152,11 @@
  [
   "Robotics & autonomous vehicles",
   "Fox Factory",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3647,11 +3647,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Allison Transmission",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
