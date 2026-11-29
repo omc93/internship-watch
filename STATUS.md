@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 358 of 535 companies (2 more waiting out a rate limit)
+Working: 360 of 535 companies
 
 
 ## Aerospace, space & defense
@@ -322,7 +322,7 @@ Working: 358 of 535 companies (2 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 
 ## Semiconductor equipment
 
@@ -346,7 +346,7 @@ Working: 358 of 535 companies (2 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |

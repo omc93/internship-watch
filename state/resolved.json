@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1795975986,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795978540,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 539,
@@ -3071,9 +3071,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1795974888,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795978540,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 553,
