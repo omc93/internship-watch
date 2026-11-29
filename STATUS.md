@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 358 of 535 companies (2 more waiting out a rate limit)
+Working: 360 of 535 companies
 
 
 ## Aerospace, space & defense
@@ -388,7 +388,7 @@ Working: 358 of 535 companies (2 more waiting out a rate limit)
 | Sierra Nevada Corporation | ✅ ok | workday | 3 | cache |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
-| Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Draper | ✅ ok | workday | 1 | config |
 | Carpenter Technology | ✅ ok | workday | 5 | cache |
 
 ## Robotics & autonomous vehicles
@@ -397,7 +397,7 @@ Working: 358 of 535 companies (2 more waiting out a rate limit)
 |---|---|---|---|---|
 | Stryker | ✅ ok | workday | 0 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
-| Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Globus Medical | ✅ ok | workday | 0 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Physical Intelligence | ✅ ok | ashby | 1 | cache |
 | Sanctuary AI | ✅ ok | ashby | 0 | cache |

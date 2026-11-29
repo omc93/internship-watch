@@ -1306,9 +1306,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414202,
-  "last_ok": 1795972478,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795974971,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 551,
@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450733,
-  "last_ok": 1795972478,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795974971,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 551,
