@@ -1704,9 +1704,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5468745,
-  "last_ok": 1795984938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795989247,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1809,9 +1809,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381581,
-  "last_ok": 1795984938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795989247,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -1820,9 +1820,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548324,
-  "last_ok": 1795985628,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795989247,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -3184,13 +3184,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1795985628.8183432,
-  "last_ok": 1795985628,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1795989247.8149471,
+  "last_ok": 1795989247,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -4432,9 +4432,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1795984938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795989247,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4655,9 +4655,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.54833,
-  "last_ok": 1795984938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795989247,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
