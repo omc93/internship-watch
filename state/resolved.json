@@ -1420,9 +1420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377008,
-  "last_ok": 1795972478,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795974888,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 537,
@@ -3071,9 +3071,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1795972477,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795974888,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 551,
