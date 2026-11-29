@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 356 of 535 companies (3 more waiting out a rate limit)
+Working: 359 of 535 companies
 
 
 ## Aerospace, space & defense
@@ -603,11 +603,11 @@ Working: 356 of 535 companies (3 more waiting out a rate limit)
 | Allison Transmission | ✅ ok | workday | 4 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 1 | cache |
 | Cooper Standard | ✅ ok | workday | 0 | config |
 | Adient | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
@@ -627,7 +627,7 @@ Working: 356 of 535 companies (3 more waiting out a rate limit)
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Trane Technologies | ✅ ok | workday | 1 | config |
 | Carrier | ✅ ok | workday | 0 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Samsung (US) | ✅ ok | workday | 0 | config |
