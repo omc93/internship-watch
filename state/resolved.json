@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1795946399,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795951355,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 526,
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1795947007,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795951355,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 526,
