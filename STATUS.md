@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 355 of 535 companies (5 more waiting out a rate limit)
+Working: 358 of 535 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -218,7 +218,7 @@ Working: 355 of 535 companies (5 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 1 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
@@ -456,7 +456,7 @@ Working: 355 of 535 companies (5 more waiting out a rate limit)
 | Dana | ✅ ok | successfactors | 7 | config |
 | American Axle | ✅ ok | radancy | 0 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
-| Bridgestone Americas | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Bridgestone Americas | ✅ ok | workday | 0 | cache |
 | Michelin North America | ✅ ok | workday | 0 | config |
 | Navistar (International) | ✅ ok | jibe | 1 | cache |
 | Redwood Materials | ✅ ok | greenhouse | 0 | cache |
@@ -614,7 +614,7 @@ Working: 355 of 535 companies (5 more waiting out a rate limit)
 |---|---|---|---|---|
 | GE Vernova | ✅ ok | workday | 0 | config |
 | Jabil | ✅ ok | workday | 8 | cache |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Plug Power | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
