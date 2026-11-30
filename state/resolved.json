@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450833,
-  "last_ok": 1796073628,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796077526,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 586,
@@ -597,9 +597,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.365293,
-  "last_ok": 1796073628,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796077526,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -931,9 +931,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.542634,
-  "last_ok": 1796073628,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796077526,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1715,9 +1715,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483356,
-  "last_ok": 1796073628,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796077526,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 600,
@@ -1944,9 +1944,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381946,
-  "last_ok": 1796073628,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796077526,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 607,
@@ -2377,9 +2377,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450797,
-  "last_ok": 1796073628,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796077526,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -4919,9 +4919,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5426235,
-  "last_ok": 1796073628,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796077526,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
