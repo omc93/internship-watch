@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 356 of 535 companies (3 more waiting out a rate limit)
+Working: 357 of 535 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -219,7 +219,7 @@ Working: 356 of 535 companies (3 more waiting out a rate limit)
 |---|---|---|---|---|
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | AeroVironment | ✅ ok | workday | 1 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 1 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
 | Axiom Space | ✅ ok | workday | 0 | cache |
