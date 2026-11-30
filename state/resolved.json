@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483325,
-  "last_ok": 1796054654,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796056832,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -2830,9 +2830,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796054654,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796056832,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [

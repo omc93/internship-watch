@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 351 of 535 companies (9 more waiting out a rate limit)
+Working: 353 of 535 companies (7 more waiting out a rate limit)
 
-
-## New this run
-
-- **Westinghouse**: [Summer Intern - Configuration Management Engineering](http://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Configuration-Management-Engineering-NC/1454391400/) Cranberry Township, NC
 
 ## Aerospace, space & defense
 
@@ -602,7 +598,7 @@ Working: 351 of 535 companies (9 more waiting out a rate limit)
 | Allison Transmission | ✅ ok | workday | 0 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Cooper Standard | ✅ ok | workday | 0 | config |
@@ -615,7 +611,7 @@ Working: 351 of 535 companies (9 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Allegion | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Allegion | ✅ ok | workday | 1 | cache |
 | Flowserve | ✅ ok | workday | 0 | cache |
 | GE Vernova | ✅ ok | workday | 0 | config |
 | Jabil | ✅ ok | workday | 0 | cache |
