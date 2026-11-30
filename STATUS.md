@@ -1,14 +1,7 @@
 # Internship watch status
 
-Working: 347 of 535 companies (13 more waiting out a rate limit)
+Working: 351 of 535 companies (9 more waiting out a rate limit)
 
-
-## New this run
-
-- **Northrop Grumman**: [2027 Computer Systems Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Computer-Systems-Intern_R10262120) United States-Virginia-Falls Church; United States-Florida-Melbourne; United States-Alabama-Huntsville
-- **Eaton**: [Quality Chain Intern](https://eaton.eightfold.ai/careers/job/687240042962) Davenport, Iowa, USA, 52804
-- **Eaton**: [Manufacturing Engineer Intern - Mechanical](https://eaton.eightfold.ai/careers/job/687240043647) Davenport, Iowa, USA, 52804
-- **Eaton**: [Environmental Engineer Intern](https://eaton.eightfold.ai/careers/job/687240043983) Davenport, Iowa, USA, 52804
 
 ## Aerospace, space & defense
 
@@ -219,7 +212,7 @@ Working: 347 of 535 companies (13 more waiting out a rate limit)
 |---|---|---|---|---|
 | Modine | ❌ unresolved |  |  | careers page led to Gentherm's job site, not Modine's |
 | REV Group | ❌ unresolved |  |  | workday:https://terex.wd1.myworkdayjobs.com/terexcareers WorkdayBlocked |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
@@ -350,7 +343,7 @@ Working: 347 of 535 companies (13 more waiting out a rate limit)
 | ATI | ✅ ok | phenom | 27 | cache |
 | Carpenter Technology | ✅ ok | workday | 9 | cache |
 | Williams International | ✅ ok | ukg | 0 | cache |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
@@ -401,7 +394,7 @@ Working: 347 of 535 companies (13 more waiting out a rate limit)
 | Brinc | ✅ ok | ashby | 0 | cache |
 | Flock Safety | ✅ ok | ashby | 0 | cache |
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
-| Abbott | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | BD | ✅ ok | workday | 2 | config |
 | Baxter | ✅ ok | workday | 0 | config |
@@ -428,7 +421,7 @@ Working: 347 of 535 companies (13 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 
