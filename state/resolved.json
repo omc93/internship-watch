@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1795999630,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796001696,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 550,
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443916,
-  "last_ok": 1795999630,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796001696,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 571,
@@ -2796,9 +2796,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.791681,
-  "last_ok": 1795999630,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796001696,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 574,
@@ -3918,9 +3918,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87971,
-  "last_ok": 1795999630,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796001696,
+  "note": "config",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 571,
@@ -4183,9 +4183,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381698,
-  "last_ok": 1795999630,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796001696,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 571,
