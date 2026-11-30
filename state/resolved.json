@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450833,
-  "last_ok": 1796060995,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796062969,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 579,
@@ -954,9 +954,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5481405,
-  "last_ok": 1796060995,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796062969,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -3265,9 +3265,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6286614,
-  "last_ok": 1796060995,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796062969,
+  "note": "cache",
+  "status": "ok"
  },
  "Pacific Fusion": {
   "ats": [
@@ -3541,9 +3541,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.544381,
-  "last_ok": 1796060995,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796062969,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 600,
@@ -3996,9 +3996,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3382828,
-  "last_ok": 1796060995,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796062969,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
