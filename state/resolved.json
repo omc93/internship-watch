@@ -3071,9 +3071,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796031722,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796033760,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 579,
@@ -4594,9 +4594,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.7492754,
-  "last_ok": 1796031722,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796033760,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
