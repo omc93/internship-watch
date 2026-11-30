@@ -962,6 +962,12 @@
     "first_seen": "2026-11-30 16:38 UTC",
     "last_seen": "2026-11-30",
     "title": "AI & Analytics Intern"
+   },
+   "1454432100": {
+    "first_seen": "2026-11-30 18:20 UTC",
+    "last_seen": "2026-11-30",
+    "posted_first": "2026-11-30",
+    "title": "Engineering Intern"
    }
   },
   "seeded": true
@@ -4105,6 +4111,15 @@
     "posted_raw": "2026-11-17T14:17:45-05:00",
     "title": "2027 Machine Learning Engineer Intern",
     "updated_raw": "2026-11-17T14:17:45-05:00"
+   },
+   "5275848007": {
+    "first_seen": "2026-11-30 18:20 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Costa Mesa, California, United States",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30T12:54:57-05:00",
+    "title": "2027 Business Systems Engineer Intern - AES",
+    "updated_raw": "2026-11-30T12:54:57-05:00"
    },
    "5278662007": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -7712,7 +7727,7 @@
      "/job/Jung-gu-Seoul/LTSA-Operation-Support-Intern_JR-23228"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Jung-gu, Seoul",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "LTSA Operation Support Intern"
@@ -7722,7 +7737,7 @@
      "/job/Jung-gu-Seoul/LTSA-Operation-Support-Intern_JR-23230-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Jung-gu, Seoul",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "LTSA Operation Support Intern"
@@ -7732,9 +7747,9 @@
      "/job/Fremont-California/Automation-Engineering-Intern_JR-25265"
     ],
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Fremont, California",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Automation Engineering Intern"
    },
    "JR-25266": {
@@ -7742,9 +7757,9 @@
      "/job/San-Jose-California/Engineering-Intern_JR-25266"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Engineering Intern"
    },
    "JR-25271": {
@@ -7752,9 +7767,9 @@
      "/job/Fremont-California/Electrical-Engineering-Intern_JR-25271"
     ],
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Fremont, California",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Electrical Engineering Intern"
    },
    "JR-25272": {
@@ -7772,9 +7787,9 @@
      "/job/San-Jose-California/Process-Development-Engineering-Intern_JR-25333"
     ],
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Process Development Engineering Intern"
    },
    "JR-25334": {
@@ -7782,9 +7797,9 @@
      "/job/San-Jose-California/NPI-Engineering-Development-Intern_JR-25334"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "NPI Engineering Development Intern"
    },
    "JR-25348": {
@@ -7832,9 +7847,9 @@
      "/job/San-Jose-California/Data-Science-Intern_JR-25360"
     ],
     "first_seen": "2026-11-12 01:48 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Data Science Intern"
    },
    "JR-25361": {
@@ -7842,9 +7857,9 @@
      "/job/San-Jose-California/AI-Solutions-Engineer-Intern_JR-25361"
     ],
     "first_seen": "2026-11-12 01:48 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "AI Solutions Engineer Intern"
    },
    "JR-25362": {
@@ -7852,9 +7867,9 @@
      "/job/San-Jose-California/RMCC-Data-Science-Intern_JR-25362"
     ],
     "first_seen": "2026-11-12 01:48 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "RMCC Data Science Intern"
    },
    "JR-25363": {
@@ -7862,9 +7877,9 @@
      "/job/San-Jose-California/RMCC-Systems-Engineering-Intern_JR-25363"
     ],
     "first_seen": "2026-11-12 01:48 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "RMCC Systems Engineering Intern"
    },
    "JR-25367": {
@@ -7882,9 +7897,9 @@
      "/job/San-Jose-California/Service-Operations-Intern_JR-25368"
     ],
     "first_seen": "2026-11-12 01:48 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Service Operations Intern"
    },
    "JR-25369": {
@@ -7892,9 +7907,9 @@
      "/job/San-Jose-California/Structured-Finance-Summer-Associate--MBA-Intern-_JR-25369"
     ],
     "first_seen": "2026-11-16 20:40 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Structured Finance Summer Associate (MBA Intern)"
    },
    "JR-25370": {
@@ -7902,9 +7917,9 @@
      "/job/San-Jose-California/Customer-Success-Intern_JR-25370"
     ],
     "first_seen": "2026-11-12 01:48 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Customer Success Intern"
    },
    "JR-25379": {
@@ -7944,9 +7959,9 @@
      "/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25383"
     ],
     "first_seen": "2026-11-18 22:08 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Fremont, California",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp"
    },
    "JR-25385": {
@@ -7954,9 +7969,9 @@
      "/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385"
     ],
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Electrical Engineering Intern (Masters)"
    },
    "JR-25394": {
@@ -7964,9 +7979,9 @@
      "/job/San-Jose-California/Microgrid-Commissioning-Support-Intern--MSEE-_JR-25394"
     ],
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Microgrid Commissioning Support Intern (MSEE)"
    },
    "JR-25409": {
@@ -7974,9 +7989,9 @@
      "/job/San-Jose-California/Energy-Transition-Solutions-Intern_JR-25409"
     ],
     "first_seen": "2026-11-18 22:08 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Energy Transition Solutions Intern"
    },
    "JR-25415": {
@@ -7984,9 +7999,9 @@
      "/job/Newark-Delaware/Manufacturing-Product-Engineering-Intern_JR-25415"
     ],
     "first_seen": "2026-11-19 20:31 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Newark, Delaware",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Manufacturing Product Engineering Intern"
    },
    "JR-25416": {
@@ -8004,9 +8019,9 @@
      "/job/San-Jose-California/Energy-Transition-Solutions-Intern_JR-25456"
     ],
     "first_seen": "2026-11-18 23:00 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Energy Transition Solutions Intern"
    },
    "JR-25464": {
@@ -8014,9 +8029,9 @@
      "/job/San-Jose-California/Commercial-Business-Intelligence-Intern_JR-25464"
     ],
     "first_seen": "2026-11-18 23:00 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Commercial Business Intelligence Intern"
    },
    "JR-25465": {
@@ -8024,9 +8039,9 @@
      "/job/San-Jose-California/Sales-Operations-Intern_JR-25465"
     ],
     "first_seen": "2026-11-18 23:00 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Sales Operations Intern"
    },
    "JR-25623": {
@@ -10960,6 +10975,12 @@
    "1447389100": {
     "first_seen": "2026-11-10 16:34 UTC",
     "title": "R&D Product Development Intern / Stagiaire en recherche et développement (R-D) - Développement de"
+   },
+   "1448397400": {
+    "first_seen": "2026-11-30 18:20 UTC",
+    "last_seen": "2026-11-30",
+    "posted_first": "2026-11-06",
+    "title": "Quality Intern"
    },
    "1448410100": {
     "first_seen": "2026-11-10 16:34 UTC",
@@ -23914,7 +23935,7 @@
     "last_seen": "2026-11-30",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-11-30",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -28156,7 +28177,7 @@
      "/job/Sioux-Falls-South-Dakota/Data-Processing-Systems-Engineer-Intern_R2130060"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Sioux Falls, South Dakota",
     "posted_first": "2026-10-08",
     "posted_raw": "Posted 30+ Days Ago",
@@ -28167,7 +28188,7 @@
      "/job/Sioux-Falls-South-Dakota/Image-Processing-Software-Engineer-Intern_R2130067"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Sioux Falls, South Dakota",
     "posted_first": "2026-10-08",
     "posted_raw": "Posted 30+ Days Ago",
@@ -49881,6 +49902,14 @@
     "posted_raw": "1789595755272",
     "title": "Human-Centered AI Research Intern, Causal Reasoning Models (Winter 2027)"
    },
+   "6bd01d1f-bad6-45f3-984a-4ec2eefa6b72": {
+    "first_seen": "2026-11-30 18:20 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Los Altos, CA",
+    "posted_first": "2026-11-30",
+    "posted_raw": "1796061342036",
+    "title": "Robotics Intern, Mobile Manipulation"
+   },
    "6c9002a1-6ed1-42b7-829c-5ba6661446ac": {
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-11-30",
@@ -52153,7 +52182,7 @@
     "posted_first": "2025-11-13",
     "posted_raw": "2025-11-13T13:08:50-05:00",
     "title": "Environmental Health & Safety (EHS) Internship – Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824765003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52162,7 +52191,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:47:16-04:00",
     "title": "Propulsion Engineering Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824767003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52171,7 +52200,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:47:02-04:00",
     "title": "Manufacturing Engineering Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824772003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52180,7 +52209,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:47:47-04:00",
     "title": "Vehicle Integration & Test Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824781003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52189,7 +52218,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:46:54-04:00",
     "title": "Guidance, Navigation & Controls (GNC) Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824783003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52198,7 +52227,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:46:29-04:00",
     "title": "Environmental Health & Safety (EHS) Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824814003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52207,7 +52236,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:47:25-04:00",
     "title": "Site Reliability Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824815003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52216,7 +52245,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:46:38-04:00",
     "title": "Flight Software Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824817003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52225,7 +52254,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:47:33-04:00",
     "title": "Structures Engineering Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824827003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52234,7 +52263,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:47:40-04:00",
     "title": "Supply Chain Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7824834003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52243,7 +52272,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:46:45-04:00",
     "title": "Biologics Formulation Research Internship - Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "7865601003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52252,7 +52281,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T02:00:18-04:00",
     "title": "Guidance, Navigation & Controls (GNC) Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8005821003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52261,7 +52290,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T02:06:02-04:00",
     "title": "Cybersecurity Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8005846003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52270,7 +52299,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T02:02:46-04:00",
     "title": "Formulation Science Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8010158003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52279,7 +52308,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T02:06:38-04:00",
     "title": "Avionics Engineering Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8010159003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52288,7 +52317,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T02:03:43-04:00",
     "title": "Flight Software Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8010166003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52297,7 +52326,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T01:59:57-04:00",
     "title": "Manufacturing Engineering Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8010167003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52306,7 +52335,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T01:56:22-04:00",
     "title": "Structures Engineering Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8010168003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52315,7 +52344,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T01:58:11-04:00",
     "title": "Mechanisms & Payload Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8010169003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52333,7 +52362,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T01:55:33-04:00",
     "title": "Vehicle Integration & Test Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8010172003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52351,7 +52380,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T12:30:00-04:00",
     "title": "Aerodynamics & Analysis Engineering Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8010682003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52360,7 +52389,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T12:43:17-04:00",
     "title": "Mission Operations Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8040897003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52369,7 +52398,7 @@
     "posted_first": "2026-10-21",
     "posted_raw": "2026-10-21T20:04:34-04:00",
     "title": "Pharmaceutical Lab Internship (Crystallization) Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8041944003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52378,7 +52407,7 @@
     "posted_first": "2026-10-22",
     "posted_raw": "2026-10-22T14:41:49-04:00",
     "title": "Construction Management Internship – Spring 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    },
    "8198267003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -52387,7 +52416,7 @@
     "posted_first": "2026-11-06",
     "posted_raw": "2026-11-06T18:24:30-05:00",
     "title": "Site Reliability Internship - Summer 2027",
-    "updated_raw": "2026-11-25T10:43:36-05:00"
+    "updated_raw": "2026-11-30T13:03:03-05:00"
    }
   },
   "seeded": true
