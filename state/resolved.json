@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1795995363,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795997604,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 548,
@@ -1149,9 +1149,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541426,
-  "last_ok": 1795995363,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795997604,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 572,
@@ -2830,9 +2830,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1795993154,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795997604,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3692,9 +3692,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1795995363,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1795997604,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 548,
