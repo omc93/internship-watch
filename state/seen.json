@@ -6774,6 +6774,12 @@
     "first_seen": "2026-11-19 23:49 UTC",
     "last_seen": "2026-11-30",
     "title": "Quality Control Engineer Intern"
+   },
+   "1454447600": {
+    "first_seen": "2026-11-30 18:49 UTC",
+    "last_seen": "2026-11-30",
+    "posted_first": "2026-11-30",
+    "title": "Materials Science Co-op"
    }
   },
   "seeded": true
@@ -6924,10 +6930,11 @@
      "/job/US-TX-HOUSTON---6760-Concord-Park/Business-Intern---Summer-2027-Opportunities_R168892"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-11-30",
     "loc": "Houston, Texas, United States of America",
     "posted_first": "2026-11-06",
-    "posted_raw": "2026-11-06T00:00:00.000+0000",
+    "posted_raw": "2026-11-30T00:00:00.000+0000",
+    "redated_seen": "2026-11-30",
     "title": "Business Intern - Summer 2027 Opportunities"
    },
    "R168900": {
@@ -25430,10 +25437,11 @@
    },
    "JR11188": {
     "first_seen": "2026-11-16 22:58 UTC",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-11-30",
     "loc": "Rogers, Minnesota, United States of America",
     "posted_first": "2026-11-16",
-    "posted_raw": "2026-11-16T00:00:00.000+0000",
+    "posted_raw": "2026-11-30T00:00:00.000+0000",
+    "redated_seen": "2026-11-30",
     "title": "Marketing Specialist Intern"
    },
    "JR11356": {
@@ -37977,7 +37985,7 @@
    },
    "1453531233": {
     "first_seen": "2026-11-21 22:08 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "title": "2027 Summer Internship: Safety (SG15/16)"
    },
    "1453563533": {
@@ -38007,7 +38015,7 @@
    },
    "1453564233": {
     "first_seen": "2026-11-21 22:08 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "title": "2027 Summer Internship: Design Engineer- Low Cab Forward"
    },
    "1453565933": {
@@ -38017,12 +38025,12 @@
    },
    "1453566633": {
     "first_seen": "2026-11-21 22:08 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "title": "2027 Summer Internship: Electrical Engineer"
    },
    "1453573333": {
     "first_seen": "2026-11-21 22:08 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "title": "2027 Summer Internship: Truck Systems & Software Support"
    },
    "1453573533": {
@@ -48282,6 +48290,14 @@
     "posted_raw": "2026-11-19",
     "title": "Compute In-Memory System Engineer Intern"
    },
+   "25016332": {
+    "first_seen": "2026-11-30 18:49 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Dallas, TX, United States",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30",
+    "title": "Systems Engineering Intern - Edge AI"
+   },
    "25016336": {
     "first_seen": "2026-11-19 21:21 UTC",
     "last_seen": "2026-11-30",
@@ -52456,7 +52472,7 @@
     "posted_first": "2026-09-10",
     "posted_raw": "2026-09-10T14:53:47-04:00",
     "title": "Emerging Talent - Mechanical/Aerospace Engineering Internship",
-    "updated_raw": "2026-11-23T22:55:29-05:00"
+    "updated_raw": "2026-11-30T13:39:41-05:00"
    },
    "4711401006": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -52465,7 +52481,7 @@
     "posted_first": "2026-09-10",
     "posted_raw": "2026-09-10T15:09:36-04:00",
     "title": "Emerging Talent - Electrical Engineering Internship",
-    "updated_raw": "2026-11-23T22:55:29-05:00"
+    "updated_raw": "2026-11-30T13:39:41-05:00"
    },
    "4711403006": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -52474,7 +52490,7 @@
     "posted_first": "2026-09-10",
     "posted_raw": "2026-09-10T15:11:36-04:00",
     "title": "Emerging Talent - Manufacturing Engineering Internship",
-    "updated_raw": "2026-11-23T22:55:29-05:00"
+    "updated_raw": "2026-11-30T13:39:41-05:00"
    }
   },
   "seeded": true
