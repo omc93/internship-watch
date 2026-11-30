@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 358 of 535 companies (1 more waiting out a rate limit)
+Working: 359 of 535 companies
 
 
 ## Aerospace, space & defense
@@ -362,7 +362,7 @@ Working: 358 of 535 companies (1 more waiting out a rate limit)
 | Serve Robotics | ✅ ok | ashby | 0 | cache |
 | Collaborative Robotics | ✅ ok | ashby | 0 | config |
 | Built Robotics | ✅ ok | ashby | 0 | cache |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 31 | config |
 | NVIDIA | ✅ ok | workday | 0 | config |
