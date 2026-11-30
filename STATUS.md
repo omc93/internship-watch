@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 356 of 535 companies (4 more waiting out a rate limit)
+Working: 359 of 535 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -501,7 +501,7 @@ Working: 356 of 535 companies (4 more waiting out a rate limit)
 | Torc Robotics | ✅ ok | greenhouse | 0 | cache |
 | Stack AV | ✅ ok | greenhouse | 0 | cache |
 | Harbinger Motors | ✅ ok | greenhouse | 2 | cache |
-| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BorgWarner | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Lear | ✅ ok | successfactors | 0 | cache |
 | ZF | ✅ ok | successfactors | 9 | cache |
@@ -572,7 +572,7 @@ Working: 356 of 535 companies (4 more waiting out a rate limit)
 | TechnipFMC | ✅ ok | successfactors | 1 | config |
 | ExxonMobil | ✅ ok | successfactors | 3 | config |
 | Chevron | ✅ ok | radancy | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 | Phillips 66 | ✅ ok | successfactors | 0 | cache |
 | Halliburton | ✅ ok | radancy | 0 | cache |
 | Helion Energy | ✅ ok | ashby | 1 | cache |
@@ -636,7 +636,7 @@ Working: 356 of 535 companies (4 more waiting out a rate limit)
 |---|---|---|---|---|
 | Stryker | ✅ ok | workday | 0 | config |
 | Exotec | ✅ ok | workable | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 
