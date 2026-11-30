@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 349 of 535 companies (10 more waiting out a rate limit)
+Working: 351 of 535 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -241,7 +241,7 @@ Working: 349 of 535 companies (10 more waiting out a rate limit)
 |---|---|---|---|---|
 | X-energy | ✅ ok | workday | 0 | cache |
 | GE Appliances | ✅ ok | workday | 0 | cache |
-| Dow | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dow | ✅ ok | workday | 0 | config |
 
 ## Robotics & autonomous vehicles
 
@@ -576,7 +576,7 @@ Working: 349 of 535 companies (10 more waiting out a rate limit)
 | Globus Medical | ✅ ok | workday | 0 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | NVIDIA | ✅ ok | workday | 0 | config |
-| Abbott | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Abbott | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
