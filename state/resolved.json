@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377068,
-  "last_ok": 1796007811,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796010210,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 554,
@@ -298,9 +298,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.224447,
-  "last_ok": 1796007811,
-  "note": "workable is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796010210,
+  "note": "cache",
+  "status": "ok"
  },
  "Anduril": {
   "ats": [
@@ -1306,9 +1306,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414202,
-  "last_ok": 1796007811,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796010210,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 568,
@@ -1437,9 +1437,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.1850536,
-  "last_ok": 1796007811,
-  "note": "workable is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796010210,
+  "note": "config",
+  "status": "ok"
  },
  "ExxonMobil": {
   "ats": [
@@ -2999,9 +2999,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.161981,
-  "last_ok": 1796007811,
-  "note": "workable is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796010210,
+  "note": "config",
+  "status": "ok"
  },
  "Navistar (International)": {
   "ats": [
@@ -3088,9 +3088,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372343,
-  "last_ok": 1796007811,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796010210,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -4183,9 +4183,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381698,
-  "last_ok": 1796007811,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796010210,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 575,
@@ -4432,9 +4432,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796007811,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796010210,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
