@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1796040445,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 569,
@@ -1671,9 +1671,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3382943,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "cache",
+  "status": "ok"
  },
  "GE Aerospace": {
   "ats": [
@@ -1704,9 +1704,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5468745,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1715,9 +1715,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483356,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 583,
@@ -2304,9 +2304,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483377,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 583,
@@ -2893,9 +2893,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443776,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 583,
@@ -2982,9 +2982,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450768,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 583,
@@ -3071,9 +3071,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796040445,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 583,
@@ -3411,9 +3411,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484009,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -3727,9 +3727,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -3996,9 +3996,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3382828,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4161,9 +4161,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548327,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042212,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
