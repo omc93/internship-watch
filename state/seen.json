@@ -16187,6 +16187,14 @@
     "posted_raw": "1796049226",
     "title": "Manufacturing Engineer Intern - Mechanical"
    },
+   "687240043977": {
+    "first_seen": "2026-11-30 15:53 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Davenport, Iowa, USA, 52804",
+    "posted_first": "2026-11-30",
+    "posted_raw": "1796048858",
+    "title": "Manufacturing Engineer Intern - Nitrogen"
+   },
    "687240043983": {
     "first_seen": "2026-11-30 15:24 UTC",
     "last_seen": "2026-11-30",
@@ -16601,6 +16609,14 @@
     "posted_first": "2026-11-17",
     "posted_raw": "2026-11-17",
     "title": "Software Engineering Intern"
+   },
+   "26014747": {
+    "first_seen": "2026-11-30 15:53 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Elyria, OH, United States",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30",
+    "title": "Advanced Manufacturing Engineering Co-op - Spring 2027"
    }
   },
   "seeded": true
@@ -23822,7 +23838,7 @@
     "last_seen": "2026-11-30",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-11-30",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -27280,6 +27296,14 @@
     "posted_first": "2026-11-09",
     "posted_raw": "2026-11-10T03:46:00+0000",
     "title": "2027 Internship - AI & Data Science - Analytic Capabilities"
+   },
+   "60009": {
+    "first_seen": "2026-11-30 15:53 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Laurel, Maryland, United States",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30T15:36:00+0000",
+    "title": "2027 Internship - Tactical Intelligence Systems"
    },
    "60024": {
     "first_seen": "2026-11-11 04:32 UTC",
@@ -38409,6 +38433,30 @@
     "posted_first": "2026-11-02",
     "posted_raw": "2026-11-02T16:57:00+0000",
     "title": "Project Management Intern"
+   },
+   "51289": {
+    "first_seen": "2026-11-30 15:53 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "De Soto, Kansas, United States",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30T15:35:00+0000",
+    "title": "PTG Intern"
+   },
+   "51292": {
+    "first_seen": "2026-11-30 15:53 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "De Soto, Kansas, United States",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30T15:30:00+0000",
+    "title": "Facilities Intern"
+   },
+   "51294": {
+    "first_seen": "2026-11-30 15:53 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "De Soto, Kansas, United States",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30T15:30:00+0000",
+    "title": "Security & Risk Intern"
    },
    "51295": {
     "first_seen": "2026-11-10 16:34 UTC",
@@ -52906,6 +52954,14 @@
     "posted_first": "2026-11-23",
     "posted_raw": "2026-11-23T19:59:48.618Z",
     "title": "Spring 2027 Co-op - Operations"
+   },
+   "3743990017128376": {
+    "first_seen": "2026-11-30 15:53 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Duquesne, PA, us",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30T15:41:26.061Z",
+    "title": "Welding Intern"
    }
   },
   "seeded": true
