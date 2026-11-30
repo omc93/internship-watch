@@ -405,8 +405,10 @@
    },
    "JR00047388": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-20",
-    "posted_raw": "2026-10-26T00:00:00.000+0000",
+    "last_seen": "2026-11-30",
+    "loc": "Cleveland, Ohio, United States of America",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30T00:00:00.000+0000",
     "title": "Systems Engineering Intern – Summer 2027"
    },
    "JR00047437": {
@@ -6571,6 +6573,14 @@
     "posted_raw": "11/27/26",
     "title": "Programs & Market Insight Intern"
    },
+   "200443": {
+    "first_seen": "2026-11-30 20:15 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Woodcliff Lake, NJ, USA,",
+    "posted_first": "2026-11-30",
+    "posted_raw": "11/30/26",
+    "title": "Intern, Luxury Class Customer Experience - Spring 2027"
+   },
    "200533": {
     "first_seen": "2026-11-10 21:54 UTC",
     "last_seen": "2026-11-21",
@@ -7710,6 +7720,12 @@
    "berkshiregrey"
   ],
   "ids": {
+   "765": {
+    "first_seen": "2026-11-30 20:15 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Bedford, Massachusetts",
+    "title": "Spring 2027 Software Co-op"
+   },
    "768": {
     "first_seen": "2026-11-11 04:51 UTC",
     "last_seen": "2026-11-23",
@@ -12836,9 +12852,9 @@
      "/job/CAN79-Clifton-100-Delawanna-Avenue-Clifton-NJ-07014-USA/Inside-Sales-Intern---Summer_30219798"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAN79: Clifton, 100 Delawanna Avenue, Clifton, NJ, 07014 USA",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Inside Sales Intern - Summer (Automated Logic)"
    },
    "30220000": {
@@ -12846,9 +12862,9 @@
      "/job/CAI23-Carrier-Indianapolis-7310-West-Morris-Street-Indianapolis-IN-46231-USA/Data-Analytics-Intern---Summer_30220000"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAI23: Carrier-Indianapolis, 7310 West Morris Street, Indianapolis, IN, 46231 USA",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Data Analytics Intern - Summer"
    },
    "30220093": {
@@ -12866,9 +12882,9 @@
      "/job/CAI23-Carrier-Indianapolis-7310-West-Morris-Street-Indianapolis-IN-46231-USA/Systems-Engineering-Intern---Summer_30220210"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAI23: Carrier-Indianapolis, 7310 West Morris Street, Indianapolis, IN, 46231 USA",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Systems Engineering Intern - Summer"
    },
    "30220218": {
@@ -12876,9 +12892,9 @@
      "/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Electrical-Engineering-Intern---Summer_30220218"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAI19: UTEC-Huntington, 111 East Wayne Street, Fort Wayne, IN, 46802 USA",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Electrical Engineering Intern - Summer"
    },
    "30220221": {
@@ -12923,9 +12939,9 @@
      "/job/CAN01-Carrier-Syracuse-6304-Carrier-Parkway-East-Syracuse-NY-13057-USA/Quality-Engineering-Intern---Summer_30220256-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAN01: Carrier-Syracuse, 6304 Carrier Parkway, East Syracuse, NY, 13057 USA",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Quality Engineering Intern - Summer"
    },
    "30220341": {
@@ -12933,9 +12949,9 @@
      "/job/CANHQ-CCS-HQ---Syracuse-6304-Carrier-Parkway-East-Syracuse-NY-13057-USA/Chemical-Materials-Engineering-Intern---Summer_30220341"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CANHQ: CCS HQ - Syracuse, 6304 Carrier Parkway, East Syracuse, NY, 13057 USA",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Chemical Materials Engineering Intern - Summer"
    },
    "30220419": {
@@ -12943,9 +12959,9 @@
      "/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/General-Engineering-Intern---Summer_30220419-2"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAF77: CCS - CIB, 13995 Pasteur Boulevard, Palm Beach Gardens, FL, 33418 USA",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "General Engineering Intern - Summer"
    },
    "30220432": {
@@ -12971,9 +12987,9 @@
      "/job/CAG01-CTD-Athens-700-Olympic-Drive-Athens-GA-30601-USA/Systems-Engineering-Intern---Summer_30220566"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAG01: CTD-Athens, 700 Olympic Drive, Athens, GA, 30601 USA",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Systems Engineering Intern - Summer"
    },
    "30220677": {
@@ -12981,9 +12997,9 @@
      "/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Lab-Assistant-Engineering---Co-Op_30220677"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAI19: UTEC-Huntington, 111 East Wayne Street, Fort Wayne, IN, 46802 USA",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Lab Assistant Engineering - Co-Op"
    },
    "30220757": {
@@ -12991,9 +13007,9 @@
      "/job/CAI23-Carrier-Indianapolis-7310-West-Morris-Street-Indianapolis-IN-46231-USA/Quality-Engineering-Intern---Summer_30220757"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAI23: Carrier-Indianapolis, 7310 West Morris Street, Indianapolis, IN, 46231 USA",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Quality Engineering Intern - Summer"
    },
    "30220771": {
@@ -13010,9 +13026,9 @@
      "/job/CAG16-AL-Georgia-ATL-1975-Vaughn-Road-Kennesaw-GA-30144-USA/Building-Automation-Field-Engineer-Intern---Summer_30220863"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAG16: AL Georgia (ATL), 1975 Vaughn Road, Kennesaw, GA, 30144 USA",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Building Automation Field Engineer Intern - Summer"
    },
    "30220948": {
@@ -13029,9 +13045,9 @@
      "/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Project-Engineering-Intern---Summer_30220971"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAV20: ALC - Virginia, 4948 Dominion Boulevard, Glen Allen, VA, 23060 USA",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Project Engineering Intern - Summer"
    },
    "30220992": {
@@ -13068,9 +13084,9 @@
      "/job/CATX3-1218-Arion-Parkway-San-Antonio-TX-78216-USA/Inside-Sales-Intern---Summer_30221537"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CATX3: 1218 Arion Parkway, San Antonio, TX, 78216 USA",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Inside Sales Intern - Summer"
    },
    "30221656": {
@@ -13078,9 +13094,9 @@
      "/job/OH07-3868-Congress-Parkway-Richfield-OH-44286-USA/General-Engineering-Intern---Summer_30221656"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "OH07: 3868 Congress Parkway, Richfield, OH, 44286 USA",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "General Engineering Intern - Summer"
    },
    "30221778": {
@@ -13088,9 +13104,9 @@
      "/job/CAN03-Carrier-Charlotte-9701-Old-Statesville-Road-Charlotte-NC-28269-USA/Supply-Chain-Intern---Summer_30221778"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAN03: Carrier-Charlotte, 9701 Old Statesville Road, Charlotte, NC, 28269 USA",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "Supply Chain Intern - Summer"
    },
    "30221782": {
@@ -13098,9 +13114,9 @@
      "/job/CAA11-ALC-West-AZ-4615-South-33rd-Place-Phoenix-AZ-85040-USA/Field-Sales-Intern---Summer_30221782-2"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAA11: ALC West AZ, 4615 South 33rd Place, Phoenix, AZ, 85040 USA",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Field Sales Intern - Summer"
    },
    "30222053": {
@@ -13108,9 +13124,9 @@
      "/job/CAI31-ALC---Indiana-117-North-High-Street-Muncie-IN-47305-USA/General-Engineering-Intern---Summer_30222053-2"
     ],
     "first_seen": "2026-11-18 22:08 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "CAI31: ALC - Indiana, 117 North High Street, Muncie, IN, 47305 USA",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "General Engineering Intern - Summer"
    },
    "30222631": {
@@ -21587,7 +21603,7 @@
      "/job/Warren-Michigan-United-States-of-America/Fall-2026-PhD-Battery---Sustainability-Intern---Physics-Based-Battery-Modeling_JR-202618047"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Warren, Michigan, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Fall 2026 PhD Battery & Sustainability Intern - Physics-Based Battery Modeling"
@@ -21726,7 +21742,7 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Embedded-and-Systems-Engineering_JR-202620513"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "4 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - Digital Product: Embedded and Systems Engineering"
@@ -21736,7 +21752,7 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Product-Management--MBA-_JR-202620538"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - Digital Product: Product Management (MBA)"
@@ -21776,7 +21792,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern – AI/ML Engineer, Autonomous Vehicles: Simulation (PhD)"
@@ -21795,7 +21811,7 @@
      "/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Systems-Calibration-Engineer--ADAS-Drive_JR-202621623"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Milford, Michigan, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - Systems/Calibration Engineer, ADAS Drive"
@@ -22002,7 +22018,7 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping_JR-202621778"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "loc": "Warren, Michigan, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, AI/ML Engineer, Mapping (PhD)"
@@ -22082,7 +22098,7 @@
      "/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--Fleet-Reliability---Test-Engineering--ASD_JR-202622071"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "loc": "Milford, Michigan, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, Fleet Reliability & Test Engineering, ASD"
@@ -22182,7 +22198,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Intern - Product Management, Vehicle Autonomy (MS or MBA)"
@@ -22212,7 +22228,7 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping--Masters-_JR-202622539"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "loc": "Warren, Michigan, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, AI/ML Engineer, Mapping (Masters)"
@@ -22282,9 +22298,9 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---EPSR-Lab_JR-202623300"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "loc": "Warren, Michigan, United States of America",
-    "posted_raw": "Posted 29 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - Research and Development - EPSR Lab"
    },
    "JR-202623439": {
@@ -23959,7 +23975,7 @@
     "last_seen": "2026-11-30",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-11-30",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -27935,9 +27951,9 @@
      "/job/Burlington-Massachusetts-United-States-of-America/Software-Engineering-Co-Op_EB00075408"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Burlington-Massachusetts-United States of America",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Software Engineering Co-Op"
    },
    "EB00075409": {
@@ -27945,9 +27961,9 @@
      "/job/Burlington-Massachusetts-United-States-of-America/Process-Engineering-Co-Op_EB00075409"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Burlington-Massachusetts-United States of America",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Process Engineering Co-Op"
    },
    "WD30278457": {
@@ -28003,7 +28019,7 @@
      "/job/Columbia-South-Carolina-United-States-of-America/Controls-Tech-Intern_WD30283265-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Columbia-South Carolina-United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Controls Tech Intern"
@@ -28013,9 +28029,9 @@
      "/job/Milwaukee-Wisconsin-United-States-of-America/Legal-Intern_WD30283959"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Milwaukee-Wisconsin-United States of America",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Legal Intern"
    },
    "WD30285034": {
@@ -28053,9 +28069,9 @@
      "/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140"
     ],
     "first_seen": "2026-11-18 15:17 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "York-Pennsylvania-United States of America",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Air Handling Product Management & Engineering Intern",
     "updated_seen": "2026-11-18"
    },
@@ -28074,9 +28090,9 @@
      "/job/Irving-Texas-United-States-of-America/BEST-Sales-Intern---HVAC_WD30285251"
     ],
     "first_seen": "2026-11-17 16:59 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Irving-Texas-United States of America",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "BEST Sales Intern - HVAC"
    },
    "WD30285253": {
@@ -28084,9 +28100,9 @@
      "/job/Irving-Texas-United-States-of-America/BEST-Sales-Intern---HVAC_WD30285253"
     ],
     "first_seen": "2026-11-17 16:59 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Irving-Texas-United States of America",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "BEST Sales Intern - HVAC"
    },
    "WD30285272": {
@@ -28104,9 +28120,9 @@
      "/job/Irving-Texas-United-States-of-America/BEST-Sales-Intern---HVAC_WD30285364"
     ],
     "first_seen": "2026-11-18 01:41 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Irving-Texas-United States of America",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "BEST Sales Intern - HVAC"
    },
    "WD30285443": {
@@ -28114,9 +28130,9 @@
      "/job/Milwaukee-Wisconsin-United-States-of-America/Public-Relations-and-Media-Intern_WD30285443"
     ],
     "first_seen": "2026-11-25 20:45 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Milwaukee-Wisconsin-United States of America",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Public Relations and Media Intern"
    },
    "WD30285567": {
@@ -32633,9 +32649,9 @@
      "/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-21567"
     ],
     "first_seen": "2026-11-20 22:19 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Buffalo, NY",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Intern, Electrical Engineering"
    },
    "R-26-21590": {
