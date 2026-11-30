@@ -34518,7 +34518,7 @@
     "posted_first": "2025-05-07",
     "posted_raw": "2025-05-07T21:48:48-04:00",
     "title": "Software Engineer Intern, Implant",
-    "updated_raw": "2026-11-05T21:48:14-05:00"
+    "updated_raw": "2026-11-30T15:03:16-05:00"
    },
    "6576326003": {
     "first_seen": "2026-11-10 16:34 UTC",
@@ -34672,6 +34672,16 @@
     "first_seen": "2026-11-13 23:52 UTC",
     "last_seen": "2026-11-30",
     "title": "Summer Intern - Technical"
+   },
+   "1454511700": {
+    "first_seen": "2026-11-30 20:35 UTC",
+    "last_seen": "2026-11-30",
+    "title": "Technical Intern - Wind (2- Year Degree ONLY): Blue Summit - Vernon, TX"
+   },
+   "1454526100": {
+    "first_seen": "2026-11-30 20:35 UTC",
+    "last_seen": "2026-11-30",
+    "title": "Technical Intern - Wind (2- Year Degree ONLY): Brady Wind - Dickinson, ND"
    }
   },
   "seeded": true
@@ -45676,7 +45686,8 @@
     "loc": "San Mateo, California, United States",
     "posted_first": "2026-11-06",
     "posted_raw": "2026-11-06T17:49:17.303+00:00",
-    "title": "UX Product Design Intern - Winter 2027"
+    "title": "UX Product Design Intern",
+    "updated_seen": "2026-11-30"
    },
    "33f1f123-8cec-4e6a-b125-e8831603a62a": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -53037,7 +53048,8 @@
     "first_seen": "2026-11-30 17:49 UTC",
     "last_seen": "2026-11-30",
     "posted_first": "2026-11-30",
-    "title": "Intern: Manufacturing Engineer Cab Factory (Spring 2027)"
+    "title": "Intern: Manufacturing Engineer Final Assembly (Spring 2027)",
+    "updated_seen": "2026-11-30"
    }
   },
   "seeded": true
