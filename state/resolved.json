@@ -221,9 +221,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372793,
-  "last_ok": 1796050073,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796052513,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -1306,9 +1306,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414202,
-  "last_ok": 1796050072,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796052513,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 588,
@@ -1358,9 +1358,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796050072,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796052513,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 574,
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443916,
-  "last_ok": 1796050072,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796052513,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 595,
@@ -4398,9 +4398,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5522768,
-  "last_ok": 1796050072,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796052513,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "fails": 574,
@@ -4605,9 +4605,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414171,
-  "last_ok": 1796050072,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796052513,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
