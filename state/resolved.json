@@ -1358,9 +1358,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796001541,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796003973,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 551,
@@ -2830,9 +2830,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796001541,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796003973,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3071,9 +3071,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796001541,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796003973,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 565,
@@ -4161,9 +4161,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548327,
-  "last_ok": 1796001541,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796003973,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
