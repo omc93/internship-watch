@@ -1715,9 +1715,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483356,
-  "last_ok": 1796058884,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796061141,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 592,
@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450733,
-  "last_ok": 1796058884,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796061141,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 592,
@@ -2242,9 +2242,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.4472544,
-  "last_ok": 1796058884,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796061141,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -2377,9 +2377,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450797,
-  "last_ok": 1796058884,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796061141,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -3896,9 +3896,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796058884,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796061141,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4183,9 +4183,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381698,
-  "last_ok": 1796058884,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796061141,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 599,
