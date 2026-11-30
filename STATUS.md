@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 354 of 535 companies (3 more waiting out a rate limit)
+Working: 355 of 535 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -631,7 +631,7 @@ Working: 354 of 535 companies (3 more waiting out a rate limit)
 | Caterpillar | ✅ ok | workday | 0 | config |
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
-| Gentex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Gentex | ✅ ok | workday | 0 | cache |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
