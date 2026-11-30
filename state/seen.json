@@ -7351,11 +7351,11 @@
    },
    "297665": {
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "United States",
     "posted_first": "2026-11-10",
     "posted_raw": "2026-11-25T13:22:56.175+0000",
-    "redated_seen": "2026-11-29",
+    "redated_seen": "2026-11-30",
     "title": "27 Intern | US | Systems Engr"
    },
    "297666": {
@@ -17867,7 +17867,7 @@
      "/job/Briggs-TX/Internship---Ground-Support-Equipment---Summer-2027_JR100148"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Ground Support Equipment - Spring 2027"
@@ -17877,7 +17877,7 @@
      "/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Spring-2027_JR100180"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Cedar Park, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Mechanical Engineering - Spring 2027"
@@ -17887,7 +17887,7 @@
      "/job/Cedar-Park-TX/Internship---Mission-Operations--Spacecraft----Spring-2027_JR100181"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Cedar Park, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Mission Operations (Spacecraft) - Spring 2027"
@@ -17897,7 +17897,7 @@
      "/job/Briggs-TX/Internship---Propulsion-Manufacturing---Spring-2027_JR100182"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Briggs, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Propulsion Manufacturing - Spring 2027"
@@ -17907,7 +17907,7 @@
      "/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Spring-2027_JR100186"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Briggs, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Structures Manufacturing (Composites) - Spring 2027"
@@ -17917,7 +17917,7 @@
      "/job/Cedar-Park-TX/Internship---Electrical-Engineering---Spring-2027_JR100187"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Cedar Park, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Electrical Engineering - Spring 2027"
@@ -17937,7 +17937,7 @@
      "/job/Briggs-TX/Internship---Engine-Test---Spring-2027_JR100189"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Briggs, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Engine Test - Spring 2027"
@@ -17947,7 +17947,7 @@
      "/job/Briggs-TX/Internship---Materials---Process---Spring-2027_JR100191"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Briggs, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Materials & Process - Spring 2027"
@@ -17957,7 +17957,7 @@
      "/job/Cedar-Park-TX/Internship---Launch-Site-Development---Spring-2027_JR100192"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "Cedar Park, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Launch Site Development - Spring 2027"
@@ -23216,6 +23216,11 @@
     "last_seen": "2026-11-30",
     "title": "A427-ESG-Intern"
    },
+   "https://careers.halliburton.com/job/khobar/a427-esg-intern/543/103973594112": {
+    "first_seen": "2026-11-30 01:19 UTC",
+    "last_seen": "2026-11-30",
+    "title": "A427-ESG-Intern"
+   },
    "https://careers.halliburton.com/job/khobar/intern/543/103944660176": {
     "first_seen": "2026-11-29 11:17 UTC",
     "last_seen": "2026-11-30",
@@ -23715,7 +23720,7 @@
     "last_seen": "2026-11-30",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-11-30",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
