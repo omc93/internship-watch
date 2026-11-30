@@ -4432,9 +4432,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796039840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796042222,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
