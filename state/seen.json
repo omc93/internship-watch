@@ -6164,7 +6164,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -6202,9 +6202,9 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "loc": "USA NE - Columbus (Molding Center)",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
    },
    "https://jobs.bd.com/en/job/columbus/controls-tech-intern/159/102302041376": {
@@ -16170,6 +16170,30 @@
     "posted_first": "2026-10-30",
     "posted_raw": "1793371230",
     "title": "Eng Assistant Co-op"
+   },
+   "687240042962": {
+    "first_seen": "2026-11-30 15:24 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Davenport, Iowa, USA, 52804",
+    "posted_first": "2026-11-30",
+    "posted_raw": "1796049286",
+    "title": "Quality Chain Intern"
+   },
+   "687240043647": {
+    "first_seen": "2026-11-30 15:24 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Davenport, Iowa, USA, 52804",
+    "posted_first": "2026-11-30",
+    "posted_raw": "1796049226",
+    "title": "Manufacturing Engineer Intern - Mechanical"
+   },
+   "687240043983": {
+    "first_seen": "2026-11-30 15:24 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "Davenport, Iowa, USA, 52804",
+    "posted_first": "2026-11-30",
+    "posted_raw": "1796048990",
+    "title": "Environmental Engineer Intern"
    },
    "687240054083": {
     "first_seen": "2026-11-13 23:52 UTC",
@@ -36295,6 +36319,17 @@
     "posted_raw": "Posted 3 Days Ago",
     "title": "2027 Configuration Management Data Analyst Intern - Falls Church VA"
    },
+   "R10262120": {
+    "aliases": [
+     "/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Computer-Systems-Intern_R10262120"
+    ],
+    "first_seen": "2026-11-30 15:24 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "3 Locations",
+    "posted_first": "2026-11-30",
+    "posted_raw": "Posted Today",
+    "title": "2027 Computer Systems Intern"
+   },
    "R10262125": {
     "aliases": [
      "/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Enterprise-Productivity-Solutions-Intern---Falls-Church-VA_R10262125"
@@ -37452,6 +37487,16 @@
    "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "ids": {
+   "20167387": {
+    "aliases": [
+     "/job/OT999-1CP---Farmington-CT-One-Carrier-Place-Farmington-CT-06032-USA/Financial-Reporting-Intern_20167387"
+    ],
+    "first_seen": "2026-11-30 15:24 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "OT999: 1CP - Farmington, CT One Carrier Place, Farmington, CT, 06032 USA",
+    "posted_raw": "Posted Today",
+    "title": "Financial Reporting Intern"
+   },
    "20167518": {
     "aliases": [
      "/job/OT541-TFP---Florence-SC-1500-Otis-Way-Florence-SC-29501-USA/Manufacturing-Engineering-Interns_20167518"
@@ -39827,6 +39872,16 @@
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Systems Engineering Intern- Onsite"
    },
+   "01876065": {
+    "aliases": [
+     "/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineering-Intern--Summer-2027-_01876065"
+    ],
+    "first_seen": "2026-11-30 15:24 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "US-RI-PORTSMOUTH-PS1 ~ 1847 W Main Rd ~ NIMITZ BLDG",
+    "posted_raw": "Posted Today",
+    "title": "Software Engineering Intern (Summer 2027)"
+   },
    "01876473": {
     "aliases": [
      "/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Factory-Enablement-Digital-Engineer--Spring-Summer-Co-op-_01876473"
@@ -41297,6 +41352,16 @@
     "posted_raw": "Posted 4 Days Ago",
     "title": "Mechanical Engineer Intern Summer 2027 (Onsite)"
    },
+   "01890492": {
+    "aliases": [
+     "/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492"
+    ],
+    "first_seen": "2026-11-30 15:24 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "US-MA-TEWKSBURY-TB3 ~ 50 Apple Hill Dr ~ CONCORD BLDG, Tewksbury Tb3 300 Concord",
+    "posted_raw": "Posted Today",
+    "title": "Software Development Intern (Summer 2027)"
+   },
    "01890521": {
     "aliases": [
      "/job/US-MA-WOBURN-WB2--225-Presidential-Way--GODDARD-BLDG/Life-Cycle-Systems-Engineer-Intern--Onsite-_01890521"
@@ -41378,6 +41443,17 @@
     "loc": "US-OH-TROY-101 ~ 101 Waco St ~ WACO",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Project Engineering Intern (Summer 2027)"
+   },
+   "01890826": {
+    "aliases": [
+     "/job/US-IA-WEST-DES-MOINES-811--811-4th-St--4TH/Manufacturing-Engineering-Intern--Summer-2027-_01890826"
+    ],
+    "first_seen": "2026-11-30 15:24 UTC",
+    "last_seen": "2026-11-30",
+    "loc": "US-IA-WEST DES MOINES-811 ~ 811 4th St ~ 4TH",
+    "posted_first": "2026-11-30",
+    "posted_raw": "Posted Today",
+    "title": "Manufacturing Engineering Intern (Summer 2027)"
    },
    "01890848": {
     "aliases": [
