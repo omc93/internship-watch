@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1796033612,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -597,9 +597,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.365293,
-  "last_ok": 1796033612,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -1149,9 +1149,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541426,
-  "last_ok": 1796033612,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 590,
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1796033903,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 566,
@@ -1420,9 +1420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377008,
-  "last_ok": 1796033612,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 566,
@@ -1575,9 +1575,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372931,
-  "last_ok": 1796033612,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 580,
@@ -2552,9 +2552,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795820116.04403,
-  "last_ok": 1796033612,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "config",
+  "status": "ok"
  },
  "Lanteris Space Systems": {
   "fails": 580,
@@ -3692,9 +3692,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796033612,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 566,
@@ -3851,9 +3851,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796033612,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4089,9 +4089,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372955,
-  "last_ok": 1796033612,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -4432,9 +4432,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796033612,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4594,9 +4594,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.7492754,
-  "last_ok": 1796033760,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796035790,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
