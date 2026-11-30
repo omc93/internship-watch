@@ -1,14 +1,7 @@
 # Internship watch status
 
-Working: 270 of 535 companies (89 more waiting out a rate limit)
+Working: 273 of 535 companies (86 more waiting out a rate limit)
 
-
-## New this run
-
-- **Wabtec**: [Welding Intern](https://jobs.smartrecruiters.com/Wabtec/3743990017128376) Duquesne, PA, us
-- **Eaton**: [Manufacturing Engineer Intern - Nitrogen](https://eaton.eightfold.ai/careers/job/687240043977) Davenport, Iowa, USA, 52804
-- **Emerson / National Instruments**: [Advanced Manufacturing Engineering Co-op - Spring 2027](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014747) Elyria, OH, United States
-- **Johns Hopkins APL**: [2027 Internship - Tactical Intelligence Systems](https://careers.jhuapl.edu/jobs/60009) Laurel, Maryland, United States
 
 ## Aerospace, space & defense
 
@@ -240,7 +233,7 @@ Working: 270 of 535 companies (89 more waiting out a rate limit)
 | Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | BAE Systems | ✅ ok | phenom | 12 | config |
 | Bell Flight | ✅ ok | taleo | 1 | config |
-| Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Bombardier | ✅ ok | successfactors | 40 | config |
 | Castelion | ✅ ok | html | 8 | config |
@@ -257,7 +250,7 @@ Working: 270 of 535 companies (89 more waiting out a rate limit)
 | L3Harris | ✅ ok | radancy | 0 | config |
 | Loft Orbital | ✅ ok | lever | 0 | config |
 | Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Northrop Grumman | ✅ ok | workday | 1 | config |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 29 | cache |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -273,7 +266,7 @@ Working: 270 of 535 companies (89 more waiting out a rate limit)
 | True Anomaly | ✅ ok | greenhouse | 0 | config |
 | United Launch Alliance | ✅ ok | successfactors | 1 | config |
 | Vast Space | ✅ ok | greenhouse | 0 | cache |
-| Wisk Aero | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Zipline | ✅ ok | greenhouse | 8 | config |
 | BETA Technologies | ✅ ok | greenhouse | 0 | cache |
