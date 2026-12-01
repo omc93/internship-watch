@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 354 of 535 companies (7 more waiting out a rate limit)
+Working: 356 of 535 companies (5 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -564,7 +564,7 @@ Working: 354 of 535 companies (7 more waiting out a rate limit)
 | Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 0 | cache |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 0 | cache |
 | Generac | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 10 | config |
@@ -625,7 +625,7 @@ Working: 354 of 535 companies (7 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Nissan | ✅ ok | workday | 0 | config |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
