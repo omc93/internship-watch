@@ -9907,6 +9907,14 @@
     "posted_raw": "11/25/26",
     "title": "Strategy & Data Analyst intern"
    },
+   "16814": {
+    "first_seen": "2026-12-01 17:17 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Red Oak, TX, USA, 75154",
+    "posted_first": "2026-12-01",
+    "posted_raw": "12/1/26",
+    "title": "Human Resources Intern"
+   },
    "16885": {
     "first_seen": "2026-11-27 22:08 UTC",
     "last_seen": "2026-12-01",
@@ -13926,6 +13934,11 @@
     "first_seen": "2026-11-25 19:51 UTC",
     "last_seen": "2026-12-01",
     "title": "Student Intern, AI Agent Developer and Sales Enablement"
+   },
+   "1462302333": {
+    "first_seen": "2026-12-01 17:17 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Opertaions Intern"
    }
   },
   "seeded": true
@@ -24270,7 +24283,7 @@
     "last_seen": "2026-12-01",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-01",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -31926,6 +31939,16 @@
     "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - IT Software Engineer"
    },
+   "JR111823": {
+    "aliases": [
+     "/job/Minneapolis-MN/Intern---ASIC-Validation_JR111823"
+    ],
+    "first_seen": "2026-12-01 17:17 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Minneapolis, MN",
+    "posted_raw": "Posted Today",
+    "title": "Intern - ASIC Validation"
+   },
    "JR112005": {
     "aliases": [
      "/job/Boise-ID---ID1/Intern--Technician--Process_JR112005"
@@ -33456,6 +33479,14 @@
     "posted_first": "2026-11-10",
     "posted_raw": "2026-11-10",
     "title": "Mechanical Engineering Intern"
+   },
+   "45917": {
+    "first_seen": "2026-12-01 17:17 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Midland, TX, United States",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01",
+    "title": "Engineering Intern (Oil & Gas Industry)"
    }
   },
   "seeded": true
