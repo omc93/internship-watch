@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 353 of 535 companies (7 more waiting out a rate limit)
+Working: 354 of 535 companies (6 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -605,7 +605,7 @@ Working: 353 of 535 companies (7 more waiting out a rate limit)
 | Gentex | ✅ ok | workday | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 0 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
 | Vermeer | ✅ ok | workday | 1 | cache |
 

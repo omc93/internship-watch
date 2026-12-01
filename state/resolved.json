@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1796128761,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796130683,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
