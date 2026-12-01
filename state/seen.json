@@ -6237,7 +6237,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -6275,7 +6275,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -14972,6 +14972,17 @@
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern, Supply Chain & Operations"
    },
+   "JR13571": {
+    "aliases": [
+     "/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR13571"
+    ],
+    "first_seen": "2026-12-01 15:28 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "US-ID-Idaho Falls (Nuclear)",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "Systems Engineering Intern"
+   },
    "JR13756": {
     "aliases": [
      "/job/US-OH-Brecksville-Farris/Intern--Manufacturing-Engineering_JR13756"
@@ -16427,7 +16438,8 @@
     "loc": "Davenport, Iowa, USA, 52804",
     "posted_first": "2026-11-30",
     "posted_raw": "1796049286",
-    "title": "Quality Chain Intern"
+    "title": "Quality Engineer Intern",
+    "updated_seen": "2026-12-01"
    },
    "687240043647": {
     "first_seen": "2026-11-30 15:24 UTC",
@@ -37296,6 +37308,14 @@
     "posted_raw": "2026-11-23",
     "title": "2027 Business Development Intern"
    },
+   "11988": {
+    "first_seen": "2026-12-01 15:28 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Hanover, MD, United States",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01",
+    "title": "2027 Software Engineering Intern"
+   },
    "11991": {
     "first_seen": "2026-11-23 21:36 UTC",
     "last_seen": "2026-12-01",
@@ -51422,10 +51442,10 @@
      "/job/North-Charleston-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15260-1"
     ],
     "first_seen": "2026-11-24 23:41 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "North Charleston, South Carolina",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15261": {
@@ -53440,7 +53460,7 @@
    },
    "1367923455": {
     "first_seen": "2026-11-14 03:46 UTC",
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-12-01",
     "title": "Intern: Continuous Improvement (Spring 2027)"
    },
    "1367935555": {
@@ -53569,6 +53589,11 @@
     "posted_first": "2026-11-30",
     "title": "Intern: Manufacturing Engineer Final Assembly (Spring 2027)",
     "updated_seen": "2026-11-30"
+   },
+   "1379245055": {
+    "first_seen": "2026-12-01 15:28 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Intern: Business Control (Spring 2027)"
    }
   },
   "seeded": true
@@ -54309,6 +54334,14 @@
     "posted_first": "2026-11-25",
     "posted_raw": "2026-11-25T14:27:18.931Z",
     "title": "Intern - Program Management (Summer 2027)"
+   },
+   "80273706-ad29-4eff-bb74-853daa94e469": {
+    "first_seen": "2026-12-01 15:28 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Ogden, UT",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T14:50:05.399Z",
+    "title": "Intern - Machining"
    },
    "b32157b3-b676-4fde-b127-bbfff6fc118c": {
     "first_seen": "2026-11-17 19:22 UTC",
