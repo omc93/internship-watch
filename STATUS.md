@@ -1,12 +1,12 @@
 # Internship watch status
 
-Working: 268 of 536 companies (93 more waiting out a rate limit)
+Working: 273 of 536 companies (88 more waiting out a rate limit)
 
 
 ## New this run
 
-- **Micron**: [Intern - ID1 ATE PH PROCESS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---ID1-ATE-PH-PROCESS_JR117487) Boise, ID - Main Site
-- **Re:Build Manufacturing**: [Mechanical Engineering Co-op (Summer-Fall 2027)](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005) Rochester, NY
+- **Jabil**: [Systems Engineering Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Systems-Engineering-Intern_J2472022) St. Petersburg/Tampa, FL
+- **Jabil**: [Manufacturing Engineer Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Manufacturing-Engineer-Intern_J2471223) St. Petersburg/Tampa, FL
 
 ## Aerospace, space & defense
 
@@ -221,8 +221,8 @@ Working: 268 of 536 companies (93 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Jabil | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Carrier | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Jabil | ✅ ok | workday | 2 | cache |
+| Carrier | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
@@ -238,7 +238,7 @@ Working: 268 of 536 companies (93 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Medtronic | ✅ ok | workday | 0 | config |
 | HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
 ## Automotive, trucks & heavy equipment
@@ -263,8 +263,8 @@ Working: 268 of 536 companies (93 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Boeing | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
+| Boeing | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 

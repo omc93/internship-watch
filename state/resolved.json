@@ -731,9 +731,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377185,
-  "last_ok": 1796162452,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166715,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 642,
@@ -931,9 +931,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.542634,
-  "last_ok": 1796159049,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166715,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1149,9 +1149,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541426,
-  "last_ok": 1796162407,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166715,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 652,
@@ -2304,9 +2304,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483377,
-  "last_ok": 1796159049,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166715,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 642,
@@ -2796,9 +2796,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.791681,
-  "last_ok": 1796161844,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166715,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 652,
