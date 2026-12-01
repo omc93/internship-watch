@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 351 of 535 companies (8 more waiting out a rate limit)
+Working: 355 of 535 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -432,7 +432,7 @@ Working: 351 of 535 companies (8 more waiting out a rate limit)
 | John Deere | ✅ ok | successfactors | 3 | config |
 | Komatsu | ✅ ok | successfactors | 2 | config |
 | Lucid Motors | ✅ ok | greenhouse | 8 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 33 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 46 | config |
 | Rivian | ✅ ok | jibe | 18 | config |
@@ -591,15 +591,15 @@ Working: 351 of 535 companies (8 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Woodward | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Fox Factory | ✅ ok | workday | 0 | cache |
 
 ## Automotive, trucks & heavy equipment

@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1796082178,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796084228,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 589,
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1796082178,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796084228,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 589,
@@ -3071,9 +3071,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796081917,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796084228,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 603,
@@ -4432,9 +4432,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796082178,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796084228,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
