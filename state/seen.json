@@ -7081,10 +7081,11 @@
      "/job/US-OK-CLAREMORE-200-W-STUART-ROOSA-DR/Intern---Engineering---Technology---Summer-2027-Opportunities_R168900"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-01",
     "loc": "Claremore, Oklahoma, United States of America",
     "posted_first": "2026-11-06",
-    "posted_raw": "2026-11-06T00:00:00.000+0000",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "redated_seen": "2026-12-01",
     "title": "Engineering & Technology Intern- Summer 2027 Opportunities"
    },
    "R168901": {
@@ -14282,6 +14283,11 @@
     "first_seen": "2026-11-18 15:17 UTC",
     "last_seen": "2026-11-22",
     "title": "CHEVRON GBS BA – Contract Advisor Team Internship 2026"
+   },
+   "https://careers.chevron.com/job/buenos-aires/r000073374-chevron-gbs-ba-finance-internship-2027/38138/104054242272": {
+    "first_seen": "2026-12-01 23:11 UTC",
+    "last_seen": "2026-12-01",
+    "title": "R000073374 CHEVRON GBS BA – Finance Internship 2027"
    },
    "https://careers.chevron.com/job/lekki/nma-undergraduate-internship-jan-2027/38138/103152674816": {
     "first_seen": "2026-11-11 12:20 UTC",
@@ -24527,7 +24533,7 @@
     "last_seen": "2026-12-01",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-01",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -32889,6 +32895,36 @@
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 13 Days Ago",
     "title": "Intern - Data Science, SMAI"
+   },
+   "JR117486": {
+    "aliases": [
+     "/job/Boise-ID---ID1/INTERN---ATE-PROCESS-ENGINEER-ID1_JR117486"
+    ],
+    "first_seen": "2026-12-01 23:11 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Boise, ID - ID1",
+    "posted_raw": "Posted Today",
+    "title": "INTERN - ATE PROCESS ENGINEER ID1"
+   },
+   "JR117487": {
+    "aliases": [
+     "/job/Boise-ID---Main-Site/Intern---ID1-ATE-PH-PROCESS_JR117487"
+    ],
+    "first_seen": "2026-12-01 23:11 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Boise, ID - Main Site",
+    "posted_raw": "Posted Today",
+    "title": "Intern - ID1 ATE PH PROCESS"
+   },
+   "JR117498": {
+    "aliases": [
+     "/job/Boise-ID---ID1/INTERN---ATE-PROCESS-ENGINEER-ID1_JR117498"
+    ],
+    "first_seen": "2026-12-01 23:11 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Boise, ID - ID1",
+    "posted_raw": "Posted Today",
+    "title": "INTERN - ATE PROCESS ENGINEER ID1"
    },
    "JR118093": {
     "aliases": [
@@ -42930,7 +42966,7 @@
     "posted_first": "2026-09-21",
     "posted_raw": "2026-09-21T16:11:44-04:00",
     "title": "Automation & Controls Engineer Co-op/Intern",
-    "updated_raw": "2026-12-01T17:22:09-05:00"
+    "updated_raw": "2026-12-01T17:58:10-05:00"
    },
    "4748466005": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -42948,7 +42984,16 @@
     "posted_first": "2026-11-18",
     "posted_raw": "2026-11-18T11:48:21-05:00",
     "title": "Environmental, Health & Safety (EHS) Co-Op",
-    "updated_raw": "2026-12-01T16:10:30-05:00"
+    "updated_raw": "2026-12-01T17:57:08-05:00"
+   },
+   "4759158005": {
+    "first_seen": "2026-12-01 23:11 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Rochester, NY",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T18:03:30-05:00",
+    "title": "Mechanical Engineering Co-op (Summer-Fall 2027)",
+    "updated_raw": "2026-12-01T18:03:30-05:00"
    }
   },
   "seeded": true
@@ -44413,6 +44458,15 @@
     "posted_raw": "2026-11-19T18:42:22-05:00",
     "title": "Total Rewards Intern Summer 2027",
     "updated_raw": "2026-11-25T13:47:24-05:00"
+   },
+   "8217182003": {
+    "first_seen": "2026-12-01 23:11 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Long Beach, CA",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T17:33:27-05:00",
+    "title": "RF Design Intern",
+    "updated_raw": "2026-12-01T17:33:27-05:00"
    }
   },
   "seeded": true
