@@ -17,9 +17,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3373175,
-  "last_ok": 1796099121,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1796099366,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -531,9 +531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8207555,
-  "last_ok": 1796099121,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -597,9 +597,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.365293,
-  "last_ok": 1796099121,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -792,9 +792,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381665,
-  "last_ok": 1796099121,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -847,9 +847,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8239663,
-  "last_ok": 1796099121,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1796096571,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 597,
@@ -1693,9 +1693,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.820717,
-  "last_ok": 1796099121,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -2242,9 +2242,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.4472544,
-  "last_ok": 1796099121,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -2830,9 +2830,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796099216,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3076,9 +3076,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796099216,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 611,
@@ -3732,9 +3732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796099121,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796101558,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
