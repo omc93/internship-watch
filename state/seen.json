@@ -10579,7 +10579,7 @@
    },
    "744000154911489": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-12-01",
     "loc": "Sunnyvale, CA, us",
     "posted_first": "2026-10-11",
     "posted_raw": "2026-10-12T01:41:55.284Z",
@@ -14940,6 +14940,16 @@
     "posted_first": "2026-11-23",
     "posted_raw": "Posted 8 Days Ago",
     "title": "Manufacturing Engineering Intern- Summer 2027"
+   },
+   "JR102977": {
+    "aliases": [
+     "/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977"
+    ],
+    "first_seen": "2026-12-01 18:34 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Lynnwood, Washington",
+    "posted_raw": "Posted Today",
+    "title": "Intern Data Analytics - IT programs"
    }
   },
   "seeded": true
@@ -21039,6 +21049,16 @@
     "posted_first": "2026-11-30",
     "posted_raw": "Posted Yesterday",
     "title": "GE Vernova Nuclear - Manufacturing Intern (Summer 2027)"
+   },
+   "R5060591": {
+    "aliases": [
+     "/job/Findlay-Township/GE-Vernova-PCS-Sourcing---Procurement-Internship---Spring-2027_R5060591-2"
+    ],
+    "first_seen": "2026-12-01 18:34 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Findlay Township",
+    "posted_raw": "Posted Today",
+    "title": "GE Vernova PCS Sourcing & Procurement Internship - Spring 2027"
    }
   },
   "seeded": true
@@ -24299,7 +24319,7 @@
     "last_seen": "2026-12-01",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-01",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -43645,7 +43665,7 @@
     "posted_first": "2026-09-16",
     "posted_raw": "2026-09-16T16:43:26-04:00",
     "title": "Security Analyst Intern Summer 2027",
-    "updated_raw": "2026-11-02T17:25:54-05:00"
+    "updated_raw": "2026-12-01T12:47:14-05:00"
    },
    "7986954003": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -44017,7 +44037,7 @@
     "posted_first": "2026-09-24",
     "posted_raw": "2026-09-24T19:08:39-04:00",
     "title": "Test Engineering Intern Spring 2027",
-    "updated_raw": "2026-11-20T17:17:15-05:00"
+    "updated_raw": "2026-12-01T12:47:16-05:00"
    },
    "8007202003": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -48629,8 +48649,10 @@
    },
    "156318": {
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-11-16",
-    "posted_raw": "11/11/26",
+    "last_seen": "2026-12-01",
+    "loc": "MIDDLETOWN, PA, USA, 17057-3172",
+    "posted_first": "2026-12-01",
+    "posted_raw": "12/1/26",
     "title": "R&D/Product Development Engineering Intern"
    },
    "156319": {
@@ -49052,6 +49074,15 @@
     "title": "Intern Painter I"
    }
   },
+  "seeded": true
+ },
+ "TerraFirma Robotics": {
+  "fp": [
+   3,
+   "ashby",
+   "TerraFirma-Inc"
+  ],
+  "ids": {},
   "seeded": true
  },
  "TerraPower": {
@@ -50687,7 +50718,8 @@
     "loc": "Los Altos, CA",
     "posted_first": "2026-11-04",
     "posted_raw": "1793827641149",
-    "title": "Robotics Research Intern, Manipulation"
+    "title": "Robotics Intern, Manipulation",
+    "updated_seen": "2026-12-01"
    },
    "2d65fd58-00bb-49bc-b4db-e381df1ebd1e": {
     "first_seen": "2026-11-16 16:06 UTC",
@@ -50695,7 +50727,8 @@
     "loc": "Cambridge, MA",
     "posted_first": "2026-11-16",
     "posted_raw": "1794843511990",
-    "title": "Research Intern, Spatial Intelligence for Robotics"
+    "title": "Robotics Intern, Spatial Intelligence for Robotics",
+    "updated_seen": "2026-12-01"
    },
    "2d9833d5-a940-4862-b13b-a1ecc9378fea": {
     "first_seen": "2026-11-20 18:23 UTC",
@@ -50800,7 +50833,8 @@
     "loc": "Cambridge, MA",
     "posted_first": "2026-11-13",
     "posted_raw": "1794600247181",
-    "title": "Research Intern, Continual Adaptation for Robotics"
+    "title": "Robotics Intern, Continual Adaptation for Robotics",
+    "updated_seen": "2026-12-01"
    },
    "6f60ff79-c902-466a-912c-7ab849ce6424": {
     "first_seen": "2026-11-14 15:23 UTC",
