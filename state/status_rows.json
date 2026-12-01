@@ -2315,11 +2315,11 @@
  [
   "Aerospace, space & defense",
   "Leidos",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -3035,11 +3035,11 @@
  [
   "Robotics & autonomous vehicles",
   "HP",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  80,
+  1,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4700,11 +4700,11 @@
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  38,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",

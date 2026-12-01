@@ -1,16 +1,7 @@
 # Internship watch status
 
-Working: 358 of 535 companies (3 more waiting out a rate limit)
+Working: 361 of 535 companies
 
-
-## New this run
-
-- **Curtiss-Wright**: [Systems Engineering Intern](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR14355) US-ID-Idaho Falls (Nuclear)
-- **RTX (Collins, Pratt & Whitney, Raytheon)**: [Manufacturing Project Specialist Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-119--400-Collins-Rd-NE--BLDG-119/Manufacturing-Project-Specialist-Intern--Summer-2027-_01879288) US-IA-CEDAR RAPIDS-119 ~ 400 Collins Rd NE ~ BLDG 119
-- **Carpenter Technology**: [Process Engineering Intern](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Process-Engineering-Intern_27059) Reading, PA
-- **Johnson Controls**: [Controls Tech Intern](https://jci.wd5.myworkdayjobs.com/JCI/job/Charlotte-North-Carolina-United-States-of-America/Controls-Tech-Intern_WD30285952-1) Charlotte-North Carolina-United States of America
-- **Bloom Energy**: [Manufacturing Industrial Engineering Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783) Newark, Delaware
-- **Westinghouse**: [Summer Intern - EU APX SC Engineering](http://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-EU-APX-SC-Engineering-PA-16006/1454760900/) Cranberry Township, PA
 
 ## Aerospace, space & defense
 
@@ -323,7 +314,7 @@ Working: 358 of 535 companies (3 more waiting out a rate limit)
 | Elroy Air | ✅ ok | lever | 0 | cache |
 | Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 4 | cache |
-| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Leidos | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
@@ -408,7 +399,7 @@ Working: 358 of 535 companies (3 more waiting out a rate limit)
 | AMD | ✅ ok | jibe | 0 | config |
 | Silicon Labs | ✅ ok | workday | 2 | config |
 | Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
-| HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| HP | ✅ ok | workday | 1 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 | Peloton | ✅ ok | greenhouse | 0 | cache |
 | SharkNinja | ✅ ok | radancy | 10 | cache |
@@ -618,7 +609,7 @@ Working: 358 of 535 companies (3 more waiting out a rate limit)
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 2 | config |
 | Illumina | ✅ ok | workday | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
