@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 357 of 535 companies (3 more waiting out a rate limit)
+Working: 360 of 535 companies
 
 
 ## Aerospace, space & defense
@@ -273,7 +273,7 @@ Working: 357 of 535 companies (3 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 14 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Spirit AeroSystems | ✅ ok | jibe | 2 | cache |
 | Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
 | Planet Labs | ✅ ok | greenhouse | 0 | cache |
@@ -545,7 +545,7 @@ Working: 357 of 535 companies (3 more waiting out a rate limit)
 | Trane Technologies | ✅ ok | workday | 1 | config |
 | Carrier | ✅ ok | workday | 0 | config |
 | Whirlpool | ✅ ok | eightfold | 4 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 2 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
@@ -596,7 +596,7 @@ Working: 357 of 535 companies (3 more waiting out a rate limit)
 |---|---|---|---|---|
 | Nissan | ✅ ok | workday | 0 | config |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Vermeer | ✅ ok | workday | 1 | cache |
 
 ## Industrial equipment & manufacturing
