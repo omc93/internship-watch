@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483325,
-  "last_ok": 1796120339,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796122363,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -597,9 +597,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.365293,
-  "last_ok": 1796120123,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796122363,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -1110,9 +1110,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372872,
-  "last_ok": 1796120123,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796122363,
+  "note": "config",
+  "status": "ok"
  },
  "Corning": {
   "ats": [
@@ -3856,9 +3856,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796120123,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796122363,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -3923,9 +3923,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87971,
-  "last_ok": 1796120123,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796122363,
+  "note": "config",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 628,
@@ -4885,9 +4885,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1796120123,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796122363,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
