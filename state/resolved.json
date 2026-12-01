@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450833,
-  "last_ok": 1796104765,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796108221,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 600,
@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1796101558,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796108221,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1796100824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796108221,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 600,
@@ -920,9 +920,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541423,
-  "last_ok": 1796104765,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796108221,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450733,
-  "last_ok": 1796104765,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796108221,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 614,
@@ -2982,9 +2982,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450768,
-  "last_ok": 1796104765,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796108221,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 614,
@@ -3076,9 +3076,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796106218,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796108221,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 614,
@@ -3416,9 +3416,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484009,
-  "last_ok": 1796100824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796108221,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -4437,9 +4437,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796104696,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796108221,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
