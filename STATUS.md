@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 352 of 536 companies (10 more waiting out a rate limit)
+Working: 354 of 536 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -593,10 +593,10 @@ Working: 352 of 536 companies (10 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Caterpillar | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Caterpillar | ✅ ok | workday | 0 | config |
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | General Motors | ✅ ok | workday | 1 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Allison Transmission | ✅ ok | workday | 0 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
