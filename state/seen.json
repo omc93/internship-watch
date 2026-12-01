@@ -15621,9 +15621,9 @@
      "/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Sales_R2068632"
     ],
     "first_seen": "2026-11-17 14:15 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "2 Locations",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "2026-2027 Campus Internship - Sales"
    },
    "R2068713": {
@@ -15660,7 +15660,7 @@
      "/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Research---Development--BS-MS-_R2068806"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026-2027 Campus Internship - Research & Development (BS/MS)"
@@ -15670,7 +15670,7 @@
      "/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Research---Development--PhD-_R2068810"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "10 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026-2027 Campus Internship - Research & Development (PhD)"
@@ -15700,7 +15700,7 @@
      "/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Leadership-Development-Program--MBA-_R2068990"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Midland (MI, USA)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026-2027 Campus Internship - Leadership Development Program (MBA)"
@@ -15710,7 +15710,7 @@
      "/job/Terneuzen-NLD/Talent-Pool-for-Campus-Internship-2027---Research---Development_R2069017"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "10 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Talent Pool for Campus Internship 2027 – Research & Development"
@@ -15720,9 +15720,9 @@
      "/job/Terneuzen-NLD/Talent-Pool-for-Campus-Internship-2027---Manufacturing---Engineering_R2069018"
     ],
     "first_seen": "2026-11-19 13:43 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "6 Locations",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Talent Pool for Campus Internship 2027 – Manufacturing & Engineering"
    },
    "R2069039": {
@@ -15730,7 +15730,7 @@
      "/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Treasury_R2069039"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Midland (MI, USA)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026-2027 Campus Internship – Treasury"
@@ -15769,9 +15769,9 @@
      "/job/Midland-MI-USA/Local-College-Co-op--Remediation---Restoration-Admin-Support_R2069671"
     ],
     "first_seen": "2026-11-20 20:41 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Midland (MI, USA)",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Local College Co-op- Remediation & Restoration Admin Support"
    },
    "R2069986": {
@@ -15779,9 +15779,9 @@
      "/job/Midland-MI-USA/Local-College-Co-op--Administrative-Functional-Controllers_R2069986"
     ],
     "first_seen": "2026-11-20 20:41 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Midland (MI, USA)",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Local College Co-op: Administrative Functional Controllers"
    },
    "R2070038": {
@@ -15789,9 +15789,9 @@
      "/job/Terneuzen-NLD/Talent-Pool-for-Campus-Internships-2027---Finance_R2070038"
     ],
     "first_seen": "2026-11-19 13:43 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Terneuzen (NLD)",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Talent Pool for Campus Internships 2027 – Finance"
    }
   },
@@ -27132,6 +27132,16 @@
     "loc": "Claremont, NH",
     "posted_raw": "Posted Today",
     "title": "EHS Intern"
+   },
+   "J2473279": {
+    "aliases": [
+     "/job/Albuquerque-NM/HR-Intern_J2473279"
+    ],
+    "first_seen": "2026-12-01 07:14 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Albuquerque, NM",
+    "posted_raw": "Posted Today",
+    "title": "HR Intern"
    },
    "J2473400": {
     "aliases": [
