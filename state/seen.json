@@ -573,7 +573,7 @@
    },
    "JR00049918": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Pinetops, North Carolina, United States of America",
     "posted_first": "2026-11-09",
     "posted_raw": "2026-11-09T00:00:00.000+0000",
@@ -643,7 +643,7 @@
    },
    "JR00051359": {
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Quincy, Massachusetts, United States of America",
     "posted_first": "2026-11-16",
     "posted_raw": "2026-11-16T00:00:00.000+0000",
@@ -659,7 +659,7 @@
    },
    "JR00052675": {
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Richmond, Virginia, United States of America",
     "posted_first": "2026-11-12",
     "posted_raw": "2026-11-12T00:00:00.000+0000",
@@ -13746,6 +13746,11 @@
     "last_seen": "2026-12-01",
     "title": "Student Intern, Planning Associate"
    },
+   "1444127233": {
+    "first_seen": "2026-12-01 02:32 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Student Intern, Communication Enablement (Business Excellence)"
+   },
    "1445851433": {
     "first_seen": "2026-11-10 18:53 UTC",
     "title": "Student Intern, IT Application Associate"
@@ -19184,6 +19189,14 @@
     "posted_first": "2026-11-25",
     "posted_raw": "2026-11-25",
     "title": "EHS Intern"
+   },
+   "10915": {
+    "first_seen": "2026-12-01 02:32 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Everett, WA, United States",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01",
+    "title": "Contracts Management Intern"
    },
    "11036": {
     "first_seen": "2026-12-01 00:12 UTC",
@@ -25388,7 +25401,7 @@
    },
    "JR10284": {
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-11-12",
     "posted_raw": "2026-11-12T00:00:00.000+0000",
@@ -25396,7 +25409,7 @@
    },
    "JR10290": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-09-28",
     "posted_raw": "2026-09-28T00:00:00.000+0000",
@@ -25466,7 +25479,7 @@
    },
    "JR10791": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T00:00:00.000+0000",
@@ -25530,7 +25543,7 @@
    },
    "JR10836": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-10-26",
     "posted_raw": "2026-10-26T00:00:00.000+0000",
@@ -25570,7 +25583,7 @@
    },
    "JR11135": {
     "first_seen": "2026-11-12 01:48 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-11-11",
     "posted_raw": "2026-11-11T00:00:00.000+0000",
@@ -25578,7 +25591,7 @@
    },
    "JR11144": {
     "first_seen": "2026-11-16 22:58 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-11-16",
     "posted_raw": "2026-11-16T00:00:00.000+0000",
@@ -29282,6 +29295,12 @@
     "last_seen": "2026-11-21",
     "title": "Structural Engineer Internship"
    },
+   "https://careers.l3harris.com/en/job/chantilly/intern-systems-engineer/4832/104005337952": {
+    "first_seen": "2026-12-01 02:32 UTC",
+    "last_seen": "2026-12-01",
+    "posted_first": "2026-11-30",
+    "title": "Intern, Systems Engineer"
+   },
    "https://careers.l3harris.com/en/job/cincinnati/electrical-engineering-intern/4832/103194434608": {
     "first_seen": "2026-11-13 03:10 UTC",
     "last_seen": "2026-11-15",
@@ -29364,6 +29383,11 @@
     "first_seen": "2026-11-21 02:55 UTC",
     "last_seen": "2026-11-22",
     "title": "Image Processing Engineer Intern"
+   },
+   "https://careers.l3harris.com/en/job/waterdown/program-management-co-op-waterdown-can/4832/104005337904": {
+    "first_seen": "2026-12-01 02:32 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Program Management Co-Op (Waterdown, CAN)"
    },
    "https://careers.l3harris.com/en/job/waterdown/test-and-integration-technician-co-op/4832/100087751312": {
     "first_seen": "2026-11-25 02:22 UTC",
@@ -38302,7 +38326,7 @@
    },
    "1453531233": {
     "first_seen": "2026-11-21 22:08 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "title": "2027 Summer Internship: Safety (SG15/16)"
    },
    "1453563533": {
@@ -38317,7 +38341,7 @@
    },
    "1453563833": {
     "first_seen": "2026-11-21 22:08 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "title": "2027 Summer Internship: New Product Coordinator"
    },
    "1453563933": {
@@ -38332,7 +38356,7 @@
    },
    "1453564233": {
     "first_seen": "2026-11-21 22:08 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "title": "2027 Summer Internship: Design Engineer- Low Cab Forward"
    },
    "1453565933": {
