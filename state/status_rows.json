@@ -2522,11 +2522,11 @@
  [
   "Aerospace, space & defense",
   "Carpenter Technology",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  7,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -3683,11 +3683,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Bridgestone Americas",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4781,11 +4781,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Adient",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
