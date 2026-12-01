@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 271 of 536 companies (90 more waiting out a rate limit)
+Working: 274 of 536 companies (87 more waiting out a rate limit)
 
-
-## New this run
-
-- **Rivian**: [UIUC Research Park Intern - Thermal Analysis](https://careers.rivian.com/jobs/38594) Champaign, Illinois, United States
 
 ## Aerospace, space & defense
 
@@ -265,20 +261,20 @@ Working: 271 of 536 companies (90 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Firefly Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Firefly Aerospace | ✅ ok | workday | 0 | config |
 | Honeywell | ❌ error |  |  | oracle failed (HTTPError: HTTP Error 502: Bad Gateway) / oracle failed (HTTPError: HTTP Error 502: Bad Gateway) / career |
 
 ## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| AeroVironment | ✅ ok | workday | 0 | cache |
 | Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
