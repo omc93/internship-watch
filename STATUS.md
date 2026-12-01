@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 272 of 536 companies (90 more waiting out a rate limit)
+Working: 274 of 536 companies (88 more waiting out a rate limit)
 
-
-## New this run
-
-- **Celestica**: [Engineering Intern](https://careers.celestica.com/job/Plano-Engineering-Intern-TX/1462324333/) Plano, TX
 
 ## Aerospace, space & defense
 
@@ -240,7 +236,7 @@ Working: 272 of 536 companies (90 more waiting out a rate limit)
 | Castelion | ✅ ok | html | 8 | config |
 | CesiumAstro | ✅ ok | lever | 15 | cache |
 | Crane Aerospace & Electronics | ✅ ok | workday | 1 | cache |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ✅ ok | workday | 2 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
 | Hermeus | ✅ ok | lever | 13 | cache |
@@ -311,7 +307,7 @@ Working: 272 of 536 companies (90 more waiting out a rate limit)
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
 | Atomos Space | ✅ ok | ashby | 0 | config |
-| Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vantor | ✅ ok | workday | 0 | cache |
 | Reflect Orbital | ✅ ok | ashby | 1 | cache |
 | Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | General Dynamics Mission Systems | ✅ ok | jibe | 48 | cache |
