@@ -6313,6 +6313,50 @@
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
    },
+   "R-560832": {
+    "aliases": [
+     "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
+    ],
+    "first_seen": "2026-12-01 22:51 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "USA GA - Covington BMD",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "R&D Co-op - Spring 2027"
+   },
+   "R-560840": {
+    "aliases": [
+     "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
+    ],
+    "first_seen": "2026-12-01 22:51 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "USA GA - Covington BMD",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "R&D Co-op - Spring 2027"
+   },
+   "R-560841": {
+    "aliases": [
+     "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
+    ],
+    "first_seen": "2026-12-01 22:51 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "USA GA - Covington BMD",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "R&D Co-op - Spring 2027, new"
+   },
+   "R-560842": {
+    "aliases": [
+     "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560842"
+    ],
+    "first_seen": "2026-12-01 22:51 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "USA GA - Covington BMD",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "R&D Co-op - Spring 2027"
+   },
    "https://jobs.bd.com/en/job/columbus/controls-tech-intern/159/102302041376": {
     "first_seen": "2026-11-14 03:46 UTC",
     "last_seen": "2026-11-16",
@@ -7263,9 +7307,9 @@
      "/job/Kuala-Lumpur/Accounting-Intern_JR-213219"
     ],
     "first_seen": "2026-11-11 04:51 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Kuala Lumpur",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Accounting Intern"
    },
    "JR-213316": {
@@ -15010,7 +15054,7 @@
     "last_seen": "2026-12-01",
     "loc": "Fort Walton Beach, Florida",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Manufacturing Engineering Intern- Summer 2027"
    },
    "JR102977": {
@@ -15022,6 +15066,39 @@
     "loc": "Lynnwood, Washington",
     "posted_raw": "Posted Today",
     "title": "Intern Data Analytics - IT programs"
+   },
+   "JR103013": {
+    "aliases": [
+     "/job/Fort-Walton-Beach-Florida/Quality-Engineering-Intern--Summer-of-2027_JR103013"
+    ],
+    "first_seen": "2026-12-01 22:51 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Fort Walton Beach, Florida",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "Quality Engineering Intern- Summer of 2027"
+   },
+   "JR103015": {
+    "aliases": [
+     "/job/Bolingbrook-Illinois/Engineering-Intern---Part-Time-1_JR103015"
+    ],
+    "first_seen": "2026-12-01 22:51 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Bolingbrook, Illinois",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "Engineering Intern - Part Time-1"
+   },
+   "JR103016": {
+    "aliases": [
+     "/job/Bolingbrook-Illinois/Engineering-Intern---Part-Time-2_JR103016"
+    ],
+    "first_seen": "2026-12-01 22:51 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Bolingbrook, Illinois",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "Engineering Intern - Part Time-2"
    }
   },
   "seeded": true
@@ -19943,7 +20020,7 @@
      "/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--May-2027-Start-_REQ-26924"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Commercial Year-Round Co-Op (May 2027 Start)"
@@ -37434,6 +37511,17 @@
     "loc": "United States-Utah-Magna",
     "posted_raw": "Posted Today",
     "title": "2027 Industrial Safety Engineering Intern (Spring) - Magna UT"
+   },
+   "R10262600": {
+    "aliases": [
+     "/job/United-States-Virginia-Radford/XMLNAME-2027-Engineering-Intern---Radford-VA_R10262600"
+    ],
+    "first_seen": "2026-12-01 22:51 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "United States-Virginia-Radford",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "2027 Engineering Intern - Radford VA"
    }
   },
   "seeded": true
