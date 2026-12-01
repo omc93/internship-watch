@@ -792,9 +792,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381665,
-  "last_ok": 1796124044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796126884,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1110,9 +1110,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372872,
-  "last_ok": 1796124044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796126884,
+  "note": "config",
+  "status": "ok"
  },
  "Corning": {
   "ats": [
@@ -1575,9 +1575,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372931,
-  "last_ok": 1796124044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796126884,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 623,
