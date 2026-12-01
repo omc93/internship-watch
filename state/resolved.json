@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377068,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 590,
@@ -531,9 +531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8207555,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -597,9 +597,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.365293,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -731,9 +731,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377185,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 604,
@@ -765,9 +765,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548144,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -1110,9 +1110,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372872,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "Corning": {
   "ats": [
@@ -1166,9 +1166,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5413136,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1796084228,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 590,
@@ -1358,9 +1358,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 590,
@@ -1420,9 +1420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377008,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 590,
@@ -1671,9 +1671,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3382943,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "cache",
+  "status": "ok"
  },
  "GE Aerospace": {
   "ats": [
@@ -2192,9 +2192,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541477,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2796,9 +2796,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.791681,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 614,
@@ -2982,9 +2982,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450768,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 604,
@@ -3901,9 +3901,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4403,9 +4403,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5522768,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "fails": 590,
@@ -4504,9 +4504,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337271,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
@@ -4610,9 +4610,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414171,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -4896,9 +4896,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.544384,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 604,
@@ -4913,9 +4913,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5426307,
-  "last_ok": 1796083950,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796086791,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
