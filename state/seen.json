@@ -4250,6 +4250,15 @@
     "posted_raw": "2026-11-30T17:13:11-05:00",
     "title": "2027 Division Operations Intern",
     "updated_raw": "2026-11-30T17:13:11-05:00"
+   },
+   "5313298007": {
+    "first_seen": "2026-12-01 20:20 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Boulder, Colorado, United States; Waltham, Massachusetts, United States",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T14:49:35-05:00",
+    "title": "2027 Optical Engineer Intern",
+    "updated_raw": "2026-12-01T14:49:35-05:00"
    }
   },
   "seeded": true
@@ -6213,6 +6222,14 @@
     "last_seen": "2026-11-18",
     "posted_raw": "2026-11-11T05:02:31.499+0000",
     "title": "Future Capabilities & Strategy Intern, Summer 2027"
+   },
+   "132276BR": {
+    "first_seen": "2026-12-01 20:20 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Hudson, New Hampshire, United States",
+    "posted_first": "2026-11-10",
+    "posted_raw": "2026-11-11T05:02:31.529+0000",
+    "title": "Cyber Systems Engineering Intern II (Spring 2007)"
    },
    "132319BR": {
     "first_seen": "2026-11-17 22:26 UTC",
@@ -11047,6 +11064,11 @@
     "last_seen": "2026-11-18",
     "title": "Process Engineering Associate, Co-op/New Grad"
    },
+   "1437203800": {
+    "first_seen": "2026-12-01 20:20 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Equipment Engineering AI Vision Engineer Intern"
+   },
    "1439145900": {
     "first_seen": "2026-11-11 12:20 UTC",
     "last_seen": "2026-11-14",
@@ -14167,8 +14189,9 @@
     "loc": "US-CA-Campbell-254",
     "posted_first": "2026-11-12",
     "posted_raw": "2026-11-12T17:22:36-05:00",
-    "title": "Power Electronics Engineer Intern",
-    "updated_raw": "2026-11-12T17:22:36-05:00"
+    "title": "Power Electronics Intern",
+    "updated_raw": "2026-12-01T15:00:20-05:00",
+    "updated_seen": "2026-12-01"
    }
   },
   "seeded": true
@@ -16003,9 +16026,9 @@
      "/job/Cambridge-MA/Systems-Engineering-Co-Op--Spring-2027-_JR002882"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Systems Engineering Co-Op (Spring 2027)"
    },
    "JR002884": {
@@ -16013,9 +16036,9 @@
      "/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Co-op--Spring-2027-_JR002884"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Optics-Physics Sensor Engineering Co-op (Spring 2027)"
    },
    "JR002885": {
@@ -16023,9 +16046,9 @@
      "/job/Cambridge-MA/Sensor-Electrical-Engineering-Co-op--Spring-2027-_JR002885"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Sensor Electrical Engineering Co-op (Spring 2027)"
    },
    "JR002940": {
@@ -16042,9 +16065,9 @@
      "/job/Cambridge-MA/Electrical-Engineering-Co-Op--Spring-2027-_JR002941"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Electrical Engineering Co-Op (Spring 2027)"
    },
    "JR002944": {
@@ -16061,7 +16084,7 @@
      "/job/Cambridge-MA/Integrated-Circuits-Intern_JR002973"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Integrated Circuits Intern (Summer 2027)"
@@ -16080,9 +16103,9 @@
      "/job/Cambridge-MA/Microsystems-Integration-Intern_JR003002-1"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Microsystems Integration Intern"
    },
    "JR003003": {
@@ -16090,9 +16113,9 @@
      "/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Acoustic and Vibration Technologies Intern (Summer 2027)"
    },
    "JR003085": {
@@ -16100,9 +16123,9 @@
      "/job/Cambridge-MA/Analog-ASIC-Design-Intern--Summer-2027-_JR003085"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Analog ASIC Design Intern (Summer 2027)"
    },
    "JR003093": {
@@ -16110,9 +16133,9 @@
      "/job/Cambridge-MA/Electro-Mechanical-Instrument-Intern--Summer-2027-_JR003093"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 27 Days Ago",
     "title": "Electro-Mechanical Instrument Intern (Summer 2027)"
    },
    "JR003094": {
@@ -16120,9 +16143,9 @@
      "/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 27 Days Ago",
     "title": "Optics-Physics Sensor Engineering Intern (Summer 2027)"
    },
    "JR003095": {
@@ -16130,9 +16153,9 @@
      "/job/Cambridge-MA/Sensor-Electrical-Engineering-Intern--Summer-2027-_JR003095"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 27 Days Ago",
     "title": "Sensor Electrical Engineering Intern (Summer 2027)"
    },
    "JR003127": {
@@ -16151,9 +16174,9 @@
      "/job/Cambridge-MA/GNC-Systems-Engineering-Intern--Summer-2027-_JR003129"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "GNC Systems Engineering Intern (Summer 2027)"
    },
    "JR003131": {
@@ -16161,9 +16184,9 @@
      "/job/Cambridge-MA/GNC-Systems-Engineering-Co-Op--Spring-2027-_JR003131"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "GNC Systems Engineering Co-Op (Spring 2027)"
    },
    "JR003137": {
@@ -19329,7 +19352,7 @@
     "posted_first": "2026-12-01",
     "posted_raw": "2026-12-01T14:16:01-05:00",
     "title": "Technology Operations Intern (Summer 2027)",
-    "updated_raw": "2026-12-01T14:16:01-05:00"
+    "updated_raw": "2026-12-01T14:35:35-05:00"
    }
   },
   "seeded": true
@@ -22897,6 +22920,17 @@
     "posted_raw": "Posted 12 Days Ago",
     "title": "Software COOP"
    },
+   "JR108098": {
+    "aliases": [
+     "/job/Audubon-PA/Project-Engineer-Co-Op_JR108098"
+    ],
+    "first_seen": "2026-12-01 20:20 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Audubon, PA",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "Project Engineer Co-Op"
+   },
    "JR108109": {
     "aliases": [
      "/job/Audubon-PA/XMLNAME-2027-Co-Op---Internship--Project-Engineer_JR108109"
@@ -23347,7 +23381,7 @@
     "first_seen": "2026-11-12 01:48 UTC",
     "last_seen": "2026-12-01",
     "loc": "Dayton, Minnesota, USA",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Engineering Technician Intern"
    }
   },
@@ -24371,7 +24405,7 @@
     "last_seen": "2026-12-01",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-01",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -30045,9 +30079,9 @@
      "/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193770"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Business Systems AI Intern"
    },
    "R-00193940": {
@@ -30065,7 +30099,7 @@
      "/job/Atlantic-City-NJ/Systems--Integration-and-Software-Engineer-Intern_R-00194152"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Atlantic City, NJ",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Systems, Integration and Software Engineer Intern"
@@ -30075,7 +30109,7 @@
      "/job/6314-RemoteTeleworker-US/Network-Site-Design-Intern_R-00195057"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "6314 Remote/Teleworker US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Network Site Design Intern"
@@ -30126,7 +30160,7 @@
      "/job/Arlington-VA/Systems-Administration-Intern_R-00195528"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "3 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Systems Administration Intern"
@@ -30136,7 +30170,7 @@
      "/job/Arlington-VA/Project-Management-Intern_R-00195535-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "3 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Project Management Intern"
@@ -30173,8 +30207,9 @@
      "/job/Pittsburgh-PA/Power-Delivery-Engineering-Intern_R-00195917"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-12",
-    "posted_raw": "Posted 13 Days Ago",
+    "last_seen": "2026-12-01",
+    "loc": "Pittsburgh, PA",
+    "posted_raw": "Posted Today",
     "title": "Power Delivery Engineering Intern"
    },
    "R-00196159": {
@@ -30182,10 +30217,20 @@
      "/job/6314-RemoteTeleworker-US/Migration-Execution-Intern_R-00196159"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 27 Days Ago",
     "title": "Migration Execution Intern"
+   },
+   "R-00196220": {
+    "aliases": [
+     "/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220"
+    ],
+    "first_seen": "2026-12-01 20:20 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "3 Locations",
+    "posted_raw": "Posted Today",
+    "title": "Software Engineering & AI Intern"
    },
    "R-00196247": {
     "aliases": [
@@ -30210,9 +30255,9 @@
      "/job/Greenville-SC/Power-Delivery-Engineering-Intern_R-00196601"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Greenville, SC",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Power Delivery Engineering Intern"
    },
    "R-00196657": {
@@ -30220,9 +30265,9 @@
      "/job/Atlantic-City-NJ/Integration-and-Test-Engineer-Intern_R-00196657"
     ],
     "first_seen": "2026-11-19 20:31 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Atlantic City, NJ",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Integration and Test Engineer Intern"
    },
    "R-00196666": {
@@ -30239,9 +30284,9 @@
      "/job/6314-RemoteTeleworker-US/Chief-Engineer-Intern_R-00196859"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Chief Engineer Intern"
    },
    "R-00196931": {
@@ -30258,9 +30303,9 @@
      "/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00196994"
     ],
     "first_seen": "2026-11-19 20:31 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Fort Belvoir, VA",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Data Engineer Intern"
    },
    "R-00197087": {
@@ -30268,9 +30313,9 @@
      "/job/Fort-Belvoir-VA/Cybersecurity-Intern_R-00197087"
     ],
     "first_seen": "2026-11-19 20:31 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Fort Belvoir, VA",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Cybersecurity Intern"
    },
    "R-00197135": {
@@ -30288,9 +30333,9 @@
      "/job/Clarksburg-WV/System-Administration-Cybersecurity-Intern_R-00197267"
     ],
     "first_seen": "2026-11-23 20:45 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Clarksburg, WV",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "System Administration/Cybersecurity Intern"
    },
    "R-00197294": {
@@ -30318,9 +30363,9 @@
      "/job/Fort-Belvoir-VA/Systems-Engineer-Intern_R-00197398"
     ],
     "first_seen": "2026-11-19 20:31 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Fort Belvoir, VA",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Systems Engineer Intern"
    },
    "R-00197399": {
@@ -30328,9 +30373,9 @@
      "/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1"
     ],
     "first_seen": "2026-11-19 20:31 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Fort Belvoir, VA",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Software Developer Intern"
    },
    "R-00197462": {
@@ -30338,9 +30383,9 @@
      "/job/Shiloh-IL/Network-Engineering---Operations-Intern_R-00197462"
     ],
     "first_seen": "2026-11-23 20:45 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Shiloh, IL",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Network Engineering & Operations Intern"
    },
    "R-00197493": {
@@ -30379,10 +30424,10 @@
      "/job/Arlington-VA/Signal-Processing-Intern_R-00197554"
     ],
     "first_seen": "2026-11-25 20:45 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "loc": "Arlington, VA",
     "posted_first": "2026-11-25",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Signal Processing Intern"
    },
    "R-00197567": {
@@ -30395,6 +30440,16 @@
     "posted_first": "2026-11-23",
     "posted_raw": "Posted Today",
     "title": "Mechanical Analysis Intern"
+   },
+   "R-00197776": {
+    "aliases": [
+     "/job/Odenton-MD/IT-COOP-Disaster-Recovery-Specialist_R-00197776"
+    ],
+    "first_seen": "2026-12-01 20:20 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Odenton, MD",
+    "posted_raw": "Posted Yesterday",
+    "title": "IT COOP/Disaster Recovery Specialist"
    }
   },
   "seeded": true
@@ -49778,6 +49833,14 @@
     "posted_raw": "2026-11-19",
     "title": "Analog Design Eng Intern (GaN Device)"
    },
+   "25020328": {
+    "first_seen": "2026-12-01 20:20 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Dallas, TX, United States",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01",
+    "title": "Machine Learning Research Engineering Intern - Kilby Labs"
+   },
    "25020388": {
     "first_seen": "2026-11-19 18:04 UTC",
     "last_seen": "2026-11-30",
@@ -51104,6 +51167,14 @@
     "posted_first": "2026-10-30",
     "posted_raw": "1793380756359",
     "title": "Accelerated Science Intern, Machine Learning/Agentic AI"
+   },
+   "ffaf099f-9456-44bb-aa0a-bbacc003e704": {
+    "first_seen": "2026-12-01 20:20 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Los Altos, CA",
+    "posted_first": "2026-12-01",
+    "posted_raw": "1796155111663",
+    "title": "Seedling Foundry Intern, Human-Scale Mobility"
    }
   },
   "seeded": true
