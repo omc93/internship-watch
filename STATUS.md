@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 273 of 536 companies (88 more waiting out a rate limit)
+Working: 279 of 536 companies (82 more waiting out a rate limit)
 
-
-## New this run
-
-- **Jabil**: [Systems Engineering Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Systems-Engineering-Intern_J2472022) St. Petersburg/Tampa, FL
-- **Jabil**: [Manufacturing Engineer Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Manufacturing-Engineer-Intern_J2471223) St. Petersburg/Tampa, FL
 
 ## Aerospace, space & defense
 
@@ -228,7 +223,7 @@ Working: 273 of 536 companies (88 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Honeywell | ❌ error |  |  | oracle failed (HTTPError: HTTP Error 302: Moved Temporarily) / oracle failed (HTTPError: HTTP Error 302: Moved Temporari |
 | GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -245,9 +240,9 @@ Working: 273 of 536 companies (88 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| General Motors | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| General Motors | ✅ ok | workday | 0 | config |
 | Bridgestone Americas | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Vermeer | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vermeer | ✅ ok | workday | 1 | cache |
 
 ## Industrial equipment & manufacturing
 
@@ -255,7 +250,7 @@ Working: 273 of 536 companies (88 more waiting out a rate limit)
 |---|---|---|---|---|
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 3 | cache |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson Controls | ✅ ok | workday | 1 | config |
 | Hexcel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
 ## Aerospace, space & defense
@@ -416,7 +411,7 @@ Working: 273 of 536 companies (88 more waiting out a rate limit)
 | SharkNinja | ✅ ok | radancy | 8 | cache |
 | Oura | ✅ ok | greenhouse | 0 | cache |
 | Whoop | ✅ ok | ashby | 0 | cache |
-| Fox Factory | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Fox Factory | ✅ ok | workday | 0 | cache |
 | Toyota Research Institute | ✅ ok | lever | 22 | config |
 | RAI Institute | ✅ ok | lever | 2 | cache |
 | Blue River Technology | ✅ ok | greenhouse | 0 | cache |
@@ -472,7 +467,7 @@ Working: 273 of 536 companies (88 more waiting out a rate limit)
 | Redwood Materials | ✅ ok | greenhouse | 0 | cache |
 | QuantumScape | ✅ ok | successfactors | 0 | cache |
 | Panasonic Energy of North America | ✅ ok | jibe | 2 | cache |
-| Terex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Terex | ✅ ok | workday | 0 | cache |
 | Manitowoc | ✅ ok | oracle | 5 | cache |
 | Wabtec | ✅ ok | smartrecruiters | 6 | config |
 | Hyliion | ✅ ok | greenhouse | 0 | cache |

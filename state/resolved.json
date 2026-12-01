@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1796160306,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166758,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 628,
@@ -1671,9 +1671,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3382943,
-  "last_ok": 1796164573,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166758,
+  "note": "cache",
+  "status": "ok"
  },
  "GE Aerospace": {
   "ats": [
@@ -1809,9 +1809,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381581,
-  "last_ok": 1796161844,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166758,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2388,9 +2388,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5429046,
-  "last_ok": 1796161844,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166758,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -4302,9 +4302,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337282,
-  "last_ok": 1796164573,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166758,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4670,9 +4670,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.54833,
-  "last_ok": 1796161844,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796166758,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
