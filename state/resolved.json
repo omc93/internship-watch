@@ -17,9 +17,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3373175,
-  "last_ok": 1796086334,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796088938,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -1295,9 +1295,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3373199,
-  "last_ok": 1796086334,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796088938,
+  "note": "config",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
@@ -1777,9 +1777,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548397,
-  "last_ok": 1796086334,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796088938,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -1944,9 +1944,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381946,
-  "last_ok": 1796086334,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796088938,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 612,
@@ -2421,9 +2421,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337704,
-  "last_ok": 1796086334,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796088938,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 615,
@@ -2841,9 +2841,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337323,
-  "last_ok": 1796086334,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796088938,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
