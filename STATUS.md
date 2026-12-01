@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 354 of 536 companies (8 more waiting out a rate limit)
+Working: 361 of 536 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -552,15 +552,15 @@ Working: 354 of 536 companies (8 more waiting out a rate limit)
 | Crane Aerospace & Electronics | ✅ ok | workday | 3 | cache |
 | Curtiss-Wright | ✅ ok | workday | 2 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
-| GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Aerospace | ✅ ok | workday | 3 | config |
 | Northrop Grumman | ✅ ok | workday | 1 | config |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 4 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
 | Leidos | ✅ ok | workday | 0 | config |
-| KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KBR | ✅ ok | workday | 0 | config |
 | Draper | ✅ ok | workday | 4 | config |
-| Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carpenter Technology | ✅ ok | workday | 8 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
@@ -604,18 +604,18 @@ Working: 354 of 536 companies (8 more waiting out a rate limit)
 | Michelin North America | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
-| Gentex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Cooper Standard | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Gentex | ✅ ok | workday | 0 | cache |
+| Cooper Standard | ✅ ok | workday | 0 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
-| Vermeer | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vermeer | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Allegion | ✅ ok | workday | 1 | cache |
-| Flowserve | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Flowserve | ✅ ok | workday | 1 | cache |
 | GE Vernova | ✅ ok | workday | 3 | config |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
 | Xylem | ✅ ok | workday | 0 | cache |
