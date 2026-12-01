@@ -664,6 +664,14 @@
     "posted_first": "2026-11-12",
     "posted_raw": "2026-11-12T00:00:00.000+0000",
     "title": "Lean Challenge Intern Richmond, VA - Summer 2027"
+   },
+   "JR00054786": {
+    "first_seen": "2026-12-01 19:05 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Arecibo, Puerto Rico",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "title": "Finance Intern"
    }
   },
   "seeded": true
@@ -11053,7 +11061,7 @@
    },
    "1442678300": {
     "first_seen": "2026-11-20 09:28 UTC",
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-01",
     "title": "Finance Co-op"
    },
    "1443411200": {
@@ -13939,6 +13947,12 @@
     "first_seen": "2026-12-01 17:17 UTC",
     "last_seen": "2026-12-01",
     "title": "Opertaions Intern"
+   },
+   "1462324333": {
+    "first_seen": "2026-12-01 19:05 UTC",
+    "last_seen": "2026-12-01",
+    "posted_first": "2026-12-01",
+    "title": "Engineering Intern"
    }
   },
   "seeded": true
@@ -24607,7 +24621,8 @@
     "loc": "Des Moines, IA, United States",
     "posted_first": "2026-11-30",
     "posted_raw": "2026-11-30",
-    "title": "Intern Bachelors Software Engineer"
+    "title": "Intern Software Engineer (Summer 2027)",
+    "updated_seen": "2026-12-01"
    },
    "158957": {
     "first_seen": "2026-11-10 16:13 UTC",
