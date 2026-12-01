@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1796126593,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796130850,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 611,
@@ -2830,9 +2830,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796126593,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796130850,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4437,9 +4437,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796128761,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796130850,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
