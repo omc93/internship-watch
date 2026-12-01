@@ -15518,6 +15518,11 @@
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-12-01",
     "title": "Manufacturing Tooling and Process Design Intern"
+   },
+   "1454997600": {
+    "first_seen": "2026-12-01 22:36 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Marketing and Communications Intern"
    }
   },
   "seeded": true
@@ -17010,10 +17015,11 @@
    },
    "26012734": {
     "first_seen": "2026-11-18 20:02 UTC",
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-12-01",
     "loc": "Louisville, KY, United States",
     "posted_first": "2026-11-18",
-    "posted_raw": "2026-11-18",
+    "posted_raw": "2026-12-01",
+    "redated_seen": "2026-12-01",
     "title": "Engineering Co-op"
    },
    "26013238": {
@@ -22885,6 +22891,12 @@
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-11-30",
     "title": "Corporate FP&A Intern"
+   },
+   "606753717": {
+    "first_seen": "2026-12-01 22:36 UTC",
+    "last_seen": "2026-12-01",
+    "posted_first": "2026-10-05",
+    "title": "Product Development & Application Engineer Intern"
    },
    "606984517": {
     "first_seen": "2026-11-14 15:23 UTC",
@@ -42830,7 +42842,7 @@
     "posted_first": "2026-09-21",
     "posted_raw": "2026-09-21T16:11:44-04:00",
     "title": "Automation & Controls Engineer Co-op/Intern",
-    "updated_raw": "2026-12-01T16:09:03-05:00"
+    "updated_raw": "2026-12-01T17:22:09-05:00"
    },
    "4748466005": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -43719,6 +43731,22 @@
     "posted_first": "2026-11-20",
     "posted_raw": "2026-11-20T17:40:00+0000",
     "title": "Software Engineering Intern - AI Platform, Autonomy (Summer 2027)"
+   },
+   "38593": {
+    "first_seen": "2026-12-01 22:36 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Champaign, Illinois, United States",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T21:54:00+0000",
+    "title": "UIUC Research Park Intern - FPGA Design"
+   },
+   "38594": {
+    "first_seen": "2026-12-01 22:36 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Champaign, Illinois, United States",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T21:53:00+0000",
+    "title": "UIUC Research Park Intern - Thermal Analysis"
    }
   },
   "seeded": true
