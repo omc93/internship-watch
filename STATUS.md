@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 347 of 535 companies (14 more waiting out a rate limit)
+Working: 349 of 535 companies (12 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -414,7 +414,7 @@ Working: 347 of 535 companies (14 more waiting out a rate limit)
 | Oura | ✅ ok | greenhouse | 0 | cache |
 | Whoop | ✅ ok | ashby | 0 | cache |
 | YETI | ✅ ok | workday | 0 | config |
-| Trek Bicycle | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ✅ ok | workday | 0 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
 | Logitech | ✅ ok | workday | 0 | cache |
@@ -605,7 +605,7 @@ Working: 347 of 535 companies (14 more waiting out a rate limit)
 |---|---|---|---|---|
 | Applied Materials | ✅ ok | radancy | 0 | config |
 | Entegris | ✅ ok | workday | 1 | config |
-| KLA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KLA | ✅ ok | workday | 0 | config |
 | Lam Research | ✅ ok | eightfold | 6 | config |
 
 ## Automotive, trucks & heavy equipment
