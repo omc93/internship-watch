@@ -40034,6 +40034,16 @@
     "posted_raw": "Posted 26 Days Ago",
     "title": "Manufacturing Electrical Engineering Co-Op (Spring/Summer 2027)"
    },
+   "01871049": {
+    "aliases": [
+     "/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/Digital-Technology-Intern--Summer-2027-_01871049"
+    ],
+    "first_seen": "2026-12-01 14:21 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "US-AZ-TUCSON-801 ~ 1151 E Hermans Rd ~ BLDG 801 (External Site)",
+    "posted_raw": "Posted Today",
+    "title": "Digital Technology Intern (Summer 2027)"
+   },
    "01871051": {
     "aliases": [
      "/job/US-MA-ANDOVER-AR2--362-Lowell-St--AR2-PLYMOUTH-BLDG/Digital-Technology-Intern--Summer-2027-_01871051"
@@ -41823,8 +41833,9 @@
      "/job/US-CT-FARMINGTON-0004--4-Farm-Springs-Rd--4-FARM-SPRINGS/Tax-Intern--Summer-2027-_01888445"
     ],
     "first_seen": "2026-11-17 00:33 UTC",
-    "last_seen": "2026-11-18",
-    "posted_raw": "Posted 2 Days Ago",
+    "last_seen": "2026-12-01",
+    "loc": "US-CT-FARMINGTON-0004 ~ 4 Farm Springs Rd ~ 4 FARM SPRINGS",
+    "posted_raw": "Posted Today",
     "title": "Tax Intern (Summer 2027)"
    },
    "01888472": {
@@ -42301,6 +42312,17 @@
     "posted_first": "2026-11-30",
     "posted_raw": "Posted Yesterday",
     "title": "Mechanical Engineer Intern (Summer 2027)"
+   },
+   "01892261": {
+    "aliases": [
+     "/job/US-IA-WEST-DES-MOINES-811--811-4th-St--4TH/Manufacturing-Engineering-Intern--Summer-2027-_01892261"
+    ],
+    "first_seen": "2026-12-01 14:21 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "US-IA-WEST DES MOINES-811 ~ 811 4th St ~ 4TH",
+    "posted_first": "2026-12-01",
+    "posted_raw": "Posted Today",
+    "title": "Manufacturing Engineering Intern (Summer 2027)"
    }
   },
   "seeded": true
