@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 358 of 535 companies (1 more waiting out a rate limit)
+Working: 359 of 535 companies
 
 
 ## Aerospace, space & defense
@@ -429,7 +429,7 @@ Working: 358 of 535 companies (1 more waiting out a rate limit)
 | Agtonomy | ✅ ok | lever | 0 | cache |
 | Wayve | ✅ ok | ashby | 0 | cache |
 | Pronto | ✅ ok | greenhouse | 0 | cache |
-| Cognex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 0 | cache |
 | Keyence | ✅ ok | successfactors | 0 | cache |
 
