@@ -1,7 +1,12 @@
 # Internship watch status
 
-Working: 336 of 535 companies (25 more waiting out a rate limit)
+Working: 340 of 535 companies (21 more waiting out a rate limit)
 
+
+## New this run
+
+- **Moog**: [Intern, Manufacturing](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--Manufacturing-Engineering_R-26-21566) Buffalo, NY
+- **Moog**: [Intern, Manufacturing Engineering](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--Manufacturing-Engineering_R-26-21565) Buffalo, NY
 
 ## Aerospace, space & defense
 
@@ -224,7 +229,7 @@ Working: 336 of 535 companies (25 more waiting out a rate limit)
 | Axiom Space | ✅ ok | workday | 0 | cache |
 | BAE Systems | ✅ ok | phenom | 12 | config |
 | Bell Flight | ✅ ok | taleo | 1 | config |
-| Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ✅ ok | workday | 0 | config |
 | Bombardier | ✅ ok | successfactors | 35 | config |
 | Castelion | ✅ ok | html | 8 | config |
@@ -240,7 +245,7 @@ Working: 336 of 535 companies (25 more waiting out a rate limit)
 | Impulse Space | ✅ ok | ashby | 1 | cache |
 | L3Harris | ✅ ok | radancy | 0 | config |
 | Loft Orbital | ✅ ok | lever | 0 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 4 | cache |
 | Northrop Grumman | ✅ ok | workday | 1 | config |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 28 | cache |
@@ -380,7 +385,7 @@ Working: 336 of 535 companies (25 more waiting out a rate limit)
 | Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
-| Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -514,7 +519,7 @@ Working: 336 of 535 companies (25 more waiting out a rate limit)
 | Celestica | ✅ ok | successfactors | 3 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 13 | cache |
 | Corning | ✅ ok | successfactors | 10 | config |
-| Eaton | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Eaton | ✅ ok | eightfold | 26 | config |
 | Emerson / National Instruments | ✅ ok | oracle | 10 | cache |
 | Fictiv | ✅ ok | greenhouse | 0 | config |
 | Flex | ✅ ok | greenhouse | 0 | cache |
