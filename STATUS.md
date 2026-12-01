@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 348 of 535 companies (13 more waiting out a rate limit)
+Working: 349 of 535 companies (12 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -607,7 +607,7 @@ Working: 348 of 535 companies (13 more waiting out a rate limit)
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Rolls-Royce | ✅ ok | workday | 0 | config |
 | Leidos | ✅ ok | workday | 0 | config |
-| Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vantor | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
