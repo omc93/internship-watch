@@ -16878,10 +16878,11 @@
    },
    "26013501": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-01",
     "loc": "Reno, NV, United States",
     "posted_first": "2026-11-06",
-    "posted_raw": "2026-11-06",
+    "posted_raw": "2026-12-01",
+    "redated_seen": "2026-12-01",
     "title": "Environmental, Health, and Safety Intern"
    },
    "26013632": {
@@ -53806,7 +53807,16 @@
    "ashby",
    "wayve"
   ],
-  "ids": {},
+  "ids": {
+   "ccae83b5-3a5e-45d6-8c6c-22b55577d3cb": {
+    "first_seen": "2026-12-01 14:46 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Sunnyvale, California USA",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T14:22:35.034+00:00",
+    "title": "Intern, MEGA"
+   }
+  },
   "seeded": true
  },
  "Weatherford": {
