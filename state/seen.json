@@ -273,10 +273,11 @@
    },
    "JR00027244": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Fort Smith, Arkansas, United States of America",
     "posted_first": "2026-11-04",
-    "posted_raw": "2026-11-04T00:00:00.000+0000",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "redated_seen": "2026-12-01",
     "title": "Global Customer Support Intern- Summer 2027"
    },
    "JR00038667": {
@@ -481,10 +482,11 @@
    },
    "JR00048204": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-24",
+    "last_seen": "2026-12-01",
     "loc": "Memphis, Tennessee, United States of America",
     "posted_first": "2026-10-28",
-    "posted_raw": "2026-10-28T00:00:00.000+0000",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "redated_seen": "2026-12-01",
     "title": "Corporate Finance Intern- Summer 2027"
    },
    "JR00048328": {
@@ -497,10 +499,11 @@
    },
    "JR00048430": {
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Raleigh, North Carolina, United States of America",
     "posted_first": "2026-11-10",
-    "posted_raw": "2026-11-10T00:00:00.000+0000",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "redated_seen": "2026-12-01",
     "title": "Multiphysics & Engineering Intern- Summer 2027"
    },
    "JR00048446": {
@@ -519,10 +522,11 @@
    },
    "JR00048711": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Cary, North Carolina, United States of America",
     "posted_first": "2026-11-04",
-    "posted_raw": "2026-11-04T00:00:00.000+0000",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "redated_seen": "2026-12-01",
     "title": "AI Engineering, ERP Intern- Summer 2027"
    },
    "JR00048713": {
@@ -535,10 +539,11 @@
    },
    "JR00048714": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "loc": "Cary, North Carolina, United States of America",
     "posted_first": "2026-11-04",
-    "posted_raw": "2026-11-04T00:00:00.000+0000",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "redated_seen": "2026-12-01",
     "title": "AI Engineering, Business Systems Intern- Summer 2027"
    },
    "JR00049484": {
@@ -557,10 +562,11 @@
    },
    "JR00049799": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-24",
+    "last_seen": "2026-12-01",
     "loc": "Mebane, North Carolina, United States of America",
     "posted_first": "2026-10-28",
-    "posted_raw": "2026-10-28T00:00:00.000+0000",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "redated_seen": "2026-12-01",
     "title": "Health, Safety & Environment Intern Mebane, NC - Summer"
    },
    "JR00049917": {
@@ -627,18 +633,20 @@
    },
    "JR00051089": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-24",
+    "last_seen": "2026-12-01",
     "loc": "Mebane, North Carolina, United States of America",
     "posted_first": "2026-11-09",
-    "posted_raw": "2026-11-09T00:00:00.000+0000",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "redated_seen": "2026-12-01",
     "title": "Mechanical Engineering Co-op- Summer 2027"
    },
    "JR00051091": {
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-11-24",
+    "last_seen": "2026-12-01",
     "loc": "Mebane, North Carolina, United States of America",
     "posted_first": "2026-11-12",
-    "posted_raw": "2026-11-12T00:00:00.000+0000",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "redated_seen": "2026-12-01",
     "title": "Electrical Engineering Co-op- Summer 2027"
    },
    "JR00051359": {
@@ -14720,6 +14728,16 @@
     "first_seen": "2026-12-01 14:11 UTC",
     "last_seen": "2026-12-01",
     "title": "Global Supply Chain Intern - Summer 2027"
+   },
+   "1454879100": {
+    "first_seen": "2026-12-01 19:36 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Environmental Health & Safety Intern - Summer 2027"
+   },
+   "1454886600": {
+    "first_seen": "2026-12-01 19:36 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Environmental Health & Safety Intern - Summer 2027"
    }
   },
   "seeded": true
@@ -19302,6 +19320,15 @@
     "posted_raw": "2026-11-23T21:28:49-05:00",
     "title": "Campus Recruiting Intern (Winter/Spring 2027)",
     "updated_raw": "2026-11-23T21:28:49-05:00"
+   },
+   "8434614": {
+    "first_seen": "2026-12-01 19:36 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Somerville, MA",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T14:16:01-05:00",
+    "title": "Technology Operations Intern (Summer 2027)",
+    "updated_raw": "2026-12-01T14:16:01-05:00"
    }
   },
   "seeded": true
@@ -30476,6 +30503,15 @@
    "lucidmotors"
   ],
   "ids": {
+   "5290758007": {
+    "first_seen": "2026-12-01 19:36 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Newark, CA",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T14:09:32-05:00",
+    "title": "Intern, IT Infrastructure, Summer 2027",
+    "updated_raw": "2026-12-01T14:09:32-05:00"
+   },
    "5290780007": {
     "first_seen": "2026-11-24 00:37 UTC",
     "last_seen": "2026-12-01",
@@ -42659,7 +42695,7 @@
     "posted_first": "2026-09-21",
     "posted_raw": "2026-09-21T16:11:44-04:00",
     "title": "Automation & Controls Engineer Co-op/Intern",
-    "updated_raw": "2026-10-29T07:10:36-04:00"
+    "updated_raw": "2026-12-01T14:22:26-05:00"
    },
    "4748466005": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -42677,7 +42713,7 @@
     "posted_first": "2026-11-18",
     "posted_raw": "2026-11-18T11:48:21-05:00",
     "title": "Environmental, Health & Safety (EHS) Co-Op",
-    "updated_raw": "2026-11-18T11:48:21-05:00"
+    "updated_raw": "2026-12-01T14:22:26-05:00"
    }
   },
   "seeded": true
@@ -45432,6 +45468,11 @@
     "last_seen": "2026-12-01",
     "title": "Product Design Engineering Intern"
    },
+   "https://careers.sharkninja.com/job/needham/applied-ai-and-analytics-intern/47204/104044721568": {
+    "first_seen": "2026-12-01 19:36 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Applied AI & Analytics Intern"
+   },
    "https://careers.sharkninja.com/job/needham/spring-2027-ai-sharks-applied-ai-and-analytics-co-op-january-to-june/47204/103193502560": {
     "first_seen": "2026-11-12 09:00 UTC",
     "last_seen": "2026-12-01",
@@ -45486,6 +45527,11 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-01",
     "title": "Spring 2027: Geo Expansion Co-op (January to June)"
+   },
+   "https://careers.sharkninja.com/job/needham/spring-2027-hr-operations-and-ai-intern/47204/104044733232": {
+    "first_seen": "2026-12-01 19:36 UTC",
+    "last_seen": "2026-12-01",
+    "title": "Spring 2027: HR Operations & AI Intern"
    },
    "https://careers.sharkninja.com/job/needham/spring-2027-hw-ux-ui-design-co-op-january-through-june/47204/102646418912": {
     "first_seen": "2026-11-11 04:32 UTC",
@@ -49670,6 +49716,14 @@
     "posted_first": "2026-11-16",
     "posted_raw": "2026-11-16",
     "title": "Test Engineering intern - PhD"
+   },
+   "25019665": {
+    "first_seen": "2026-12-01 19:36 UTC",
+    "last_seen": "2026-12-01",
+    "loc": "Santa Clara, CA, United States",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01",
+    "title": "Digital Design Verification Engineering Intern"
    },
    "25019924": {
     "first_seen": "2026-11-10 20:50 UTC",
