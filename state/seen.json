@@ -7425,9 +7425,9 @@
      "/job/Kuala-Lumpur/Accounting-Intern_JR-213219"
     ],
     "first_seen": "2026-11-11 04:51 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Kuala Lumpur",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Accounting Intern"
    },
    "JR-213316": {
@@ -43789,6 +43789,17 @@
     "loc": "US-RI-PORTSMOUTH-PS3 ~ 1847 W Main Rd ~ NIMITZ WEST BLDG",
     "posted_raw": "Posted Today",
     "title": "Mechanical Engineering Intern (Summer 2027) (Onsite)"
+   },
+   "01892756": {
+    "aliases": [
+     "/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electrical-Engineering-Intern--Summer-2027-_01892756"
+    ],
+    "first_seen": "2026-12-02 22:46 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "Electrical Engineering Intern (Summer 2027)"
    }
   },
   "seeded": true
@@ -57208,6 +57219,14 @@
     "posted_first": "2026-11-23",
     "posted_raw": "2026-11-23T00:00:00.000+0000",
     "title": "2027 Spring & Summer Co-Op, Manufacturing Engineering"
+   },
+   "13957": {
+    "first_seen": "2026-12-02 22:46 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Austin, Texas, United States",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-02T00:00:00.000+0000",
+    "title": "2027 Spring Co-Op, Mechanical Engineering"
    }
   },
   "seeded": true
