@@ -1306,9 +1306,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414202,
-  "last_ok": 1796221973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796224087,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 669,
@@ -2388,9 +2388,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5429046,
-  "last_ok": 1796221973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796224087,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -2410,9 +2410,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.550495,
-  "last_ok": 1796221973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796224087,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -4944,9 +4944,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5426235,
-  "last_ok": 1796221973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796224087,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
