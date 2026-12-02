@@ -7331,6 +7331,14 @@
     "posted_raw": "Posted 8 Days Ago",
     "title": "Intern – Product Management – 2027"
    },
+   "R171501": {
+    "first_seen": "2026-12-02 15:07 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Nairobi, Nairobi Municipality, Kenya",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "title": "Intern – Field Engineering – 2027"
+   },
    "R171713": {
     "aliases": [
      "/job/US-TX-HOUSTON-575-N-DAIRY-ASHFORD-RD-ENERGY-CENTER-II-EC2/Finance-Intern--Summer-2027-Opportunities_R171713"
@@ -10755,7 +10763,7 @@
    },
    "744000154911489": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Sunnyvale, CA, us",
     "posted_first": "2026-10-11",
     "posted_raw": "2026-10-12T01:41:55.284Z",
@@ -14165,6 +14173,12 @@
     "first_seen": "2026-12-01 20:53 UTC",
     "last_seen": "2026-12-02",
     "posted_first": "2026-12-01",
+    "title": "Student Intern, Development Engineer"
+   },
+   "1462648133": {
+    "first_seen": "2026-12-02 15:07 UTC",
+    "last_seen": "2026-12-02",
+    "posted_first": "2026-12-02",
     "title": "Student Intern, Development Engineer"
    }
   },
@@ -28788,9 +28802,9 @@
      "/job/New-Brunswick-New-Jersey-United-States-of-America/Technology-2027-Spring-Co-Op_R-111973"
     ],
     "first_seen": "2026-11-18 15:17 UTC",
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-12-02",
     "loc": "10 Locations",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Technology 2027 Spring Co-Op"
    }
   },
@@ -32162,7 +32176,7 @@
      "/job/Bangkok-MSG-Headquarters/Regional-Sustainability---Internship_R-2026029195"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Bangkok MSG Headquarters",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional Sustainability - Internship"
@@ -32172,7 +32186,7 @@
      "/job/Bangkok-MSG-Headquarters/Digital-Transformation---Internship_R-2026029200"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Bangkok MSG Headquarters",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional Digital Transformation - Internship"
@@ -32182,7 +32196,7 @@
      "/job/GREENVILLE-SC/Summer-2027-Internship--Sales--Greenville--SC-_R-2026029811"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "GREENVILLE, SC",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Internship: Sales (Greenville, SC)"
@@ -32202,7 +32216,7 @@
      "/job/PEOSTA-IA/Summer-2027-Internship--Quality--Peosta--IA-_R-2026030702"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "PEOSTA, IA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Internship: Quality (Peosta, IA)"
@@ -32212,7 +32226,7 @@
      "/job/PEOSTA-IA/XMLNAME-2027-Summer-Supply-Chain-Engineer-Intern---Peosta--IA-_R-2026030726"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "PEOSTA, IA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Supply Chain Engineer Intern (Peosta, IA)"
@@ -32222,7 +32236,7 @@
      "/job/MICHELIN-ROH-CO-LTD/B2B-Marketing---Internship_R-2026031335"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "MICHELIN ROH CO LTD",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional B2B Marketing - Internship"
@@ -32232,9 +32246,9 @@
      "/job/SANDY-SPRINGS-SC/Summer-2027-Environmental-Health-and-Safety-Intern--Upstate-South-Carolina-_R-2026032367"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "SANDY SPRINGS, SC",
-    "posted_raw": "Posted 28 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Summer 2027 Environmental Health and Safety Intern (Upstate South Carolina)"
    },
    "R-2026033249": {
@@ -32242,7 +32256,7 @@
      "/job/GREENVILLE-SC/Summer-2027-Intern--MBA-Experience-Level-Professional----Various-Fields_R-2026033249"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "GREENVILLE, SC",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Intern (MBA Experience Level Professional) - Various Fields"
@@ -32252,7 +32266,7 @@
      "/job/Bangkok-MSG-Headquarters/Regional-Human-Resource---Internship_R-2026034438"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Bangkok MSG Headquarters",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional Human Resource - Internship"
@@ -32262,7 +32276,7 @@
      "/job/Bangkok-MSG-Headquarters/APAC-Regional-Michelin-Guide---Internship_R-2026037985"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Bangkok MSG Headquarters",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional Michelin Guide - Internship"
@@ -32272,7 +32286,7 @@
      "/job/Tan-Uyen/Automation-Engineer-Internship_R-2026038912"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Tan Uyen",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Automation Engineer Internship"
@@ -32292,9 +32306,9 @@
      "/job/PEOSTA-IA/XMLNAME-2027-Summer-Safety-Specialist-Intern_R-2026040399"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "PEOSTA, IA",
-    "posted_raw": "Posted 28 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "2027 Summer Safety Specialist Intern"
    },
    "R-2026041048": {
@@ -32312,9 +32326,9 @@
      "/job/Bangkok-MSG-Headquarters/APAC-Regional-Communications---Internship_R-2026042493"
     ],
     "first_seen": "2026-11-13 10:58 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Bangkok MSG Headquarters",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "APAC Regional Communications - Internship"
    },
    "R-2026042658": {
@@ -49819,6 +49833,11 @@
     "last_seen": "2026-12-02",
     "posted_first": "2026-12-01",
     "title": "Test Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)"
+   },
+   "1455140800": {
+    "first_seen": "2026-12-02 15:07 UTC",
+    "last_seen": "2026-12-02",
+    "title": "AI Engineering Intern, Spring 2027, (Teradyne, North Reading, MA)"
    }
   },
   "seeded": true
