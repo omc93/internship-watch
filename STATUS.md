@@ -3,10 +3,6 @@
 Working: 271 of 536 companies (92 more waiting out a rate limit)
 
 
-## New this run
-
-- **Oshkosh**: [Welding Co-op – Earn While You Learn!](https://careers.oshkoshcorp.com/us/en/job/R52395) Murfreesboro, Tennessee, United States of America
-
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
