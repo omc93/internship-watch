@@ -10565,6 +10565,17 @@
     "loc": "Auburn Hills - Michigan - USA",
     "posted_raw": "Posted 14 Days Ago",
     "title": "Accounting Intern (January 2027 Start Date)"
+   },
+   "R2026-4694": {
+    "aliases": [
+     "/job/Auburn-Hills---Michigan---USA/Facilities-Intern---Corporate-Facilities--Year-Round-_R2026-4694"
+    ],
+    "first_seen": "2026-12-02 14:32 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Auburn Hills - Michigan - USA",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "Facilities Intern - Corporate Facilities (Year Round)"
    }
   },
   "seeded": true
@@ -20115,6 +20126,17 @@
     "posted_first": "2026-12-01",
     "posted_raw": "Posted Yesterday",
     "title": "GE Aerospace Research - 2027 Internship: Enterprise Optimization"
+   },
+   "R5044049": {
+    "aliases": [
+     "/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1"
+    ],
+    "first_seen": "2026-12-02 14:32 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Niskayuna",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "GE Aerospace Research - 2027 Internship: Electric Machines and Systems"
    }
   },
   "seeded": true
@@ -27835,6 +27857,16 @@
     "loc": "Albuquerque, NM",
     "posted_raw": "Posted Yesterday",
     "title": "HR Intern"
+   },
+   "J2473307": {
+    "aliases": [
+     "/job/St-PetersburgTampa-FL/Human-Resources-Intern_J2473307-1"
+    ],
+    "first_seen": "2026-12-02 14:32 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "St. Petersburg/Tampa, FL",
+    "posted_raw": "Posted Today",
+    "title": "Human Resources Intern"
    },
    "J2473400": {
     "aliases": [
@@ -40827,6 +40859,17 @@
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Stage - Superviseur COOP (St-Hubert )- Hiver 2027 | Internship – COOP Supervisor (St-Hubert) – Winter 2027"
    },
+   "01868898": {
+    "aliases": [
+     "/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Engineering--Summer-2027-_01868898"
+    ],
+    "first_seen": "2026-12-02 14:32 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "Intern: Quality Engineering (Summer 2027)"
+   },
    "01868899": {
     "aliases": [
      "/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Core-Lab--Summer-2027-_01868899"
@@ -43326,7 +43369,7 @@
     "posted_first": "2026-09-21",
     "posted_raw": "2026-09-21T16:11:44-04:00",
     "title": "Automation & Controls Engineer Co-op/Intern",
-    "updated_raw": "2026-12-01T17:58:10-05:00"
+    "updated_raw": "2026-12-02T08:44:57-05:00"
    },
    "4748466005": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -55418,6 +55461,12 @@
     "last_seen": "2026-12-02",
     "posted_first": "2026-12-01",
     "title": "Summer Intern - EU APX SC Engineering"
+   },
+   "1455118600": {
+    "first_seen": "2026-12-02 14:32 UTC",
+    "last_seen": "2026-12-02",
+    "posted_first": "2026-12-02",
+    "title": "Summer Intern - EU Engineering"
    }
   },
   "seeded": true
