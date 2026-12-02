@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 355 of 536 companies (9 more waiting out a rate limit)
+Working: 359 of 536 companies (5 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -541,18 +541,18 @@ Working: 355 of 536 companies (9 more waiting out a rate limit)
 | Sierra Space | ✅ ok | workday | 7 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
-| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Leidos | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
 | Draper | ✅ ok | workday | 4 | config |
 | Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Boston Dynamics | ✅ ok | workday | 1 | cache |
 | Stryker | ✅ ok | workday | 0 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
 | Globus Medical | ✅ ok | workday | 1 | cache |
@@ -572,7 +572,7 @@ Working: 355 of 536 companies (9 more waiting out a rate limit)
 | Sonos | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Fox Factory | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Fox Factory | ✅ ok | workday | 0 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
 | Logitech | ✅ ok | workday | 0 | cache |
 | Cognex | ✅ ok | workday | 0 | config |

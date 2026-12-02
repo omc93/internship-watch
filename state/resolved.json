@@ -792,9 +792,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381665,
-  "last_ok": 1796181917,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796184063,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1149,9 +1149,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541426,
-  "last_ok": 1796181917,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796184063,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 660,
@@ -1671,9 +1671,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3382943,
-  "last_ok": 1796181917,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796184063,
+  "note": "cache",
+  "status": "ok"
  },
  "GE Aerospace": {
   "ats": [
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443916,
-  "last_ok": 1796181917,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796184063,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 657,
