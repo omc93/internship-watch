@@ -24877,7 +24877,7 @@
     "last_seen": "2026-12-02",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-02",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -38610,6 +38610,14 @@
     "posted_first": "2026-11-23",
     "posted_raw": "2026-11-23",
     "title": "2027 Mechanical Engineering Intern"
+   },
+   "12037": {
+    "first_seen": "2026-12-02 21:41 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Houston, TX, United States",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-02",
+    "title": "Systems and Reliability Engineering Intern"
    }
   },
   "seeded": true
@@ -42596,6 +42604,16 @@
     "loc": "US-CA-EL SEGUNDO-E04 ~ 2006 E El Segundo Blvd ~ BLDG E04",
     "posted_raw": "Posted 16 Days Ago",
     "title": "2027 Summer Intern - Software Engineering - Onsite"
+   },
+   "01885359": {
+    "aliases": [
+     "/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359"
+    ],
+    "first_seen": "2026-12-02 21:41 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
+    "posted_raw": "Posted Today",
+    "title": "Engineering Intern Summer 2027 – Agile Software Development - Onsite"
    },
    "01885502": {
     "aliases": [
@@ -52612,10 +52630,10 @@
      "/job/La-Crosse-Wisconsin/Industrial-Engineering---Manufacturing-Execution-Systems-Co-op_JR-10172"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-11-05",
-    "posted_raw": "Posted 26 Days Ago",
+    "posted_raw": "Posted 27 Days Ago",
     "title": "Industrial Engineering & Manufacturing Execution Systems Co-op"
    },
    "JR-10435": {
@@ -52642,7 +52660,7 @@
      "/job/Grand-Rapids-Michigan/Electrical-Engineering-Co-op_JR-11431"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-10-07",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52653,7 +52671,7 @@
      "/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-11703"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-10-06",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52670,7 +52688,7 @@
      "/job/La-Crosse-Wisconsin/Financial-Services-Intern_JR-12967"
     ],
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-09-29",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52681,7 +52699,7 @@
      "/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-13317"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Carrollton, Texas",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52692,7 +52710,7 @@
      "/job/Duluth-Georgia/Sales-Intern_JR-13336"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Duluth, Georgia",
     "posted_first": "2026-10-07",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52703,7 +52721,7 @@
      "/job/Charlotte-North-Carolina/Sales-Intern_JR-13579"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Charlotte, North Carolina",
     "posted_first": "2026-10-07",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52732,7 +52750,7 @@
      "/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15043-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Miramar, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52743,7 +52761,7 @@
      "/job/Jacksonville-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15046-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Jacksonville, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52754,7 +52772,7 @@
      "/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15047-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Miramar, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52765,7 +52783,7 @@
      "/job/West-Palm-Beach-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15050"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "West Palm Beach, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52776,7 +52794,7 @@
      "/job/Miramar-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15051-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Miramar, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52787,7 +52805,7 @@
      "/job/Maitland-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15052-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Maitland, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52798,7 +52816,7 @@
      "/job/Jacksonville-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15053-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Jacksonville, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52815,7 +52833,7 @@
      "/job/Cincinnati-Ohio/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15055-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Cincinnati, Ohio",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52837,7 +52855,7 @@
      "/job/Livonia-Michigan/XMLNAME-2027-Construction-Project-Management-Intern_JR-15069-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Livonia, Michigan",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52859,7 +52877,7 @@
      "/job/Grand-Rapids-Michigan/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15074-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52870,7 +52888,7 @@
      "/job/Holland-Ohio/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15075-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Holland, Ohio",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52909,10 +52927,10 @@
      "/job/Livonia-Michigan/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15084"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Livonia, Michigan",
     "posted_first": "2026-08-31",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "redated_seen": "2026-11-27",
     "title": "2027 Technical Sales Intern - Services"
    },
@@ -52921,7 +52939,7 @@
      "/job/Cincinnati-Ohio/XMLNAME-2027-Construction-Project-Management-Intern_JR-15086-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Cincinnati, Ohio",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -52943,10 +52961,10 @@
      "/job/Pine-Brook-New-Jersey/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15104-1"
     ],
     "first_seen": "2026-11-18 23:45 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Pine Brook, New Jersey",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "2027 Technical Sales Intern - Services"
    },
    "JR-15106": {
@@ -52965,10 +52983,10 @@
      "/job/Pine-Brook-New-Jersey/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15107-1"
     ],
     "first_seen": "2026-11-18 23:45 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Pine Brook, New Jersey",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15109": {
@@ -52976,7 +52994,7 @@
      "/job/Buffalo-New-York/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15109-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Buffalo, New York",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53009,7 +53027,7 @@
      "/job/Wilmington-Massachusetts/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15114-1"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Wilmington, Massachusetts",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53020,7 +53038,7 @@
      "/job/East-Syracuse-NY--6211-Molloy/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15115-1"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "East Syracuse NY 6211 Molloy",
     "posted_first": "2026-10-14",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53048,7 +53066,7 @@
      "/job/Davidson-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15131-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Davidson, North Carolina",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53059,7 +53077,7 @@
      "/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15135-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Ashland, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53070,7 +53088,7 @@
      "/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15136-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Ashland, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53081,7 +53099,7 @@
      "/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15151-1"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "King Of Prussia, Pennsylvania",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53092,7 +53110,7 @@
      "/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15152"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Chesapeake, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53103,7 +53121,7 @@
      "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15154-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Mechanicsburg, Pennsylvania",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53114,7 +53132,7 @@
      "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15155-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Mechanicsburg, Pennsylvania",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53125,7 +53143,7 @@
      "/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15157"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "King Of Prussia, Pennsylvania",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53136,7 +53154,7 @@
      "/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15158-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Chesapeake, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53147,7 +53165,7 @@
      "/job/Ashland-Virginia/XMLNAME-2027-Energy-Engineering-Intern_JR-15159-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Ashland, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53158,7 +53176,7 @@
      "/job/Chesapeake-Virginia/XMLNAME-2027-Energy-Engineering-Intern_JR-15161-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Chesapeake, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53169,7 +53187,7 @@
      "/job/Broken-Arrow-Oklahoma/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15177-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Broken Arrow, Oklahoma",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53186,7 +53204,7 @@
      "/job/Fenton-Missouri/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15181-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Fenton, Missouri",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53205,7 +53223,7 @@
      "/job/Denver-Colorado/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15204-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Denver, Colorado",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53216,7 +53234,7 @@
      "/job/Salt-Lake-City-Utah/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15205-2"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Salt Lake City, Utah",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53227,7 +53245,7 @@
      "/job/Portland-Oregon/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15206-1"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Portland, Oregon",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53238,7 +53256,7 @@
      "/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15209-2"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Bellevue, Washington",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53249,7 +53267,7 @@
      "/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15212-1"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Bellevue, Washington",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53260,7 +53278,7 @@
      "/job/Denver-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15213"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Denver, Colorado",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53271,7 +53289,7 @@
      "/job/Grand-Junction-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15219-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Grand Junction, Colorado",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53305,7 +53323,7 @@
     "last_seen": "2026-12-02",
     "loc": "North Charleston, South Carolina",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15261": {
@@ -53313,10 +53331,10 @@
      "/job/West-Columbia-SC--111-Lott-Ct/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15261-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "West Columbia SC 111 Lott Ct",
     "posted_first": "2026-11-11",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "2027 Technical Sales Intern - Controls",
     "updated_seen": "2026-11-12"
    },
@@ -53325,7 +53343,7 @@
      "/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15264-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Charlotte, North Carolina",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53336,7 +53354,7 @@
      "/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15265-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Nashville, Tennessee",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53355,7 +53373,7 @@
      "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15268"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Birmingham, Alabama",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53374,7 +53392,7 @@
      "/job/Greenville-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15270-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Greenville, South Carolina",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53385,7 +53403,7 @@
      "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15271-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Birmingham, Alabama",
     "posted_first": "2026-10-20",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53396,7 +53414,7 @@
      "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15272-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Birmingham, Alabama",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53407,10 +53425,10 @@
      "/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15278-1"
     ],
     "first_seen": "2026-11-18 20:02 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Atlanta, Georgia",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15279": {
@@ -53418,7 +53436,7 @@
      "/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15279-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Charlotte, North Carolina",
     "posted_first": "2026-10-20",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53429,7 +53447,7 @@
      "/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15280-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Nashville, Tennessee",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53446,7 +53464,7 @@
      "/job/Augusta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15283-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Augusta, Georgia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53457,7 +53475,7 @@
      "/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-15286-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Atlanta, Georgia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53468,7 +53486,7 @@
      "/job/Nashville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-15287-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Nashville, Tennessee",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53485,7 +53503,7 @@
      "/job/Fort-Worth-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15309-2"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Fort Worth, Texas",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53496,7 +53514,7 @@
      "/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15311-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Carrollton, Texas",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53513,7 +53531,7 @@
      "/job/Metairie-Louisiana/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15314-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Metairie, Louisiana",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53558,7 +53576,7 @@
      "/job/Sioux-Falls-South-Dakota/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15333-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Sioux Falls, South Dakota",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53575,7 +53593,7 @@
      "/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15335-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Willowbrook, Illinois",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53596,7 +53614,7 @@
      "/job/Fort-Smith-Arkansas/XMLNAME-2027-Engineering-Intern_JR-15416"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Fort Smith, Arkansas",
     "posted_first": "2026-10-06",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53613,7 +53631,7 @@
      "/job/Pueblo-Colorado/Product-Support---Engineering-Co-Op_JR-15707"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Pueblo, Colorado",
     "posted_first": "2026-10-12",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53624,7 +53642,7 @@
      "/job/La-Crosse-Wisconsin/Product-Support---Engineering-Co-Op_JR-15936"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-10-12",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53635,7 +53653,7 @@
      "/job/Wichita-Kansas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-16429-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Wichita, Kansas",
     "posted_first": "2026-09-28",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53646,7 +53664,7 @@
      "/job/King-Of-Prussia-Pennsylvania/Intern-Controls-Technician--King-of-Prussia--PA_JR-16956-1"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "King Of Prussia, Pennsylvania",
     "posted_first": "2026-10-04",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53657,7 +53675,7 @@
      "/job/Willowbrook-Illinois/XMLNAME-2027-Construction-Project-Management-Intern_JR-17505-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Willowbrook, Illinois",
     "posted_first": "2026-10-08",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53668,10 +53686,10 @@
      "/job/La-Crosse-Wisconsin/Part-Time-Student-Employee_JR-17650"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-11-02",
-    "posted_raw": "Posted 29 Days Ago",
+    "posted_raw": "Posted 30 Days Ago",
     "title": "Accounting Internship"
    },
    "JR-17836": {
@@ -53679,7 +53697,7 @@
      "/job/Ashland-Virginia/XMLNAME-2027-Construction-Project-Management-Intern-1_JR-17836"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Ashland, Virginia",
     "posted_first": "2026-10-23",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53706,7 +53724,7 @@
      "/job/Towson-Maryland/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-18406"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Towson, Maryland",
     "posted_first": "2026-10-27",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53723,10 +53741,10 @@
      "/job/La-Crosse-Wisconsin/Applied-Compression-Aero-Intern_JR-18650"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-11-01",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Applied Compression Aero Intern"
    },
    "JR-18684": {
@@ -53734,7 +53752,7 @@
      "/job/Greenville-South-Carolina/Engineering-Intern_JR-18684"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Greenville, South Carolina",
     "posted_first": "2026-10-26",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53745,10 +53763,10 @@
      "/job/Kentwood-Michigan/Manufacturing-Engineering-Intern-3_JR-18900"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Kentwood, Michigan",
     "posted_first": "2026-11-02",
-    "posted_raw": "Posted 29 Days Ago",
+    "posted_raw": "Posted 30 Days Ago",
     "title": "Manufacturing Engineering Intern-3"
    },
    "JR-18912": {
@@ -53756,7 +53774,7 @@
      "/job/Greenville-South-Carolina/Quality-Engineer-Intern_JR-18912"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Greenville, South Carolina",
     "posted_first": "2026-10-27",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53767,10 +53785,10 @@
      "/job/Greenville-South-Carolina/Engineering-Intern_JR-18914"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Greenville, South Carolina",
     "posted_first": "2026-11-02",
-    "posted_raw": "Posted 29 Days Ago",
+    "posted_raw": "Posted 30 Days Ago",
     "title": "Engineering Intern"
    },
    "JR-19264": {
@@ -53790,10 +53808,10 @@
      "/job/La-Crosse-Wisconsin/Acoustic-Engineer--Intern-_JR-19717"
     ],
     "first_seen": "2026-11-17 21:44 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-11-17",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Acoustic Engineer (Intern)"
    },
    "JR-19889": {
@@ -53801,10 +53819,10 @@
      "/job/Davidson-North-Carolina/Logistics-Intern_JR-19889"
     ],
     "first_seen": "2026-11-14 11:05 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Davidson, North Carolina",
     "posted_first": "2026-11-13",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Logistics Intern"
    },
    "JR-20044": {
@@ -53812,10 +53830,10 @@
      "/job/Minneapolis-Minnesota/Electrical-Engineering-Intern_JR-20044"
     ],
     "first_seen": "2026-11-18 23:24 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Minneapolis, Minnesota",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Electrical Engineering Intern"
    },
    "JR-20263": {
@@ -53823,10 +53841,10 @@
      "/job/Grand-Rapids-Michigan/Controls-Technician-Intern_JR-20263-1"
     ],
     "first_seen": "2026-11-18 21:18 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Controls Technician Intern"
    },
    "JR-20377": {
@@ -53840,10 +53858,10 @@
      "/job/Grand-Rapids-Michigan/Intern-Technician_JR-20444-1"
     ],
     "first_seen": "2026-11-23 18:06 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Intern-Technician"
    },
    "JR-20529": {
@@ -53862,10 +53880,10 @@
      "/job/San-Diego-California/XMLNAME-2027-Technical-Sales-Intern---Services_JR-20531"
     ],
     "first_seen": "2026-11-23 20:45 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "San Diego, California",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "2027 Technical Sales Intern - Services"
    },
    "JR-20968": {
@@ -53883,7 +53901,7 @@
      "/job/La-Crosse-Wisconsin/Intern-Technician_JR-644-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-04-15",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53931,7 +53949,7 @@
      "/job/Grand-Rapids-Michigan/Mechanical-Engineering-Co-op_JR-8957"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-10-07",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53942,7 +53960,7 @@
      "/job/La-Crosse-Wisconsin/Quality-Engineering-Co-op_JR-9382"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-10-20",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53953,7 +53971,7 @@
      "/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-9969-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Atlanta, Georgia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -53964,7 +53982,7 @@
      "/job/Knoxville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-9972-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Knoxville, Tennessee",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56613,6 +56631,16 @@
     "loc": "Rockville, MD",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Safety Analysis Intern"
+   },
+   "R101482": {
+    "aliases": [
+     "/job/Rockville-MD/Commercial-Strategy---Ops-Intern_R101482"
+    ],
+    "first_seen": "2026-12-02 21:41 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Rockville, MD",
+    "posted_raw": "Posted Today",
+    "title": "Commercial Strategy & Ops Intern"
    }
   },
   "seeded": true
