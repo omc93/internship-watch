@@ -1347,9 +1347,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1796245492,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796247793,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [

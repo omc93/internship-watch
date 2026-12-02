@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 353 of 536 companies (11 more waiting out a rate limit)
+Working: 354 of 536 companies (10 more waiting out a rate limit)
 
-
-## New this run
-
-- **Oceaneering**: [Systems and Reliability Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12037) Houston, TX, United States
 
 ## Aerospace, space & defense
 
@@ -514,7 +510,7 @@ Working: 353 of 536 companies (11 more waiting out a rate limit)
 | Celestica | ✅ ok | successfactors | 5 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 12 | cache |
 | Corning | ✅ ok | successfactors | 7 | config |
-| Eaton | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Eaton | ✅ ok | eightfold | 25 | config |
 | Emerson / National Instruments | ✅ ok | oracle | 12 | cache |
 | Fictiv | ✅ ok | greenhouse | 0 | config |
 | Flex | ✅ ok | greenhouse | 0 | cache |
