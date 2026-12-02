@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 271 of 536 companies (92 more waiting out a rate limit)
+Working: 272 of 536 companies (91 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -231,7 +231,7 @@ Working: 271 of 536 companies (92 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
