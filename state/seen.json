@@ -5882,7 +5882,9 @@
    },
    "127775BR": {
     "first_seen": "2026-11-17 23:38 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Cedar Rapids, Iowa, United States",
+    "posted_first": "2026-11-10",
     "posted_raw": "2026-11-10T13:02:28.417+0000",
     "title": "Electrical Engineering Coop (Summer/Fall 2027), Onsite"
    },
@@ -5908,19 +5910,25 @@
    },
    "129132BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Endicott, New York, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:32.662+0000",
     "title": "Electronic Systems Finance Intern III, Summer 2027 (Hybrid)"
    },
    "129212BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Nashua, New Hampshire, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:33.114+0000",
     "title": "Electronic Combat Solutions Operations - Mechanical Engineering Intern II, Summer 2027"
    },
    "129220BR": {
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Austin, Texas, United States",
+    "posted_first": "2026-11-05",
     "posted_raw": "2026-11-05T21:05:00.811+0000",
     "title": "Logistics Intern III, (Onsite)"
    },
@@ -5930,8 +5938,10 @@
    },
    "129369BR": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-12",
-    "posted_raw": "2026-10-23T10:03:33.114+0000",
+    "last_seen": "2026-12-02",
+    "loc": "Hudson, New Hampshire, United States",
+    "posted_first": "2026-11-12",
+    "posted_raw": "2026-11-12T19:02:17.164+0000",
     "title": "Additive Manufacturing Intern II, Summer 2027 (Onsite)"
    },
    "129379BR": {
@@ -5950,7 +5960,9 @@
    },
    "129576BR": {
     "first_seen": "2026-11-13 03:10 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "San Diego, California, United States",
+    "posted_first": "2026-11-04",
     "posted_raw": "2026-11-04T20:02:40.971+0000",
     "title": "Software Engineering Intern III, Summer 2027 (Onsite)"
    },
@@ -5980,31 +5992,41 @@
    },
    "129774BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Rome, New York, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:32.661+0000",
     "title": "Software Developer Intern III, Summer 2027 (Onsite)"
    },
    "129786BR": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Cedar Rapids, Iowa, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:32.662+0000",
     "title": "Material Engineering Co-op III (Spring/Summer 2027 or Summer/Fall 2027)"
    },
    "129873BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Endicott, New York, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:32.661+0000",
     "title": "Engineering Intern III, Summer 2027"
    },
    "129896BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "San Diego, California, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:32.661+0000",
     "title": "Hardware Engineering Intern III, Summer 2027 (Onsite)"
    },
    "129972BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Nashua, New Hampshire, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:32.661+0000",
     "title": "Electronic Systems Finance Intern III, Summer 2027"
    },
@@ -6018,25 +6040,41 @@
    },
    "130393BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Fort Wayne, Indiana, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:32.661+0000",
     "title": "Electronic Systems Finance Intern III - Summer 2027 (Hybrid)"
    },
+   "130468BR": {
+    "first_seen": "2026-12-02 12:39 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Nashua, New Hampshire, United States",
+    "posted_first": "2026-11-10",
+    "posted_raw": "2026-11-11T05:02:31.623+0000",
+    "title": "Facilities Project Management Intern III, (Onsite) Summer 2027"
+   },
    "130509BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Cedar Rapids, Iowa, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:32.661+0000",
     "title": "Operations Engineering (Industrial, Mechanical, Electrical) Co-op, Summer/Fall 2027"
    },
    "130711BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Fort Wayne, Indiana, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:33.113+0000",
     "title": "Supply Chain Intern III, Summer 2027 (Onsite)"
    },
    "130817BR": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-02",
+    "loc": "Totowa, New Jersey, United States",
+    "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T10:03:33.113+0000",
     "title": "Software Engineering Intern II, Summer 2027 (Onsite)"
    },
@@ -6074,6 +6112,10 @@
    },
    "131309BR": {
     "first_seen": "2026-11-10 18:53 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Rockville, Maryland, United States",
+    "posted_first": "2026-11-10",
+    "posted_raw": "2026-11-11T05:02:31.622+0000",
     "title": "M&S Engineering Intern, Summer 2027"
    },
    "131346BR": {
