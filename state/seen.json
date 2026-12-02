@@ -24556,7 +24556,7 @@
     "last_seen": "2026-12-02",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-02",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -35310,6 +35310,49 @@
     "loc": "US, CA, Santa Clara",
     "posted_raw": "Posted Yesterday",
     "title": "Retail Intelligence Marketing Intern, Retail Marketing - Summer 2027"
+   },
+   "JR2030717": {
+    "aliases": [
+     "/job/Taiwan-Taipei/Signal-and-Power-Integrity-Engineer--RDSS-Intern-_JR2030717"
+    ],
+    "first_seen": "2026-12-02 03:58 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "2 Locations",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "Signal and Power Integrity Engineer (RDSS Intern)"
+   },
+   "JR2030726": {
+    "aliases": [
+     "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Intern---2027_JR2030726"
+    ],
+    "first_seen": "2026-12-02 03:58 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
+    "title": "Mixed Signal Design Verification Intern - 2027"
+   },
+   "JR2030816": {
+    "aliases": [
+     "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Engineer--RDSS-Intern-_JR2030816"
+    ],
+    "first_seen": "2026-12-02 03:58 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "2 Locations",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "Mixed Signal Design Verification Engineer (RDSS Intern)"
+   },
+   "JR2030817": {
+    "aliases": [
+     "/job/Taiwan-Hsinchu/Digital-Design-Verification-Engineer--RDSS-Intern-_JR2030817-1"
+    ],
+    "first_seen": "2026-12-02 03:58 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "2 Locations",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "Digital Design Verification Engineer (RDSS Intern)"
    }
   },
   "seeded": true
