@@ -15080,7 +15080,7 @@
     "first_seen": "2026-11-18 01:17 UTC",
     "last_seen": "2026-12-02",
     "loc": "Jurupa Valley, California",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Finance Intern (Part-Time)"
    },
    "JR102967": {
@@ -15091,7 +15091,7 @@
     "last_seen": "2026-12-02",
     "loc": "West Caldwell, New Jersey",
     "posted_first": "2026-11-30",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Quality Intern"
    },
    "JR102970": {
@@ -16374,7 +16374,7 @@
     "last_seen": "2026-12-02",
     "loc": "Cambridge, MA",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Materials and Chemistry Engineering Intern (Summer 2027)"
    },
    "JR003181": {
@@ -16385,7 +16385,7 @@
     "last_seen": "2026-12-02",
     "loc": "Cambridge, MA",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Simulation Engineering Intern (Summer 2027)"
    },
    "JR003182": {
@@ -16415,7 +16415,7 @@
     "first_seen": "2026-11-25 19:51 UTC",
     "last_seen": "2026-12-02",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Cyber Effects Engineering Intern (Summer 2027)"
    }
   },
@@ -19781,7 +19781,7 @@
     "first_seen": "2026-11-30 17:14 UTC",
     "last_seen": "2026-12-02",
     "loc": "Evendale",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "US Communications Intern - Summer 2027"
    },
    "R5040302": {
@@ -24581,7 +24581,7 @@
     "last_seen": "2026-12-02",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-02",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -31110,6 +31110,15 @@
     "title": "Fleet Operations Intern",
     "updated_raw": "2026-11-26T09:38:36-05:00"
    },
+   "5306666007": {
+    "first_seen": "2026-12-02 09:16 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Amsterdam, NH",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-02T03:46:29-05:00",
+    "title": "Sales Operations Intern",
+    "updated_raw": "2026-12-02T03:46:29-05:00"
+   },
    "5306670007": {
     "first_seen": "2026-11-26 15:35 UTC",
     "last_seen": "2026-12-02",
@@ -31927,9 +31936,9 @@
      "/job/Eindhoven-Noord-Brabant-Netherlands/NextGen-Academy-Intern--Sales_R71339-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "NextGen Academy Intern: Field Support"
    },
    "R76021": {
@@ -31955,9 +31964,9 @@
      "/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "loc": "2 Locations",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Clinical Technologist Intern - Cardiovascular"
    },
    "R78501": {
@@ -31967,7 +31976,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-02",
     "loc": "50 Locations",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Associate Clinical Experience (ACE) Intern – Summer 2027"
    },
    "R78587": {
@@ -31975,7 +31984,7 @@
      "/job/Minneapolis-Minnesota-United-States-of-America/MBA-Internship---Summer-2027_R78587-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "loc": "Minneapolis, Minnesota, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "MBA Internship - Summer 2027"
@@ -31985,9 +31994,9 @@
      "/job/Kochi-Kerala-India/Intern--MBA-Graduate_R79178-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-02",
     "loc": "2 Locations",
-    "posted_raw": "Posted 26 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Intern: MBA/Graduate"
    },
    "R79679": {
@@ -31995,7 +32004,7 @@
      "/job/Minneapolis-Minnesota-United-States-of-America/Summer-2027-Corporate-Development-Intern--MBA-_R79679-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "loc": "Minneapolis, Minnesota, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Corporate Development Intern (MBA)"
@@ -36535,7 +36544,7 @@
     "first_seen": "2026-11-30 16:43 UTC",
     "last_seen": "2026-12-02",
     "loc": "Santa Clara, California - United States of America",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Research Intern - Summer 2027 - Santa Clara, CA"
    },
    "R00214273": {
@@ -37757,7 +37766,7 @@
     "first_seen": "2026-12-01 18:12 UTC",
     "last_seen": "2026-12-02",
     "loc": "United States-Virginia-Charlottesville",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Environmental Health and Safety Engineer Intern - Charlottesville VA"
    },
    "R10262501": {
@@ -37767,7 +37776,7 @@
     "first_seen": "2026-12-01 18:12 UTC",
     "last_seen": "2026-12-02",
     "loc": "United States-Utah-Magna",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Industrial Safety Engineering Intern (Spring) - Magna UT"
    },
    "R10262600": {
@@ -37778,7 +37787,7 @@
     "last_seen": "2026-12-02",
     "loc": "United States-Virginia-Radford",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Engineering Intern - Radford VA"
    },
    "R10262630": {
@@ -40939,7 +40948,7 @@
     "last_seen": "2026-12-02",
     "loc": "US-IA-CEDAR RAPIDS-109 ~ 400 Collins Rd NE ~ BLDG 109",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Manufacturing Electrical Engineering Co-Op (Spring/Summer 2027)"
    },
    "01871508": {
@@ -41642,7 +41651,7 @@
     "first_seen": "2026-12-01 18:12 UTC",
     "last_seen": "2026-12-02",
     "loc": "US-IA-CEDAR RAPIDS-131 ~ 5450 C Ave NE ~ BLDG 131",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Software Engineering Co-op (Summer /Fall 2027)"
    },
    "01879761": {
@@ -41885,7 +41894,7 @@
     "first_seen": "2026-11-10 16:13 UTC",
     "last_seen": "2026-12-02",
     "loc": "US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Electrical Engineering Intern (Summer 2027)"
    },
    "01883293": {
@@ -42429,7 +42438,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-02",
     "loc": "US-NC-WILSON-4200 ~ 4200 Airport Dr ~ BLDG 4200",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Industrial Engineer Co-op (Spring/Summer 2027)"
    },
    "01887663": {
@@ -42449,7 +42458,7 @@
     "first_seen": "2026-11-11 19:52 UTC",
     "last_seen": "2026-12-02",
     "loc": "US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY BLDG, Tewksbury Tb2 200 Sudbury",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Electrical Engineering Intern - Test Solutions"
    },
    "01887784": {
