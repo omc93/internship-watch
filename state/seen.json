@@ -6582,7 +6582,7 @@
    },
    "196588": {
     "first_seen": "2026-11-21 22:08 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Athens, GRC,",
     "posted_first": "2026-09-24",
     "posted_raw": "9/24/26",
@@ -6720,7 +6720,7 @@
    },
    "201514": {
     "first_seen": "2026-11-24 19:51 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Rijswijk, NLD,",
     "posted_first": "2026-11-24",
     "posted_raw": "11/24/26",
@@ -20018,7 +20018,7 @@
      "/job/IND-Bangalore-KA/Co-op-Intern_REQ-26671"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "2 Locations",
     "posted_raw": "Posted 12 Days Ago",
     "title": "Co-op/Intern"
@@ -20056,7 +20056,7 @@
      "/job/USA-Louisville-KY/Finance-Internship--Summer-2027-_REQ-27345"
     ],
     "first_seen": "2026-11-20 16:18 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 11 Days Ago",
     "title": "Finance Internship (Summer 2027)"
@@ -20066,7 +20066,7 @@
      "/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted Yesterday",
     "title": "Industrial Design Internship (Year-Long)"
@@ -20076,7 +20076,7 @@
      "/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted Yesterday",
     "title": "Interaction Design Internship (Year-Long)"
@@ -24536,8 +24536,8 @@
     "last_seen": "2026-12-02",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
-    "redated_seen": "2026-12-01",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "redated_seen": "2026-12-02",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
    "12666": {
@@ -26985,6 +26985,22 @@
     "posted_raw": "2026-12-01T20:51:30.118Z",
     "title": "Product Analytics & Data Science Intern"
    },
+   "744000164668000": {
+    "first_seen": "2026-12-02 00:56 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-02T00:14:48.335Z",
+    "title": "AI Solutions Engineering Intern, Global Operations"
+   },
+   "744000164668224": {
+    "first_seen": "2026-12-02 00:56 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-02T00:16:22.363Z",
+    "title": "Data Science & Analytics Engineering Intern"
+   },
    "744000164668289": {
     "first_seen": "2026-12-02 00:20 UTC",
     "last_seen": "2026-12-02",
@@ -27016,6 +27032,14 @@
     "posted_first": "2026-12-01",
     "posted_raw": "2026-12-02T00:12:51.181Z",
     "title": "Software Engineering Intern"
+   },
+   "744000164669499": {
+    "first_seen": "2026-12-02 00:56 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-02T00:18:05.357Z",
+    "title": "Manufacturing & Label Engineering Intern"
    }
   },
   "seeded": true
@@ -45121,6 +45145,16 @@
     "last_seen": "2026-12-02",
     "posted_first": "2026-12-01",
     "title": "Power BI Intern (All Genders)"
+   },
+   "1462378033": {
+    "first_seen": "2026-12-02 00:56 UTC",
+    "last_seen": "2026-12-02",
+    "title": "Co-op/Intern - Account Executive (Aerospace) - May 2027; 16 months"
+   },
+   "1462378433": {
+    "first_seen": "2026-12-02 00:56 UTC",
+    "last_seen": "2026-12-02",
+    "title": "Co-op/Intern - Master Planning & Logistics (Aerospace) May 2027; 8 months"
    }
   },
   "seeded": true
