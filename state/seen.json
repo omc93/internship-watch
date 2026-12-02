@@ -2088,6 +2088,17 @@
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Electrical Engineering Intern"
    },
+   "9201": {
+    "aliases": [
+     "/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201"
+    ],
+    "first_seen": "2026-12-02 19:54 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "San Diego, CA",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "Mechanical Engineering Intern -Titan"
+   },
    "9217": {
     "aliases": [
      "/job/Moorpark-CA/Aeromechanical-Engineering-Intern_9217"
@@ -11227,6 +11238,16 @@
     "last_seen": "2026-12-02",
     "loc": "Waltham Office (POST)",
     "title": "Technical Program Manager Intern"
+   },
+   "R3446": {
+    "aliases": [
+     "/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Intern_R3446"
+    ],
+    "first_seen": "2026-12-02 19:54 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Waltham Office (POST)",
+    "posted_first": "2026-12-02",
+    "title": "Actuation Mechanical Engineer Intern"
    }
   },
   "seeded": true
@@ -16263,9 +16284,9 @@
      "/job/Midland-MI-USA/Local-College-Co-op--Infrastructure-Mapping---Data-Quality--Michigan-Operations-_R2069169"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-12-02",
     "loc": "Midland (MI, USA)",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Local College Co-op: Infrastructure Mapping & Data Quality (Michigan Operations)"
    },
    "R2069457": {
@@ -33967,6 +33988,16 @@
     "posted_first": "2026-12-01",
     "posted_raw": "Posted Today",
     "title": "Intern, Design Engineering"
+   },
+   "R-26-21766": {
+    "aliases": [
+     "/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766"
+    ],
+    "first_seen": "2026-12-02 19:54 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Buffalo, NY",
+    "posted_raw": "Posted Today",
+    "title": "Intern, IT Computer Science - Data Analytics"
    }
   },
   "seeded": true
@@ -44642,7 +44673,7 @@
     "posted_first": "2026-10-05",
     "posted_raw": "2026-10-05T19:43:31-04:00",
     "title": "Supply Chain Intern",
-    "updated_raw": "2026-11-02T17:24:57-05:00"
+    "updated_raw": "2026-12-02T14:32:33-05:00"
    },
    "7984943003": {
     "first_seen": "2026-11-10 15:57 UTC",
