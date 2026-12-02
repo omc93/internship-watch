@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 357 of 536 companies (6 more waiting out a rate limit)
+Working: 362 of 536 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -590,7 +590,7 @@ Working: 357 of 536 companies (6 more waiting out a rate limit)
 | Terex | ✅ ok | workday | 0 | cache |
 | Gentex | ✅ ok | workday | 0 | cache |
 | Valeo | ✅ ok | workday | 0 | cache |
-| Cooper Standard | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cooper Standard | ✅ ok | workday | 0 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Multimatic | ✅ ok | workday | 1 | cache |
@@ -632,9 +632,9 @@ Working: 357 of 536 companies (6 more waiting out a rate limit)
 | Boeing | ✅ ok | workday | 0 | config |
 | Curtiss-Wright | ✅ ok | workday | 2 | cache |
 | Northrop Grumman | ✅ ok | workday | 2 | config |
-| Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Nevada Corporation | ✅ ok | workday | 3 | cache |
+| Sierra Space | ✅ ok | workday | 7 | config |
+| Vantor | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
@@ -645,7 +645,7 @@ Working: 357 of 536 companies (6 more waiting out a rate limit)
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 4 | config |
 | Baxter | ✅ ok | workday | 1 | config |
-| Illumina | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Illumina | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
 | Specialized | ✅ ok | workday | 0 | cache |
