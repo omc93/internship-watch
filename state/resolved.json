@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377068,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 648,
@@ -221,9 +221,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372793,
-  "last_ok": 1796205489,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -531,9 +531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8207555,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -597,9 +597,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.365293,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -731,9 +731,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377185,
-  "last_ok": 1796206706,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 662,
@@ -1166,9 +1166,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5413136,
-  "last_ok": 1796206706,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1188,9 +1188,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541547,
-  "last_ok": 1796205489,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -2192,9 +2192,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541477,
-  "last_ok": 1796205489,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2377,9 +2377,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450797,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2796,9 +2796,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.791681,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 672,
@@ -2982,9 +2982,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450768,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 662,
@@ -3093,9 +3093,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372343,
-  "last_ok": 1796206706,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3189,13 +3189,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1796207629.4385488,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1796210315.610255,
+  "last_ok": 1796210315,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -3890,9 +3890,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414069,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -3901,9 +3901,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796206706,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4039,9 +4039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5415437,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4452,9 +4452,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4630,9 +4630,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414171,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -4680,9 +4680,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.54833,
-  "last_ok": 1796207629,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -4955,9 +4955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5480127,
-  "last_ok": 1796205489,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796210315,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 662,
