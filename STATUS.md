@@ -3,12 +3,6 @@
 Working: 345 of 536 companies (19 more waiting out a rate limit)
 
 
-## New this run
-
-- **Westinghouse**: [Summer Intern - EU Engineering](http://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-EU-Engineering-PA-16066/1455118600/) Cranberry Township, PA
-- **GE Aerospace**: [GE Aerospace Research - 2027 Internship: Electric Machines and Systems](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1) Niskayuna
-- **RTX (Collins, Pratt & Whitney, Raytheon)**: [Intern: Quality Engineering (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Engineering--Summer-2027-_01868898) US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC
-
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
