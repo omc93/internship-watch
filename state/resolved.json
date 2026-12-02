@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483325,
-  "last_ok": 1796213709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796217285,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -4188,9 +4188,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381698,
-  "last_ok": 1796213710,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796217285,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 673,
@@ -4302,9 +4302,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337282,
-  "last_ok": 1796213710,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796217285,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4524,9 +4524,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337271,
-  "last_ok": 1796213710,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796217285,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
@@ -4619,9 +4619,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.7492754,
-  "last_ok": 1796213709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796217285,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
