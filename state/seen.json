@@ -11359,12 +11359,14 @@
    "1451721700": {
     "first_seen": "2026-11-18 14:07 UTC",
     "last_seen": "2026-12-02",
-    "title": "Healthcare Solutions and Partnerships Data Analyst Intern"
+    "title": "Healthcare Solutions and Partnerships Data Analyst Intern (Students only)",
+    "updated_seen": "2026-12-02"
    },
    "1451730900": {
     "first_seen": "2026-11-18 14:07 UTC",
     "last_seen": "2026-12-02",
-    "title": "Health Economics & Market Access intern"
+    "title": "Health Economics & Market Access intern (Students only)",
+    "updated_seen": "2026-12-02"
    },
    "1451863400": {
     "first_seen": "2026-11-18 17:58 UTC",
@@ -11374,7 +11376,8 @@
    "1453747700": {
     "first_seen": "2026-11-25 14:25 UTC",
     "last_seen": "2026-12-02",
-    "title": "Data & Reporting Intern Inventory Control (ICO) Kerkrade"
+    "title": "Data & Reporting Intern Inventory Control (ICO) Kerkrade (Students Only)",
+    "updated_seen": "2026-12-02"
    },
    "1453912500": {
     "first_seen": "2026-11-25 21:31 UTC",
@@ -16978,6 +16981,14 @@
     "posted_first": "2026-09-15",
     "posted_raw": "2026-09-15",
     "title": "Software Engineering Intern - ADG System R&D"
+   },
+   "26008993": {
+    "first_seen": "2026-12-02 16:10 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Austin, TX, United States",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-02",
+    "title": "Hardware Engineering Intern - Digital"
    },
    "26009034": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -24687,7 +24698,7 @@
     "last_seen": "2026-12-02",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-02",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -40025,6 +40036,14 @@
    "https://careers.na.panasonic.com"
   ],
   "ids": {
+   "50680": {
+    "first_seen": "2026-12-02 16:10 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Bridgeton, Missouri, United States",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-02T15:51:00+0000",
+    "title": "Intern - Business Strategy"
+   },
    "50741": {
     "first_seen": "2026-11-20 19:39 UTC",
     "last_seen": "2026-11-24",
@@ -49671,6 +49690,14 @@
     "loc": "GALWAY, G, IRL, H91 VN2T",
     "posted_first": "2026-11-25",
     "posted_raw": "11/25/26",
+    "title": "CO-OP/INTERN"
+   },
+   "163211": {
+    "first_seen": "2026-12-02 16:10 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "GALWAY, G, IRL, H91 VN2T",
+    "posted_first": "2026-12-02",
+    "posted_raw": "12/2/26",
     "title": "CO-OP/INTERN"
    },
    "163529": {
