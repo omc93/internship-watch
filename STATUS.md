@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 269 of 536 companies (94 more waiting out a rate limit)
+Working: 271 of 536 companies (92 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -239,7 +239,7 @@ Working: 269 of 536 companies (94 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson Controls | ✅ ok | workday | 0 | config |
 | Hexcel | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
@@ -541,7 +541,7 @@ Working: 269 of 536 companies (94 more waiting out a rate limit)
 |---|---|---|---|---|
 | AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Axiom Space | ✅ ok | workday | 0 | cache |
 | Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
