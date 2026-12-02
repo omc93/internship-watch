@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 352 of 536 companies (12 more waiting out a rate limit)
+Working: 354 of 536 companies (10 more waiting out a rate limit)
 
-
-## New this run
-
-- **Panasonic Energy of North America**: [Intern - Doors Engineering](https://careers.na.panasonic.com/jobs/54651?lang=en-us) Bridgeton, Missouri, United States
 
 ## Aerospace, space & defense
 
@@ -253,7 +249,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Rocket Lab | ✅ ok | greenhouse | 27 | cache |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Shield AI | ✅ ok | greenhouse | 0 | cache |
-| Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Nevada Corporation | ✅ ok | workday | 3 | cache |
 | Sierra Space | ✅ ok | workday | 7 | config |
 | Skydio | ✅ ok | ashby | 11 | cache |
 | SpaceX | ✅ ok | greenhouse | 8 | config |
@@ -366,7 +362,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Collaborative Robotics | ✅ ok | ashby | 0 | config |
 | Built Robotics | ✅ ok | ashby | 0 | cache |
 | TerraFirma Robotics | ✅ ok | ashby | 0 | config |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 29 | config |
 | NVIDIA | ✅ ok | workday | 4 | config |
