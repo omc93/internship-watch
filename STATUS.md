@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 354 of 536 companies (9 more waiting out a rate limit)
+Working: 358 of 536 companies (5 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -245,7 +245,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | Sierra Nevada Corporation | ✅ ok | workday | 3 | cache |
 | Sierra Space | ✅ ok | workday | 7 | config |
 | Woodward | ✅ ok | workday | 0 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
 | Draper | ✅ ok | workday | 4 | config |
@@ -309,7 +309,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
-| Micron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Micron | ✅ ok | workday | 0 | cache |
 | Generac | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 3 | config |
 | Toro | ✅ ok | workday | 1 | cache |
@@ -356,8 +356,8 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Jabil | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| X-energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Jabil | ✅ ok | workday | 1 | cache |
+| X-energy | ✅ ok | workday | 0 | cache |
 | Carrier | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 0 | found on careers page |
 
