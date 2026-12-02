@@ -31153,7 +31153,7 @@
     "posted_first": "2026-11-30",
     "posted_raw": "2026-11-30T10:56:37-05:00",
     "title": "Business Operations Intern",
-    "updated_raw": "2026-11-30T10:56:37-05:00"
+    "updated_raw": "2026-12-02T04:17:05-05:00"
    },
    "5306844007": {
     "first_seen": "2026-11-26 15:35 UTC",
@@ -49595,6 +49595,12 @@
     "first_seen": "2026-11-30 07:09 UTC",
     "last_seen": "2026-12-02",
     "title": "Planning Intern"
+   },
+   "1455075200": {
+    "first_seen": "2026-12-02 09:43 UTC",
+    "last_seen": "2026-12-02",
+    "posted_first": "2026-12-02",
+    "title": "Welding Engineer Intern"
    }
   },
   "seeded": true
