@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 337 of 536 companies (26 more waiting out a rate limit)
+Working: 352 of 536 companies (11 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -522,8 +522,8 @@ Working: 337 of 536 companies (26 more waiting out a rate limit)
 | Curtiss-Wright | ✅ ok | workday | 2 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | GE Aerospace | ✅ ok | workday | 0 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 2 | cache |
+| Northrop Grumman | ✅ ok | workday | 3 | config |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 5 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 3 | cache |
 | Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -548,21 +548,21 @@ Working: 337 of 536 companies (26 more waiting out a rate limit)
 | NVIDIA | ✅ ok | workday | 2 | config |
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
 | Abbott | ✅ ok | workday | 0 | config |
-| BD | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BD | ✅ ok | workday | 2 | config |
+| Baxter | ✅ ok | workday | 1 | config |
 | GE HealthCare | ✅ ok | workday | 1 | config |
-| Thermo Fisher | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 2 | config |
 | HP | ✅ ok | workday | 1 | config |
-| Sonos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sonos | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
-| Trek Bicycle | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Specialized | ✅ ok | workday | 0 | cache |
 | Logitech | ✅ ok | workday | 0 | cache |
-| Cognex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 0 | cache |
 
 ## Automotive, trucks & heavy equipment
@@ -576,14 +576,14 @@ Working: 337 of 536 companies (26 more waiting out a rate limit)
 | BorgWarner | ✅ ok | workday | 0 | config |
 | Aptiv | ✅ ok | workday | 1 | config |
 | Magna | ✅ ok | workday | 0 | config |
-| Allison Transmission | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Allison Transmission | ✅ ok | workday | 0 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 7 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
 | Valeo | ✅ ok | workday | 0 | cache |
-| Cooper Standard | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cooper Standard | ✅ ok | workday | 0 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
 | Vermeer | ✅ ok | workday | 1 | cache |
@@ -593,7 +593,7 @@ Working: 337 of 536 companies (26 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Allegion | ✅ ok | workday | 1 | cache |
-| Flowserve | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Flowserve | ✅ ok | workday | 1 | cache |
 | GE Vernova | ✅ ok | workday | 0 | config |
 | Jabil | ✅ ok | workday | 2 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
@@ -608,10 +608,10 @@ Working: 337 of 536 companies (26 more waiting out a rate limit)
 | Micron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 0 | cache |
-| Generac | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Toro | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Generac | ✅ ok | workday | 0 | config |
+| Toro | ✅ ok | workday | 1 | cache |
 | Graco | ✅ ok | workday | 4 | cache |
-| Vistra | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vistra | ✅ ok | workday | 0 | cache |
 | Hexcel | ✅ ok | workday | 0 | cache |
 
 ## Semiconductor equipment
