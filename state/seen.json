@@ -43341,6 +43341,17 @@
     "posted_first": "2026-12-01",
     "posted_raw": "Posted Today",
     "title": "Manufacturing Engineering Intern (Summer 2027)"
+   },
+   "01892451": {
+    "aliases": [
+     "/job/US-MD-ANNAPOLIS-905--2551-Riva-Rd--BLDG-905/Systems-Engineering-Summer-2027-Intern--Onsite-_01892451"
+    ],
+    "first_seen": "2026-12-02 15:45 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "US-MD-ANNAPOLIS-905 ~ 2551 Riva Rd ~ BLDG 905",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "Systems Engineering Summer 2027 Intern (Onsite)"
    }
   },
   "seeded": true
@@ -49838,6 +49849,11 @@
     "first_seen": "2026-12-02 15:07 UTC",
     "last_seen": "2026-12-02",
     "title": "AI Engineering Intern, Spring 2027, (Teradyne, North Reading, MA)"
+   },
+   "1455164800": {
+    "first_seen": "2026-12-02 15:45 UTC",
+    "last_seen": "2026-12-02",
+    "title": "Software Engineering Intern, Summer 2027, (Teradyne, Tualatin, OR)"
    }
   },
   "seeded": true
