@@ -6643,6 +6643,14 @@
     "posted_raw": "10/5/26",
     "title": "Experiential Marketing Intern (12 Months)"
    },
+   "195962": {
+    "first_seen": "2026-12-02 17:57 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Woodcliff Lake, NJ, USA,",
+    "posted_first": "2026-12-02",
+    "posted_raw": "12/2/26",
+    "title": "Intern, Financial Reporting & Data Analytics - Spring 2027 - Summer 2027"
+   },
    "196016": {
     "first_seen": "2026-11-10 20:50 UTC",
     "last_seen": "2026-11-11",
@@ -28625,10 +28633,11 @@
    },
    "60909": {
     "first_seen": "2026-11-18 21:18 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "Laurel, Maryland, United States",
     "posted_first": "2026-11-18",
-    "posted_raw": "2026-11-18T20:41:00+0000",
+    "posted_raw": "2026-12-02T17:42:00+0000",
+    "redated_seen": "2026-12-02",
     "title": "2027 Internship - Vehicle Design and Technologies Intern"
    },
    "60915": {
@@ -30203,11 +30212,28 @@
     "last_seen": "2026-11-19",
     "title": "Intern, Finance"
    },
+   "https://careers.l3harris.com/en/job/clifton/intern-software-engineer/4832/100436629424": {
+    "first_seen": "2026-12-02 17:57 UTC",
+    "last_seen": "2026-12-02",
+    "title": "Intern, Software Engineer"
+   },
    "https://careers.l3harris.com/en/job/colorado-springs/intern-d-project-engineer/4832/99409231792": {
     "first_seen": "2026-11-25 08:14 UTC",
     "last_seen": "2026-11-25",
     "posted_first": "2026-11-25",
     "title": "Intern D, Project Engineer"
+   },
+   "https://careers.l3harris.com/en/job/colorado-springs/intern-systems-engineer/4832/99701648640": {
+    "first_seen": "2026-12-02 17:57 UTC",
+    "last_seen": "2026-12-02",
+    "posted_first": "2026-12-01",
+    "title": "Intern, Systems Engineer"
+   },
+   "https://careers.l3harris.com/en/job/colorado-springs/intern-systems-engineer/4832/99701648656": {
+    "first_seen": "2026-12-02 17:57 UTC",
+    "last_seen": "2026-12-02",
+    "posted_first": "2026-11-30",
+    "title": "Intern, Systems Engineer"
    },
    "https://careers.l3harris.com/en/job/huntsville/intern-communications/4832/103448102752": {
     "first_seen": "2026-11-18 02:54 UTC",
@@ -30218,6 +30244,12 @@
     "first_seen": "2026-11-12 22:58 UTC",
     "last_seen": "2026-11-13",
     "title": "Product Management Intern (Lynchburg, VA))"
+   },
+   "https://careers.l3harris.com/en/job/lynchburg/systems-engineering-intern/4832/100436622880": {
+    "first_seen": "2026-12-02 17:57 UTC",
+    "last_seen": "2026-12-02",
+    "posted_first": "2026-12-01",
+    "title": "Systems Engineering Intern"
    },
    "https://careers.l3harris.com/en/job/melbourne/finance-shared-services-intern-remote/4832/103478988368": {
     "first_seen": "2026-11-19 02:29 UTC",
