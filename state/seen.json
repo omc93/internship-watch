@@ -18418,6 +18418,11 @@
     "first_seen": "2026-11-19 01:20 UTC",
     "last_seen": "2026-12-02",
     "title": "2027 KL Hub Internship Program - Chemical Engineering"
+   },
+   "1455248800": {
+    "first_seen": "2026-12-02 18:40 UTC",
+    "last_seen": "2026-12-02",
+    "title": "Indigenous Internship Program - Temporary (Cold Lake, AB)"
    }
   },
   "seeded": true
@@ -28945,8 +28950,9 @@
      "/job/Burlington-Massachusetts-United-States-of-America/Mechanical-Engineering-Co-Op_EB00075405"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-11",
-    "posted_raw": "Posted 9 Days Ago",
+    "last_seen": "2026-12-02",
+    "loc": "Burlington-Massachusetts-United States of America",
+    "posted_raw": "Posted Today",
     "title": "Mechanical Engineering Co-Op"
    },
    "EB00075406": {
@@ -32021,6 +32027,16 @@
     "loc": "Ramos, MX",
     "posted_raw": "Posted 12 Days Ago",
     "title": "Intern/Co-op, Product Eng"
+   },
+   "R00272075": {
+    "aliases": [
+     "/job/Sao-Bernardo-Do-Campo-So-Paulo-BR/Finance-Intern_R00272075"
+    ],
+    "first_seen": "2026-12-02 18:40 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Sao Bernardo Do Campo, São Paulo, BR",
+    "posted_raw": "Posted Today",
+    "title": "Finance Intern"
    }
   },
   "seeded": true
@@ -35616,6 +35632,16 @@
     "loc": "2 Locations",
     "posted_raw": "Posted Yesterday",
     "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)"
+   },
+   "JR2030447": {
+    "aliases": [
+     "/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447"
+    ],
+    "first_seen": "2026-12-02 18:40 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
+    "title": "Software Engineering Intern, AI Inference Systems - Summer 2027"
    },
    "JR2030517": {
     "aliases": [
@@ -42281,9 +42307,9 @@
      "/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Part-Time-Systems-Engineer-Co-Op--Remote-_01883866"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "loc": "US-CO-AURORA-S75 ~ 16800 E Centretech Pkwy ~ BLDG S75",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Part Time Systems Engineer Co-Op (Remote)"
    },
    "01883878": {
@@ -43456,9 +43482,9 @@
      "/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983"
     ],
     "first_seen": "2026-11-24 14:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-02",
     "loc": "US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Software Engineering Intern (Summer 2027)"
    },
    "01891033": {
@@ -55043,6 +55069,14 @@
     "posted_first": "2026-11-19",
     "posted_raw": "2026-11-19T15:45:00+0000",
     "title": "Program Management Intern"
+   },
+   "9950": {
+    "first_seen": "2026-12-02 18:40 UTC",
+    "last_seen": "2026-12-02",
+    "loc": "Duluth, Georgia, United States",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-02T18:19:00+0000",
+    "title": "Antenna Engineer Intern"
    }
   },
   "seeded": true
