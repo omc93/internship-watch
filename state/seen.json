@@ -3498,7 +3498,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-02",
     "loc": "Indianapolis, IN",
-    "posted_raw": "Posted 28 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Business Analyst Intern - Summer 2027"
    },
    "R008364": {
@@ -3508,7 +3508,7 @@
     "first_seen": "2026-11-12 17:38 UTC",
     "last_seen": "2026-12-02",
     "loc": "Indianapolis, IN",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "Sustainability Analyst Intern"
    },
    "R008413": {
@@ -3536,7 +3536,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-02",
     "loc": "Indianapolis, IN",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Operations Program Management Intern"
    }
   },
@@ -5032,7 +5032,7 @@
     "last_seen": "2026-12-02",
     "loc": "Warren, OH - USA",
     "posted_first": "2026-11-30",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Engineering Intern"
    },
    "J000706242": {
@@ -5388,7 +5388,12 @@
    },
    "4706427006": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "title": "Power Electronics Intern (Winter 2027)"
+    "last_seen": "2026-12-02",
+    "loc": "San Francisco",
+    "posted_first": "2026-09-22",
+    "posted_raw": "2026-09-22T23:29:17-04:00",
+    "title": "Power Electronics Intern (Winter 2027)",
+    "updated_raw": "2026-12-02T02:46:54-05:00"
    },
    "4707012006": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -8087,7 +8092,7 @@
     "last_seen": "2026-12-02",
     "loc": "Fremont, California",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp"
    },
    "JR-25381": {
@@ -8098,7 +8103,7 @@
     "last_seen": "2026-12-02",
     "loc": "Fremont, California",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp"
    },
    "JR-25382": {
@@ -8108,7 +8113,7 @@
     "first_seen": "2026-11-24 19:24 UTC",
     "last_seen": "2026-12-02",
     "loc": "Fremont, California",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp"
    },
    "JR-25383": {
@@ -8158,7 +8163,7 @@
     "first_seen": "2026-11-19 20:31 UTC",
     "last_seen": "2026-12-02",
     "loc": "Newark, Delaware",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Manufacturing Product Engineering Intern"
    },
    "JR-25416": {
@@ -8168,7 +8173,7 @@
     "first_seen": "2026-11-24 17:38 UTC",
     "last_seen": "2026-12-02",
     "loc": "Newark, Delaware",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Electrical Engineering Intern"
    },
    "JR-25456": {
@@ -8209,7 +8214,7 @@
     "last_seen": "2026-12-02",
     "loc": "San Jose, California",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Electrical Engineering Intern"
    },
    "JR-25645": {
@@ -8220,7 +8225,7 @@
     "last_seen": "2026-12-02",
     "loc": "Fremont, California",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Equipment Engineering Intern"
    },
    "JR-25783": {
@@ -8231,7 +8236,7 @@
     "last_seen": "2026-12-02",
     "loc": "Newark, Delaware",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Manufacturing Industrial Engineering Intern"
    }
   },
@@ -13017,7 +13022,7 @@
     "first_seen": "2026-11-18 22:08 UTC",
     "last_seen": "2026-12-02",
     "loc": "2 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "General Finance Intern - Summer"
    },
    "30218055": {
@@ -13733,9 +13738,9 @@
      "/job/Wuxi-Jiangsu/Recruitment-Intern_R0000400862"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-02",
     "loc": "Wuxi, Jiangsu",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Recruitment Intern"
    },
    "R0000401086": {
@@ -14555,7 +14560,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-02",
     "loc": "3 Locations",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern, Information Technology 2027"
    },
    "REQ-006210": {
@@ -17707,7 +17712,7 @@
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-12-02",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Filtration Portfolio Automation Intern"
    },
    "REQ-15841": {
@@ -20195,7 +20200,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-02",
     "loc": "ITA01-01-Milan-Via Privata Galeno, 36",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "WHXR Modality Sales Support Intern"
    },
    "R4048064": {
@@ -21487,7 +21492,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-02",
     "loc": "Waukesha, WI - USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Operations Strategy & Transformation Intern"
    },
    "JR17287": {
@@ -22974,7 +22979,7 @@
     "first_seen": "2026-11-12 22:58 UTC",
     "last_seen": "2026-12-02",
     "loc": "Holland 16th St",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "Business Systems Summer Intern 2027"
    }
   },
@@ -23386,7 +23391,7 @@
     "first_seen": "2026-11-16 20:40 UTC",
     "last_seen": "2026-12-02",
     "loc": "North Canton, Ohio, USA",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "Manufacturing Engineering Intern"
    },
    "R0023573": {
@@ -23396,7 +23401,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-02",
     "loc": "Rogers, Minnesota, USA (David Koch Center)",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "Quality Engineering Co-op",
     "updated_seen": "2026-11-16"
    },
@@ -23407,7 +23412,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-02",
     "loc": "Rogers, Minnesota, USA (David Koch Center)",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Manufacturing Engineering (Operational Technology) Co-op (January - August 2027)"
    },
    "R0023586": {
@@ -23547,7 +23552,7 @@
     "first_seen": "2026-11-12 01:48 UTC",
     "last_seen": "2026-12-02",
     "loc": "Dayton, Minnesota, USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Engineering Technician Intern"
    }
   },
@@ -23731,7 +23736,7 @@
     "last_seen": "2026-12-02",
     "loc": "Spring, Texas, United States of America",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Personal Systems Engineering Internship"
    },
    "UNI4241": {
@@ -27582,7 +27587,7 @@
     "first_seen": "2026-12-01 23:11 UTC",
     "last_seen": "2026-12-02",
     "loc": "St. Petersburg/Tampa, FL",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Manufacturing Engineer Intern"
    },
    "J2471287": {
@@ -27641,7 +27646,7 @@
     "first_seen": "2026-12-01 19:45 UTC",
     "last_seen": "2026-12-02",
     "loc": "St. Petersburg/Tampa, FL",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Brand Marketing & Communications Intern"
    },
    "J2472022": {
@@ -27651,7 +27656,7 @@
     "first_seen": "2026-12-01 23:11 UTC",
     "last_seen": "2026-12-02",
     "loc": "St. Petersburg/Tampa, FL",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Systems Engineering Intern"
    },
    "J2472171": {
@@ -27723,7 +27728,7 @@
     "last_seen": "2026-12-02",
     "loc": "St. Petersburg/Tampa, FL",
     "posted_first": "2026-11-30",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Product Verification Test Engineering Intern"
    },
    "J2473107": {
@@ -27733,7 +27738,7 @@
     "first_seen": "2026-11-30 17:14 UTC",
     "last_seen": "2026-12-02",
     "loc": "St. Petersburg/Tampa, FL",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Cybersecurity Incident Response (CIRT) - Internship"
    },
    "J2473256": {
@@ -27743,7 +27748,7 @@
     "first_seen": "2026-11-30 19:36 UTC",
     "last_seen": "2026-12-02",
     "loc": "Claremont, NH",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "EHS Intern"
    },
    "J2473279": {
@@ -27753,7 +27758,7 @@
     "first_seen": "2026-12-01 07:14 UTC",
     "last_seen": "2026-12-02",
     "loc": "Albuquerque, NM",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "HR Intern"
    },
    "J2473400": {
@@ -32404,7 +32409,7 @@
     "first_seen": "2026-12-01 17:17 UTC",
     "last_seen": "2026-12-02",
     "loc": "Minneapolis, MN",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Intern - ASIC Validation"
    },
    "JR112005": {
@@ -32983,7 +32988,7 @@
     "first_seen": "2026-11-30 00:47 UTC",
     "last_seen": "2026-12-02",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - Product Development AI"
    },
    "JR116993": {
@@ -33052,7 +33057,7 @@
     "first_seen": "2026-12-01 23:11 UTC",
     "last_seen": "2026-12-02",
     "loc": "Boise, ID - ID1",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "INTERN - ATE PROCESS ENGINEER ID1"
    },
    "JR117487": {
@@ -33062,7 +33067,7 @@
     "first_seen": "2026-12-01 23:11 UTC",
     "last_seen": "2026-12-02",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Intern - ID1 ATE PH PROCESS"
    },
    "JR117498": {
@@ -33072,7 +33077,7 @@
     "first_seen": "2026-12-01 23:11 UTC",
     "last_seen": "2026-12-02",
     "loc": "Boise, ID - ID1",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "INTERN - ATE PROCESS ENGINEER ID1"
    },
    "JR118093": {
@@ -33112,7 +33117,7 @@
     "first_seen": "2026-12-02 01:09 UTC",
     "last_seen": "2026-12-02",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Intern - Mask Technology"
    }
   },
@@ -33650,7 +33655,7 @@
     "first_seen": "2026-11-18 17:58 UTC",
     "last_seen": "2026-12-02",
     "loc": "Fort Wayne, Indiana",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Engineering Internship – General Interest"
    }
   },
@@ -38980,7 +38985,7 @@
     "first_seen": "2026-11-30 15:24 UTC",
     "last_seen": "2026-12-02",
     "loc": "OT999: 1CP - Farmington, CT One Carrier Place, Farmington, CT, 06032 USA",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Financial Reporting Intern"
    },
    "20167518": {
@@ -38999,7 +39004,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-02",
     "loc": "14 Locations",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Field Operations/Field Supervisor Interns"
    },
    "20168823": {
@@ -46346,7 +46351,7 @@
     "first_seen": "2026-11-27 02:15 UTC",
     "last_seen": "2026-12-02",
     "loc": "Bintulu",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Engineering Intern"
    }
   },
@@ -47348,7 +47353,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-02",
     "loc": "Seattle, WA",
-    "posted_raw": "Posted 28 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "User Experience Intern"
    },
    "R2888": {
@@ -51342,7 +51347,7 @@
     "first_seen": "2026-12-02 00:01 UTC",
     "last_seen": "2026-12-02",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "CX and Customer Lifetime Value - Operations Analyst Intern - The Toro Company"
    },
    "JR17931": {
@@ -51352,7 +51357,7 @@
     "first_seen": "2026-12-02 00:01 UTC",
     "last_seen": "2026-12-02",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Community Impact Intern - The Toro Company"
    },
    "JR17932": {
@@ -51362,7 +51367,7 @@
     "first_seen": "2026-12-02 00:01 UTC",
     "last_seen": "2026-12-02",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Data Science Intern - The Toro Company"
    },
    "JR18000": {
@@ -51372,7 +51377,7 @@
     "first_seen": "2026-12-02 00:01 UTC",
     "last_seen": "2026-12-02",
     "loc": "Perry, OK",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Environment, Health, and Safety (EHS) Intern - Ditch Witch"
    },
    "JR18010": {
@@ -51382,7 +51387,7 @@
     "first_seen": "2026-12-02 00:01 UTC",
     "last_seen": "2026-12-02",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Automation Engineering Intern - The Toro Company"
    }
   },
@@ -51878,7 +51883,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Business Systems Analyst Internship"
    },
    "JR-15042": {
@@ -52750,7 +52755,7 @@
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-12-02",
     "loc": "Willowbrook, Illinois",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15416": {
@@ -52860,7 +52865,7 @@
     "first_seen": "2026-12-01 21:50 UTC",
     "last_seen": "2026-12-02",
     "loc": "La Crosse, Wisconsin",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Electronics Technician Intern"
    },
    "JR-18406": {
@@ -53016,7 +53021,7 @@
     "last_seen": "2026-12-02",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-11-25",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Manufacturing Engineering Intern"
    },
    "JR-20531": {
@@ -54293,7 +54298,7 @@
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-12-02",
     "loc": "Pella, Iowa, USA - The Center",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Bilingual Human Resources Intern (Spanish/English)",
     "updated_seen": "2026-11-30"
    },
@@ -54441,7 +54446,7 @@
     "first_seen": "2026-11-17 16:39 UTC",
     "last_seen": "2026-12-02",
     "loc": "Irving, Texas",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Accounting-Summer Intern-1"
    },
    "40017021": {
@@ -54461,7 +54466,7 @@
     "first_seen": "2026-11-30 17:14 UTC",
     "last_seen": "2026-12-02",
     "loc": "Irving, Texas",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Performance Excellence Operations Intern"
    }
   },
@@ -55721,7 +55726,7 @@
     "first_seen": "2026-11-25 19:51 UTC",
     "last_seen": "2026-12-02",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Safety Analysis Intern"
    }
   },
