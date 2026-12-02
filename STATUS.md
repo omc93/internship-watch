@@ -3,17 +3,6 @@
 Working: 356 of 536 companies (8 more waiting out a rate limit)
 
 
-## New this run
-
-- **Sierra Space**: [2027 Summer Internship - Human Spaceflight](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Human-Spaceflight_R26616-1) Louisville, CO; Madison, WI
-- **Sierra Space**: [2027 Summer Internship - Industrial Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Industrial-Engineering_R26633-1) Louisville, CO
-- **Sierra Space**: [2027 Summer Internship - Test Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Test-Engineering_R26634-1) Louisville, CO; Durham, NC
-- **Sierra Space**: [2027 Summer Internship - Manufacturing Engineering (Solar, Subsystems, Ops)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Broomfield-CO/XMLNAME-2027-Summer-Internship---Manufacturing-Engineering--Solar--Subsystems--Ops-_R26621-2) Broomfield, CO; Centennial, CO
-- **Sierra Space**: [2027 Summer Internship - Manufacturing](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Madison-WI/XMLNAME-2027-Summer-Internship---Manufacturing_R26630-1) Madison, WI
-- **Sierra Space**: [2027 Summer Internship - Flight Support Equipment](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Flight-Support-Equipment_R26635) Louisville, CO
-- **Sierra Space**: [2027 Summer Internship - Quality Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Broomfield-CO/XMLNAME-2027-Summer-Internship---Quality-Engineering_R26626-1) Broomfield, CO; Louisville, CO
-- **RTX (Collins, Pratt & Whitney, Raytheon)**: [Systems Administrator Co-Op (Spring/Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Systems-Administrator-Co-Op--Spring-Summer-2027-_01882888) US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6
-
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
