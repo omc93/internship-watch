@@ -731,9 +731,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377185,
-  "last_ok": 1796191873,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796194182,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 655,
@@ -4905,9 +4905,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1796192714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796194182,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
