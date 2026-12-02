@@ -2018,11 +2018,11 @@
  [
   "Aerospace, space & defense",
   "Rolls-Royce",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -4115,11 +4115,11 @@
  [
   "Industrial equipment & manufacturing",
   "Eaton",
-  "blocked",
+  "ok",
   "eightfold",
-  0,
-  0,
-  "eightfold is rate-limiting this run; will retry from a fresh machine"
+  156,
+  25,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",

@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 342 of 536 companies (22 more waiting out a rate limit)
+Working: 344 of 536 companies (20 more waiting out a rate limit)
 
-
-## New this run
-
-- **Zimmer Biomet**: [2027 Spring Co-Op, Mechanical Engineering](https://careers.zimmerbiomet.com/us/en/job/13957/2027-Spring-Co-Op-Mechanical-Engineering) Austin, Texas, United States
 
 ## Aerospace, space & defense
 
@@ -270,7 +266,7 @@ Working: 342 of 536 companies (22 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 14 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Spirit AeroSystems | ✅ ok | jibe | 2 | cache |
 | Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
 | Planet Labs | ✅ ok | greenhouse | 0 | cache |
@@ -518,7 +514,7 @@ Working: 342 of 536 companies (22 more waiting out a rate limit)
 | Celestica | ✅ ok | successfactors | 5 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 12 | cache |
 | Corning | ✅ ok | successfactors | 7 | config |
-| Eaton | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Eaton | ✅ ok | eightfold | 25 | config |
 | Emerson / National Instruments | ✅ ok | oracle | 12 | cache |
 | Fictiv | ✅ ok | greenhouse | 0 | config |
 | Flex | ✅ ok | greenhouse | 0 | cache |
