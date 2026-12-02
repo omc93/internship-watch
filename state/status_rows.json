@@ -2270,11 +2270,11 @@
  [
   "Aerospace, space & defense",
   "Leidos",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2306,11 +2306,11 @@
  [
   "Aerospace, space & defense",
   "Vantor",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2495,11 +2495,11 @@
  [
   "Aerospace, space & defense",
   "Cubic",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2567,11 +2567,11 @@
  [
   "Robotics & autonomous vehicles",
   "Boston Dynamics",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  88,
+  5,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2963,11 +2963,11 @@
  [
   "Robotics & autonomous vehicles",
   "Illumina",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3062,11 +3062,11 @@
  [
   "Robotics & autonomous vehicles",
   "YETI",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3350,11 +3350,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Nissan",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3935,11 +3935,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Vermeer",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3962,11 +3962,11 @@
  [
   "Industrial equipment & manufacturing",
   "Allegion",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  1,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4079,11 +4079,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Vernova",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  160,
+  1,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4349,11 +4349,11 @@
  [
   "Industrial equipment & manufacturing",
   "Otis",
-  "blocked",
+  "ok",
   "workday",
+  704,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "found on careers page"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4430,11 +4430,11 @@
  [
   "Industrial equipment & manufacturing",
   "Plug Power",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4691,11 +4691,11 @@
  [
   "Robotics & autonomous vehicles",
   "Dyson",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4718,11 +4718,11 @@
  [
   "Robotics & autonomous vehicles",
   "GE HealthCare",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  160,
+  2,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4754,11 +4754,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "BorgWarner",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  1,
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4817,10 +4817,10 @@
  [
   "Industrial equipment & manufacturing",
   "Shell USA",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  1,
+  "config"
  ]
 ]
