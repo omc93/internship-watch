@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 345 of 536 companies (18 more waiting out a rate limit)
+Working: 348 of 536 companies (15 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -590,7 +590,7 @@ Working: 345 of 536 companies (18 more waiting out a rate limit)
 | Allegion | ✅ ok | workday | 0 | cache |
 | Eaton | ✅ ok | eightfold | 25 | config |
 | Flowserve | ✅ ok | workday | 7 | cache |
-| GE Vernova | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Vernova | ✅ ok | workday | 0 | config |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
 | Xylem | ✅ ok | workday | 0 | cache |
 | Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -600,7 +600,7 @@ Working: 345 of 536 companies (18 more waiting out a rate limit)
 | Carrier | ✅ ok | workday | 0 | config |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Micron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Micron | ✅ ok | workday | 0 | cache |
 | Johnson Controls | ✅ ok | workday | 2 | config |
 | Otis | ✅ ok | workday | 0 | found on careers page |
 | Generac | ✅ ok | workday | 0 | config |
@@ -621,7 +621,7 @@ Working: 345 of 536 companies (18 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Draper | ✅ ok | workday | 4 | config |
 
 ## Robotics & autonomous vehicles
