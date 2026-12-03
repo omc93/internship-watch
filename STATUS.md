@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 278 of 536 companies (83 more waiting out a rate limit)
+Working: 280 of 536 companies (81 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -522,7 +522,7 @@ Working: 278 of 536 companies (83 more waiting out a rate limit)
 | Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ✅ ok | workday | 0 | config |
-| Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Crane Aerospace & Electronics | ✅ ok | workday | 4 | cache |
 | Curtiss-Wright | ✅ ok | workday | 2 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | GE Aerospace | ✅ ok | workday | 0 | config |
@@ -546,7 +546,7 @@ Working: 278 of 536 companies (83 more waiting out a rate limit)
 | Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| PROCEPT BioRobotics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | NVIDIA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
