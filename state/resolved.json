@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548147,
-  "last_ok": 1796320191,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796323736,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -681,9 +681,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3376927,
-  "last_ok": 1796320191,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796323736,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -703,9 +703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377154,
-  "last_ok": 1796320191,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796323736,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -931,9 +931,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.542634,
-  "last_ok": 1796320191,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796323736,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1347,9 +1347,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1796322319,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796323736,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [
@@ -1715,9 +1715,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483356,
-  "last_ok": 1796320191,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796323736,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 716,
