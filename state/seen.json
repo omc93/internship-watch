@@ -15324,7 +15324,7 @@
     "first_seen": "2026-11-21 23:45 UTC",
     "last_seen": "2026-12-03",
     "loc": "Piqua, Ohio",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Finance Intern"
    },
    "JR102913": {
@@ -15344,7 +15344,7 @@
     "first_seen": "2026-11-18 01:17 UTC",
     "last_seen": "2026-12-03",
     "loc": "Jurupa Valley, California",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Finance Intern (Part-Time)"
    },
    "JR102967": {
@@ -44129,6 +44129,17 @@
     "posted_raw": "Posted Yesterday",
     "title": "Electrical Engineering Intern (Summer 2027)"
    },
+   "01892807": {
+    "aliases": [
+     "/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892807"
+    ],
+    "first_seen": "2026-12-03 16:01 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "US-MA-MARLBOROUGH-MA1 ~ 1001 Boston Post Rd ~ BLDG 1",
+    "posted_first": "2026-12-03",
+    "posted_raw": "Posted Today",
+    "title": "Mechanical Engineering Intern (Summer 2027) (Onsite)"
+   },
    "01892812": {
     "aliases": [
      "/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-time-Software-Engineer-Co-op--Remote---Closed-_01892812"
@@ -55903,7 +55914,7 @@
     "first_seen": "2026-11-18 22:08 UTC",
     "last_seen": "2026-12-03",
     "loc": "Lake Road Plant",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Plant Intern - Summer"
    },
    "40017071": {
@@ -57251,6 +57262,17 @@
     "loc": "Lainate",
     "posted_raw": "Posted 21 Days Ago",
     "title": "Sales Support Intern"
+   },
+   "R51809": {
+    "aliases": [
+     "/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809"
+    ],
+    "first_seen": "2026-12-03 16:01 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "2 Locations",
+    "posted_first": "2026-12-03",
+    "posted_raw": "Posted Today",
+    "title": "Manufacturing Engineering Intern"
    }
   },
   "seeded": true
