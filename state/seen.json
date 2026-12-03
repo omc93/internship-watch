@@ -25091,7 +25091,7 @@
     "last_seen": "2026-12-03",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-03",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -46583,6 +46583,14 @@
     "posted_raw": "October 7, 2026",
     "title": "Summer 2027 Electronics Hardware Engineer Co-Op"
    },
+   "136382": {
+    "first_seen": "2026-12-03 21:08 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Baltimore, Maryland, United States",
+    "posted_first": "2026-12-03",
+    "posted_raw": "December 3, 2026",
+    "title": "Field Enginer Intern"
+   },
    "136394": {
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-12-02",
@@ -49102,6 +49110,14 @@
    "starfish-space-inc"
   ],
   "ids": {
+   "0ec96f1b-710f-4109-b08a-028defb755fe": {
+    "first_seen": "2026-12-03 21:08 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Tukwila, Washington",
+    "posted_first": "2026-12-03",
+    "posted_raw": "2026-12-03T20:38:45.569+00:00",
+    "title": "Guidance, Navigation and Control (GNC) Engineering Intern"
+   },
    "9b4ba138-abe7-44a4-90e9-50fab227bd9d": {
     "first_seen": "2026-12-03 19:59 UTC",
     "last_seen": "2026-12-03",
