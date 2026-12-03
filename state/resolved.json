@@ -17,9 +17,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3373175,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -531,9 +531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8207555,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -597,9 +597,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.365293,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -765,9 +765,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548144,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -792,9 +792,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381665,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1060,9 +1060,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3383,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1295,9 +1295,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3373199,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
@@ -1306,9 +1306,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414202,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 695,
@@ -1715,9 +1715,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483356,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 695,
@@ -1876,9 +1876,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3383143,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2067,9 +2067,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484035,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 681,
@@ -2421,9 +2421,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337704,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 705,
@@ -2796,9 +2796,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.791681,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 705,
@@ -2841,9 +2841,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337323,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -3901,9 +3901,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4189,9 +4189,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381698,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 702,
@@ -4934,9 +4934,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5426307,
-  "last_ok": 1796278457,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
@@ -4945,9 +4945,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5426235,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796280491,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
