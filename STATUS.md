@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 352 of 536 companies (12 more waiting out a rate limit)
+Working: 355 of 536 companies (9 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -296,7 +296,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Rocket Lab | ✅ ok | greenhouse | 27 | cache |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 68 | config |
 | Shield AI | ✅ ok | greenhouse | 0 | cache |
-| Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Nevada Corporation | ✅ ok | workday | 3 | cache |
 | Sierra Space | ✅ ok | workday | 12 | config |
 | Skydio | ✅ ok | ashby | 11 | cache |
 | SpaceX | ✅ ok | greenhouse | 8 | config |
@@ -527,7 +527,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Garrett Motion | ✅ ok | oracle | 0 | cache |
 | Timken | ✅ ok | successfactors | 1 | cache |
 | Gates | ✅ ok | successfactors | 0 | cache |
-| Cooper Standard | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cooper Standard | ✅ ok | workday | 0 | config |
 | Waabi | ✅ ok | lever | 0 | cache |
 | Plus | ✅ ok | lever | 0 | cache |
 | Textron Specialized Vehicles | ✅ ok | taleo | 10 | config |
@@ -593,7 +593,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Micron | ✅ ok | workday | 4 | cache |
 | Johnson Controls | ✅ ok | workday | 1 | config |
 | Generac | ✅ ok | workday | 0 | config |
-| Bloom Energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Bloom Energy | ✅ ok | workday | 7 | config |
 | Daikin Comfort Technologies | ✅ ok | ukg | 0 | config |
 | Mitsubishi Power Americas | ✅ ok | successfactors | 2 | cache |
 | Toro | ✅ ok | workday | 1 | cache |
