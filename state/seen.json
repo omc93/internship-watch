@@ -466,7 +466,7 @@
    },
    "JR00048202": {
     "first_seen": "2026-11-17 18:43 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Ormond Beach, Florida, United States of America",
     "posted_first": "2026-11-17",
     "posted_raw": "2026-11-17T00:00:00.000+0000",
@@ -1005,6 +1005,12 @@
     "first_seen": "2026-11-30 18:20 UTC",
     "last_seen": "2026-12-03",
     "posted_first": "2026-11-30",
+    "title": "Engineering Intern"
+   },
+   "1455447800": {
+    "first_seen": "2026-12-03 03:26 UTC",
+    "last_seen": "2026-12-03",
+    "posted_first": "2026-12-03",
     "title": "Engineering Intern"
    }
   },
@@ -32068,7 +32074,7 @@
      "/job/Saltillo-MX/Intern-Co-op-Student--Ventas-Desarrollo-de-Nuevos-Negocios_R00213096"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Saltillo, MX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern/Co-op Student, Ventas/Desarrollo de Nuevos Negocios"
@@ -32078,7 +32084,7 @@
      "/job/Troy-Michigan-US/HR-Intern--Summer-2026_R00225570"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Troy, Michigan, US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "HR Intern- Summer 2026"
@@ -32088,7 +32094,7 @@
      "/job/Holland-Michigan-US/Materials-Intern---Summer-2026_R00225682"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Holland, Michigan, US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Materials Intern - Summer 2026"
@@ -32098,7 +32104,7 @@
      "/job/Newaygo-Michigan-US/Engineering-Intern---Summer-2026_R00227892"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Newaygo, Michigan, US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern - Summer 2026"
@@ -32108,7 +32114,7 @@
      "/job/Newaygo-Michigan-US/Quality-Intern---Summer-2026_R00227894"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Newaygo, Michigan, US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Quality Intern - Summer 2026"
@@ -32136,7 +32142,7 @@
      "/job/Grand-Rapids-Michigan-US/Product-Engineering-Intern_R00243272"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Grand Rapids, Michigan, US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Co-op"
@@ -32146,7 +32152,7 @@
      "/job/Goleta-California-US/Intern---Infrared-Imaging---Algorithms_R00247602"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Goleta, California, US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Infrared Imaging & Algorithms"
@@ -32166,9 +32172,9 @@
      "/job/Holland-Michigan-US/Intern-Co-op-Product-Eng_R00255522"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Holland, Michigan, US",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Intern/Co-op-Product Eng"
    },
    "R00260232": {
@@ -32185,7 +32191,7 @@
      "/job/Bowling-Green-Kentucky-US/Quality-Intern_R00260258"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Bowling Green, Kentucky, US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Quality Intern"
@@ -32195,9 +32201,9 @@
      "/job/Southfield-Michigan-US/Student---Engineering-Co-op_R00261071"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Southfield, Michigan, US",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Intern - Engineering",
     "updated_seen": "2026-11-24"
    },
@@ -32225,7 +32231,7 @@
      "/job/Holland-Michigan-US/Magna-Engineered-Glass--Co-Op-Technician_R00262925"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Holland, Michigan, US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Magna Engineered Glass: Co-Op Technician"
@@ -32235,7 +32241,7 @@
      "/job/Northwood-Ohio-US/Supply-Chain-Intern_R00265600"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Northwood, Ohio, US",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Supply Chain Intern"
@@ -32245,9 +32251,9 @@
      "/job/Highland-Park-Michigan-US/Supply-Chain-Internship_R00268190"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Highland Park, Michigan, US",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Supply Chain Internship"
    },
    "R00270957": {
@@ -32255,9 +32261,9 @@
      "/job/Ramos-MX/Intern-Co-op--Product-Eng_R00270957"
     ],
     "first_seen": "2026-11-19 22:14 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Ramos, MX",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Intern/Co-op, Product Eng"
    },
    "R00272075": {
@@ -41417,7 +41423,7 @@
      "/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Engineering--Summer-2027-_01868898"
     ],
     "first_seen": "2026-12-02 14:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
     "posted_first": "2026-12-02",
     "posted_raw": "Posted Today",
