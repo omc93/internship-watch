@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 352 of 536 companies (12 more waiting out a rate limit)
+Working: 356 of 536 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -316,7 +316,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Elroy Air | ✅ ok | lever | 0 | cache |
 | Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 4 | cache |
-| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Leidos | ✅ ok | workday | 0 | config |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
 | Atomos Space | ✅ ok | ashby | 0 | config |
@@ -335,7 +335,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Crane Aerospace & Electronics | ✅ ok | workday | 7 | cache |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Northrop Grumman | ✅ ok | workday | 3 | config |
 | AST SpaceMobile | ✅ ok | greenhouse | 0 | cache |
 | Capella Space | ✅ ok | greenhouse | 0 | cache |
 | BlackSky | ✅ ok | greenhouse | 0 | cache |
@@ -518,7 +518,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Factorial Energy | ✅ ok | greenhouse | 0 | cache |
 | Amprius | ✅ ok | workable | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
-| Vermeer | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vermeer | ✅ ok | workday | 0 | cache |
 | Gillig | ✅ ok | greenhouse | 0 | cache |
 | New Flyer / NFI | ✅ ok | workable | 0 | cache |
 
@@ -617,7 +617,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Dyson | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Specialized | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
