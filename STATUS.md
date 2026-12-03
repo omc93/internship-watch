@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 361 of 536 companies (3 more waiting out a rate limit)
+Working: 364 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -215,7 +215,7 @@ Working: 361 of 536 companies (3 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Anduril | ✅ ok | greenhouse | 24 | config |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Astranis | ✅ ok | greenhouse | 27 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
 | Axiom Space | ✅ ok | workday | 0 | cache |
@@ -354,7 +354,7 @@ Working: 361 of 536 companies (3 more waiting out a rate limit)
 | Collaborative Robotics | ✅ ok | ashby | 0 | config |
 | Built Robotics | ✅ ok | ashby | 0 | cache |
 | TerraFirma Robotics | ✅ ok | ashby | 0 | config |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 30 | config |
 | Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
@@ -636,5 +636,5 @@ Working: 361 of 536 companies (3 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | GE Appliances | ✅ ok | workday | 2 | cache |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 27 | cache |
