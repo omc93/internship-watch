@@ -4207,11 +4207,11 @@
    "5271826007": {
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-03",
-    "loc": "Costa Mesa, California, United States; Seattle, Washington, United States",
+    "loc": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
     "posted_first": "2026-10-21",
     "posted_raw": "2026-10-21T17:36:41-04:00",
     "title": "2027 Business Operations Intern - Connected Warfare",
-    "updated_raw": "2026-12-03T13:44:45-05:00",
+    "updated_raw": "2026-12-03T17:05:56-05:00",
     "updated_seen": "2026-11-12"
    },
    "5271842007": {
@@ -6876,6 +6876,14 @@
     "posted_first": "2026-11-24",
     "posted_raw": "11/24/26",
     "title": "Internship Finance"
+   },
+   "201699": {
+    "first_seen": "2026-12-03 22:32 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Athens, GRC,",
+    "posted_first": "2026-12-03",
+    "posted_raw": "12/3/26",
+    "title": "Operations Intern"
    },
    "202497": {
     "first_seen": "2026-12-03 13:29 UTC",
@@ -24997,7 +25005,7 @@
      "/job/USA---UT--Salt-Lake-City-Matrix/Engineering-Intern_R020612"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "USA - UT- Salt Lake City Matrix",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -25007,7 +25015,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020730"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -25017,7 +25025,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020731"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -25027,9 +25035,9 @@
      "/job/USA---MA---Amesbury/Operational-Excellence---Continuous-Improvement-Intern_R020750"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "USA - MA - Amesbury",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Operational Excellence / Continuous Improvement Intern"
    },
    "R020869": {
@@ -25135,7 +25143,7 @@
     "last_seen": "2026-12-03",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-03",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -27126,6 +27134,17 @@
     "loc": "US, Oregon, Hillsboro",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Module Engineering PhD Intern - Wet Etch"
+   },
+   "JR0287160": {
+    "aliases": [
+     "/job/US-Oregon-Hillsboro/Manufacturing-Engineering-Undergraduate-Intern_JR0287160"
+    ],
+    "first_seen": "2026-12-03 22:32 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "4 Locations",
+    "posted_first": "2026-12-03",
+    "posted_raw": "Posted Today",
+    "title": "Manufacturing Engineering Undergraduate Intern"
    },
    "JR0287314": {
     "aliases": [
@@ -38877,6 +38896,16 @@
     "loc": "United States-Maryland-Linthicum",
     "posted_raw": "Posted Today",
     "title": "2027 Computer Systems Analyst Intern - Baltimore MD"
+   },
+   "R10262921": {
+    "aliases": [
+     "/job/United-States-California-Redondo-Beach/XMLNAME-2027-Network-Automation-Intern_R10262921"
+    ],
+    "first_seen": "2026-12-03 22:32 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "United States-California-Redondo Beach",
+    "posted_raw": "Posted Today",
+    "title": "2027 Network Automation Intern"
    }
   },
   "seeded": true
@@ -46978,7 +47007,8 @@
     "loc": "Cedar Rapids, Iowa, United States",
     "posted_first": "2026-11-02",
     "posted_raw": "November 2, 2026",
-    "title": "Spring 2027 Mechanical Engineer Co-Op"
+    "title": "Mechanical Engineer Co-Op",
+    "updated_seen": "2026-12-03"
    },
    "140446": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -48211,7 +48241,7 @@
     "first_seen": "2026-11-19 00:58 UTC",
     "last_seen": "2026-12-03",
     "loc": "5 Locations",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "2027 Summer Internship - Software Engineering"
    },
    "R26562": {
@@ -50554,8 +50584,9 @@
      "/job/Columbia-City-Indiana/Summer-2027-Internship-R-D-engineer---Columbia-City--IN_R572950"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-19",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-03",
+    "loc": "Columbia City, Indiana",
+    "posted_raw": "Posted Today",
     "title": "Summer 2027 Internship R&D engineer - Columbia City, IN"
    },
    "R572951": {
@@ -55065,7 +55096,7 @@
     "posted_first": "2026-11-19",
     "posted_raw": "2026-11-19T19:16:29-05:00",
     "title": "Internships (Summer 2027) - General Interest",
-    "updated_raw": "2026-11-19T19:16:29-05:00"
+    "updated_raw": "2026-12-03T16:39:58-05:00"
    }
   },
   "seeded": true
@@ -58191,6 +58222,16 @@
     "posted_first": "2026-12-03",
     "posted_raw": "Posted Today",
     "title": "2027 Summer Internship (US) – WLAN Engineer, Mobile Computing"
+   },
+   "JR104246": {
+    "aliases": [
+     "/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Interior-Design_JR104246"
+    ],
+    "first_seen": "2026-12-03 22:32 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Holtsville, New York",
+    "posted_raw": "Posted Today",
+    "title": "2027 Summer Internship (US) - Interior Design"
    }
   },
   "seeded": true
