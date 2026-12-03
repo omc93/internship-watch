@@ -1,7 +1,11 @@
 # Internship watch status
 
-Working: 270 of 536 companies (94 more waiting out a rate limit)
+Working: 272 of 536 companies (92 more waiting out a rate limit)
 
+
+## New this run
+
+- **Northrop Grumman**: [2027 Test Engineer Intern - Sykesville MD](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868) United States-Maryland-Sykesville
 
 ## Aerospace, space & defense
 
@@ -214,7 +218,7 @@ Working: 270 of 536 companies (94 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
@@ -521,7 +525,7 @@ Working: 270 of 536 companies (94 more waiting out a rate limit)
 | Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | GE Aerospace | ✅ ok | workday | 0 | config |
 | Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Northrop Grumman | ✅ ok | workday | 1 | config |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Wisk Aero | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
