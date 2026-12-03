@@ -6870,6 +6870,14 @@
     "posted_first": "2026-11-24",
     "posted_raw": "11/24/26",
     "title": "Internship Finance"
+   },
+   "202497": {
+    "first_seen": "2026-12-03 13:29 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "AUT, ; Salzburg, AUT,",
+    "posted_first": "2026-12-03",
+    "posted_raw": "12/3/26",
+    "title": "Internship Digital Transformation & AI"
    }
   },
   "seeded": true
@@ -38580,6 +38588,16 @@
     "posted_first": "2026-12-02",
     "posted_raw": "Posted Yesterday",
     "title": "2027 Process Engineering Intern - San Diego CA"
+   },
+   "R10262887": {
+    "aliases": [
+     "/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887"
+    ],
+    "first_seen": "2026-12-03 13:29 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "United States-Maryland-Linthicum",
+    "posted_raw": "Posted Today",
+    "title": "2027 Computer Systems Analyst Intern - Baltimore MD"
    }
   },
   "seeded": true
