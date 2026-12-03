@@ -6407,7 +6407,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -6445,7 +6445,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -25027,7 +25027,7 @@
     "last_seen": "2026-12-03",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-03",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -27043,6 +27043,16 @@
     "loc": "4 Locations",
     "posted_raw": "Posted Yesterday",
     "title": "Design Verification Intern 2027"
+   },
+   "JR0287640": {
+    "aliases": [
+     "/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640"
+    ],
+    "first_seen": "2026-12-03 15:23 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "US, California, Santa Clara",
+    "posted_raw": "Posted Today",
+    "title": "SOC Design Verification Intern (2026 intern)"
    },
    "JR0287645": {
     "aliases": [
@@ -29484,6 +29494,17 @@
     "posted_raw": "Posted 6 Days Ago",
     "title": "Mechanical Engineering Intern",
     "updated_seen": "2026-11-23"
+   },
+   "WD30286512": {
+    "aliases": [
+     "/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512"
+    ],
+    "first_seen": "2026-12-03 15:23 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "New Freedom-Pennsylvania-United States of America",
+    "posted_first": "2026-12-03",
+    "posted_raw": "Posted Today",
+    "title": "Digital Engineering Intern"
    }
   },
   "seeded": true
@@ -52652,6 +52673,17 @@
     "loc": "Lake Mills, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineering Intern - HammerHead"
+   },
+   "JR17636": {
+    "aliases": [
+     "/job/Tomah-WI/Manufacturing-Engineering-Intern--Tomah--WI----The-Toro-Company_JR17636"
+    ],
+    "first_seen": "2026-12-03 15:23 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Tomah, WI",
+    "posted_first": "2026-12-03",
+    "posted_raw": "Posted Today",
+    "title": "Manufacturing Engineering Intern - The Toro Company"
    },
    "JR17639": {
     "aliases": [
