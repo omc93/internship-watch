@@ -1012,6 +1012,12 @@
     "last_seen": "2026-12-03",
     "posted_first": "2026-12-03",
     "title": "Engineering Intern"
+   },
+   "1455744200": {
+    "first_seen": "2026-12-03 20:33 UTC",
+    "last_seen": "2026-12-03",
+    "posted_first": "2026-12-03",
+    "title": "Engineering Intern"
    }
   },
   "seeded": true
@@ -17014,8 +17020,10 @@
    },
    "687239430652": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-17",
-    "posted_raw": "1790796360",
+    "last_seen": "2026-12-03",
+    "loc": "Beachwood, Ohio, USA, 44122",
+    "posted_first": "2026-12-03",
+    "posted_raw": "1796325855",
     "title": "Eaton Internship Program - Tax"
    },
    "687239688554": {
@@ -24378,7 +24386,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-03",
     "loc": "Spring, Texas, United States of America",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus)"
    },
    "UNI4760": {
@@ -26186,6 +26194,12 @@
     "first_seen": "2026-11-18 09:36 UTC",
     "last_seen": "2026-12-03",
     "title": "2027 Summer Intern: Engineering - Manufacturing"
+   },
+   "1431913100": {
+    "first_seen": "2026-12-03 20:33 UTC",
+    "last_seen": "2026-12-03",
+    "posted_first": "2026-11-18",
+    "title": "2027 Summer Intern: Engineering - Station Design"
    },
    "1433371000": {
     "first_seen": "2026-11-21 09:19 UTC",
@@ -30761,12 +30775,12 @@
    },
    "https://careers.l3harris.com/en/job/salt-lake-city/intern-information-security-systems-engineer-salt-lake-city-ut/4832/101765422480": {
     "first_seen": "2026-11-14 03:46 UTC",
-    "last_seen": "2026-11-14",
+    "last_seen": "2026-12-03",
     "title": "Intern, Information Security Systems Engineer (Salt Lake City, UT)"
    },
    "https://careers.l3harris.com/en/job/salt-lake-city/manufacturing-engineering-intern-salt-lake-city-ut/4832/101591877488": {
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-11-14",
+    "last_seen": "2026-12-03",
     "title": "Manufacturing Engineering Intern (Salt Lake City, UT)"
    },
    "https://careers.l3harris.com/en/job/salt-lake-city/systems-engineering-intern/4832/101700268160": {
@@ -36496,7 +36510,7 @@
     "posted_first": "2026-04-15",
     "posted_raw": "2026-04-15T22:58:21-04:00",
     "title": "Electrical Engineer Intern, Implant Embedded Systems",
-    "updated_raw": "2026-11-05T21:48:14-05:00"
+    "updated_raw": "2026-12-03T15:24:01-05:00"
    },
    "7736276003": {
     "first_seen": "2026-11-10 16:34 UTC",
@@ -45535,7 +45549,7 @@
     "posted_first": "2026-09-17",
     "posted_raw": "2026-09-17T12:04:24-04:00",
     "title": "Supply Chain Intern Spring 2027",
-    "updated_raw": "2026-11-02T17:27:57-05:00"
+    "updated_raw": "2026-12-03T15:17:07-05:00"
    },
    "7990138003": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -49107,6 +49121,14 @@
     "posted_first": "2026-12-03",
     "posted_raw": "2026-12-03T19:00:02.490+00:00",
     "title": "Electrical Engineering Intern"
+   },
+   "d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d": {
+    "first_seen": "2026-12-03 20:33 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Tukwila, Washington",
+    "posted_first": "2026-12-03",
+    "posted_raw": "2026-12-03T19:51:17.692+00:00",
+    "title": "Satellite Systems Engineering Intern"
    }
   },
   "seeded": true
@@ -57809,6 +57831,12 @@
     "first_seen": "2026-12-02 19:18 UTC",
     "last_seen": "2026-12-03",
     "title": "Intern HR"
+   },
+   "1463184333": {
+    "first_seen": "2026-12-03 20:33 UTC",
+    "last_seen": "2026-12-03",
+    "posted_first": "2026-12-03",
+    "title": "Quality Intern"
    }
   },
   "seeded": true
