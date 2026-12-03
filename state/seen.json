@@ -651,7 +651,7 @@
    },
    "JR00051359": {
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Quincy, Massachusetts, United States of America",
     "posted_first": "2026-11-16",
     "posted_raw": "2026-11-16T00:00:00.000+0000",
@@ -14112,6 +14112,12 @@
     "last_seen": "2026-12-03",
     "title": "Student Intern, Communication Enablement (Business Excellence)"
    },
+   "1444872533": {
+    "first_seen": "2026-12-03 02:49 UTC",
+    "last_seen": "2026-12-03",
+    "posted_first": "2026-12-03",
+    "title": "Student Intern, Aerospace & Defense"
+   },
    "1445851433": {
     "first_seen": "2026-11-10 18:53 UTC",
     "title": "Student Intern, IT Application Associate"
@@ -14181,6 +14187,11 @@
     "first_seen": "2026-12-02 02:41 UTC",
     "last_seen": "2026-12-03",
     "title": "Student Intern, Human Resources Information Systems (HRIS)"
+   },
+   "1454470533": {
+    "first_seen": "2026-12-03 02:49 UTC",
+    "last_seen": "2026-12-03",
+    "title": "Student Intern, Corporate Sustainability"
    },
    "1455777233": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -30431,7 +30442,7 @@
    },
    "https://careers.l3harris.com/en/job/clifton/intern-software-engineer/4832/100436629424": {
     "first_seen": "2026-12-02 17:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "title": "Intern, Software Engineer"
    },
    "https://careers.l3harris.com/en/job/clifton/intern-software-engineer/4832/101356263552": {
@@ -30492,6 +30503,11 @@
     "first_seen": "2026-11-20 15:53 UTC",
     "last_seen": "2026-11-20",
     "title": "Intern, Mechanical Engineer"
+   },
+   "https://careers.l3harris.com/en/job/ottawa/embedded-software-engineering-intern/4832/95651243520": {
+    "first_seen": "2026-12-03 02:49 UTC",
+    "last_seen": "2026-12-03",
+    "title": "Embedded Software Engineering Intern"
    },
    "https://careers.l3harris.com/en/job/ottawa/intern-systems-engineering/4832/102173096672": {
     "first_seen": "2026-11-20 02:30 UTC",
@@ -57069,6 +57085,11 @@
     "last_seen": "2026-12-03",
     "title": "Indirect Buyer Intern"
    },
+   "1434259233": {
+    "first_seen": "2026-12-03 02:49 UTC",
+    "last_seen": "2026-12-03",
+    "title": "Transmission Design Intern"
+   },
    "1438271633": {
     "first_seen": "2026-11-16 10:40 UTC",
     "last_seen": "2026-12-01",
@@ -57166,6 +57187,12 @@
     "first_seen": "2026-12-02 02:41 UTC",
     "last_seen": "2026-12-03",
     "title": "Quality & Warranty Intern"
+   },
+   "1454464833": {
+    "first_seen": "2026-12-03 02:49 UTC",
+    "last_seen": "2026-12-03",
+    "posted_first": "2026-12-03",
+    "title": "Quality Intern"
    },
    "1455257433": {
     "first_seen": "2026-11-10 16:34 UTC",
