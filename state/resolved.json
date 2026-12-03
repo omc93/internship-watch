@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377068,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 704,
@@ -731,9 +731,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377185,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 718,
@@ -1138,9 +1138,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381436,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1166,9 +1166,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5413136,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1682,9 +1682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484064,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -2410,9 +2410,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.550495,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443916,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 725,
@@ -2893,9 +2893,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443776,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 718,
@@ -3093,9 +3093,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372343,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3546,9 +3546,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.544381,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 725,
@@ -3697,9 +3697,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 704,
@@ -3890,9 +3890,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414069,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -3901,9 +3901,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4631,9 +4631,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414171,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -4917,9 +4917,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.544384,
-  "last_ok": 1796326444,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796328065,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 718,
