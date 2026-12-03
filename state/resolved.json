@@ -765,9 +765,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548144,
-  "last_ok": 1796303168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796307218,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -1347,9 +1347,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1796304582,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796307218,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [
@@ -1820,9 +1820,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548324,
-  "last_ok": 1796303168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796307218,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2893,9 +2893,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443776,
-  "last_ok": 1796303169,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796307218,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 708,
@@ -4453,9 +4453,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796303264,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796307218,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4620,9 +4620,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.7492754,
-  "last_ok": 1796303169,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796307218,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
