@@ -681,9 +681,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3376927,
-  "last_ok": 1796301860,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796304675,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -1420,9 +1420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377008,
-  "last_ok": 1796301860,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796304675,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 693,
@@ -1777,9 +1777,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548397,
-  "last_ok": 1796301860,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796304675,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -4631,9 +4631,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414171,
-  "last_ok": 1796303168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796304675,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
