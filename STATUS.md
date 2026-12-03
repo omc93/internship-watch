@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 351 of 536 companies (12 more waiting out a rate limit)
+Working: 353 of 536 companies (10 more waiting out a rate limit)
 
-
-## New this run
-
-- **RTX (Collins, Pratt & Whitney, Raytheon)**: [Mechanical Engineering Intern (Summer 2027) (Onsite)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892807) US-MA-MARLBOROUGH-MA1 ~ 1001 Boston Post Rd ~ BLDG 1
-- **Xylem**: [Manufacturing Engineering Intern](https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809) Cheektowaga, New York; Buffalo, NY
 
 ## Aerospace, space & defense
 
@@ -442,7 +437,7 @@ Working: 351 of 536 companies (12 more waiting out a rate limit)
 | Caterpillar | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | CNH | ✅ ok | successfactors | 53 | config |
 | Ford | ✅ ok | radancy | 0 | config |
-| General Motors | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| General Motors | ✅ ok | workday | 0 | config |
 | Honda | ✅ ok | phenom | 0 | cache |
 | John Deere | ✅ ok | successfactors | 3 | config |
 | Komatsu | ✅ ok | successfactors | 2 | config |
@@ -465,7 +460,7 @@ Working: 351 of 536 companies (12 more waiting out a rate limit)
 | Torc Robotics | ✅ ok | greenhouse | 0 | cache |
 | Stack AV | ✅ ok | greenhouse | 0 | cache |
 | Harbinger Motors | ✅ ok | greenhouse | 2 | cache |
-| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BorgWarner | ✅ ok | workday | 0 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Lear | ✅ ok | successfactors | 0 | cache |
