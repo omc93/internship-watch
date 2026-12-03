@@ -920,9 +920,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541423,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796279900,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796279900,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 681,
@@ -1575,9 +1575,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372931,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796279900,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 695,
@@ -1704,9 +1704,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5468745,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796279900,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450733,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796279900,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 695,
@@ -1944,9 +1944,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381946,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796279900,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 702,
@@ -2304,9 +2304,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483377,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796279900,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 695,
@@ -2410,9 +2410,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.550495,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796279900,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -4040,9 +4040,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5415437,
-  "last_ok": 1796277821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796279900,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
