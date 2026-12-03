@@ -39503,8 +39503,10 @@
     "last_seen": "2026-12-03",
     "loc": "Greenville, Wisconsin, United States of America",
     "posted_first": "2026-08-31",
-    "posted_raw": "2026-08-31T00:00:00.000+0000",
-    "title": "Intelligent Supply Chain Intern (Year Round)"
+    "posted_raw": "2026-12-03T00:00:00.000+0000",
+    "redated_seen": "2026-12-03",
+    "title": "Supply Chain Data Analytics Intern (Year Round)",
+    "updated_seen": "2026-12-03"
    },
    "R49914": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -46297,6 +46299,11 @@
     "first_seen": "2026-12-03 13:06 UTC",
     "last_seen": "2026-12-03",
     "title": "Governance and Compliance Intern (All Genders)"
+   },
+   "1463107933": {
+    "first_seen": "2026-12-03 16:24 UTC",
+    "last_seen": "2026-12-03",
+    "title": "Intern - Sales Office Kazakhstan"
    }
   },
   "seeded": true
@@ -52891,6 +52898,14 @@
     "posted_first": "2026-11-05",
     "posted_raw": "1793914720409",
     "title": "Robotics Intern, Human-Robot Interaction"
+   },
+   "11f5b186-4016-43b8-b180-12ec70f95149": {
+    "first_seen": "2026-12-03 16:24 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Cambridge, MA",
+    "posted_first": "2026-12-03",
+    "posted_raw": "1796314562970",
+    "title": "Robotics Intern, Tactile Sensing"
    },
    "16336213-1880-482f-87d0-b15fa4141047": {
     "first_seen": "2026-11-14 15:23 UTC",
