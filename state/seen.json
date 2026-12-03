@@ -20534,7 +20534,7 @@
      "/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--May-2027-Start-_REQ-26924"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Commercial Year-Round Co-Op (May 2027 Start)"
@@ -20586,6 +20586,16 @@
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 3 Days Ago",
     "title": "Interaction Design Internship (Year-Long)"
+   },
+   "REQ-27474": {
+    "aliases": [
+     "/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474"
+    ],
+    "first_seen": "2026-12-03 22:38 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "USA, Louisville, KY",
+    "posted_raw": "Posted Today",
+    "title": "AI Lab Co-op-Synthetic Crowds & AI for Insights"
    }
   },
   "seeded": true
@@ -36329,7 +36339,7 @@
     "last_seen": "2026-12-03",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted Today",
     "title": "Signal and Power Integrity Engineer (RDSS Intern)"
    },
    "JR2030726": {
@@ -55758,6 +55768,17 @@
     "loc": "Winchester, KY",
     "posted_raw": "Posted 14 Days Ago",
     "title": "Purchasing Intern (Year-Round)"
+   },
+   "REQ2026083925": {
+    "aliases": [
+     "/job/Greensburg-IN/Valeo-Production-Systems-Engineering-Intern-Trainee_REQ2026083925"
+    ],
+    "first_seen": "2026-12-03 22:38 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Greensburg, IN",
+    "posted_first": "2026-12-03",
+    "posted_raw": "Posted Today",
+    "title": "Valeo Production Systems Engineering Intern/Trainee"
    }
   },
   "seeded": true
