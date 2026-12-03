@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 362 of 536 companies (2 more waiting out a rate limit)
+Working: 363 of 536 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -554,7 +554,7 @@ Working: 362 of 536 companies (2 more waiting out a rate limit)
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | HP | ✅ ok | workday | 1 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
