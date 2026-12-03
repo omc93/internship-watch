@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 362 of 536 companies (2 more waiting out a rate limit)
+Working: 364 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -560,7 +560,7 @@ Working: 362 of 536 companies (2 more waiting out a rate limit)
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ✅ ok | workday | 1 | config |
 | Crane Aerospace & Electronics | ✅ ok | workday | 7 | cache |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ✅ ok | workday | 2 | cache |
 | Moog | ✅ ok | workday | 3 | cache |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 7 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 3 | cache |
@@ -630,7 +630,7 @@ Working: 362 of 536 companies (2 more waiting out a rate limit)
 | GE Vernova | ✅ ok | workday | 2 | config |
 | Jabil | ✅ ok | workday | 2 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
-| Xylem | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Xylem | ✅ ok | workday | 0 | cache |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | X-energy | ✅ ok | workday | 0 | cache |
 | Trane Technologies | ✅ ok | workday | 2 | config |
