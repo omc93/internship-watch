@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548147,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -681,9 +681,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3376927,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 674,
@@ -1420,9 +1420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377008,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 674,
@@ -1809,9 +1809,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381581,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2192,9 +2192,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541477,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2410,9 +2410,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.550495,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -3732,9 +3732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4189,9 +4189,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381698,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 695,
@@ -4620,9 +4620,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.7492754,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -4681,9 +4681,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.54833,
-  "last_ok": 1796262112,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796264562,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
