@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 360 of 536 companies (4 more waiting out a rate limit)
+Working: 364 of 536 companies
 
-
-## New this run
-
-- **Valeo**: [Valeo Production Systems Engineering Intern/Trainee](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Greensburg-IN/Valeo-Production-Systems-Engineering-Intern-Trainee_REQ2026083925) Greensburg, IN
 
 ## Aerospace, space & defense
 
@@ -590,14 +586,14 @@ Working: 360 of 536 companies (4 more waiting out a rate limit)
 | Baxter | ✅ ok | workday | 1 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 2 | config |
-| HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| HP | ✅ ok | workday | 0 | config |
+| Logitech | ✅ ok | workday | 0 | cache |
 
 ## Automotive, trucks & heavy equipment
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Caterpillar | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Caterpillar | ✅ ok | workday | 0 | config |
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | BorgWarner | ✅ ok | workday | 1 | config |
 | Allison Transmission | ✅ ok | workday | 3 | cache |
@@ -627,7 +623,7 @@ Working: 360 of 536 companies (4 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Nevada Corporation | ✅ ok | workday | 3 | cache |
 | Vantor | ✅ ok | workday | 0 | cache |
 | Draper | ✅ ok | workday | 3 | config |
 
