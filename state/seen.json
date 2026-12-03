@@ -3785,6 +3785,14 @@
     "posted_raw": "November 13, 2026",
     "title": "2027 Applied Science Internship - Robotics - United States"
    },
+   "10620592": {
+    "first_seen": "2026-12-03 23:09 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Austin, Texas, USA",
+    "posted_first": "2026-12-03",
+    "posted_raw": "December 3, 2026",
+    "title": "Robotics - System Admin Engineer Intern 2027"
+   },
    "3127861": {
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-11-17",
@@ -4566,6 +4574,11 @@
     "posted_first": "2026-11-25",
     "title": "2027 Summer Facilities & Reals Estate Technical Engineer Intern - Bachelors (Gloucester, MA)"
    },
+   "https://jobs.appliedmaterials.com/job/santa-clara/2026-summer-intern-physics-and-ai-modeling-engineering/95/93219945216": {
+    "first_seen": "2026-12-03 23:09 UTC",
+    "last_seen": "2026-12-03",
+    "title": "2026 Summer Intern - Physics & AI modeling Engineering"
+   },
    "https://jobs.appliedmaterials.com/job/santa-clara/2027-summer-quantum-technology-engineer-intern/95/104070659760": {
     "first_seen": "2026-12-02 10:18 UTC",
     "last_seen": "2026-12-03",
@@ -4606,6 +4619,12 @@
     "first_seen": "2026-11-18 10:34 UTC",
     "last_seen": "2026-11-19",
     "title": "intern"
+   },
+   "https://jobs.appliedmaterials.com/job/treviso/supplier-industrial-engineer-internship/95/92871146368": {
+    "first_seen": "2026-12-03 23:09 UTC",
+    "last_seen": "2026-12-03",
+    "posted_first": "2026-09-23",
+    "title": "Supplier Industrial Engineer (Internship)"
    }
   },
   "seeded": true
@@ -16822,6 +16841,28 @@
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 8 Days Ago",
     "title": "Cyber Effects Engineering Intern (Summer 2027)"
+   },
+   "JR003202": {
+    "aliases": [
+     "/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1"
+    ],
+    "first_seen": "2026-12-03 23:09 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Cambridge, MA",
+    "posted_first": "2026-12-03",
+    "posted_raw": "Posted Today",
+    "title": "Systems Engineering Intern (Summer 2027)"
+   },
+   "JR003210": {
+    "aliases": [
+     "/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210"
+    ],
+    "first_seen": "2026-12-03 23:09 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Cambridge, MA",
+    "posted_first": "2026-12-03",
+    "posted_raw": "Posted Today",
+    "title": "Systems Concepts & Design Intern (Summer 2027)"
    }
   },
   "seeded": true
@@ -22029,9 +22070,9 @@
      "/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511"
     ],
     "first_seen": "2026-11-25 20:45 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Waukesha, WI - USA",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Intern AI Engineering"
    },
    "JR18055": {
@@ -25153,7 +25194,7 @@
     "last_seen": "2026-12-03",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-03",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -39216,6 +39257,22 @@
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02",
     "title": "Systems and Reliability Engineering Intern"
+   },
+   "12068": {
+    "first_seen": "2026-12-03 23:09 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Houston, TX, United States",
+    "posted_first": "2026-12-03",
+    "posted_raw": "2026-12-03",
+    "title": "Design Engineering Intern"
+   },
+   "12084": {
+    "first_seen": "2026-12-03 23:09 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Houston, TX, United States",
+    "posted_first": "2026-12-03",
+    "posted_raw": "2026-12-03",
+    "title": "Installations Engineering Intern"
    }
   },
   "seeded": true
@@ -49119,9 +49176,9 @@
      "/job/New-Britain-CT-United-States/Stanley-Black---Decker-Intern---Finance---Hybrid_REQ-1000051905"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "2 Locations",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Stanley Black & Decker Intern – Finance – Hybrid"
    },
    "REQ-1000052018": {
@@ -49149,7 +49206,7 @@
      "/job/Brewster-NY-United-States/DEWALT-ANF-Engineering-Intern--Summer-2027_REQ-1000052306"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Brewster, NY, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "DEWALT ANF Engineering Intern, Summer 2027"
@@ -49159,9 +49216,9 @@
      "/job/Towson-MD-United-States/Intern--Data-Analyst---BI--Summer-2027_REQ-1000052481"
     ],
     "first_seen": "2026-11-13 03:10 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Towson, MD, United States",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Intern, Data Analyst & BI, Summer 2027"
    },
    "REQ-1000052535": {
@@ -49169,7 +49226,7 @@
      "/job/Towson-MD-United-States/Design-To-Value-Engineering-Intern---Summer-2027_REQ-1000052535"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Design-To-Value Engineering Intern - Summer 2027"
@@ -49190,7 +49247,7 @@
      "/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern--3D-Surfacing---Summer-2027_REQ-1000052665"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Industrial Design Engineering Intern, 3D Surfacing - Summer 2027"
@@ -49200,9 +49257,9 @@
      "/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern---Summer-2027_REQ-1000052666"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Towson, MD, United States",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Industrial Design Engineering Intern - Summer 2027"
    },
    "REQ-1000052694": {
@@ -49221,7 +49278,7 @@
      "/job/Towson-MD-United-States/PMO-Engineering-Intern---Summer-2027_REQ-1000052705"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "PMO Engineering Intern – Summer 2027"
@@ -49231,9 +49288,9 @@
      "/job/Valley-City-OH-United-States/Engineering-Intern--Industrial-Design-3D-Surfacing---Summer-2027_REQ-1000052712"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Valley City, OH, United States",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Engineering Intern, Industrial Design 3D Surfacing - Summer 2027"
    },
    "REQ-1000052790": {
@@ -49251,7 +49308,7 @@
      "/job/Towson-MD-United-States/Packaging-Science-Engineering-Intern--Graphics-Graphic-Design---Summer-2027_REQ-1000052821"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Packaging Science Engineering Intern, Graphics/Graphic Design - Summer 2027"
@@ -49261,7 +49318,7 @@
      "/job/Towson-MD-United-States/Packaging-Engineering-Intern---Summer-2027_REQ-1000052823"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Packaging Engineering Intern - Summer 2027"
@@ -49272,9 +49329,9 @@
      "/job/Valley-City-OH-United-States/UX-UI-Design-Intern---Summer-2027_REQ-1000052835"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Towson, MD, United States",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "UX/UI Design Intern - Summer 2027"
    },
    "REQ-1000052836": {
@@ -49282,9 +49339,9 @@
      "/job/Valley-City-OH-United-States/Engineering-Intern--Manuals-Tech-Writer-Team---Summer-2027_REQ-1000052836"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Valley City, OH, United States",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Manuals Tech Writer Intern - Summer 2027",
     "updated_seen": "2026-11-19"
    },
@@ -49293,7 +49350,7 @@
      "/job/Valley-City-OH-United-States/Engineering-Co-Op--Summer-and-Fall-2027_REQ-1000052850"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Valley City, OH, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Co-Op; Summer and Fall 2027"
@@ -49303,9 +49360,9 @@
      "/job/Towson-MD-United-States/Engineering-Intern--Prototyping---Summer-2027_REQ-1000052890"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Towson, MD, United States",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Engineering Intern, Prototyping - Summer 2027"
    },
    "REQ-1000052988": {
@@ -49313,9 +49370,9 @@
      "/job/Nova-Scotia-Canada---Remote/Field-Marketing-Coordinator-Intern---Halifax_REQ-1000052988"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Nova Scotia Canada - Remote",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Field Marketing Coordinator Intern - Halifax"
    }
   },
