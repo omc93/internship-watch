@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1796264346,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 675,
@@ -931,9 +931,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.542634,
-  "last_ok": 1796264346,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1715,9 +1715,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483356,
-  "last_ok": 1796264346,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 689,
@@ -1820,9 +1820,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548324,
-  "last_ok": 1796264346,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2377,9 +2377,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450797,
-  "last_ok": 1796264345,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2421,9 +2421,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337704,
-  "last_ok": 1796264346,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 699,
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443916,
-  "last_ok": 1796264345,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 696,
@@ -2841,9 +2841,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337323,
-  "last_ok": 1796264346,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -3697,9 +3697,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796264345,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 675,
@@ -4414,9 +4414,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5522768,
-  "last_ok": 1796264345,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4631,9 +4631,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414171,
-  "last_ok": 1796264345,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -4917,9 +4917,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.544384,
-  "last_ok": 1796264345,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796266437,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 689,
