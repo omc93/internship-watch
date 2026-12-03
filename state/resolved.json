@@ -1820,9 +1820,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548324,
-  "last_ok": 1796309176,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796311443,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -1944,9 +1944,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381946,
-  "last_ok": 1796309176,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796311443,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 717,
@@ -3732,9 +3732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796301860,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796311443,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
