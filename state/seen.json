@@ -5074,7 +5074,7 @@
      "/job/Warren-OH---USA/Engineering-Intern_J000705726"
     ],
     "first_seen": "2026-12-01 02:08 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Warren, OH - USA",
     "posted_first": "2026-11-30",
     "posted_raw": "Posted 2 Days Ago",
@@ -7415,7 +7415,7 @@
      "/job/La-Aurora-Heredia/Internship--Collections_JR-212554"
     ],
     "first_seen": "2026-11-20 23:06 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "La Aurora, Heredia",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Internship, Collections"
@@ -7445,7 +7445,7 @@
      "/job/Skaneateles-NY/Co-op-Mechanical-Engineering-R-D_JR-213518-1"
     ],
     "first_seen": "2026-11-23 21:36 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Skaneateles, NY",
     "posted_first": "2026-11-23",
     "posted_raw": "Posted Yesterday",
@@ -14040,7 +14040,7 @@
      "/job/Tianjin-Tianjin/Engineering-Intern_R0000407240-1"
     ],
     "first_seen": "2026-12-01 11:20 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Tianjin, Tianjin",
     "posted_first": "2026-12-01",
     "posted_raw": "Posted Yesterday",
@@ -15245,7 +15245,7 @@
      "/job/Piqua-Ohio/Finance-Intern_JR102893"
     ],
     "first_seen": "2026-11-21 23:45 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Piqua, Ohio",
     "posted_raw": "Posted 12 Days Ago",
     "title": "Finance Intern"
@@ -15255,7 +15255,7 @@
      "/job/Burbank-California/HR-Intern_JR102913"
     ],
     "first_seen": "2026-11-30 22:01 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Burbank, California",
     "posted_raw": "Posted 2 Days Ago",
     "title": "HR Intern"
@@ -15265,7 +15265,7 @@
      "/job/Jurupa-Valley-California/Finance-Intern--Part-Time-_JR102918"
     ],
     "first_seen": "2026-11-18 01:17 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Jurupa Valley, California",
     "posted_raw": "Posted 8 Days Ago",
     "title": "Finance Intern (Part-Time)"
@@ -15275,7 +15275,7 @@
      "/job/West-Caldwell-New-Jersey/Quality-Intern_JR102967"
     ],
     "first_seen": "2026-11-30 05:30 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "West Caldwell, New Jersey",
     "posted_first": "2026-11-30",
     "posted_raw": "Posted 2 Days Ago",
@@ -15286,7 +15286,7 @@
      "/job/Fort-Walton-Beach-Florida/Manufacturing-Engineering-Intern--Summer-2027_JR102970"
     ],
     "first_seen": "2026-11-24 01:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Fort Walton Beach, Florida",
     "posted_first": "2026-11-23",
     "posted_raw": "Posted Yesterday",
@@ -15297,7 +15297,7 @@
      "/job/Lynnwood-Washington/Electrical-Engineer-Intern---Power-Electronics_JR102972"
     ],
     "first_seen": "2026-12-02 19:18 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Lynnwood, Washington",
     "posted_first": "2026-12-02",
     "posted_raw": "Posted Today",
@@ -15308,17 +15308,28 @@
      "/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977"
     ],
     "first_seen": "2026-12-01 18:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Lynnwood, Washington",
     "posted_raw": "Posted Yesterday",
     "title": "Intern Data Analytics - IT programs"
+   },
+   "JR103011": {
+    "aliases": [
+     "/job/Fort-Walton-Beach-Florida/Mechanical-Engineering-Intern--Summer-of-2027_JR103011"
+    ],
+    "first_seen": "2026-12-03 01:14 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Fort Walton Beach, Florida",
+    "posted_first": "2026-12-02",
+    "posted_raw": "Posted Today",
+    "title": "Mechanical Engineering Intern- Summer of 2027"
    },
    "JR103013": {
     "aliases": [
      "/job/Fort-Walton-Beach-Florida/Quality-Engineering-Intern--Summer-of-2027_JR103013"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Fort Walton Beach, Florida",
     "posted_first": "2026-12-01",
     "posted_raw": "Posted Yesterday",
@@ -15351,7 +15362,7 @@
      "/job/70900-USA7900-VS-USA_TWINSBURG-OH/Engineering-Intern_JR103026"
     ],
     "first_seen": "2026-12-02 22:10 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "70900-USA7900 VS USA_TWINSBURG-OH",
     "posted_first": "2026-12-02",
     "posted_raw": "Posted Today",
@@ -15548,6 +15559,16 @@
    "https://dtna.wd5.myworkdayjobs.com/DTNA_external"
   ],
   "ids": {
+   "DT-20184": {
+    "aliases": [
+     "/job/Portland-OR-US/Legal-Summer-Intern_DT-20184"
+    ],
+    "first_seen": "2026-12-03 01:14 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Portland, OR US",
+    "posted_raw": "Posted Today",
+    "title": "Legal Summer Intern"
+   },
    "DT-20194": {
     "aliases": [
      "/job/Portland-OR-US/Health---Safety-Intern_DT-20194"
@@ -21779,7 +21800,7 @@
      "/job/Waukesha-WI---USA/Operations-Strategy---Transformation-Intern_JR17275"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Waukesha, WI - USA",
     "posted_raw": "Posted Yesterday",
     "title": "Operations Strategy & Transformation Intern"
@@ -28110,7 +28131,7 @@
      "/job/St-PetersburgTampa-FL/Human-Resources-Intern_J2473307-1"
     ],
     "first_seen": "2026-12-02 14:32 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "St. Petersburg/Tampa, FL",
     "posted_raw": "Posted Today",
     "title": "Human Resources Intern"
@@ -34775,7 +34796,7 @@
      "/job/China-Shanghai/Physical-Design-Intern--VLSI---2027_JR2025022-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "2 Locations",
     "posted_raw": "Posted Yesterday",
     "title": "Physical Design Intern, VLSI - 2027"
@@ -35511,7 +35532,7 @@
      "/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1"
     ],
     "first_seen": "2026-12-02 05:15 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "2 Locations",
     "posted_raw": "Posted Yesterday",
     "title": "Deep Learning Software Engineering Intern - Summer 2027"
@@ -35590,7 +35611,7 @@
      "/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
     ],
     "first_seen": "2026-12-01 05:59 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "US, CA, Santa Clara",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027"
@@ -35721,7 +35742,7 @@
      "/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794"
     ],
     "first_seen": "2026-12-01 05:59 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "US, CA, Santa Clara",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Business Operations Innovation Intern, Software and Services Operations – 2027"
@@ -35811,7 +35832,7 @@
      "/job/Taiwan-Taipei/Mixed-Signal-Analog-Circuit-Designer--RDSS-Intern-_JR2030365"
     ],
     "first_seen": "2026-12-01 03:40 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "2 Locations",
     "posted_raw": "Posted Yesterday",
     "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)"
@@ -35861,7 +35882,7 @@
      "/job/Taiwan-Taipei/Signal-and-Power-Integrity-Engineer--RDSS-Intern-_JR2030717"
     ],
     "first_seen": "2026-12-02 03:58 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
     "posted_raw": "Posted Today",
@@ -35872,7 +35893,7 @@
      "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Intern---2027_JR2030726"
     ],
     "first_seen": "2026-12-02 03:58 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "2 Locations",
     "posted_raw": "Posted Today",
     "title": "Mixed Signal Design Verification Intern - 2027"
@@ -35882,7 +35903,7 @@
      "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Engineer--RDSS-Intern-_JR2030816"
     ],
     "first_seen": "2026-12-02 03:58 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
     "posted_raw": "Posted Today",
@@ -35893,7 +35914,7 @@
      "/job/Taiwan-Hsinchu/Digital-Design-Verification-Engineer--RDSS-Intern-_JR2030817-1"
     ],
     "first_seen": "2026-12-02 03:58 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
     "posted_raw": "Posted Today",
@@ -37033,7 +37054,7 @@
      "/job/Santa-Clara-California---United-States-of-America/Research-Application-Intern---Summer-2027---Santa-Clara--CA_R00214272"
     ],
     "first_seen": "2026-11-30 16:43 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Research Intern - Summer 2027 - Santa Clara, CA"
@@ -42568,7 +42589,7 @@
      "/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Part-Time-Systems-Engineer-Co-Op--Remote-_01883866"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "US-CO-AURORA-S75 ~ 16800 E Centretech Pkwy ~ BLDG S75",
     "posted_raw": "Posted Today",
     "title": "Part Time Systems Engineer Co-Op (Remote)"
@@ -42694,7 +42715,7 @@
      "/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359"
     ],
     "first_seen": "2026-12-02 21:41 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
     "posted_raw": "Posted Today",
     "title": "Engineering Intern Summer 2027 – Agile Software Development - Onsite"
@@ -42954,7 +42975,7 @@
      "/job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886467"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "US-FL-MELBOURNE-310 ~ 1100 W Hibiscus Blvd ~ BLDG 310",
     "posted_raw": "Posted Today",
     "title": "Manufacturing Engineering Ops Co-Op (Spring/Summer 2027)"
@@ -43754,7 +43775,7 @@
      "/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983"
     ],
     "first_seen": "2026-11-24 14:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "US-IN-FT WAYNE-150A ~ 1010 Production Rd ~ BLDG 150A",
     "posted_raw": "Posted Today",
     "title": "Software Engineering Intern (Summer 2027)"
@@ -54870,7 +54891,7 @@
      "/job/Nilai/Logistics-Trainee-Internship_REQ2026080899"
     ],
     "first_seen": "2026-12-01 06:48 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "loc": "Nilai",
     "posted_raw": "Posted Yesterday",
     "title": "Logistics Trainee/Internship"
