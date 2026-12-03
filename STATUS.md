@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 341 of 536 companies (22 more waiting out a rate limit)
+Working: 342 of 536 companies (21 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -265,7 +265,7 @@ Working: 341 of 536 companies (22 more waiting out a rate limit)
 | Silicon Labs | ✅ ok | workday | 0 | config |
 | HP | ✅ ok | workday | 0 | config |
 | Sonos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ✅ ok | workday | 0 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
