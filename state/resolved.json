@@ -1531,9 +1531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795846487.548755,
-  "last_ok": 1796292386,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796293888,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -2893,9 +2893,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443776,
-  "last_ok": 1796292386,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796293888,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 702,
@@ -3890,9 +3890,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414069,
-  "last_ok": 1796292386,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796293888,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -3901,9 +3901,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796292386,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796293888,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
