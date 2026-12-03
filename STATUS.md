@@ -3,10 +3,6 @@
 Working: 278 of 536 companies (86 more waiting out a rate limit)
 
 
-## New this run
-
-- **Northrop Grumman**: [2027 Computer Systems Analyst Intern - Baltimore MD](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887) United States-Maryland-Linthicum
-
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
