@@ -221,9 +221,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372793,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.548147,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -597,9 +597,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795247443.365293,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -792,9 +792,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381665,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -920,9 +920,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541423,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -931,9 +931,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.542634,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1093,9 +1093,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3373017,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 692,
@@ -1166,9 +1166,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5413136,
-  "last_ok": 1796255711,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -2410,9 +2410,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.550495,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2796,9 +2796,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.791681,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 695,
@@ -3076,9 +3076,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 685,
@@ -3890,9 +3890,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5414069,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -4040,9 +4040,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5415437,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4189,9 +4189,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381698,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 692,
@@ -4681,9 +4681,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.54833,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -4945,9 +4945,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5426235,
-  "last_ok": 1796255712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796258702,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
