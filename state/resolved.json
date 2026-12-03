@@ -1420,9 +1420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377008,
-  "last_ok": 1796290240,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796292436,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 687,
@@ -3697,9 +3697,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796290240,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796292436,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 687,
@@ -4095,9 +4095,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372955,
-  "last_ok": 1796290240,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796292436,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
