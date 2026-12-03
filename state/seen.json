@@ -11533,6 +11533,11 @@
     "last_seen": "2026-12-03",
     "posted_first": "2026-12-01",
     "title": "Rhythm Management Process & Programs Intern"
+   },
+   "1455576800": {
+    "first_seen": "2026-12-03 15:49 UTC",
+    "last_seen": "2026-12-03",
+    "title": "Intern EHS (Onsite) Cartago"
    }
   },
   "seeded": true
@@ -25429,7 +25434,8 @@
     "loc": "Northford, CT, United States",
     "posted_first": "2026-12-03",
     "posted_raw": "2026-12-03",
-    "title": "HSE Engineering Intern Bachelor's"
+    "title": "HSE Engineering Intern Bachelor's (Northford CT)",
+    "updated_seen": "2026-12-03"
    }
   },
   "seeded": true
@@ -28989,10 +28995,11 @@
    },
    "60935": {
     "first_seen": "2026-11-24 20:43 UTC",
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-03",
     "loc": "Laurel, Maryland, United States",
     "posted_first": "2026-11-24",
-    "posted_raw": "2026-11-24T20:29:00+0000",
+    "posted_raw": "2026-12-03T15:38:00+0000",
+    "redated_seen": "2026-12-03",
     "title": "2027 Internship - Artificial Intelligence and Complex Systems"
    },
    "60974": {
@@ -31857,6 +31864,12 @@
    "v2"
   ],
   "ids": {
+   "1391103300": {
+    "first_seen": "2026-12-03 15:49 UTC",
+    "last_seen": "2026-12-03",
+    "posted_first": "2026-08-14",
+    "title": "CAD Design Specialist CO-OP | Group 07-71 | June - November 2026"
+   },
    "1421248300": {
     "first_seen": "2026-11-14 11:05 UTC",
     "last_seen": "2026-12-02",
@@ -50989,6 +51002,14 @@
     "posted_first": "2026-11-13",
     "posted_raw": "2026-11-13",
     "title": "Product Engineering Failure Analysis Intern"
+   },
+   "25016016": {
+    "first_seen": "2026-12-03 15:49 UTC",
+    "last_seen": "2026-12-03",
+    "loc": "Dallas, TX, United States",
+    "posted_first": "2026-12-03",
+    "posted_raw": "2026-12-03",
+    "title": "Product/Test Engineer Intern - ATD"
    },
    "25016331": {
     "first_seen": "2026-11-19 22:14 UTC",
