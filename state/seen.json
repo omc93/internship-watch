@@ -3477,7 +3477,7 @@
     "first_seen": "2026-11-25 19:51 UTC",
     "last_seen": "2026-12-04",
     "loc": "Indianapolis, IN - Tobey Dr",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Summer Intern - Controls Engineering"
    }
   },
@@ -8508,6 +8508,28 @@
     "posted_first": "2026-11-24",
     "posted_raw": "Posted 10 Days Ago",
     "title": "Equipment Engineering Intern"
+   },
+   "JR-25650": {
+    "aliases": [
+     "/job/San-Jose-California/Controls-Engineering-Intern_JR-25650"
+    ],
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "San Jose, California",
+    "posted_first": "2026-12-04",
+    "posted_raw": "Posted Today",
+    "title": "Controls Engineering Intern"
+   },
+   "JR-25725": {
+    "aliases": [
+     "/job/Fremont-California/Electrical-Engineering-Intern--Inverters_JR-25725"
+    ],
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Fremont, California",
+    "posted_first": "2026-12-04",
+    "posted_raw": "Posted Today",
+    "title": "Electrical Engineering Intern, Inverters"
    },
    "JR-25783": {
     "aliases": [
@@ -15324,6 +15346,12 @@
     "first_seen": "2026-12-01 19:36 UTC",
     "last_seen": "2026-12-04",
     "title": "Environmental Health & Safety Intern - Summer 2027"
+   },
+   "1456053800": {
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "posted_first": "2026-12-04",
+    "title": "Automation Engineering Intern"
    }
   },
   "seeded": true
@@ -16696,6 +16724,16 @@
     "loc": "Navi Mumbai (IND)",
     "posted_raw": "Posted Yesterday",
     "title": "IS Campus Internship 2027"
+   },
+   "R2070347": {
+    "aliases": [
+     "/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070347"
+    ],
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Freeport (TX, USA)",
+    "posted_raw": "Posted Today",
+    "title": "Local College Co-op: Research & Development"
    }
   },
   "seeded": true
@@ -16987,6 +17025,16 @@
     "posted_raw": "Posted Yesterday",
     "title": "Systems Engineering Intern (Summer 2027)"
    },
+   "JR003204": {
+    "aliases": [
+     "/job/Cambridge-MA/FP-A-Intern--Summer-2027-_JR003204"
+    ],
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Cambridge, MA",
+    "posted_raw": "Posted Today",
+    "title": "FP&A Intern (Summer 2027)"
+   },
    "JR003210": {
     "aliases": [
      "/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210"
@@ -16997,6 +17045,17 @@
     "posted_first": "2026-12-03",
     "posted_raw": "Posted Yesterday",
     "title": "Systems Concepts & Design Intern (Summer 2027)"
+   },
+   "JR003212": {
+    "aliases": [
+     "/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212"
+    ],
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Cambridge, MA",
+    "posted_first": "2026-12-04",
+    "posted_raw": "Posted Today",
+    "title": "Machine Intelligence Intern (Summer 2027)"
    }
   },
   "seeded": true
@@ -20079,7 +20138,7 @@
     "posted_first": "2026-11-18",
     "posted_raw": "2026-11-18T17:04:21-05:00",
     "title": "Video Content Creator Intern (Summer 2027)",
-    "updated_raw": "2026-11-18T17:04:21-05:00"
+    "updated_raw": "2026-12-04T14:22:26-05:00"
    },
    "8399923": {
     "first_seen": "2026-12-02 16:47 UTC",
@@ -20907,9 +20966,9 @@
      "/job/Barueri/GoldSeal-Operations-Intern_R4048647-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "loc": "Barueri",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "GoldSeal Operations Intern"
    },
    "R4048759": {
@@ -28785,6 +28844,16 @@
     "posted_raw": "Posted 10 Days Ago",
     "title": "IT Intern - Computer Science/Software"
    },
+   "J2473440": {
+    "aliases": [
+     "/job/St-PetersburgTampa-FL/Talent-Management-Intern_J2473440"
+    ],
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "St. Petersburg/Tampa, FL",
+    "posted_raw": "Posted Today",
+    "title": "Talent Management Intern"
+   },
    "J2473532": {
     "aliases": [
      "/job/Penang/Supply-Chain-Analyst-Intern--Responsible-Sourcing-_J2473532"
@@ -29711,6 +29780,16 @@
     "last_seen": "2026-11-11",
     "posted_raw": "Posted 7 Days Ago",
     "title": "DS Marketing Summer Intern 2027"
+   },
+   "R-104326": {
+    "aliases": [
+     "/job/North-Dakota-Any-City/Assoc-Clinical-Account-Specialist-Intern--North-Dakota-and-South-Dakota-_R-104326"
+    ],
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
+    "title": "Assoc Clinical Account Specialist Intern (North Dakota and South Dakota)"
    },
    "R-104405": {
     "aliases": [
@@ -40559,9 +40638,9 @@
      "/job/OT516-NPW---Landover-MD-5000-Philadelphia-Way-Lanham-MD-20706-USA/Field-Operations-Field-Supervisor-Interns_20168815"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "14 Locations",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Field Operations/Field Supervisor Interns"
    },
    "20168823": {
@@ -40569,9 +40648,9 @@
      "/job/OT423-TD---DALLAS-TX-2421-State-Highway-161-Frontage-Road-Irving-TX-75062-USA/Field-Project-Management-Interns_20168823"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "10 Locations",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Field Project Management Interns"
    },
    "20168987": {
@@ -40607,9 +40686,9 @@
      "/job/OT363-SO---Phoenix-AZ-4405-East-Baseline-Rd-Phoenix-AZ-85042-USA/Sales-Intern_20170789"
     ],
     "first_seen": "2026-11-19 16:31 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "OT363: SO - Phoenix, AZ 4405 East Baseline Rd, Phoenix, AZ, 85042 USA",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Sales Intern"
    }
   },
@@ -51820,6 +51899,22 @@
     "first_seen": "2026-12-02 15:45 UTC",
     "last_seen": "2026-12-04",
     "title": "Software Engineering Intern, Summer 2027, (Teradyne, Tualatin, OR)"
+   },
+   "1456052100": {
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "title": "Analog Circuit Design Intern, Summer 2027 (Teradyne, Agoura Hills, CA)"
+   },
+   "1456052600": {
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "posted_first": "2026-12-04",
+    "title": "Mixed-Signal and Analog Circuit Design Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)"
+   },
+   "1456057600": {
+    "first_seen": "2026-12-04 19:33 UTC",
+    "last_seen": "2026-12-04",
+    "title": "Coop - Technical"
    }
   },
   "seeded": true
