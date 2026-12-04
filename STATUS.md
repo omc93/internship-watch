@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 351 of 536 companies (12 more waiting out a rate limit)
+Working: 353 of 536 companies (10 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -233,7 +233,7 @@ Working: 351 of 536 companies (12 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
@@ -544,7 +544,7 @@ Working: 351 of 536 companies (12 more waiting out a rate limit)
 | Allison Transmission | ✅ ok | workday | 2 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Gentex | ✅ ok | workday | 0 | cache |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 1 | cache |
 
 ## Industrial equipment & manufacturing
 
