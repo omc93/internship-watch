@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1796375459,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796377374,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1138,9 +1138,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381436,
-  "last_ok": 1796375252,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796377374,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1809,9 +1809,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381581,
-  "last_ok": 1796375252,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796377374,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -3076,9 +3076,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796375252,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796377374,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 741,
@@ -3697,9 +3697,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796375252,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796377374,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 727,
@@ -4453,9 +4453,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796375459,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796377374,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
