@@ -10763,11 +10763,11 @@
      "/job/Auburn-Hills---Michigan---USA/HR-Intern_R2026-4081"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "4 Locations",
-    "posted_raw": "Posted 16 Days Ago",
-    "title": "HR Intern - Bilingual (English & Spanish)",
-    "updated_seen": "2026-11-16"
+    "posted_raw": "Posted Today",
+    "title": "HR Intern",
+    "updated_seen": "2026-12-04"
    },
    "R2026-4096": {
     "aliases": [
@@ -24088,7 +24088,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-04",
     "loc": "Anoka, Minnesota, USA",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "CNC Machine Mechanic Intern"
    },
    "R0023360": {
@@ -27243,6 +27243,14 @@
     "loc": "Grand Prairie, Texas, United States of America",
     "posted_first": "2026-11-24",
     "posted_raw": "2026-11-24T00:00:00.000+0000",
+    "title": "Manufacturing Engineer Intern"
+   },
+   "JR11463": {
+    "first_seen": "2026-12-04 23:12 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Machesney Park, Illinois, United States of America",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04T00:00:00.000+0000",
     "title": "Manufacturing Engineer Intern"
    },
    "JR9516": {
@@ -49958,9 +49966,9 @@
      "/job/New-Britain-CT-United-States/Stanley-Black---Decker-Intern---Finance---Hybrid_REQ-1000051905"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "2 Locations",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Stanley Black & Decker Intern – Finance – Hybrid"
    },
    "REQ-1000052018": {
@@ -49988,7 +49996,7 @@
      "/job/Brewster-NY-United-States/DEWALT-ANF-Engineering-Intern--Summer-2027_REQ-1000052306"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Brewster, NY, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "DEWALT ANF Engineering Intern, Summer 2027"
@@ -50008,7 +50016,7 @@
      "/job/Towson-MD-United-States/Design-To-Value-Engineering-Intern---Summer-2027_REQ-1000052535"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Design-To-Value Engineering Intern - Summer 2027"
@@ -50029,7 +50037,7 @@
      "/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern--3D-Surfacing---Summer-2027_REQ-1000052665"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Industrial Design Engineering Intern, 3D Surfacing - Summer 2027"
@@ -50039,9 +50047,9 @@
      "/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern---Summer-2027_REQ-1000052666"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Towson, MD, United States",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Industrial Design Engineering Intern - Summer 2027"
    },
    "REQ-1000052694": {
@@ -50060,7 +50068,7 @@
      "/job/Towson-MD-United-States/PMO-Engineering-Intern---Summer-2027_REQ-1000052705"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "PMO Engineering Intern – Summer 2027"
@@ -50070,9 +50078,9 @@
      "/job/Valley-City-OH-United-States/Engineering-Intern--Industrial-Design-3D-Surfacing---Summer-2027_REQ-1000052712"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Valley City, OH, United States",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Engineering Intern, Industrial Design 3D Surfacing - Summer 2027"
    },
    "REQ-1000052790": {
@@ -50090,7 +50098,7 @@
      "/job/Towson-MD-United-States/Packaging-Science-Engineering-Intern--Graphics-Graphic-Design---Summer-2027_REQ-1000052821"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Packaging Science Engineering Intern, Graphics/Graphic Design - Summer 2027"
@@ -50100,7 +50108,7 @@
      "/job/Towson-MD-United-States/Packaging-Engineering-Intern---Summer-2027_REQ-1000052823"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Packaging Engineering Intern - Summer 2027"
@@ -50111,9 +50119,9 @@
      "/job/Valley-City-OH-United-States/UX-UI-Design-Intern---Summer-2027_REQ-1000052835"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Towson, MD, United States",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "UX/UI Design Intern - Summer 2027"
    },
    "REQ-1000052836": {
@@ -50121,9 +50129,9 @@
      "/job/Valley-City-OH-United-States/Engineering-Intern--Manuals-Tech-Writer-Team---Summer-2027_REQ-1000052836"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Valley City, OH, United States",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Manuals Tech Writer Intern - Summer 2027",
     "updated_seen": "2026-11-19"
    },
@@ -50132,7 +50140,7 @@
      "/job/Valley-City-OH-United-States/Engineering-Co-Op--Summer-and-Fall-2027_REQ-1000052850"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Valley City, OH, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Co-Op; Summer and Fall 2027"
@@ -50142,9 +50150,9 @@
      "/job/Towson-MD-United-States/Engineering-Intern--Prototyping---Summer-2027_REQ-1000052890"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Towson, MD, United States",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Engineering Intern, Prototyping - Summer 2027"
    },
    "REQ-1000052988": {
@@ -50152,9 +50160,9 @@
      "/job/Nova-Scotia-Canada---Remote/Field-Marketing-Coordinator-Intern---Halifax_REQ-1000052988"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Nova Scotia Canada - Remote",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Field Marketing Coordinator Intern - Halifax"
    }
   },
@@ -52161,7 +52169,7 @@
      "/job/US-SD-Watertown/Manufacturing-Engineer-Intern_REQ-14323"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "US-SD Watertown",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineer Intern"
@@ -52171,7 +52179,7 @@
      "/job/US-SD-Watertown/Design-Engineer-Intern_REQ-14324"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "US-SD Watertown",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Design Engineer Intern"
@@ -52181,7 +52189,7 @@
      "/job/USA-SD-Watertown/ME-Intern--Training--Part-time_REQ-14433"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "USA, SD, Watertown",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "ME Intern, Training, Part-time"
@@ -52259,6 +52267,33 @@
     "posted_raw": "2026-12-04T16:59:39-05:00",
     "title": "Digital Twin Developer Intern",
     "updated_raw": "2026-12-04T16:59:39-05:00"
+   },
+   "4535350009": {
+    "first_seen": "2026-12-04 23:12 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Kemmerer, WY",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04T17:30:46-05:00",
+    "title": "Operations Readiness Intern",
+    "updated_raw": "2026-12-04T17:30:46-05:00"
+   },
+   "4535490009": {
+    "first_seen": "2026-12-04 23:12 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Kemmerer, WY",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04T17:50:42-05:00",
+    "title": "Project Engineering Intern",
+    "updated_raw": "2026-12-04T17:50:42-05:00"
+   },
+   "4535500009": {
+    "first_seen": "2026-12-04 23:12 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Bellevue, WA",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04T17:59:56-05:00",
+    "title": "Fuel Performance Model Validation Intern",
+    "updated_raw": "2026-12-04T17:59:56-05:00"
    }
   },
   "seeded": true
