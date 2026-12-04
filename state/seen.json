@@ -1652,7 +1652,7 @@
      "/job/Plymouth-MI/Engineering-Intern_R-29445"
     ],
     "first_seen": "2026-11-24 17:38 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Plymouth, MI",
     "posted_first": "2026-11-24",
     "posted_raw": "Posted 9 Days Ago",
@@ -21889,6 +21889,16 @@
     "loc": "Findlay Township",
     "posted_raw": "Posted 2 Days Ago",
     "title": "GE Vernova PCS Sourcing & Procurement Internship - Spring 2027"
+   },
+   "R5060866": {
+    "aliases": [
+     "/job/Taipei/Project-Management-Intern_R5060866-2"
+    ],
+    "first_seen": "2026-12-04 03:50 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Taipei",
+    "posted_raw": "Posted Today",
+    "title": "Project Management Intern"
    }
   },
   "seeded": true
@@ -48638,7 +48648,7 @@
     "last_seen": "2026-12-04",
     "loc": "Louisville, CO",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted Today",
     "title": "2027 Summer Internship - Flight Support Equipment"
    }
   },
