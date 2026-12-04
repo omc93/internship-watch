@@ -2796,9 +2796,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.791681,
-  "last_ok": 1796398814,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796401257,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 762,
@@ -3923,9 +3923,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87971,
-  "last_ok": 1796398814,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796401257,
+  "note": "config",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 759,
