@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377068,
-  "last_ok": 1796381911,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796385183,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 731,
@@ -847,9 +847,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8239663,
-  "last_ok": 1796382130,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796385183,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -1715,9 +1715,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5483356,
-  "last_ok": 1796381911,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796385183,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 745,
@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450733,
-  "last_ok": 1796381911,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796385183,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 745,
