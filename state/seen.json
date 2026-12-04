@@ -14243,6 +14243,17 @@
     "loc": "Wuxi, Jiangsu",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Software Intern"
+   },
+   "R0000408149": {
+    "aliases": [
+     "/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149-1"
+    ],
+    "first_seen": "2026-12-04 16:11 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Rio de Janeiro, Rio de Janeiro",
+    "posted_first": "2026-12-04",
+    "posted_raw": "Posted Today",
+    "title": "Intern Engineering"
    }
   },
   "seeded": true
@@ -15492,7 +15503,7 @@
     "first_seen": "2026-11-18 01:17 UTC",
     "last_seen": "2026-12-04",
     "loc": "Jurupa Valley, California",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Finance Intern (Part-Time)"
    },
    "JR102967": {
@@ -15503,7 +15514,7 @@
     "last_seen": "2026-12-04",
     "loc": "West Caldwell, New Jersey",
     "posted_first": "2026-11-30",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Quality Intern"
    },
    "JR102970": {
@@ -29168,6 +29179,14 @@
     "posted_raw": "2026-09-14T14:41:00+0000",
     "title": "2027 Internship - Prototyping & Signal Analysis"
    },
+   "60048": {
+    "first_seen": "2026-12-04 16:11 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Laurel, Maryland, United States",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04T15:34:00+0000",
+    "title": "2027 Internship - Mechanical Engineer, Shipboard Systems"
+   },
    "60115": {
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-04",
@@ -34723,7 +34742,7 @@
     "first_seen": "2026-11-24 14:57 UTC",
     "last_seen": "2026-12-04",
     "loc": "Buffalo, NY",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Intern, EHS"
    },
    "R-26-21620": {
@@ -40707,6 +40726,11 @@
     "last_seen": "2026-12-04",
     "posted_first": "2026-11-24",
     "title": "Summer 2027 - Mechanical Design Engineer Intern"
+   },
+   "1451927133": {
+    "first_seen": "2026-12-04 16:11 UTC",
+    "last_seen": "2026-12-04",
+    "title": "Summer 2027 - Application Developer Intern"
    },
    "1453530633": {
     "first_seen": "2026-11-21 22:08 UTC",
