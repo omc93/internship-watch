@@ -1693,9 +1693,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.820717,
-  "last_ok": 1796377223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796379914,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450733,
-  "last_ok": 1796377222,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796379914,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 742,
