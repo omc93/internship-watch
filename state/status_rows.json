@@ -1595,11 +1595,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "General Motors",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -1649,11 +1649,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Vernova",
-  "blocked",
+  "ok",
   "workday",
+  80,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -1667,11 +1667,11 @@
  [
   "Industrial equipment & manufacturing",
   "X-energy",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  2,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -1712,29 +1712,29 @@
  [
   "Industrial equipment & manufacturing",
   "Bloom Energy",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  2,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Dyson",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
