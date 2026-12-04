@@ -25695,6 +25695,14 @@
     "posted_raw": "2026-09-29",
     "title": "Spring 2027 Engineering Co-Op"
    },
+   "159289": {
+    "first_seen": "2026-12-04 18:55 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Atlanta, GA, United States",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04",
+    "title": "Intern (Master's) Data Eng"
+   },
    "159301": {
     "first_seen": "2026-12-04 18:28 UTC",
     "last_seen": "2026-12-04",
@@ -25702,6 +25710,14 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04",
     "title": "Full Stack Data Engineer (Masters Coop)"
+   },
+   "159328": {
+    "first_seen": "2026-12-04 18:55 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Atlanta, GA, United States",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04",
+    "title": "Data Science Engineer (PhD Coop)"
    },
    "159367": {
     "first_seen": "2026-11-23 19:52 UTC",
@@ -26983,7 +26999,8 @@
     "last_seen": "2026-12-04",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-11-11",
-    "posted_raw": "2026-11-11T00:00:00.000+0000",
+    "posted_raw": "2026-12-04T00:00:00.000+0000",
+    "redated_seen": "2026-12-04",
     "title": "Quality Engineering Intern"
    },
    "JR11144": {
@@ -41686,6 +41703,14 @@
     "posted_first": "2026-10-16",
     "posted_raw": "2026-10-16T15:53:00+0000",
     "title": "Supply Chain Management Intern"
+   },
+   "51789": {
+    "first_seen": "2026-12-04 18:55 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Bridgeton, Missouri, United States",
+    "posted_first": "2026-10-16",
+    "posted_raw": "2026-10-16T14:42:00+0000",
+    "title": "Intern - Legal"
    },
    "52334": {
     "first_seen": "2026-11-10 16:34 UTC",
