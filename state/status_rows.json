@@ -1685,11 +1685,11 @@
  [
   "Aerospace, space & defense",
   "Axiom Space",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1757,11 +1757,11 @@
  [
   "Aerospace, space & defense",
   "Crane Aerospace & Electronics",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  2,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2684,11 +2684,11 @@
  [
   "Robotics & autonomous vehicles",
   "Boston Dynamics",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  5,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3701,11 +3701,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Goodyear",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4016,11 +4016,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Stoneridge",
-  "blocked",
+  "ok",
   "workday",
+  6,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
