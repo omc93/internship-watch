@@ -25276,7 +25276,7 @@
     "last_seen": "2026-12-04",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-04",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -57539,6 +57539,11 @@
     "last_seen": "2026-12-04",
     "posted_first": "2026-12-02",
     "title": "Summer Intern - EU Engineering"
+   },
+   "1455881100": {
+    "first_seen": "2026-12-04 10:09 UTC",
+    "last_seen": "2026-12-04",
+    "title": "Innovative Training Intern (Designer)"
    }
   },
   "seeded": true
