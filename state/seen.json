@@ -1632,9 +1632,9 @@
      "/job/Plymouth-MI/Purchasing-Intern_R-28958"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Plymouth, MI",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Purchasing Intern"
    },
    "R-29354": {
@@ -1642,7 +1642,7 @@
      "/job/Plymouth-MI/IT-Intern_R-29354"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Intern"
@@ -1652,7 +1652,7 @@
      "/job/Plymouth-MI/Finance-Intern_R-29388"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Finance Intern"
@@ -1662,7 +1662,7 @@
      "/job/Plymouth-MI/Supply-Chain-Intern_R-29400-1"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Supply Chain Intern"
@@ -1683,7 +1683,7 @@
      "/job/Plymouth-MI/Trim-Engineering-Intern_R-29447"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Trim Engineering Intern"
@@ -1693,7 +1693,7 @@
      "/job/Plymouth-MI/IT-Intern_R-29529"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Intern"
@@ -1703,7 +1703,7 @@
      "/job/Plymouth-MI/Lean-Manufacturing-Intern_R-29531"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Lean Manufacturing Intern"
@@ -1713,7 +1713,7 @@
      "/job/Plymouth-MI/Manufacturing-Intern_R-29532"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Intern"
@@ -7543,6 +7543,16 @@
    "https://baxter.wd1.myworkdayjobs.com/baxter"
   ],
   "ids": {
+   "JR-207560": {
+    "aliases": [
+     "/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1"
+    ],
+    "first_seen": "2026-12-04 17:26 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Skaneateles, NY",
+    "posted_raw": "Posted Today",
+    "title": "Associate Data Scientist Co-op"
+   },
    "JR-211010": {
     "aliases": [
      "/job/Skaneateles-NY/Co-op-Engineering-R-D_JR-211010-2"
@@ -24459,10 +24469,10 @@
      "/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1"
     ],
     "first_seen": "2026-11-23 15:55 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Spring, Texas, United States of America",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Personal Systems Engineering Internship"
    },
    "UNI4241": {
@@ -37212,7 +37222,7 @@
      "/job/So-Paulo-So-Paulo---Brasil/Internship-Program---Talent-Pipeline_R00210013-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship Program – Talent Pipeline"
@@ -37232,7 +37242,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/IS-IT-Intern---Summer-2027---Franklin--TN_R00214212"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IS/IT Intern - Summer 2027 - Franklin, TN"
@@ -37242,7 +37252,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/IT-Collaboration-Tools-Intern---Summer-2027---Franklin--TN_R00214213"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Collaboration Tools Intern - Summer 2027 - Franklin, TN"
@@ -37252,7 +37262,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/EA---Cloud-Intern---Summer-2027---Franklin--TN_R00214214"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "EA & Cloud Intern - Summer 2027 - Franklin, TN"
@@ -37262,7 +37272,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Digital-Products---AI-Strategy-Intern---Summer-2027---Franklin--TN_R00214215"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Digital Products & AI Strategy Intern - Summer 2027 - Franklin, TN"
@@ -37272,7 +37282,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Digital-Business-Operations-Intern---Summer-2027---Franklin--TN_R00214216"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Digital Business Operations Intern - Summer 2027 - Franklin, TN"
@@ -37282,7 +37292,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/SAP-Platform-Intern--Finance-Purchasing----Summer-2027---Franklin--TN_R00214217"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "SAP Platform Intern - Summer 2027 - Franklin, TN"
@@ -37292,7 +37302,7 @@
      "/job/Farmington-Hills-Michigan---United-States-of-America/AI-Agent-Architect---Summer-2027---Farmington-Hills--MI_R00214218"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Farmington Hills, Michigan - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Agent Architect Intern - Summer 2027 - Farmington Hills, MI"
@@ -37302,7 +37312,7 @@
      "/job/Irving-Texas---United-States-of-America/AI-Intern---Summer-2027---Dallas--TX-or-Franklin--TN_R00214219"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Intern - Summer 2027 - Dallas, TX or Franklin, TN"
@@ -37312,7 +37322,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Corporate-Security-Intern---Summer-2027---Franklin--TN_R00214220"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Corporate Security Intern - Summer 2027 - Franklin, TN"
@@ -37322,7 +37332,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Sustainability-and-Philanthropy-Intern---Summer-2027---Franklin--TN_R00214221"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Sustainability and Philanthropy Intern - Summer 2027 - Franklin, TN"
@@ -37332,7 +37342,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/NMAC-Sales-Ops-Intern---Summer-2027---Franklin--TN_R00214222"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "NMAC Sales Ops Intern - Summer 2027 - Franklin, TN"
@@ -37342,7 +37352,7 @@
      "/job/Irving-Texas---United-States-of-America/Credit-Risk-Analytics-Intern---Summer-2027---Irving--TX_R00214224"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Irving, Texas - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Credit Risk Analytics Intern - Summer 2027 - Irving, TX"
@@ -37352,7 +37362,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Applied-AI---Business-Innovation-Intern---Summer-2027---Franklin--TN_R00214225"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Applied AI & Business Innovation Intern - Summer 2027 - Franklin, TN"
@@ -37362,7 +37372,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Aftersales-Business-Planning-Intern---Summer-2027---Franklin--TN_R00214226"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Aftersales Business Planning Intern - Summer 2027 - Franklin, TN"
@@ -37372,7 +37382,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/National-and-Regional-Carflow-Intern---Summer-2027---Franklin--TN_R00214227"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "National and Regional Carflow Intern - Summer 2027 - Franklin, TN"
@@ -37382,7 +37392,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Retail-Market-Performance---Summer-2027---Franklin--TN_R00214228"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Retail Market Performance Intern - Summer 2027 - Franklin, TN"
@@ -37402,7 +37412,7 @@
      "/job/Aurora-Illinois---United-States-of-America/Marketing-and-Sales-Intern---Summer-2027---Aurora--IL_R00214230"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Aurora, Illinois - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Marketing and Sales Intern - Summer 2027 - Aurora, IL"
@@ -37412,7 +37422,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/INFINITI-Sales-Operations-Intern---Franklin--TN---Summer-2027_R00214231"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "INFINITI Sales Operations Intern - Franklin, TN - Summer 2027"
@@ -37422,7 +37432,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/External-Reporting-Accounting-Intern---Summer-2027---Franklin--TN_R00214232"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "External Reporting Accounting Intern - Summer 2027 - Franklin, TN"
@@ -37432,9 +37442,9 @@
      "/job/Franklin-Tennessee---United-States-of-America/Treasury-Cash-Management-Intern---Summer-2027---Franklin--TN_R00214233"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Treasury Cash Management Intern - Summer 2027 - Franklin, TN"
    },
    "R00214234": {
@@ -37442,7 +37452,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Treasury-Capital-Markets-Intern---Summer-2027---Frankin--TN_R00214234"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Treasury Capital Markets Intern - Summer 2027 - Frankin, TN"
@@ -37452,7 +37462,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Treasury-Intern---Summer-2027---Franklin--HQ_R00214235"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Treasury Intern - Summer 2027 - Franklin, HQ"
@@ -37462,7 +37472,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/R-D-Tax-Credit-Intern---Summer-2027---Franklin--TN_R00214236"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "R&D Tax Credit Intern - Summer 2027 - Franklin, TN"
@@ -37472,7 +37482,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Tax-Technology-Intern---Summer-2027---Franklin--TN_R00214237"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Tax Technology Intern - Summer 2027 - Franklin, TN"
@@ -37482,7 +37492,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Finance-Intern---Summer-2027---Franklin--TN_R00214238"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Finance Intern - Summer 2027 - Franklin, TN"
@@ -37492,7 +37502,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Finance-Intern---Summer-2027---Franklin--TN_R00214239"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Finance Intern - Summer 2027 - Franklin, TN"
@@ -37502,7 +37512,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Finance-Transformation-Intern---Summer-2027---Franklin--TN_R00214240"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Finance Transformation Intern - Summer 2027 - Franklin, TN"
@@ -37512,7 +37522,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Financial-AI-Engineering-Intern---Summer-2027---Franklin--TN_R00214241"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Financial AI Engineering Intern - Summer 2027 - Franklin, TN"
@@ -37522,7 +37532,7 @@
      "/job/Atlanta-Georgia---United-States-of-America/INFINITI-South-Region-Intern---Summer-2027---Atlanta--GA_R00214242"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Atlanta, Georgia - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "INFINITI South Region Intern - Summer 2027 - Atlanta, GA"
@@ -37532,7 +37542,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Dealer---Field-Training-Intern---Summer-2027---Franklin--TN_R00214243"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Dealer & Field Training Intern - Summer 2027 - Franklin, TN"
@@ -37542,7 +37552,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Customer-Journey-and-Strategy-Intern---Summer-2027---Franklin--TN_R00214244"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Customer Journey and Strategy Intern - Summer 2027 - Franklin, TN"
@@ -37552,7 +37562,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Pricing-and-Cross-Car-Line-Analytics-Intern---Franklin--TN---Summer-2027_R00214245"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Pricing and Cross Car Line Analytics Intern - Franklin, TN - Summer 2027"
@@ -37562,7 +37572,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Marketing-Intern---Franklin--TN---Summer-2027_R00214246"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Marketing Intern - Franklin, TN - Summer 2027"
@@ -37592,7 +37602,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Data-Science-Intern---Summer-2027---Franklin--TN_R00214250"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Data Science Intern - Summer 2027 - Franklin, TN"
@@ -37602,7 +37612,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/New-Model-Tech-Quality-Validation-Engineer-Intern---Summer-2027---Smyrna--TN_R00214251"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "New Model Tech Quality Validation Engineer Intern - Summer 2027 - Smyrna, TN"
@@ -37612,7 +37622,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/NMAC-Marketing-Communications-Intern---Summer-2027---Franklin--TN_R00214252"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "NMAC Marketing Communications Intern - Summer 2027 - Franklin, TN"
@@ -37622,7 +37632,7 @@
      "/job/Canton-Mississippi---United-States-of-America/Body-Engineering-Intern---Summer-2027---Canton--MS_R00214253"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Canton, Mississippi - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Body Engineering Intern - Summer 2027 - Canton, MS"
@@ -37632,7 +37642,7 @@
      "/job/Canton-Mississippi---United-States-of-America/Paint-Engineering-Intern---Summer-2027---Canton--MS_R00214254"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Canton, Mississippi - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Paint Engineering Intern - Summer 2027 - Canton, MS"
@@ -37642,7 +37652,7 @@
      "/job/Canton-Mississippi---United-States-of-America/Trim---Chassis-Manufacturing-Engineering-Intern---Summer-2027---Canton--MS_R00214255"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Canton, Mississippi - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Trim & Chassis Manufacturing Engineering Intern - Summer 2027 - Canton, MS"
@@ -37652,7 +37662,7 @@
      "/job/Canton-Mississippi---United-States-of-America/Industrial-Engineering-Intern---Summer-2027---Canton--MS_R00214256"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Canton, Mississippi - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Industrial Engineering Intern - Summer 2027 - Canton, MS"
@@ -37662,7 +37672,7 @@
      "/job/Canton-Mississippi---United-States-of-America/Maintenance-Engineering-Intern---Summer-2027---Canton--MS_R00214257"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Canton, Mississippi - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Engineering Intern - Summer 2027 - Canton, MS"
@@ -37672,7 +37682,7 @@
      "/job/Canton-Mississippi---United-States-of-America/Integrated-Material-Flow-Intern---Summer-2027---Canton--MS_R00214258"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Canton, Mississippi - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Integrated Material Flow Intern - Summer 2027 - Canton, MS"
@@ -37682,7 +37692,7 @@
      "/job/Canton-Mississippi---United-States-of-America/Mechanical---Electrical-Engineer-Intern---Summer-2027---Canton--MS_R00214259"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Canton, Mississippi - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechanical & Electrical Engineer Intern - Summer 2027 - Canton, MS"
@@ -37692,7 +37702,7 @@
      "/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00214260"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Machine Learning Research Perception Intern - Spring 2027 - Santa Clara, CA"
@@ -37702,7 +37712,7 @@
      "/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Mapping-Intern---Spring-2027---Santa-Clara--CA_R00214261"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Machine Learning Research Mapping Intern - Spring 2027 - Santa Clara, CA"
@@ -37712,7 +37722,7 @@
      "/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Prediction-and-Planning-Intern---Spring-2027---Santa-Clara--CA_R00214262"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Machine Learning Research Prediction and Planning Intern - Spring 2027 - Santa Clara, CA"
@@ -37722,7 +37732,7 @@
      "/job/Santa-Clara-California---United-States-of-America/AI-Autonomous-Driving-Verification---Validation-Intern---Summer-2027---Santa-Clara--CA_R00214263"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Autonomous Driving Verification & Validation Intern - Summer 2027 - Santa Clara, CA"
@@ -37732,7 +37742,7 @@
      "/job/Santa-Clara-California---United-States-of-America/AV-Mechanical-Engineering-Intern---Spring-2027---Santa-Clara--CA_R00214264"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AV Mechanical Engineering Intern - Spring 2027 - Santa Clara, CA"
@@ -37742,7 +37752,7 @@
      "/job/Santa-Clara-California---United-States-of-America/Computational-Material-Science-Intern---Spring-2027---Santa-Clara--CA_R00214265"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Computational Material Science Intern - Spring 2027 - Santa Clara, CA"
@@ -37752,7 +37762,7 @@
      "/job/Santa-Clara-California---United-States-of-America/Battery-Experimental-Intern---Summer-2027---Santa-Clara--CA_R00214266"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Battery Experimental Intern - Summer 2027 - Santa Clara, CA"
@@ -37762,7 +37772,7 @@
      "/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Robotics Research Intern - Summer 2027 - Santa Clara, CA"
@@ -37782,7 +37792,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Connected-Car-Business-Development-Intern---Summer-2027---Franklin--TN_R00214270"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Connected Car Business Development Intern - Summer 2027 - Franklin, TN"
@@ -37792,7 +37802,7 @@
      "/job/Santa-Clara-California---United-States-of-America/Research-Application-Intern---Summer-2027---Santa-Clara--CA_R00214271"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Research Application Intern - Summer 2027 - Santa Clara, CA"
@@ -37812,7 +37822,7 @@
      "/job/Decherd-Tennessee---United-States-of-America/Facilities-Engineering-Intern---Summer-2027---Decherd--TN_R00214273"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Decherd, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Facilities Engineering Intern - Summer 2027 - Decherd, TN"
@@ -37822,7 +37832,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Maintenance-Engineer-Intern---Summer-2027---Smyrna--TN_R00214274"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Engineer Intern - Summer 2027 - Smyrna, TN"
@@ -37832,7 +37842,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Purchasing-Critical-Minerals-Intern---Summer-2027---Franklin--TN_R00214276"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Purchasing Critical Minerals Intern - Summer 2027 - Franklin, TN"
@@ -37851,7 +37861,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Purchasing-Aftersales-Intern---Summer-2027---Franklin--TN_R00214278"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Purchasing Aftersales Intern - Summer 2027 - Franklin, TN"
@@ -37861,7 +37871,7 @@
      "/job/Farmington-Hills-Michigan---United-States-of-America/Exterior-Trim-Purchasing-Intern---Summer-2027---Farmington-Hills--MI_R00214280"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "loc": "Farmington Hills, Michigan - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Exterior Trim Purchasing Intern - Summer 2027 - Farmington Hills, MI"
@@ -37871,7 +37881,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Purchasing-Project-Management-Intern---Summer-2027---Franklin--TN_R00214281"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Purchasing Project Management Intern - Summer 2027 - Franklin, TN"
@@ -37881,7 +37891,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Purchasing-Transformation-Intern---Summer-2027---Franklin--TN_R00214282"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Purchasing Transformation Intern - Summer 2027 - Franklin, TN"
@@ -37891,7 +37901,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Industrial-Engineering-Intern---Summer-2027---Smyrna--TN_R00214284"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Industrial Engineering Intern - Summer 2027 - Smyrna, TN"
@@ -37901,7 +37911,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Process-Engineering-Intern---Summer-2027---Smyrna--TN_R00214285"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Process Engineering Intern - Summer 2027 - Smyrna, TN"
@@ -37911,7 +37921,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/New-Model-Plastics-BDM-Engineer-Intern---Summer-2027---Smyrna--TN_R00214286"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "New Model Plastics BDM Engineer Intern - Summer 2027 - Smyrna, TN"
@@ -37921,7 +37931,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Current-Model-Paint-Engineering---Summer-2027---Smyrna--TN_R00214287"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Current Model Paint Engineering Intern - Summer 2027 - Smyrna, TN"
@@ -37931,7 +37941,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Supplier-Management-Engineering--SME--Intern---Summer-2027---Smyrna--TN_R00214288"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Supplier Management Engineering (SME) Intern - Summer 2027 - Smyrna, TN"
@@ -37941,7 +37951,7 @@
      "/job/Decherd-Tennessee---United-States-of-America/Raw-Materials-Engineering-Intern---Summer-2027---Decherd--TN_R00214290"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Decherd, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Raw Materials Engineering Intern - Summer 2027 - Decherd, TN"
@@ -37951,7 +37961,7 @@
      "/job/Decherd-Tennessee---United-States-of-America/QA-Dyno-Assembly-Engineer-Intern---Summer-2027---Decherd--TN_R00214292"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Decherd, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "QA Dyno/Assembly Engineer Intern - Summer 2027 - Decherd, TN"
@@ -37961,7 +37971,7 @@
      "/job/Decherd-Tennessee---United-States-of-America/Machining-Reliability-Intern---Summer-2027---Decherd--TN_R00214293"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Decherd, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Machining Reliability Intern - Summer 2027 - Decherd, TN"
@@ -37971,7 +37981,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/RPP-Supply-Planning-Intern---Summer-2027---Franklin--TN_R00214294"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "RPP Supply Planning Intern - Summer 2027 - Franklin, TN"
@@ -37981,7 +37991,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Inbound-Logistics-Intern---Summer-2027---Smyrna--TN_R00214295"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Inbound Logistics Intern - Summer 2027 - Smyrna, TN"
@@ -37991,7 +38001,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Cross-Car-Line-Feature-Strategy-Intern---Summer-2027---Franklin--TN_R00214296"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Cross Car Line Feature Strategy Intern - Summer 2027 - Franklin, TN"
@@ -38001,7 +38011,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Product-Planning-Intern---Summer-2027---Franklin--TN_R00214297"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Product Planning Intern - Summer 2027 - Franklin, TN"
@@ -38011,7 +38021,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Product-Planning---Summer-2027---Franklin--TN_R00214298"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Product Planning Intern - Summer 2027 - Franklin, TN"
@@ -38021,7 +38031,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Talent-Management-Intern---Summer-2027---Franklin--TN_R00214299"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Talent Management Intern - Summer 2027 - Franklin, TN"
@@ -38041,7 +38051,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/People-Analytics-Intern---Summer-2027---Franklin--TN_R00214301"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "People Analytics Intern - Summer 2027 - Franklin, TN"
@@ -38051,7 +38061,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Robotics-Programmer-Intern---Summer-2027---Smyrna--TN_R00214302"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Robotics Programmer Intern - Summer 2027 - Smyrna, TN"
@@ -38061,7 +38071,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Physical-AI-Manufacturing-Intern---Summer-2027---Smyrna--TN_R00214526"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Physical AI Manufacturing Intern - Summer 2027 - Smyrna, TN"
@@ -38071,7 +38081,7 @@
      "/job/Decherd-Tennessee---United-States-of-America/Process-Engineering-Intern---Summer-2027---Decherd--TN_R00214742"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Decherd, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Process Engineering Intern - Summer 2027 - Decherd, TN"
@@ -38081,7 +38091,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Industrial-Engineering-Intern---Summer-2027---Smyrna--TN_R00214872"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Industrial Engineering Intern - Summer 2027 - Smyrna, TN"
@@ -38091,7 +38101,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Cyber-Security-Intern---Summer-2027---Smyrna--TN_R00214879"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Cyber Security Intern - Summer 2027 - Smyrna, TN"
@@ -38111,7 +38121,7 @@
      "/job/Decherd-Tennessee---United-States-of-America/Manufacturing-Digital-Data-Intern---Summer-2027---Decherd--TN_R00214881"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Decherd, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Digital Data Intern - Summer 2027 - Decherd, TN"
@@ -38121,7 +38131,7 @@
      "/job/Canton-Mississippi---United-States-of-America/Systems-Engineer-Intern---Summer-2027---Canton--MS_R00214882"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Canton, Mississippi - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Systems Engineer Intern - Summer 2027 - Canton, MS"
@@ -38131,7 +38141,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Facilities-Engineering-Intern---Summer-2027---Smyrna--TN_R00215063"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Facilities Engineering Intern - Summer 2027 - Smyrna, TN"
@@ -38141,7 +38151,7 @@
      "/job/Smyrna-Tennessee---United-States-of-America/Data-Science-Intern---Summer-2027---Smyrna--TN_R00215331"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Smyrna, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Data Science Intern - Summer 2027 - Smyrna, TN"
@@ -38151,7 +38161,7 @@
      "/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00215332"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Machine Learning Research Perception Intern - Spring 2027 - Santa Clara, CA"
@@ -38171,9 +38181,9 @@
      "/job/Santa-Clara-California---United-States-of-America/Battery-Modeling-Intern---Santa-Clara--CA---Spring-2027_R00216727"
     ],
     "first_seen": "2026-11-17 21:44 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Battery Modeling Intern - Santa Clara, CA - Spring 2027"
    }
   },
@@ -54516,6 +54526,16 @@
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
+   "JR-15119": {
+    "aliases": [
+     "/job/Pine-Brook-New-Jersey/XMLNAME-2027-Construction-Project-Management-Intern_JR-15119-1"
+    ],
+    "first_seen": "2026-12-04 17:26 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Pine Brook, New Jersey",
+    "posted_raw": "Posted Today",
+    "title": "2027 Construction Project Management Intern"
+   },
    "JR-15131": {
     "aliases": [
      "/job/Davidson-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15131-1"
@@ -56876,6 +56896,16 @@
     "loc": "Irving, Texas",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Performance Excellence Operations Intern"
+   },
+   "40017120": {
+    "aliases": [
+     "/job/Irving-Texas/Intern_40017120"
+    ],
+    "first_seen": "2026-12-04 17:26 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Irving, Texas",
+    "posted_raw": "Posted Today",
+    "title": "Intern"
    }
   },
   "seeded": true
