@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 355 of 536 companies (8 more waiting out a rate limit)
+Working: 360 of 536 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -231,11 +231,11 @@ Working: 355 of 536 companies (8 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Boston Dynamics | ✅ ok | workday | 7 | cache |
 | Medtronic | ✅ ok | workday | 0 | config |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | NVIDIA | ✅ ok | workday | 3 | config |
-| Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson & Johnson | ✅ ok | workday | 0 | config |
 | Abbott | ✅ ok | workday | 2 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
@@ -271,7 +271,7 @@ Working: 355 of 536 companies (8 more waiting out a rate limit)
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 1 | cache |
 | Cooper Standard | ✅ ok | workday | 0 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
@@ -292,13 +292,13 @@ Working: 355 of 536 companies (8 more waiting out a rate limit)
 | X-energy | ✅ ok | workday | 2 | cache |
 | Trane Technologies | ✅ ok | workday | 1 | config |
 | Carrier | ✅ ok | workday | 0 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 2 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Intel | ✅ ok | workday | 2 | config |
 | Micron | ✅ ok | workday | 0 | cache |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson Controls | ✅ ok | workday | 1 | config |
 | Otis | ✅ ok | workday | 0 | found on careers page |
 | Generac | ✅ ok | workday | 5 | config |
 | Toro | ✅ ok | workday | 2 | cache |
