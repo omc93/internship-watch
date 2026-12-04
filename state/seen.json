@@ -4730,7 +4730,7 @@
      "/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000693018"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "CAN Kanata (2), ON - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -4770,7 +4770,7 @@
      "/job/Troy-MI---USA/Production-Control-and-Logistics-Intern_J000702907"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Troy, MI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Production Control and Logistics Intern"
@@ -4780,7 +4780,7 @@
      "/job/Troy-MI---USA/Quality-Engineering-Intern_J000702994"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Troy, MI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Quality Engineering Intern"
@@ -5153,7 +5153,7 @@
      "/job/Warren-OH---USA/Mechanical-Engineering-Intern---Tooling_J000704864"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Warren, OH - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechanical Engineering Intern - Tooling"
@@ -13375,6 +13375,17 @@
     "posted_first": "2026-12-01",
     "posted_raw": "Posted 3 Days Ago",
     "title": "Process Engineering Intern"
+   },
+   "27062": {
+    "aliases": [
+     "/job/Reading-PA/Mechanical-Engineering-Intern_27062"
+    ],
+    "first_seen": "2026-12-04 17:57 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Reading, PA",
+    "posted_first": "2026-12-04",
+    "posted_raw": "Posted Today",
+    "title": "Mechanical Engineering Intern"
    }
   },
   "seeded": true
@@ -20794,9 +20805,9 @@
      "/job/Waukesha/Operations-Management-Leadership-Program---Internship_R4046211-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-12-04",
     "loc": "11 Locations",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted Today",
     "title": "Operations Management Leadership Program - Internship"
    },
    "R4046817": {
@@ -26023,6 +26034,14 @@
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02",
     "title": "Engineering Intern Summer 2027 - HSC"
+   },
+   "120875": {
+    "first_seen": "2026-12-04 17:57 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "LaPorte, IN, United States",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04",
+    "title": "Product Engineer Co-Op"
    },
    "120892": {
     "first_seen": "2026-12-03 21:57 UTC",
@@ -33360,9 +33379,9 @@
      "/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--Dry-Etch_JR107326"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Intern - Process Development Engineer, Dry Etch"
    },
    "JR107330": {
@@ -33370,7 +33389,7 @@
      "/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--3D-DRAM-Dry-Etch_JR107330"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Process Development Engineer, 3D DRAM Dry Etch"
@@ -33390,7 +33409,7 @@
      "/job/Boise-ID---Main-Site/Intern---Photolithography-Process_JR107508"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Photolithography Process"
@@ -33400,7 +33419,7 @@
      "/job/Boise-ID---Main-Site/Intern---EUV-Lithography_JR107843"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - EUV Lithography"
@@ -33410,7 +33429,7 @@
      "/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--3D-DRAM-CMP_JR107848"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Process Development Engineer, 3D DRAM CMP"
@@ -33420,9 +33439,9 @@
      "/job/Boise-ID---Main-Site/Intern---EUV---Materials-Lithography_JR108053"
     ],
     "first_seen": "2026-11-19 18:50 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Intern - EUV & Materials Lithography"
    },
    "JR108468": {
@@ -33449,7 +33468,7 @@
      "/job/Boise-ID---ID1/DOW-SkillsBridge-Intern---Semiconductor-Equipment-Technician_JR108935"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "DOW SkillsBridge Intern – Semiconductor Equipment Technician"
@@ -33459,7 +33478,7 @@
      "/job/Boise-ID---Main-Site/Intern---Realtime-Defect-Analysis--RDA--Yield-Technology_JR109054"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Realtime Defect Analysis (RDA) Yield Technology"
@@ -33469,7 +33488,7 @@
      "/job/Boise-ID---Main-Site/Intern---Yield-Technology-Equipment_JR109069"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Yield Technology Equipment"
@@ -33479,7 +33498,7 @@
      "/job/San-Jose-CA/Intern---CDBU-Marketing_JR109697"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "San Jose, CA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - CDBU Marketing"
@@ -33489,7 +33508,7 @@
      "/job/Richardson-TX/Intern---Design-Engineer--HBM_JR110452"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Richardson, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Design Engineer, HBM"
@@ -33499,9 +33518,9 @@
      "/job/Boise-ID---ID1/Intern---Category-Supply-Management_JR110644"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - ID1",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Intern - Category Supply Management"
    },
    "JR110876": {
@@ -33509,7 +33528,7 @@
      "/job/Albany-NY/Intern---Semiconductor-Research---Technology-Development_JR110876"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Albany, NY",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Semiconductor Research & Technology Development"
@@ -33528,7 +33547,7 @@
      "/job/Taichung---Fab-16-Taiwan/XMLNAME-2027-Semester-Internship_JR110924"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "4 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Semester Internship"
@@ -33538,7 +33557,7 @@
      "/job/Boise-ID---ID1/Intern--Equipment-Technician_JR111002"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Technician, Fab Equipment"
@@ -33559,7 +33578,7 @@
     "first_seen": "2026-12-01 17:17 UTC",
     "last_seen": "2026-12-04",
     "loc": "Minneapolis, MN",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - ASIC Validation"
    },
    "JR112005": {
@@ -33567,7 +33586,7 @@
      "/job/Boise-ID---ID1/Intern--Technician--Process_JR112005"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - ID1",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern- Technician, Process"
@@ -33587,7 +33606,7 @@
      "/job/Richardson-TX/Intern-Design-Engineer---HIG-HBM_JR112516"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Richardson, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern Design Engineer - HIG HBM"
@@ -33606,7 +33625,7 @@
      "/job/Richardson-TX/Intern---Design-Engineer--HBM_JR112545"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Richardson, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Design Engineer, HBM"
@@ -33616,7 +33635,7 @@
      "/job/Boise-ID---North-Office/Intern---Procurement-Cost-Analyst_JR112690"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - North Office",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern – Procurement Cost Analyst"
@@ -33654,7 +33673,7 @@
      "/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Folsom, CA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Next Gen HBM Platform Arch"
@@ -33664,7 +33683,7 @@
      "/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - DRAM ARCHITECTURE"
@@ -33683,7 +33702,7 @@
      "/job/Boise-ID---Main-Site/Intern---Compute-System-Compatibility-Engineer_JR113627"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Compute System Compatibility Engineer"
@@ -33693,9 +33712,9 @@
      "/job/Boise-ID---Main-Site/Intern---SSD-Architecture-Modeling_JR113803"
     ],
     "first_seen": "2026-11-24 19:51 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Intern - SSD Architecture Modeling"
    },
    "JR113941": {
@@ -33713,7 +33732,7 @@
      "/job/Boise-ID---Main-Site/Intern---SMAI-Probe-AI-Engineer_JR114094"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - SMAI Probe AI Engineer"
@@ -33723,9 +33742,9 @@
      "/job/Boise-ID---Main-Site/Intern---Enterprise-SSD-Architecture_JR114108"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Intern - Enterprise SSD Architecture"
    },
    "JR114109": {
@@ -33752,9 +33771,9 @@
      "/job/Longmont-MAX--Office-CO/Intern---SSD-Hardware-Engineering_JR114232"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Longmont-MAX- Office, CO",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Intern - SSD Hardware Engineering"
    },
    "JR114300": {
@@ -33772,7 +33791,7 @@
      "/job/Boise-ID---ID1/Intern---ID1-ATE-PI-Engineer_JR114304"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - ID1",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - ID1 ATE PI Engineer"
@@ -33782,9 +33801,9 @@
      "/job/Boise-ID---ID1/Intern---Yield-Enhancement--Engineer_JR114471"
     ],
     "first_seen": "2026-11-18 14:58 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - ID1",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "Intern - Yield Enhancement Engineer"
    },
    "JR114535": {
@@ -33801,7 +33820,7 @@
      "/job/Boise-ID---ID1/Intern--YE-Physical-Failure-Analysis-Engineer_JR114537"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - ID1",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern- YE Physical Failure Analysis Engineer"
@@ -33820,7 +33839,7 @@
      "/job/Longmont-MAX--Office-CO/Intern---SSD-Firmware---CICD_JR114542"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Longmont-MAX- Office, CO",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - SSD Firmware - CICD"
@@ -33830,7 +33849,7 @@
      "/job/Boise-ID---ID1/Intern---Process-Integration-Engineer_JR114654"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - ID1",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Process Integration Engineer"
@@ -33840,7 +33859,7 @@
      "/job/Manassas-VA----Fab-6/Intern---Fab-Equipment-Maintenance-Technician_JR114722"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Manassas, VA - Fab 6",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Fab Equipment Maintenance Technician"
@@ -33859,7 +33878,7 @@
      "/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Semiconductor Global Category Supplier Management"
@@ -33888,7 +33907,7 @@
      "/job/Richardson-TX/Intern---SMS-Pathfinding-Engineering_JR115034"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Richardson, TX",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - SMS Pathfinding Engineering"
@@ -33898,7 +33917,7 @@
      "/job/Boise-ID---Main-Site/Intern---Process-Safety-Engineer_JR115035"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Process Safety Engineer"
@@ -33954,7 +33973,7 @@
      "/job/Boise-ID---Main-Site/Intern---RDA-Application-Engineer_JR115353"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - RDA Application Engineer"
@@ -33991,9 +34010,9 @@
      "/job/Boise-ID---Main-Site/Intern---Process-Integration--Advanced-Packaging_JR115379"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Process Integration, Advanced Packaging"
    },
    "JR115380": {
@@ -34001,9 +34020,9 @@
      "/job/Boise-ID---Main-Site/Intern---Process-Integration--Advanced-Packaging_JR115380"
     ],
     "first_seen": "2026-11-17 19:04 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Intern - Process Integration, Advanced Packaging"
    },
    "JR115691": {
@@ -34011,9 +34030,9 @@
      "/job/Boise-ID---ID1/Intern---Metrology-Applications_JR115691"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - ID1",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Intern - Metrology Applications"
    },
    "JR115692": {
@@ -34021,7 +34040,7 @@
      "/job/Boise-ID---Main-Site/Intern---Technical-Program-Manager--Program-Management-Office--PMO-_JR115692"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Technical Program Manager, Program Management Office (PMO)"
@@ -34031,9 +34050,9 @@
      "/job/Boise-ID---Main-Site/Intern---Corporate-Development_JR115817"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "2 Locations",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Intern - Corporate Development"
    },
    "JR115864": {
@@ -34079,7 +34098,7 @@
      "/job/Boise-ID---North-Office/Intern---Strategic-Category-Analyst_JR115962"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - North Office",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Strategic Category Analyst"
@@ -34098,7 +34117,7 @@
      "/job/Boise-ID---North-Office/Intern---Front-End-Materials-Category-Supplier-Manager--CSM-_JR116161"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - North Office",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Front End Materials Category Supplier Manager (CSM)"
@@ -34108,7 +34127,7 @@
      "/job/Boise-ID---Main-Site/Intern---HVM-Area-Manufacturing-Engineer--AME-_JR116168"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - HVM Area Manufacturing Engineer (AME)"
@@ -34146,9 +34165,9 @@
      "/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871"
     ],
     "first_seen": "2026-11-30 00:47 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Intern - Product Development AI"
    },
    "JR116993": {
@@ -34195,9 +34214,9 @@
      "/job/Manassas-VA----Fab-6/DRAM-PE-Intern_JR117440"
     ],
     "first_seen": "2026-11-23 17:14 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Manassas, VA - Fab 6",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Intern - DRAM PE"
    },
    "JR117444": {
@@ -34217,7 +34236,7 @@
     "first_seen": "2026-12-01 23:11 UTC",
     "last_seen": "2026-12-04",
     "loc": "Boise, ID - ID1",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "INTERN - ATE PROCESS ENGINEER ID1"
    },
    "JR117487": {
@@ -34227,7 +34246,7 @@
     "first_seen": "2026-12-01 23:11 UTC",
     "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - ID1 ATE PH PROCESS"
    },
    "JR117498": {
@@ -34237,7 +34256,7 @@
     "first_seen": "2026-12-01 23:11 UTC",
     "last_seen": "2026-12-04",
     "loc": "Boise, ID - ID1",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "INTERN - ATE PROCESS ENGINEER ID1"
    },
    "JR118093": {
@@ -34287,7 +34306,7 @@
     "first_seen": "2026-12-02 01:09 UTC",
     "last_seen": "2026-12-04",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - Mask Technology"
    }
   },
@@ -50214,8 +50233,9 @@
      "/job/Kalamazoo-Michigan/Summer-2027-Internship---Manufacturing-Engineering---Michigan_R572595"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-19",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-04",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
     "title": "Summer 2027 Internship - Manufacturing Engineering - Michigan"
    },
    "R572599": {
@@ -55452,6 +55472,16 @@
     "posted_first": "2026-11-16",
     "posted_raw": "2026-11-16T00:00:00.000+0000",
     "title": "2027 Accounting and Finance Intern"
+   },
+   "JR-7606": {
+    "aliases": [
+     "/job/Davidson-North-Carolina/XMLNAME-2027-Information-Technology-Intern_JR-7606-1"
+    ],
+    "first_seen": "2026-12-04 17:57 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "3 Locations",
+    "posted_raw": "Posted Today",
+    "title": "2027 Information Technology Intern"
    },
    "JR-8542": {
     "aliases": [
