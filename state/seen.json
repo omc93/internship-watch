@@ -6493,7 +6493,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -6531,7 +6531,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -6544,7 +6544,7 @@
     "last_seen": "2026-12-04",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -6555,7 +6555,7 @@
     "last_seen": "2026-12-04",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -6566,7 +6566,7 @@
     "last_seen": "2026-12-04",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -6577,7 +6577,7 @@
     "last_seen": "2026-12-04",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "https://jobs.bd.com/en/job/columbus/controls-tech-intern/159/102302041376": {
@@ -39132,6 +39132,17 @@
     "posted_raw": "Posted Yesterday",
     "title": "2027 Test Engineer Intern - Sykesville MD"
    },
+   "R10262872": {
+    "aliases": [
+     "/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10262872"
+    ],
+    "first_seen": "2026-12-04 15:40 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "United States-Illinois-Rolling Meadows",
+    "posted_first": "2026-12-04",
+    "posted_raw": "Posted Today",
+    "title": "2027 Test Engineer Intern - Rolling Meadows IL"
+   },
    "R10262873": {
     "aliases": [
      "/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873"
@@ -55438,6 +55449,36 @@
     "loc": "Waterloo, Wisconsin",
     "posted_raw": "Posted 7 Days Ago",
     "title": "AI QA Engineer Internship"
+   },
+   "Trek116085": {
+    "aliases": [
+     "/job/Waterloo-Wisconsin/Software-Delivery-Intern_Trek116085"
+    ],
+    "first_seen": "2026-12-04 15:40 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Waterloo, Wisconsin",
+    "posted_raw": "Posted Today",
+    "title": "Software Delivery Intern"
+   },
+   "Trek116087": {
+    "aliases": [
+     "/job/Waterloo-Wisconsin/IT-Security-Intern_Trek116087"
+    ],
+    "first_seen": "2026-12-04 15:40 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Waterloo, Wisconsin",
+    "posted_raw": "Posted Today",
+    "title": "IT Security Intern"
+   },
+   "Trek116088": {
+    "aliases": [
+     "/job/Waterloo-Wisconsin/AI-Automation-Initiatives-Intern_Trek116088"
+    ],
+    "first_seen": "2026-12-04 15:40 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Waterloo, Wisconsin",
+    "posted_raw": "Posted Today",
+    "title": "AI Automation Initiatives Intern"
    }
   },
   "seeded": true
