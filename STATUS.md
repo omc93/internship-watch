@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 347 of 536 companies (17 more waiting out a rate limit)
+Working: 351 of 536 companies (13 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -236,7 +236,7 @@ Working: 347 of 536 companies (17 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | GE Aerospace | ✅ ok | workday | 0 | config |
 
 ## Robotics & autonomous vehicles
@@ -250,7 +250,7 @@ Working: 347 of 536 companies (17 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Xylem | ✅ ok | workday | 1 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | Hexcel | ✅ ok | workday | 1 | cache |
 
 ## Aerospace, space & defense
@@ -275,7 +275,7 @@ Working: 347 of 536 companies (17 more waiting out a rate limit)
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
 | BAE Systems | ✅ ok | phenom | 7 | config |
 | Bell Flight | ✅ ok | taleo | 1 | config |
-| Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Blue Origin | ✅ ok | workday | 0 | config |
 | Bombardier | ✅ ok | successfactors | 33 | config |
 | Castelion | ✅ ok | html | 8 | config |
 | CesiumAstro | ✅ ok | lever | 13 | cache |
@@ -570,7 +570,7 @@ Working: 347 of 536 companies (17 more waiting out a rate limit)
 | Moog | ✅ ok | workday | 2 | cache |
 | Northrop Grumman | ✅ ok | workday | 4 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 3 | cache |
-| Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Space | ✅ ok | workday | 11 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
 | Rolls-Royce | ✅ ok | workday | 0 | config |
