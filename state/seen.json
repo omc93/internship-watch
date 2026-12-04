@@ -2116,7 +2116,7 @@
     "last_seen": "2026-12-04",
     "loc": "San Diego, CA",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Mechanical Engineering Intern -Titan"
    },
    "9217": {
@@ -2830,10 +2830,11 @@
      "/job/Bangkok-Area/Internship-Student_JR10458161"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Bangkok Area",
-    "posted_raw": "Posted 19 Days Ago",
-    "title": "Internship Student"
+    "posted_raw": "Posted Today",
+    "title": "Internship Student - Illustrator",
+    "updated_seen": "2026-12-04"
    },
    "JR10458424": {
     "aliases": [
@@ -2900,7 +2901,7 @@
     "first_seen": "2026-12-03 23:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "Mukilteo, WA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Summer Internship - Mechanical Engineering"
    },
    "JR10460725": {
@@ -3406,7 +3407,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "2027 Summer Intern - Multi-Family Sales & Business Development",
     "updated_seen": "2026-11-20"
    },
@@ -7580,7 +7581,7 @@
     "first_seen": "2026-12-02 17:35 UTC",
     "last_seen": "2026-12-04",
     "loc": "La Aurora, Heredia",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Internship, Credit"
    },
    "https://jobs.baxter.com/en/job/kuala-lumpur/accounting-intern/152/103148853024": {
@@ -13257,7 +13258,7 @@
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-12-04",
     "loc": "Reading, PA",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Reliability Engineering Intern"
    },
    "26977": {
@@ -13267,7 +13268,7 @@
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-12-04",
     "loc": "Reading, PA",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Engineering Technical Training/Writing Intern",
     "updated_seen": "2026-11-30"
    },
@@ -13288,7 +13289,7 @@
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-12-04",
     "loc": "Reading, PA",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Maintenance Intern - Bricklayer/Masonry"
    },
    "27044": {
@@ -13299,7 +13300,7 @@
     "last_seen": "2026-12-04",
     "loc": "Tanner, AL",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Project Engineering Intern"
    },
    "27045": {
@@ -13310,7 +13311,7 @@
     "last_seen": "2026-12-04",
     "loc": "Tanner, AL",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Reliability Engineering Intern"
    },
    "27046": {
@@ -13321,7 +13322,7 @@
     "last_seen": "2026-12-04",
     "loc": "Reading, PA",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Metallurgy Intern"
    },
    "27047": {
@@ -13331,7 +13332,7 @@
     "first_seen": "2026-11-24 15:48 UTC",
     "last_seen": "2026-12-04",
     "loc": "Reading, PA",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Business Continuity Data Analyst & Reporting Intern"
    },
    "27059": {
@@ -13342,7 +13343,7 @@
     "last_seen": "2026-12-04",
     "loc": "Reading, PA",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Process Engineering Intern"
    }
   },
@@ -14986,6 +14987,11 @@
    "v2"
   ],
   "ids": {
+   "1337357700": {
+    "first_seen": "2026-12-04 08:30 UTC",
+    "last_seen": "2026-12-04",
+    "title": "Finance Intern"
+   },
    "1409564900": {
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-11-11",
@@ -15045,6 +15051,11 @@
     "last_seen": "2026-12-04",
     "posted_first": "2026-12-03",
     "title": "Optical Design Intern - Summer 2027"
+   },
+   "1437608500": {
+    "first_seen": "2026-12-04 08:30 UTC",
+    "last_seen": "2026-12-04",
+    "title": "Marketing Intern"
    },
    "1441222300": {
     "first_seen": "2026-11-17 08:33 UTC",
@@ -15431,7 +15442,7 @@
     "first_seen": "2026-11-11 19:52 UTC",
     "last_seen": "2026-12-04",
     "loc": "Auburn, California",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "CNC Machinist Intern"
    },
    "JR102893": {
@@ -15451,7 +15462,7 @@
     "first_seen": "2026-11-30 22:01 UTC",
     "last_seen": "2026-12-04",
     "loc": "Burbank, California",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "HR Intern"
    },
    "JR102918": {
@@ -15643,7 +15654,7 @@
     "last_seen": "2026-12-04",
     "loc": "US-ID-Idaho Falls (Nuclear)",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Systems Engineering Intern"
    },
    "JR13756": {
@@ -15694,7 +15705,7 @@
     "last_seen": "2026-12-04",
     "loc": "US-ID-Idaho Falls (Nuclear)",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Systems Engineering Intern"
    },
    "JR14453": {
@@ -15704,7 +15715,7 @@
     "first_seen": "2026-12-03 20:01 UTC",
     "last_seen": "2026-12-04",
     "loc": "US-NY-East Farmingdale (TR)",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Mechanical Engineering Intern"
    },
    "JR14463": {
@@ -15714,7 +15725,7 @@
     "first_seen": "2026-12-03 14:13 UTC",
     "last_seen": "2026-12-04",
     "loc": "US-PA-Aston (ESCO)",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Program Management Summer Intern (3 months)"
    },
    "JR1907": {
@@ -15780,7 +15791,7 @@
     "first_seen": "2026-12-03 01:14 UTC",
     "last_seen": "2026-12-04",
     "loc": "Portland, OR US",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Legal Summer Intern"
    },
    "DT-20194": {
@@ -16030,7 +16041,7 @@
     "first_seen": "2026-12-02 17:35 UTC",
     "last_seen": "2026-12-04",
     "loc": "Fort Mill, SC US",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Transportation Strategy Engineering Intern"
    }
   },
@@ -16631,7 +16642,7 @@
     "first_seen": "2026-11-30 14:47 UTC",
     "last_seen": "2026-12-04",
     "loc": "St. Petersburg, FL",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027)"
    },
    "JR002773": {
@@ -16901,7 +16912,7 @@
     "last_seen": "2026-12-04",
     "loc": "Cambridge, MA",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Systems Engineering Intern (Summer 2027)"
    },
    "JR003210": {
@@ -16912,7 +16923,7 @@
     "last_seen": "2026-12-04",
     "loc": "Cambridge, MA",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Systems Concepts & Design Intern (Summer 2027)"
    }
   },
@@ -17942,7 +17953,7 @@
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-12-04",
     "loc": "Round Rock, TX",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Procurement Solutions – Process Development Co-Op"
    },
    "REQ-14458": {
@@ -19100,7 +19111,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-04",
     "loc": "Cedar Park, TX",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Software Engineering - Spring 2027"
    },
    "JR100189": {
@@ -20418,7 +20429,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rivalta di Torino",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Program Management Intern"
    },
    "R5042291": {
@@ -20576,7 +20587,7 @@
     "last_seen": "2026-12-04",
     "loc": "Gebze",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Additive Manufacturing Production Engineering Intern (6 Months)"
    },
    "R5044005": {
@@ -20598,7 +20609,7 @@
     "last_seen": "2026-12-04",
     "loc": "Niskayuna",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "GE Aerospace Research - 2027 Internship: Electric Machines and Systems"
    }
   },
@@ -21501,7 +21512,7 @@
     "first_seen": "2026-12-03 19:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "Atlanta",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "GE Vernova SCS Functional Advisory AVR Analyst Intern"
    },
    "R5056820": {
@@ -21521,7 +21532,7 @@
     "first_seen": "2026-12-03 19:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "Houston",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Americas Aero Services Operations Intern"
    },
    "R5056876": {
@@ -22103,7 +22114,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-04",
     "loc": "Waukesha, WI - USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Operations Strategy & Transformation Intern"
    },
    "JR17287": {
@@ -23240,7 +23251,7 @@
     "first_seen": "2026-11-16 21:40 UTC",
     "last_seen": "2026-12-04",
     "loc": "Detroit, Michigan, United States of America",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Treasury and Corporate Development MBA Intern",
     "updated_seen": "2026-12-03"
    },
@@ -23571,7 +23582,7 @@
     "first_seen": "2026-12-03 19:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "Warren, Michigan, United States of America",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Intern - Sales Operations and Retail Innovation"
    }
   },
@@ -23721,7 +23732,7 @@
     "last_seen": "2026-12-04",
     "loc": "Audubon, PA",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Project Engineer Co-Op"
    },
    "JR108109": {
@@ -23742,7 +23753,7 @@
     "last_seen": "2026-12-04",
     "loc": "Methuen, MA",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Electrical Engineering Co-op"
    },
    "JR108269": {
@@ -23753,7 +23764,7 @@
     "last_seen": "2026-12-04",
     "loc": "Methuen, MA",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Mechanical Engineering Co-op"
    }
   },
@@ -23926,7 +23937,7 @@
     "first_seen": "2026-12-03 21:26 UTC",
     "last_seen": "2026-12-04",
     "loc": "Dayton, Minnesota, USA (French Lake)",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Environment, Health and Safety (EHS) Data Analytics Intern"
    },
    "R0023532": {
@@ -24055,7 +24066,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rogers, Minnesota, USA (David Koch Center)",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Quality Engineering Co-op",
     "updated_seen": "2026-11-16"
    },
@@ -24066,7 +24077,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rogers, Minnesota, USA (David Koch Center)",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Manufacturing Engineering (Operational Technology) Co-op (January - August 2027)"
    },
    "R0023586": {
@@ -24206,7 +24217,7 @@
     "first_seen": "2026-11-12 01:48 UTC",
     "last_seen": "2026-12-04",
     "loc": "Dayton, Minnesota, USA",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Engineering Technician Intern"
    }
   },
@@ -24349,7 +24360,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-04",
     "loc": "Corvallis, Oregon, United States of America",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Software and Engineering Intern Roles - Imaging and Print"
    },
    "3168144": {
@@ -24377,7 +24388,7 @@
      "/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
     ],
     "first_seen": "2026-11-12 09:00 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "4 Locations",
     "posted_raw": "Posted Yesterday",
     "title": "College Intern - Technical"
@@ -24540,7 +24551,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-04",
     "loc": "Spring, Texas, United States of America",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus)"
    },
    "UNI4760": {
@@ -25159,7 +25170,7 @@
     "first_seen": "2026-12-03 21:57 UTC",
     "last_seen": "2026-12-04",
     "loc": "USA - WA - Kent",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Manufacturing Engineering Intern"
    }
   },
@@ -27167,7 +27178,7 @@
     "last_seen": "2026-12-04",
     "loc": "3 Locations",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Automation and ServiceNow - Intern"
    },
    "JR0286945": {
@@ -27304,7 +27315,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "Virtual US",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Research Scientist PhD Intern - Graphics, ML",
     "updated_seen": "2026-12-02"
    },
@@ -27345,7 +27356,7 @@
     "first_seen": "2026-12-03 15:23 UTC",
     "last_seen": "2026-12-04",
     "loc": "US, California, Santa Clara",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "SOC Design Verification Intern (2026 intern)"
    },
    "JR0287645": {
@@ -27657,7 +27668,7 @@
     "first_seen": "2026-12-02 04:43 UTC",
     "last_seen": "2026-12-04",
     "loc": "US, New Mexico, Albuquerque",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Foundry Construction, Supply Chain and Sourcing - (Graduate Intern)",
     "updated_seen": "2026-12-03"
    }
@@ -28328,7 +28339,7 @@
     "first_seen": "2026-12-03 19:36 UTC",
     "last_seen": "2026-12-04",
     "loc": "St. Petersburg/Tampa, FL",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Software Engineer Intern (Power Electronics)"
    },
    "J2470772": {
@@ -28506,7 +28517,7 @@
     "first_seen": "2026-12-02 21:04 UTC",
     "last_seen": "2026-12-04",
     "loc": "St. Petersburg/Tampa, FL",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Financial Reporting Intern (Consolidations)"
    },
    "J2472507": {
@@ -28516,7 +28527,7 @@
     "first_seen": "2026-12-03 19:36 UTC",
     "last_seen": "2026-12-04",
     "loc": "St. Petersburg/Tampa, FL",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "IT Advanced Planning Intern"
    },
    "J2472562": {
@@ -28598,7 +28609,7 @@
     "first_seen": "2026-12-03 11:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "Clinton, MA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Mold Design Co-op / Internship"
    },
    "J2473307": {
@@ -28638,7 +28649,7 @@
     "first_seen": "2026-12-03 21:57 UTC",
     "last_seen": "2026-12-04",
     "loc": "Clinton, MA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Plastics Engineering Intern"
    }
   },
@@ -29828,7 +29839,7 @@
     "last_seen": "2026-12-04",
     "loc": "New Freedom-Pennsylvania-United States of America",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Digital Engineering Intern"
    }
   },
@@ -30552,9 +30563,9 @@
      "/job/Phoenix-AZ/Service-Support-Intern_2643372-1"
     ],
     "first_seen": "2026-11-24 19:51 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Phoenix, AZ",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Service Support Intern"
    },
    "2643395": {
@@ -30606,7 +30617,7 @@
     "last_seen": "2026-12-04",
     "loc": "Boise, ID",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Internship Field Service Engineer"
    }
   },
@@ -31837,7 +31848,7 @@
     "first_seen": "2026-11-25 08:14 UTC",
     "last_seen": "2026-12-04",
     "loc": "Hong Kong",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Marketing Intern"
    }
   },
@@ -32042,7 +32053,7 @@
     "posted_first": "2026-11-26",
     "posted_raw": "2026-11-26T07:44:58-05:00",
     "title": "Logistics Operation Intern",
-    "updated_raw": "2026-11-26T07:44:58-05:00"
+    "updated_raw": "2026-12-04T03:06:47-05:00"
    },
    "5306590007": {
     "first_seen": "2026-11-26 14:45 UTC",
@@ -32743,7 +32754,7 @@
     "first_seen": "2026-12-02 18:40 UTC",
     "last_seen": "2026-12-04",
     "loc": "Sao Bernardo Do Campo, São Paulo, BR",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Finance Intern"
    }
   },
@@ -34405,7 +34416,7 @@
     "first_seen": "2026-11-24 18:29 UTC",
     "last_seen": "2026-12-04",
     "loc": "Torrance, CA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Intern, EHS"
    },
    "R-26-19827": {
@@ -34642,7 +34653,7 @@
     "last_seen": "2026-12-04",
     "loc": "Buffalo, NY",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Intern, Electrical Engineering - FPGA Design"
    },
    "R-26-21699": {
@@ -34674,7 +34685,7 @@
     "last_seen": "2026-12-04",
     "loc": "Buffalo, NY",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Intern, Project Engineering"
    },
    "R-26-21766": {
@@ -34684,7 +34695,7 @@
     "first_seen": "2026-12-02 19:54 UTC",
     "last_seen": "2026-12-04",
     "loc": "Buffalo, NY",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Intern, IT Computer Science - Data Analytics"
    }
   },
@@ -34727,7 +34738,7 @@
     "first_seen": "2026-11-18 17:58 UTC",
     "last_seen": "2026-12-04",
     "loc": "Fort Wayne, Indiana",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "Engineering Internship – General Interest"
    }
   },
@@ -35274,7 +35285,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "NVIDIA 2027 Summer Internships: Ph.D. Engineering"
    },
    "JR2024002": {
@@ -35724,7 +35735,7 @@
     "first_seen": "2026-12-03 21:26 UTC",
     "last_seen": "2026-12-04",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Technical Program Management Intern - Summer 2027"
    },
    "JR2026704": {
@@ -36260,7 +36271,7 @@
     "first_seen": "2026-12-04 04:24 UTC",
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Media and Entertainment Product Marketing Intern – Summer 2027"
    },
    "JR2029628": {
@@ -36421,7 +36432,7 @@
     "first_seen": "2026-12-02 18:40 UTC",
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Software Engineering Intern, AI Inference Systems - Summer 2027"
    },
    "JR2030517": {
@@ -36492,7 +36503,7 @@
     "first_seen": "2026-12-03 10:06 UTC",
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Sales Operations Intern - 2027"
    },
    "JR2030816": {
@@ -36535,7 +36546,7 @@
     "first_seen": "2026-12-04 06:26 UTC",
     "last_seen": "2026-12-04",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "PhD Research Intern, User Simulation and Advanced Synthetic Data Generation - Summer 2027"
    }
   },
@@ -38905,7 +38916,7 @@
     "first_seen": "2026-12-03 21:57 UTC",
     "last_seen": "2026-12-04",
     "loc": "United States-California-Sunnyvale",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Spring Mechanical Design Engineer Co-op - Sunnyvale CA"
    },
    "R10262414": {
@@ -39058,7 +39069,7 @@
     "first_seen": "2026-12-03 13:29 UTC",
     "last_seen": "2026-12-04",
     "loc": "United States-Maryland-Linthicum",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Computer Systems Analyst Intern - Baltimore MD"
    },
    "R10262921": {
@@ -39068,7 +39079,7 @@
     "first_seen": "2026-12-03 22:32 UTC",
     "last_seen": "2026-12-04",
     "loc": "United States-California-Redondo Beach",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Network Automation Intern"
    },
    "R10263029": {
@@ -39079,7 +39090,7 @@
     "last_seen": "2026-12-04",
     "loc": "United States-Utah-Corinne",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Test Engineering Intern - Promontory UT"
    }
   },
@@ -42165,7 +42176,7 @@
     "last_seen": "2026-12-04",
     "loc": "US-MN-BURNSVILLE-WEST ~ 14300 Judicial Rd ~ WEST BLDG",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Manufacturing Engineering Intern (Summer 2027)"
    },
    "01870641": {
@@ -43347,7 +43358,7 @@
     "first_seen": "2026-12-03 21:26 UTC",
     "last_seen": "2026-12-04",
     "loc": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Intern Summer 2027 - Engineering - Agile Software Development - Onsite"
    },
    "01884278": {
@@ -44643,7 +44654,7 @@
     "first_seen": "2026-12-03 20:01 UTC",
     "last_seen": "2026-12-04",
     "loc": "US-AZ-TUCSON-848 ~ 1151 E Hermans Rd ~ BLDG 848",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Supply Chain Management Intern (Spring 2027)"
    },
    "01892807": {
@@ -44674,7 +44685,7 @@
     "first_seen": "2026-12-03 21:26 UTC",
     "last_seen": "2026-12-04",
     "loc": "US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Part Time Co-op – Software Engineer (Remote)"
    }
   },
@@ -46843,6 +46854,11 @@
     "last_seen": "2026-12-04",
     "posted_first": "2026-12-03",
     "title": "R&D - Design TC Intern"
+   },
+   "1463294433": {
+    "first_seen": "2026-12-04 08:30 UTC",
+    "last_seen": "2026-12-04",
+    "title": "Local IT Intern (All Genders)"
    }
   },
   "seeded": true
@@ -47957,7 +47973,7 @@
      "/job/Colorado-Springs-CO/Electrical-Engineer-I--For-2026-Interns-Only-_R0030591"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Colorado Springs, CO",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Electrical Engineer I (For 2026 Interns Only)"
@@ -47976,7 +47992,7 @@
      "/job/Dayton-OH/Systems-Engineer-I--For-SNC-Summer-2026-Interns-Only-_R0030654"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Dayton, OH",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Systems Engineer I (For SNC Summer 2026 Interns Only)"
@@ -47999,7 +48015,7 @@
     "last_seen": "2026-12-04",
     "loc": "Sparks, NV",
     "posted_first": "2026-11-30",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Electrical Engineering Intern (Summer 2027)"
    },
    "R0030744": {
@@ -48123,9 +48139,9 @@
      "/job/Colorado-Springs-CO/Health-Safety-and-Environment-Intern---Summer-2027--For-SNC-Summer-2026-Interns-Only-_R0031092"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Colorado Springs, CO",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Health Safety and Environment Intern - Summer 2027",
     "updated_seen": "2026-11-25"
    },
@@ -48153,9 +48169,9 @@
      "/job/Sparks-NV/Organizational-Change-Management--OCM--Intern_R0031104"
     ],
     "first_seen": "2026-11-20 18:04 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Sparks, NV",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Organizational Change Management (OCM) Intern"
    },
    "R0031107": {
@@ -48183,7 +48199,7 @@
      "/job/Lone-Tree-CO/Structural-Engineering-Intern---Summer-2027_R0031160-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Lone Tree, CO",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Structural Engineering Intern - Summer 2027"
@@ -48193,7 +48209,7 @@
      "/job/Lone-Tree-CO/Program-Management-Intern--Summer-2027-_R0031171"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Lone Tree, CO",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Program Management Intern (Summer 2027)"
@@ -48248,7 +48264,7 @@
      "/job/Lone-Tree-CO/Program-Finance-Systems-Analyst-Intern--Summer-2027-_R0031193"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Lone Tree, CO",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Program Finance Systems Analyst Intern (Summer 2027)"
@@ -48258,7 +48274,7 @@
      "/job/Sparks-NV/Human-Resource-Intern_R0031202"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Sparks, NV",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Human Resource Intern"
@@ -48295,7 +48311,7 @@
      "/job/Hagerstown-MD/Network-Engineer-Intern--Summer-2027-_R0031232"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Hagerstown, MD",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Network Engineer Intern (Summer 2027)"
@@ -48324,9 +48340,9 @@
      "/job/Southern-Pines-NC/DevOps-Engineer-Intern--Summer-2027-_R0031238-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Southern Pines, NC",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "DevOps Engineer Intern (Summer 2027)"
    },
    "R0031239": {
@@ -48353,9 +48369,9 @@
      "/job/Lone-Tree-CO/IT-Service-Desk-Intern--Summer-2027-_R0031251"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Lone Tree, CO",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "IT Service Desk Intern (Summer 2027)"
    },
    "R0031253": {
@@ -48363,7 +48379,7 @@
      "/job/Lone-Tree-CO/Human-Resource-Intern--Summer-2027-_R0031253-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Lone Tree, CO",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Human Resource Intern (Summer 2027)"
@@ -48373,7 +48389,7 @@
      "/job/Sparks-NV/Accounting-Intern--Summer-2027-_R0031256"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Sparks, NV",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Accounting Intern (Summer 2027)"
@@ -48392,9 +48408,9 @@
      "/job/Vandalia-OH/IT-Support-Technician-Intern_R0031330"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Vandalia, OH",
-    "posted_raw": "Posted 29 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Support Technician Intern"
    },
    "R0031346": {
@@ -48411,9 +48427,9 @@
      "/job/Lone-Tree-CO/Functional-Materials---Process-Engineer-Intern--Summer-2027-_R0031370"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Lone Tree, CO",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Functional Materials & Process Engineer Intern (Summer 2027)"
    },
    "R0031371": {
@@ -48421,9 +48437,9 @@
      "/job/Lone-Tree-CO/Functional-Structural-Engineer-Intern--Summer-2027-_R0031371-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Lone Tree, CO",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Functional Structural Engineer Intern (Summer 2027)"
    },
    "R0031381": {
@@ -48431,10 +48447,20 @@
      "/job/Wichita-KS/Digital-Engineering-Intern_R0031381"
     ],
     "first_seen": "2026-11-17 20:33 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "Wichita, KS",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Digital Engineer Intern (Summer 2027)"
+   },
+   "R0031493": {
+    "aliases": [
+     "/job/Sparks-NV/Financial-Planning-Analyst-Intern_R0031493"
+    ],
+    "first_seen": "2026-12-04 08:30 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Sparks, NV",
+    "posted_raw": "Posted 2 Days Ago",
+    "title": "Financial Planning Analyst Intern"
    }
   },
   "seeded": true
@@ -48453,7 +48479,7 @@
     "first_seen": "2026-11-19 00:58 UTC",
     "last_seen": "2026-12-04",
     "loc": "5 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Software Engineering"
    },
    "R26562": {
@@ -48463,7 +48489,7 @@
     "first_seen": "2026-11-19 00:58 UTC",
     "last_seen": "2026-12-04",
     "loc": "5 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Aerospace Engineering"
    },
    "R26563": {
@@ -48473,7 +48499,7 @@
     "first_seen": "2026-11-19 00:58 UTC",
     "last_seen": "2026-12-04",
     "loc": "5 Locations",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "2027 Summer Internship - Electrical Engineering"
    },
    "R26564": {
@@ -48483,7 +48509,7 @@
     "first_seen": "2026-11-19 00:58 UTC",
     "last_seen": "2026-12-04",
     "loc": "5 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Mechanical Engineering"
    },
    "R26565": {
@@ -48493,7 +48519,7 @@
     "first_seen": "2026-11-19 00:58 UTC",
     "last_seen": "2026-12-04",
     "loc": "5 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Propulsion Engineering"
    },
    "R26566": {
@@ -48503,7 +48529,7 @@
     "first_seen": "2026-11-19 00:58 UTC",
     "last_seen": "2026-12-04",
     "loc": "5 Locations",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "2027 Summer Internship - Systems Engineering"
    },
    "R26569": {
@@ -48513,7 +48539,7 @@
     "first_seen": "2026-11-19 00:58 UTC",
     "last_seen": "2026-12-04",
     "loc": "5 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Materials Engineering"
    },
    "R26584": {
@@ -48523,7 +48549,7 @@
     "first_seen": "2026-11-19 22:56 UTC",
     "last_seen": "2026-12-04",
     "loc": "Louisville, CO",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Flight Operations"
    },
    "R26585": {
@@ -48533,7 +48559,7 @@
     "first_seen": "2026-11-19 22:56 UTC",
     "last_seen": "2026-12-04",
     "loc": "Centennial, CO",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "2027 Summer Internship - Rendezvous Proximity Operations (RPO)"
    },
    "R26610": {
@@ -48543,7 +48569,7 @@
     "first_seen": "2026-12-02 23:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "5 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Program Finance"
    },
    "R26616": {
@@ -48554,7 +48580,7 @@
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Human Spaceflight"
    },
    "R26617": {
@@ -48564,7 +48590,7 @@
     "first_seen": "2026-12-02 23:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "Louisville, CO",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Cybersecurity"
    },
    "R26620": {
@@ -48574,7 +48600,7 @@
     "first_seen": "2026-12-02 23:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "5 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Supply Chain"
    },
    "R26621": {
@@ -48585,7 +48611,7 @@
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Manufacturing Engineering (Solar, Subsystems, Ops)"
    },
    "R26622": {
@@ -48595,7 +48621,7 @@
     "first_seen": "2026-12-02 23:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - IT (Infrastructure, Analytics, AI)"
    },
    "R26626": {
@@ -48606,7 +48632,7 @@
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Quality Engineering"
    },
    "R26627": {
@@ -48616,7 +48642,7 @@
     "first_seen": "2026-12-02 23:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "Louisville, CO",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Real Estate / Facilities"
    },
    "R26628": {
@@ -48626,7 +48652,7 @@
     "first_seen": "2026-12-02 23:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "Louisville, CO",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Real Estate"
    },
    "R26629": {
@@ -48636,7 +48662,7 @@
     "first_seen": "2026-12-02 23:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "Louisville, CO",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Environmental Health & Safety (EHS)"
    },
    "R26630": {
@@ -48647,7 +48673,7 @@
     "last_seen": "2026-12-04",
     "loc": "Madison, WI",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Manufacturing"
    },
    "R26631": {
@@ -48657,7 +48683,7 @@
     "first_seen": "2026-12-02 23:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "Durham, NC",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Program Management (Power & Precision Systems)"
    },
    "R26632": {
@@ -48667,7 +48693,7 @@
     "first_seen": "2026-12-02 23:55 UTC",
     "last_seen": "2026-12-04",
     "loc": "Broomfield, CO",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Solar Operations"
    },
    "R26633": {
@@ -48678,7 +48704,7 @@
     "last_seen": "2026-12-04",
     "loc": "Louisville, CO",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Industrial Engineering"
    },
    "R26634": {
@@ -48689,7 +48715,7 @@
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Test Engineering"
    },
    "R26635": {
@@ -48700,7 +48726,7 @@
     "last_seen": "2026-12-04",
     "loc": "Louisville, CO",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship - Flight Support Equipment"
    }
   },
@@ -48749,7 +48775,7 @@
     "first_seen": "2026-11-23 09:06 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rennes",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Software Engineering Internship, Stage Ingénieur"
    },
    "21192": {
@@ -48769,7 +48795,7 @@
     "first_seen": "2026-11-12 17:38 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rennes",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "RF Validation Engineering Internship"
    },
    "21196": {
@@ -48780,7 +48806,7 @@
     "last_seen": "2026-12-04",
     "loc": "Espoo",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Summer Internship, Module Hardware 2027"
    },
    "21229": {
@@ -49384,7 +49410,7 @@
     "last_seen": "2026-12-04",
     "loc": "Towson, MD, United States",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Engineering Intern, CAE and Materials – Summer 2027"
    },
    "REQ-1000052665": {
@@ -50175,7 +50201,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "Greenwood Village, Colorado",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Summer 2027 Internship - Finance - Colorado"
    },
    "R572730": {
@@ -50495,7 +50521,7 @@
     "first_seen": "2026-12-03 19:07 UTC",
     "last_seen": "2026-12-04",
     "loc": "Tempe, Arizona",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "R&D Engineering Intern"
    },
    "R572846": {
@@ -50798,7 +50824,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "Columbia City, Indiana",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Summer 2027 Internship R&D engineer - Columbia City, IN"
    },
    "R572951": {
@@ -53887,7 +53913,7 @@
     "first_seen": "2026-12-03 21:11 UTC",
     "last_seen": "2026-12-04",
     "loc": "Minneapolis, Minnesota",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Applied Mechanics Intern"
    },
    "JR-10435": {
@@ -53988,7 +54014,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "La Crosse, Wisconsin",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Business Systems Analyst Internship"
    },
    "JR-15042": {
@@ -54479,7 +54505,7 @@
     "first_seen": "2026-12-03 23:48 UTC",
     "last_seen": "2026-12-04",
     "loc": "Oklahoma City, Oklahoma",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Construction Project Management Intern"
    },
    "JR-15204": {
@@ -54609,7 +54635,7 @@
     "first_seen": "2026-12-03 17:10 UTC",
     "last_seen": "2026-12-04",
     "loc": "West Columbia, South Carolina",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15264": {
@@ -54990,7 +55016,7 @@
     "first_seen": "2026-12-01 21:50 UTC",
     "last_seen": "2026-12-04",
     "loc": "La Crosse, Wisconsin",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Electronics Technician Intern"
    },
    "JR-18406": {
@@ -55167,7 +55193,7 @@
     "first_seen": "2026-12-02 16:25 UTC",
     "last_seen": "2026-12-04",
     "loc": "Mechanicsburg, Pennsylvania",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Construction Project Management Intern"
    },
    "JR-644": {
@@ -55728,7 +55754,7 @@
     "first_seen": "2026-12-01 18:17 UTC",
     "last_seen": "2026-12-04",
     "loc": "Reno, NV",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Chemistry Intern (Year-Round)"
    },
    "REQ2026077255": {
@@ -56006,7 +56032,7 @@
     "last_seen": "2026-12-04",
     "loc": "Greensburg, IN",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Valeo Production Systems Engineering Intern/Trainee"
    }
   },
@@ -56447,7 +56473,7 @@
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-12-04",
     "loc": "Pella, Iowa, USA - The Center",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Bilingual Human Resources Intern (Spanish/English)",
     "updated_seen": "2026-11-30"
    },
@@ -57217,6 +57243,12 @@
     "last_seen": "2026-11-27",
     "title": "Summer Intern - Project Management"
    },
+   "1427822300": {
+    "first_seen": "2026-12-04 08:30 UTC",
+    "last_seen": "2026-12-04",
+    "posted_first": "2026-12-04",
+    "title": "Summer Intern - Manufacturing Engineering"
+   },
    "1427921500": {
     "first_seen": "2026-12-02 08:34 UTC",
     "last_seen": "2026-12-03",
@@ -57795,7 +57827,7 @@
     "first_seen": "2026-12-03 09:30 UTC",
     "last_seen": "2026-12-04",
     "loc": "Niepolomice, PL",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "HR Ops Intern (f/m)"
    },
    "JR114637": {
@@ -57805,7 +57837,7 @@
     "first_seen": "2026-11-30 10:42 UTC",
     "last_seen": "2026-12-04",
     "loc": "Sofia, BG",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Intern Supply chain"
    }
   },
@@ -57879,7 +57911,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Growth & Strategy Internship - Summer 2027"
    },
    "R101358": {
@@ -57929,7 +57961,7 @@
     "first_seen": "2026-11-25 19:51 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Safety Analysis Intern"
    },
    "R101482": {
@@ -57939,7 +57971,7 @@
     "first_seen": "2026-12-02 21:41 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Commercial Strategy & Ops Intern"
    },
    "R101486": {
@@ -57949,7 +57981,7 @@
     "first_seen": "2026-12-03 21:11 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Systems Engineering Intern"
    },
    "R101489": {
@@ -57959,7 +57991,7 @@
     "first_seen": "2026-12-03 21:11 UTC",
     "last_seen": "2026-12-04",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Mechanical Engineering Intern"
    }
   },
@@ -57990,7 +58022,7 @@
     "last_seen": "2026-12-04",
     "loc": "2 Locations",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Manufacturing Engineering Intern"
    }
   },
@@ -58439,7 +58471,7 @@
     "first_seen": "2026-12-03 21:57 UTC",
     "last_seen": "2026-12-04",
     "loc": "Holtsville, New York",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship (US) - Electrical Engineer"
    },
    "JR103660": {
@@ -58470,7 +58502,7 @@
     "last_seen": "2026-12-04",
     "loc": "Holtsville, New York",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship (US) – WLAN Engineer, Mobile Computing"
    },
    "JR104246": {
@@ -58480,7 +58512,7 @@
     "first_seen": "2026-12-03 22:32 UTC",
     "last_seen": "2026-12-04",
     "loc": "Holtsville, New York",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship (US) - Interior Design"
    }
   },
