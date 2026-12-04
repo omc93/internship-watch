@@ -7627,6 +7627,16 @@
     "posted_raw": "Posted 2 Days Ago",
     "title": "Co-op Mechanical Engineering R&D"
    },
+   "JR-213630": {
+    "aliases": [
+     "/job/Skaneateles-NY/Co-op-Connected-monitoring-2-of-2--J-Lane_JR-213630-1"
+    ],
+    "first_seen": "2026-12-04 22:07 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Skaneateles, NY",
+    "posted_raw": "Posted Today",
+    "title": "Co-op Connected Monitoring"
+   },
    "JR-214381": {
     "aliases": [
      "/job/La-Aurora-Heredia/Internship--Credit_JR-214381"
@@ -8479,6 +8489,17 @@
     "loc": "San Jose, California",
     "posted_raw": "Posted 16 Days Ago",
     "title": "Energy Transition Solutions Intern"
+   },
+   "JR-25463": {
+    "aliases": [
+     "/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463"
+    ],
+    "first_seen": "2026-12-04 22:07 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "San Jose, California",
+    "posted_first": "2026-12-04",
+    "posted_raw": "Posted Today",
+    "title": "Structural Analysis (FEA) Intern, Modeling"
    },
    "JR-25464": {
     "aliases": [
@@ -20825,7 +20846,7 @@
      "/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--May-2027-Start-_REQ-26924"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Commercial Year-Round Co-Op (May 2027 Start)"
