@@ -954,9 +954,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5481405,
-  "last_ok": 1796352015,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796354156,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1944,9 +1944,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381946,
-  "last_ok": 1796352015,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796354156,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 737,
@@ -2377,9 +2377,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450797,
-  "last_ok": 1796352015,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796354155,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -4945,9 +4945,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5426235,
-  "last_ok": 1796352015,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796354156,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
