@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 362 of 536 companies (2 more waiting out a rate limit)
+Working: 364 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -246,7 +246,7 @@ Working: 362 of 536 companies (2 more waiting out a rate limit)
 | Boston Dynamics | ✅ ok | workday | 7 | cache |
 | Globus Medical | ✅ ok | workday | 3 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
-| Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson & Johnson | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
@@ -321,7 +321,7 @@ Working: 362 of 536 companies (2 more waiting out a rate limit)
 | Magna | ✅ ok | workday | 0 | config |
 | Allison Transmission | ✅ ok | workday | 3 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Cooper Standard | ✅ ok | workday | 0 | config |
