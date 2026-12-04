@@ -25225,7 +25225,7 @@
     "last_seen": "2026-12-04",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-04",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -37600,7 +37600,7 @@
      "/job/Santa-Clara-California---United-States-of-America/Research-Application-Intern---Summer-2027---Santa-Clara--CA_R00214272"
     ],
     "first_seen": "2026-11-30 16:43 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Santa Clara, California - United States of America",
     "posted_raw": "Posted 3 Days Ago",
     "title": "Research Intern - Summer 2027 - Santa Clara, CA"
@@ -53655,7 +53655,8 @@
     "loc": "Los Altos, CA",
     "posted_first": "2026-11-09",
     "posted_raw": "1794263276411",
-    "title": "Automated Driving Advanced Development Intern, Machine Learning Research"
+    "title": "Automated Driving Advanced Development Intern, ML Research",
+    "updated_seen": "2026-12-04"
    },
    "9c851b9d-169d-4bb3-b164-828098e077e7": {
     "first_seen": "2026-11-14 15:23 UTC",
