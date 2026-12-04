@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337713,
-  "last_ok": 1796392374,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796394757,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -1110,9 +1110,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372872,
-  "last_ok": 1796392374,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796394757,
+  "note": "config",
+  "status": "ok"
  },
  "Corning": {
   "ats": [
@@ -1358,9 +1358,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796392374,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796394757,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 735,
