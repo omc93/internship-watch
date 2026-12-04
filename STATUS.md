@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 277 of 536 companies (87 more waiting out a rate limit)
+Working: 278 of 536 companies (86 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -362,7 +362,7 @@ Working: 277 of 536 companies (87 more waiting out a rate limit)
 | Machina Labs | ✅ ok | ashby | 1 | cache |
 | Hadrian | ✅ ok | ashby | 1 | cache |
 | Neuralink | ✅ ok | greenhouse | 8 | cache |
-| Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stryker | ✅ ok | workday | 0 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
 | Boston Scientific | ✅ ok | successfactors | 4 | cache |
 | Zimmer Biomet | ✅ ok | phenom | 4 | cache |

@@ -4189,9 +4189,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381698,
-  "last_ok": 1796360389,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796362220,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 741,
