@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 353 of 536 companies (10 more waiting out a rate limit)
+Working: 356 of 536 companies (7 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -534,7 +534,7 @@ Working: 353 of 536 companies (10 more waiting out a rate limit)
 | GE Aerospace | ✅ ok | workday | 2 | config |
 | Moog | ✅ ok | workday | 2 | cache |
 | Northrop Grumman | ✅ ok | workday | 3 | config |
-| RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
 | Leidos | ✅ ok | workday | 0 | config |
@@ -567,7 +567,7 @@ Working: 353 of 536 companies (10 more waiting out a rate limit)
 | Trek Bicycle | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Fox Factory | ✅ ok | workday | 0 | cache |
 | Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 | Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 2 | cache |
 
@@ -591,7 +591,7 @@ Working: 353 of 536 companies (10 more waiting out a rate limit)
 | Gentex | ✅ ok | workday | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 0 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
 | Vermeer | ✅ ok | workday | 1 | cache |
 
