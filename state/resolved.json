@@ -931,9 +931,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.542634,
-  "last_ok": 1796341689,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796343836,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1295,9 +1295,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3373199,
-  "last_ok": 1796341689,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796343836,
+  "note": "config",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
@@ -1876,9 +1876,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3383143,
-  "last_ok": 1796342107,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796343836,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
