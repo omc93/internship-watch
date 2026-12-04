@@ -2898,7 +2898,7 @@
      "/job/Mukilteo-WA/Summer-Internship---Mechanical-Engineering_JR10460691"
     ],
     "first_seen": "2026-12-03 23:34 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Mukilteo, WA",
     "posted_raw": "Posted Today",
     "title": "Summer Internship - Mechanical Engineering"
@@ -2943,6 +2943,16 @@
     "posted_raw": "Posted 5 Days Ago",
     "title": "ACOLFX intern"
    },
+   "JR10462639": {
+    "aliases": [
+     "/job/Tianjin-Area/ACOLFE-intern_JR10462639"
+    ],
+    "first_seen": "2026-12-04 00:58 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Tianjin Area",
+    "posted_raw": "Posted Today",
+    "title": "ACOLFE intern"
+   },
    "JR10462671": {
     "aliases": [
      "/job/Bangkok-Area/Internship-Student---Occupational-Health-and-Safety_JR10462671"
@@ -2952,6 +2962,16 @@
     "loc": "Bangkok Area",
     "posted_raw": "Posted Yesterday",
     "title": "Internship Student - Occupational Health and Safety"
+   },
+   "JR10463308": {
+    "aliases": [
+     "/job/Tianjin---FAL-TJ-WC/ACOQ6-Intern_JR10463308"
+    ],
+    "first_seen": "2026-12-04 00:58 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Tianjin - FAL TJ WC",
+    "posted_raw": "Posted Today",
+    "title": "ACOQ6 Intern"
    }
   },
   "seeded": true
@@ -20644,7 +20664,7 @@
      "/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474"
     ],
     "first_seen": "2026-12-03 22:38 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted Today",
     "title": "AI Lab Co-op-Synthetic Crowds & AI for Insights"
