@@ -3076,9 +3076,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796349683,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796352103,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 729,
@@ -4453,9 +4453,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206434,
-  "last_ok": 1796346220,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796352103,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
