@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 278 of 536 companies (86 more waiting out a rate limit)
+Working: 282 of 536 companies (82 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -231,9 +231,9 @@ Working: 278 of 536 companies (86 more waiting out a rate limit)
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | General Motors | ✅ ok | workday | 0 | config |
 | Nissan | ✅ ok | workday | 0 | config |
-| Brunswick | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Brunswick | ✅ ok | workday | 0 | config |
 | Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Cooper Standard | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cooper Standard | ✅ ok | workday | 0 | config |
 | Vermeer | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
@@ -245,7 +245,7 @@ Working: 278 of 536 companies (86 more waiting out a rate limit)
 | X-energy | ✅ ok | workday | 2 | cache |
 | Carrier | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Dow | ✅ ok | workday | 0 | config |
-| Intel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Intel | ✅ ok | workday | 0 | config |
 | Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Bloom Energy | ✅ ok | workday | 2 | config |
 
@@ -288,7 +288,7 @@ Working: 278 of 536 companies (86 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Medtronic | ✅ ok | workday | 0 | config |
 | Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
 ## Aerospace, space & defense
