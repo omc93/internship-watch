@@ -7591,9 +7591,9 @@
      "/job/La-Aurora-Heredia/Internship--Collections_JR-212554"
     ],
     "first_seen": "2026-11-20 23:06 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "La Aurora, Heredia",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Internship, Collections"
    },
    "JR-213219": {
@@ -7601,9 +7601,9 @@
      "/job/Kuala-Lumpur/Accounting-Intern_JR-213219"
     ],
     "first_seen": "2026-11-11 04:51 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Kuala Lumpur",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Accounting Intern"
    },
    "JR-213316": {
@@ -7624,7 +7624,7 @@
     "last_seen": "2026-12-04",
     "loc": "Skaneateles, NY",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Co-op Mechanical Engineering R&D"
    },
    "JR-213630": {
@@ -8521,6 +8521,17 @@
     "posted_raw": "Posted 16 Days Ago",
     "title": "Sales Operations Intern"
    },
+   "JR-25611": {
+    "aliases": [
+     "/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611"
+    ],
+    "first_seen": "2026-12-04 22:38 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "San Jose, California",
+    "posted_first": "2026-12-04",
+    "posted_raw": "Posted Today",
+    "title": "Fuel Cell Stack Reliability Intern"
+   },
    "JR-25612": {
     "aliases": [
      "/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612"
@@ -8551,6 +8562,17 @@
     "posted_first": "2026-11-24",
     "posted_raw": "Posted 10 Days Ago",
     "title": "Electrical Engineering Intern"
+   },
+   "JR-25629": {
+    "aliases": [
+     "/job/San-Jose-California/Controls-Engineering-Intern_JR-25629"
+    ],
+    "first_seen": "2026-12-04 22:38 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "San Jose, California",
+    "posted_first": "2026-12-04",
+    "posted_raw": "Posted Today",
+    "title": "Controls Engineering Intern"
    },
    "JR-25645": {
     "aliases": [
@@ -15734,6 +15756,16 @@
     "loc": "Fort Walton Beach, Florida",
     "posted_raw": "Posted Today",
     "title": "Electrical Engineering Intern- Power Electronics"
+   },
+   "JR103036": {
+    "aliases": [
+     "/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
+    ],
+    "first_seen": "2026-12-04 22:38 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Lynnwood, Washington",
+    "posted_raw": "Posted Today",
+    "title": "Software Engineering Intern"
    }
   },
   "seeded": true
@@ -25387,7 +25419,7 @@
      "/job/USA---UT--Salt-Lake-City-Matrix/Engineering-Intern_R020612"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "USA - UT- Salt Lake City Matrix",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -25397,7 +25429,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020730"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -25407,7 +25439,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020731"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -25417,9 +25449,9 @@
      "/job/USA---MA---Amesbury/Operational-Excellence---Continuous-Improvement-Intern_R020750"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "USA - MA - Amesbury",
-    "posted_raw": "Posted 28 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Operational Excellence / Continuous Improvement Intern"
    },
    "R020869": {
@@ -52209,6 +52241,24 @@
     "posted_raw": "2026-12-04T16:21:32-05:00",
     "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
     "updated_raw": "2026-12-04T16:45:44-05:00"
+   },
+   "4535287009": {
+    "first_seen": "2026-12-04 22:38 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Bellevue, WA",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04T16:49:08-05:00",
+    "title": "AI Developer Intern - Finance",
+    "updated_raw": "2026-12-04T16:49:08-05:00"
+   },
+   "4535321009": {
+    "first_seen": "2026-12-04 22:38 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Bellevue, WA",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04T16:59:39-05:00",
+    "title": "Digital Twin Developer Intern",
+    "updated_raw": "2026-12-04T16:59:39-05:00"
    }
   },
   "seeded": true
@@ -52286,6 +52336,14 @@
     "posted_first": "2026-12-03",
     "posted_raw": "2026-12-03",
     "title": "Product/Test Engineer Intern - ATD"
+   },
+   "25016327": {
+    "first_seen": "2026-12-04 22:38 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "Santa Clara, CA, United States",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04",
+    "title": "Magnetics Systems Engineering Intern"
    },
    "25016331": {
     "first_seen": "2026-11-19 22:14 UTC",
