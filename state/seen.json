@@ -13662,9 +13662,9 @@
      "/job/CAN03-Carrier-Charlotte-9701-Old-Statesville-Road-Charlotte-NC-28269-USA/Supply-Chain-Intern---Summer_30221778"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "loc": "CAN03: Carrier-Charlotte, 9701 Old Statesville Road, Charlotte, NC, 28269 USA",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Supply Chain Intern - Summer"
    },
    "30221782": {
@@ -20877,9 +20877,9 @@
      "/job/Remote/LATAM-Technical-Training-Intern_R4049054-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "loc": "Barueri",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "LATAM Technical Training Intern"
    },
    "R4050326": {
@@ -44758,6 +44758,26 @@
     "loc": "US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17",
     "posted_raw": "Posted Yesterday",
     "title": "Part Time Co-op – Software Engineer (Remote)"
+   },
+   "01893122": {
+    "aliases": [
+     "/job/US-VA-ARLINGTON-108--1100-Wilson-Blvd--ROSSLYN-HQ/Collins-Aerospace-Strategy---Business-Development-Intern--Summer-2027-_01893122"
+    ],
+    "first_seen": "2026-12-04 15:03 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
+    "title": "Collins Aerospace Strategy & Business Development Intern (Summer 2027)"
+   },
+   "01893128": {
+    "aliases": [
+     "/job/US-VA-ARLINGTON-108--1100-Wilson-Blvd--ROSSLYN-HQ/MBA-Intern--Collins-Aerospace-Strategy---Business-Development--Summer-2027-_01893128"
+    ],
+    "first_seen": "2026-12-04 15:03 UTC",
+    "last_seen": "2026-12-04",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
+    "title": "MBA Intern: Collins Aerospace Strategy & Business Development (Summer 2027)"
    }
   },
   "seeded": true
