@@ -1667,11 +1667,11 @@
  [
   "Industrial equipment & manufacturing",
   "X-energy",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  3,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4106,11 +4106,11 @@
  [
   "Aerospace, space & defense",
   "Rolls-Royce",
-  "blocked",
+  "ok",
   "workday",
+  80,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -4151,11 +4151,11 @@
  [
   "Aerospace, space & defense",
   "Carpenter Technology",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  2,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -4178,11 +4178,11 @@
  [
   "Robotics & autonomous vehicles",
   "Stryker",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  160,
+  3,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4241,11 +4241,11 @@
  [
   "Robotics & autonomous vehicles",
   "Edwards Lifesciences",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4376,11 +4376,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Caterpillar",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4529,11 +4529,11 @@
  [
   "Industrial equipment & manufacturing",
   "Flowserve",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4592,11 +4592,11 @@
  [
   "Industrial equipment & manufacturing",
   "Trane Technologies",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  80,
+  2,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4628,11 +4628,11 @@
  [
   "Industrial equipment & manufacturing",
   "Intel",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  140,
+  2,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4664,11 +4664,11 @@
  [
   "Industrial equipment & manufacturing",
   "Generac",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
