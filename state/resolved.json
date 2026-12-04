@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1796373054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796375734,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 726,
@@ -2649,9 +2649,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5480564,
-  "last_ok": 1796373054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796375734,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 740,
