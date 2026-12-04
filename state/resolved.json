@@ -814,9 +814,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5482798,
-  "last_ok": 1796341689,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796343688,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -3856,9 +3856,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796341689,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796343688,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [

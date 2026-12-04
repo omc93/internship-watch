@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 352 of 536 companies (12 more waiting out a rate limit)
+Working: 354 of 536 companies (10 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -578,7 +578,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | BorgWarner | ✅ ok | workday | 1 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Allison Transmission | ✅ ok | workday | 3 | cache |
-| Bridgestone Americas | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Bridgestone Americas | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
 | Valeo | ✅ ok | workday | 1 | cache |
@@ -594,7 +594,7 @@ Working: 352 of 536 companies (12 more waiting out a rate limit)
 | Flowserve | ✅ ok | workday | 0 | cache |
 | Jabil | ✅ ok | workday | 2 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 1 | config |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 | X-energy | ✅ ok | workday | 3 | cache |
 | Trane Technologies | ✅ ok | workday | 2 | config |
 | Carrier | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
