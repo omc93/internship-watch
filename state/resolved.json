@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.33729,
-  "last_ok": 1796384078,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796388594,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -221,9 +221,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372793,
-  "last_ok": 1796383987,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796388594,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -681,9 +681,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3376927,
-  "last_ok": 1796383987,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796388594,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -1166,9 +1166,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5413136,
-  "last_ok": 1796381911,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796388594,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1188,9 +1188,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.541547,
-  "last_ok": 1796383987,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796388594,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1329,9 +1329,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8771951,
-  "last_ok": 1796383987,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796388594,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 732,
@@ -3416,9 +3416,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484009,
-  "last_ok": 1796385955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796388594,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -3697,9 +3697,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796383987,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796388594,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 732,
