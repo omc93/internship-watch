@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 360 of 536 companies (2 more waiting out a rate limit)
+Working: 362 of 536 companies
 
-
-## New this run
-
-- **Northrop Grumman**: [2027 Test Engineer Intern - Rolling Meadows IL](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10262872) United States-Illinois-Rolling Meadows
 
 ## Aerospace, space & defense
 
@@ -532,10 +528,10 @@ Working: 360 of 536 companies (2 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 1 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Axiom Space | ✅ ok | workday | 0 | cache |
 | Blue Origin | ✅ ok | workday | 0 | config |
-| Boeing | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Boeing | ✅ ok | workday | 0 | config |
 | Crane Aerospace & Electronics | ✅ ok | workday | 6 | cache |
 | Curtiss-Wright | ✅ ok | workday | 3 | cache |
 | GE Aerospace | ✅ ok | workday | 2 | config |
