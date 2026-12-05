@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 359 of 536 companies (4 more waiting out a rate limit)
+Working: 363 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -531,7 +531,7 @@ Working: 359 of 536 companies (4 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Axiom Space | ✅ ok | workday | 0 | cache |
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Crane Aerospace & Electronics | ✅ ok | workday | 6 | cache |
@@ -541,7 +541,7 @@ Working: 359 of 536 companies (4 more waiting out a rate limit)
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Sierra Space | ✅ ok | workday | 12 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Leidos | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
 | Draper | ✅ ok | workday | 4 | config |
@@ -554,7 +554,7 @@ Working: 359 of 536 companies (4 more waiting out a rate limit)
 |---|---|---|---|---|
 | Boston Dynamics | ✅ ok | workday | 7 | cache |
 | Medtronic | ✅ ok | workday | 0 | config |
-| Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Globus Medical | ✅ ok | workday | 3 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Dyson | ✅ ok | workday | 0 | config |
 | NVIDIA | ✅ ok | workday | 3 | config |
@@ -589,7 +589,7 @@ Working: 359 of 536 companies (4 more waiting out a rate limit)
 | Gentex | ✅ ok | workday | 0 | cache |
 | Valeo | ✅ ok | workday | 1 | cache |
 | Cooper Standard | ✅ ok | workday | 0 | config |
-| Stoneridge | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
 | Vermeer | ✅ ok | workday | 1 | cache |
 
