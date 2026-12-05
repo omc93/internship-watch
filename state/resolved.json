@@ -1139,9 +1139,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968625,
-  "last_ok": 1796468653,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796470146,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -2411,9 +2411,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.440703,
-  "last_ok": 1796468653,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796470146,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -4907,9 +4907,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1796468653,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796470146,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
@@ -4918,9 +4918,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686668,
-  "last_ok": 1796468653,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796470146,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 785,
