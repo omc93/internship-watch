@@ -2963,11 +2963,11 @@
  [
   "Robotics & autonomous vehicles",
   "Edwards Lifesciences",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3062,11 +3062,11 @@
  [
   "Robotics & autonomous vehicles",
   "HP",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  3,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4475,11 +4475,11 @@
  [
   "Industrial equipment & manufacturing",
   "Johnson Controls",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  485,
+  5,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4718,11 +4718,11 @@
  [
   "Industrial equipment & manufacturing",
   "Hexcel",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  1,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
