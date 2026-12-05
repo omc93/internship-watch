@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 359 of 536 companies (4 more waiting out a rate limit)
+Working: 361 of 536 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -613,13 +613,13 @@ Working: 359 of 536 companies (4 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | BD | ✅ ok | workday | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | Toro | ✅ ok | workday | 2 | cache |
 | Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
