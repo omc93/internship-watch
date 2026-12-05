@@ -1557,6 +1557,15 @@
   "phenom failed (ValueError: no Phenom job data on page) | phenom?:https://careers.united.com/us/en/jointalentcommunity ValueError"
  ],
  [
+  "Automotive, trucks & heavy equipment",
+  "Michelin North America",
+  "ok",
+  "workday",
+  40,
+  0,
+  "config"
+ ],
+ [
   "Aerospace, space & defense",
   "AeroVironment",
   "ok",
@@ -1567,19 +1576,10 @@
  ],
  [
   "Aerospace, space & defense",
-  "Airbus",
-  "ok",
-  "workday",
-  160,
-  1,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
   "Anduril",
   "ok",
   "greenhouse",
-  2604,
+  2603,
   23,
   "config"
  ],
@@ -1615,7 +1615,7 @@
   "BAE Systems",
   "ok",
   "phenom",
-  610,
+  599,
   6,
   "config"
  ],
@@ -1633,17 +1633,8 @@
   "Blue Origin",
   "ok",
   "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Boeing",
-  "ok",
-  "workday",
-  99,
-  0,
+  485,
+  33,
   "config"
  ],
  [
@@ -1660,7 +1651,7 @@
   "Castelion",
   "ok",
   "html",
-  270,
+  272,
   8,
   "config"
  ],
@@ -1705,8 +1696,8 @@
   "GE Aerospace",
   "ok",
   "workday",
-  496,
-  12,
+  120,
+  2,
   "config"
  ],
  [
@@ -1837,15 +1828,6 @@
  ],
  [
   "Aerospace, space & defense",
-  "Sierra Space",
-  "ok",
-  "workday",
-  60,
-  12,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
   "Skydio",
   "ok",
   "ashby",
@@ -1858,7 +1840,7 @@
   "SpaceX",
   "ok",
   "greenhouse",
-  3354,
+  3358,
   8,
   "config"
  ],
@@ -1867,7 +1849,7 @@
   "Stoke Space",
   "ok",
   "greenhouse",
-  62,
+  63,
   1,
   "config"
  ],
@@ -2018,11 +2000,11 @@
  [
   "Aerospace, space & defense",
   "Rolls-Royce",
-  "ok",
+  "blocked",
   "workday",
-  20,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Aerospace, space & defense",
@@ -2191,7 +2173,7 @@
   "Terran Orbital",
   "ok",
   "greenhouse",
-  21,
+  22,
   0,
   "cache"
  ],
@@ -2362,7 +2344,7 @@
   "AST SpaceMobile",
   "ok",
   "greenhouse",
-  275,
+  274,
   0,
   "cache"
  ],
@@ -2434,7 +2416,7 @@
   "Karman Space & Defense",
   "ok",
   "greenhouse",
-  273,
+  274,
   0,
   "cache"
  ],
@@ -2551,7 +2533,7 @@
   "ABB",
   "ok",
   "phenom",
-  598,
+  600,
   13,
   "config"
  ],
@@ -2590,15 +2572,6 @@
   81,
   0,
   "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Boston Dynamics",
-  "ok",
-  "workday",
-  80,
-  7,
-  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2695,7 +2668,7 @@
   "Hadrian",
   "ok",
   "ashby",
-  194,
+  195,
   1,
   "cache"
  ],
@@ -2722,7 +2695,7 @@
   "Boston Scientific",
   "ok",
   "successfactors",
-  250,
+  249,
   5,
   "cache"
  ],
@@ -2731,7 +2704,7 @@
   "Zimmer Biomet",
   "ok",
   "phenom",
-  385,
+  383,
   4,
   "cache"
  ],
@@ -2740,7 +2713,7 @@
   "Globus Medical",
   "ok",
   "workday",
-  20,
+  40,
   3,
   "cache"
  ],
@@ -2785,7 +2758,7 @@
   "Serve Robotics",
   "ok",
   "ashby",
-  15,
+  17,
   0,
   "cache"
  ],
@@ -2818,15 +2791,6 @@
  ],
  [
   "Robotics & autonomous vehicles",
-  "Dyson",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
   "Dell Technologies",
   "ok",
   "oracle",
@@ -2839,7 +2803,7 @@
   "Texas Instruments",
   "ok",
   "oracle",
-  349,
+  348,
   31,
   "config"
  ],
@@ -3001,7 +2965,7 @@
   "GE HealthCare",
   "ok",
   "workday",
-  160,
+  636,
   1,
   "config"
  ],
@@ -3019,7 +2983,7 @@
   "Illumina",
   "ok",
   "workday",
-  40,
+  177,
   0,
   "config"
  ],
@@ -3071,11 +3035,11 @@
  [
   "Robotics & autonomous vehicles",
   "Sonos",
-  "ok",
+  "blocked",
   "workday",
-  40,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3334,7 +3298,7 @@
   "BMW",
   "ok",
   "successfactors",
-  144,
+  138,
   4,
   "config"
  ],
@@ -3388,7 +3352,7 @@
   "General Motors",
   "ok",
   "workday",
-  100,
+  99,
   0,
   "config"
  ],
@@ -3406,7 +3370,7 @@
   "John Deere",
   "ok",
   "successfactors",
-  122,
+  121,
   3,
   "config"
  ],
@@ -3424,7 +3388,7 @@
   "Lucid Motors",
   "ok",
   "greenhouse",
-  525,
+  526,
   7,
   "config"
  ],
@@ -3433,7 +3397,7 @@
   "Oshkosh",
   "ok",
   "phenom",
-  518,
+  516,
   28,
   "cache"
  ],
@@ -3640,7 +3604,7 @@
   "Dana",
   "ok",
   "successfactors",
-  82,
+  81,
   7,
   "config"
  ],
@@ -3670,15 +3634,6 @@
   140,
   0,
   "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Michelin North America",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3721,8 +3676,8 @@
   "Terex",
   "ok",
   "workday",
-  190,
-  2,
+  80,
+  0,
   "cache"
  ],
  [
@@ -3820,7 +3775,7 @@
   "Brunswick",
   "ok",
   "workday",
-  40,
+  60,
   0,
   "config"
  ],
@@ -3829,7 +3784,7 @@
   "BRP",
   "ok",
   "phenom",
-  59,
+  60,
   0,
   "cache"
  ],
@@ -3859,15 +3814,6 @@
   271,
   6,
   "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Valeo",
-  "ok",
-  "workday",
-  60,
-  1,
-  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3988,15 +3934,6 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Adient",
-  "ok",
-  "workday",
-  60,
-  1,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
   "Factorial Energy",
   "ok",
   "greenhouse",
@@ -4063,7 +4000,7 @@
   "AMETEK",
   "ok",
   "successfactors",
-  248,
+  250,
   14,
   "config"
  ],
@@ -4072,7 +4009,7 @@
   "Baker Hughes",
   "ok",
   "phenom",
-  618,
+  624,
   13,
   "cache"
  ],
@@ -4081,7 +4018,7 @@
   "Celestica",
   "ok",
   "successfactors",
-  238,
+  231,
   6,
   "config"
  ],
@@ -4117,8 +4054,8 @@
   "Emerson / National Instruments",
   "ok",
   "oracle",
-  331,
-  10,
+  329,
+  9,
   "cache"
  ],
  [
@@ -4162,7 +4099,7 @@
   "Fortive",
   "ok",
   "oracle",
-  165,
+  161,
   3,
   "cache"
  ],
@@ -4171,8 +4108,8 @@
   "GE Vernova",
   "ok",
   "workday",
-  20,
-  0,
+  644,
+  22,
   "config"
  ],
  [
@@ -4198,8 +4135,8 @@
   "ITW",
   "ok",
   "phenom",
-  599,
-  26,
+  597,
+  24,
   "cache"
  ],
  [
@@ -4234,8 +4171,8 @@
   "Stanley Black & Decker",
   "ok",
   "workday",
-  326,
-  10,
+  80,
+  1,
   "config"
  ],
  [
@@ -4252,7 +4189,7 @@
   "TechnipFMC",
   "ok",
   "successfactors",
-  111,
+  110,
   2,
   "config"
  ],
@@ -4286,11 +4223,11 @@
  [
   "Industrial equipment & manufacturing",
   "Shell USA",
-  "ok",
+  "blocked",
   "workday",
-  40,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4360,8 +4297,8 @@
   "X-energy",
   "ok",
   "workday",
-  40,
-  3,
+  96,
+  4,
   "cache"
  ],
  [
@@ -4378,7 +4315,7 @@
   "Radiant Industries",
   "ok",
   "ashby",
-  124,
+  125,
   0,
   "cache"
  ],
@@ -4411,15 +4348,6 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "GE Appliances",
-  "ok",
-  "workday",
-  40,
-  2,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
   "3M",
   "ok",
   "workday",
@@ -4438,19 +4366,10 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "Samsung (US)",
-  "ok",
-  "workday",
-  60,
-  0,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
   "Intel",
   "ok",
   "workday",
-  140,
+  160,
   2,
   "config"
  ],
@@ -4459,7 +4378,7 @@
   "Micron",
   "ok",
   "workday",
-  20,
+  160,
   0,
   "cache"
  ],
@@ -4495,8 +4414,8 @@
   "Bloom Energy",
   "ok",
   "workday",
-  40,
-  9,
+  80,
+  19,
   "config"
  ],
  [
@@ -4504,7 +4423,7 @@
   "Daikin Comfort Technologies",
   "ok",
   "ukg",
-  177,
+  176,
   0,
   "config"
  ],
@@ -4522,7 +4441,7 @@
   "Toro",
   "ok",
   "workday",
-  20,
+  40,
   2,
   "cache"
  ],
@@ -4549,7 +4468,7 @@
   "Pentair",
   "ok",
   "phenom",
-  136,
+  137,
   1,
   "cache"
  ],
@@ -4644,6 +4563,33 @@
   "cache"
  ],
  [
+  "Aerospace, space & defense",
+  "Vantor",
+  "ok",
+  "workday",
+  40,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Medtronic",
+  "ok",
+  "workday",
+  160,
+  0,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Jabil",
+  "ok",
+  "workday",
+  160,
+  2,
+  "cache"
+ ],
+ [
   "Industrial equipment & manufacturing",
   "Antora Energy",
   "ok",
@@ -4666,7 +4612,7 @@
   "Bechtel",
   "ok",
   "phenom",
-  596,
+  606,
   0,
   "cache"
  ],
@@ -4780,19 +4726,37 @@
  ],
  [
   "Aerospace, space & defense",
-  "Vantor",
+  "Boeing",
   "ok",
   "workday",
-  67,
+  160,
   0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Sierra Space",
+  "ok",
+  "workday",
+  60,
+  12,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Boston Dynamics",
+  "ok",
+  "workday",
+  92,
+  7,
   "cache"
  ],
  [
   "Robotics & autonomous vehicles",
-  "Medtronic",
+  "Dyson",
   "ok",
   "workday",
-  160,
+  40,
   0,
   "config"
  ],
@@ -4801,26 +4765,62 @@
   "Tokyo Electron",
   "ok",
   "workday",
-  20,
+  40,
   0,
   "config"
  ],
  [
-  "Industrial equipment & manufacturing",
-  "Jabil",
-  "ok",
+  "Aerospace, space & defense",
+  "Airbus",
+  "blocked",
   "workday",
-  160,
-  2,
-  "cache"
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Nissan",
-  "ok",
+  "blocked",
   "workday",
-  40,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Valeo",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Adient",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "GE Appliances",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Samsung (US)",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ]
 ]
