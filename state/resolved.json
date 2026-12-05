@@ -1092,11 +1092,11 @@
    "workday",
    "https://conocophillips.wd1.myworkdayjobs.com/External"
   ],
-  "fails": 0,
-  "last_discovery": 1795853644.3373017,
+  "fails": 1,
+  "last_discovery": 1796456952.234822,
   "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://conocophillips.wd1.myworkdayjobs.com/External WorkdayBlocked",
+  "status": "error"
  },
  "Continental": {
   "fails": 785,
@@ -1294,11 +1294,11 @@
    "workday",
    "https://dow.wd1.myworkdayjobs.com/ExternalCareers"
   ],
-  "fails": 0,
-  "last_discovery": 1795853644.3373199,
+  "fails": 1,
+  "last_discovery": 1796456952.23484,
   "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError",
+  "status": "error"
  },
  "Draper": {
   "ats": [
@@ -1714,11 +1714,11 @@
    "workday",
    "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
   ],
-  "fails": 0,
-  "last_discovery": 1795855713.5483356,
+  "fails": 1,
+  "last_discovery": 1796456952.2348073,
   "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite WorkdayBlocked",
+  "status": "error"
  },
  "GKN Aerospace": {
   "fails": 778,
@@ -1888,9 +1888,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6978798,
-  "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796456952,
+  "note": "cache",
+  "status": "ok"
  },
  "Gravitics": {
   "ats": [
@@ -3190,13 +3190,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1796449359.687648,
-  "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1796456952.2348578,
+  "last_ok": 1796456952,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -4933,22 +4933,22 @@
    "workday",
    "https://xenergy.wd5.myworkdayjobs.com/X-energyUS"
   ],
-  "fails": 0,
-  "last_discovery": 1795855713.5426307,
+  "fails": 1,
+  "last_discovery": 1796456952.2348256,
   "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://xenergy.wd5.myworkdayjobs.com/X-energyUS ValueError",
+  "status": "error"
  },
  "Xylem": {
   "ats": [
    "workday",
    "https://xylem.wd5.myworkdayjobs.com/xylem-careers"
   ],
-  "fails": 0,
-  "last_discovery": 1795855713.5426235,
+  "fails": 1,
+  "last_discovery": 1796456952.2348177,
   "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://xylem.wd5.myworkdayjobs.com/xylem-careers ValueError",
+  "status": "error"
  },
  "YETI": {
   "ats": [

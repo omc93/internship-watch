@@ -4124,11 +4124,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Vernova",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite WorkdayBlocked"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4223,11 +4223,11 @@
  [
   "Industrial equipment & manufacturing",
   "Xylem",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://xylem.wd5.myworkdayjobs.com/xylem-careers ValueError"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4250,11 +4250,11 @@
  [
   "Industrial equipment & manufacturing",
   "ConocoPhillips",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://conocophillips.wd1.myworkdayjobs.com/External WorkdayBlocked"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4313,11 +4313,11 @@
  [
   "Industrial equipment & manufacturing",
   "X-energy",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://xenergy.wd5.myworkdayjobs.com/X-energyUS ValueError"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4385,11 +4385,11 @@
  [
   "Industrial equipment & manufacturing",
   "Dow",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4430,11 +4430,11 @@
  [
   "Industrial equipment & manufacturing",
   "Otis",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "found on careers page"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4484,11 +4484,11 @@
  [
   "Industrial equipment & manufacturing",
   "Graco",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  2,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
