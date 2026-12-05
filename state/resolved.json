@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337713,
-  "last_ok": 1796434377,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796436083,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -703,9 +703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377154,
-  "last_ok": 1796434377,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796436083,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -1531,9 +1531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795846487.548755,
-  "last_ok": 1796434377,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796436083,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
