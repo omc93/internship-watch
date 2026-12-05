@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4635315,
-  "last_ok": 1796483251,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796485511,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 778,
@@ -1821,9 +1821,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688115,
-  "last_ok": 1796483251,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796485511,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2831,9 +2831,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796483251,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796485511,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4632,9 +4632,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686751,
-  "last_ok": 1796483251,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796485511,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
