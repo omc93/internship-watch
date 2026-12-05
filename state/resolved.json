@@ -532,9 +532,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2106037,
-  "last_ok": 1796508920,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796513003,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -3698,9 +3698,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796511124,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796513003,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 791,
@@ -3857,9 +3857,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796511124,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796513003,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4002,9 +4002,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687161,
-  "last_ok": 1796508920,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796513003,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4454,9 +4454,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687104,
-  "last_ok": 1796511124,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796513003,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4476,9 +4476,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9709806,
-  "last_ok": 1796511124,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796513003,
+  "note": "cache",
+  "status": "ok"
  },
  "Toyota": {
   "ats": [
