@@ -6509,8 +6509,8 @@
  "BD": {
   "fp": [
    3,
-   "workday",
-   "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA"
+   "radancy",
+   "https://jobs.bd.com"
   ],
   "ids": {
    "R-553921": {
@@ -7572,8 +7572,8 @@
  "Baxter": {
   "fp": [
    3,
-   "workday",
-   "https://baxter.wd1.myworkdayjobs.com/baxter"
+   "radancy",
+   "https://jobs.baxter.com"
   ],
   "ids": {
    "JR-207560": {
@@ -7666,6 +7666,16 @@
     "first_seen": "2026-11-21 07:50 UTC",
     "last_seen": "2026-11-21",
     "title": "Finance Intern"
+   },
+   "https://jobs.baxter.com/en/job/skaneateles-falls/associate-data-scientist-co-op/152/100677616768": {
+    "first_seen": "2026-12-05 08:24 UTC",
+    "last_seen": "2026-12-05",
+    "title": "Associate Data Scientist Co-op"
+   },
+   "https://jobs.baxter.com/en/job/skaneateles-falls/co-op-connected-monitoring/152/104190583520": {
+    "first_seen": "2026-12-05 08:24 UTC",
+    "last_seen": "2026-12-05",
+    "title": "Co-op Connected Monitoring"
    }
   },
   "seeded": true
@@ -19373,7 +19383,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-05",
     "loc": "Cedar Park, TX",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Internship - Software Engineering - Spring 2027"
    },
    "JR100189": {
@@ -24126,7 +24136,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-05",
     "loc": "Anoka, Minnesota, USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "CNC Machine Mechanic Intern"
    },
    "R0023360": {
@@ -24266,7 +24276,7 @@
     "first_seen": "2026-12-03 21:26 UTC",
     "last_seen": "2026-12-05",
     "loc": "Dayton, Minnesota, USA (French Lake)",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Environment, Health and Safety (EHS) Data Analytics Intern"
    },
    "R0023532": {
@@ -24546,7 +24556,7 @@
     "first_seen": "2026-11-12 01:48 UTC",
     "last_seen": "2026-12-05",
     "loc": "Dayton, Minnesota, USA",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Engineering Technician Intern"
    }
   },
@@ -35326,7 +35336,7 @@
     "first_seen": "2026-11-18 17:58 UTC",
     "last_seen": "2026-12-05",
     "loc": "Fort Wayne, Indiana",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Engineering Internship – General Interest"
    }
   },
@@ -54785,7 +54795,7 @@
     "first_seen": "2026-12-03 21:11 UTC",
     "last_seen": "2026-12-05",
     "loc": "Minneapolis, Minnesota",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Applied Mechanics Intern"
    },
    "JR-10435": {
@@ -54897,7 +54907,7 @@
     "last_seen": "2026-12-05",
     "loc": "Tyler, Texas",
     "posted_first": "2026-12-04",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Engineering Co-Op"
    },
    "JR-15042": {
@@ -55231,7 +55241,7 @@
     "first_seen": "2026-12-04 17:26 UTC",
     "last_seen": "2026-12-05",
     "loc": "Pine Brook, New Jersey",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Construction Project Management Intern"
    },
    "JR-15131": {
@@ -55398,7 +55408,7 @@
     "first_seen": "2026-12-03 23:48 UTC",
     "last_seen": "2026-12-05",
     "loc": "Oklahoma City, Oklahoma",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Construction Project Management Intern"
    },
    "JR-15204": {
@@ -55528,7 +55538,7 @@
     "first_seen": "2026-12-03 17:10 UTC",
     "last_seen": "2026-12-05",
     "loc": "West Columbia, South Carolina",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15264": {
@@ -56014,7 +56024,7 @@
     "first_seen": "2026-12-04 16:47 UTC",
     "last_seen": "2026-12-05",
     "loc": "Carrollton, Texas",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Trane Technical Co-Op Student"
    },
    "JR-19877": {
@@ -56024,7 +56034,7 @@
     "first_seen": "2026-12-04 16:18 UTC",
     "last_seen": "2026-12-05",
     "loc": "Carrollton, Texas",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Trane Technical Co-op Student"
    },
    "JR-19889": {
@@ -56147,7 +56157,7 @@
     "first_seen": "2026-12-04 17:57 UTC",
     "last_seen": "2026-12-05",
     "loc": "3 Locations",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Information Technology Intern"
    },
    "JR-8542": {
@@ -59462,7 +59472,7 @@
     "first_seen": "2026-12-03 21:57 UTC",
     "last_seen": "2026-12-05",
     "loc": "Holtsville, New York",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Summer Internship (US) - Electrical Engineer"
    },
    "JR103660": {
@@ -59493,7 +59503,7 @@
     "last_seen": "2026-12-05",
     "loc": "Holtsville, New York",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Summer Internship (US) – WLAN Engineer, Mobile Computing"
    },
    "JR104246": {
@@ -59503,7 +59513,7 @@
     "first_seen": "2026-12-03 22:32 UTC",
     "last_seen": "2026-12-05",
     "loc": "Holtsville, New York",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Summer Internship (US) - Interior Design"
    }
   },
