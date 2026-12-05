@@ -1061,9 +1061,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687314,
-  "last_ok": 1796508920,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796511215,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1359,9 +1359,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796508920,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796511215,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 790,
@@ -2797,9 +2797,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686906,
-  "last_ok": 1796508920,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796511215,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 814,
@@ -4041,9 +4041,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687257,
-  "last_ok": 1796508920,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796511215,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
