@@ -11958,8 +11958,8 @@
  "Brunswick": {
   "fp": [
    3,
-   "workday",
-   "https://brunswick.wd1.myworkdayjobs.com/search"
+   "ashby",
+   "brunswick"
   ],
   "ids": {
    "JR-050979": {
@@ -13672,7 +13672,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-05",
     "loc": "CAN01: Carrier-Syracuse, 6304 Carrier Parkway, East Syracuse, NY, 13057 USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Quality Engineering Intern - Summer"
    },
    "30220341": {
@@ -13720,7 +13720,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-05",
     "loc": "CAG01: CTD-Athens, 700 Olympic Drive, Athens, GA, 30601 USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Systems Engineering Intern - Summer"
    },
    "30220677": {
@@ -13730,7 +13730,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-05",
     "loc": "CAI19: UTEC-Huntington, 111 East Wayne Street, Fort Wayne, IN, 46802 USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Lab Assistant Engineering - Co-Op"
    },
    "30220757": {
@@ -13798,7 +13798,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-05",
     "loc": "CAN03: Carrier-Charlotte, 9701 Old Statesville Road, Charlotte, NC, 28269 USA",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Logistics Intern - Spring"
    },
    "30221268": {
@@ -13828,7 +13828,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-05",
     "loc": "OH07: 3868 Congress Parkway, Richfield, OH, 44286 USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "General Engineering Intern - Summer"
    },
    "30221778": {
@@ -13838,7 +13838,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-05",
     "loc": "CAN03: Carrier-Charlotte, 9701 Old Statesville Road, Charlotte, NC, 28269 USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Supply Chain Intern - Summer"
    },
    "30221782": {
@@ -13848,7 +13848,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-05",
     "loc": "CAA11: ALC West AZ, 4615 South 33rd Place, Phoenix, AZ, 85040 USA",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Field Sales Intern - Summer"
    },
    "30222053": {
@@ -13868,7 +13868,7 @@
     "first_seen": "2026-11-20 19:39 UTC",
     "last_seen": "2026-12-05",
     "loc": "2 Locations",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Digital Technology Intern - Summer"
    },
    "30222979": {
@@ -20507,8 +20507,8 @@
  "GE Aerospace": {
   "fp": [
    3,
-   "phenom",
-   "https://careers.geaerospace.com/global/en"
+   "workday",
+   "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite"
   ],
   "ids": {
    "/job/Pittsburgh/Military-DoD-SkillBridge-Internship---Maintenance-Technician_R5040995-1": {
@@ -21999,7 +21999,7 @@
     "first_seen": "2026-11-12 17:38 UTC",
     "last_seen": "2026-12-05",
     "loc": "Zamudio",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Intern Consulting Application Engineer"
    },
    "R5058677": {
@@ -22089,7 +22089,7 @@
     "first_seen": "2026-12-04 10:58 UTC",
     "last_seen": "2026-12-05",
     "loc": "Kuala Lumpur",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Commissioning Intern"
    },
    "R5059557": {
@@ -22227,7 +22227,7 @@
     "first_seen": "2026-12-04 03:50 UTC",
     "last_seen": "2026-12-05",
     "loc": "Taipei",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Project Management Intern"
    }
   },
@@ -22423,7 +22423,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-05",
     "loc": "Waukesha, WI - USA",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Operations Strategy & Transformation Intern"
    },
    "JR17287": {
@@ -25519,7 +25519,7 @@
     "first_seen": "2026-12-03 21:57 UTC",
     "last_seen": "2026-12-05",
     "loc": "USA - WA - Kent",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Manufacturing Engineering Intern"
    }
   },
@@ -57006,7 +57006,7 @@
     "last_seen": "2026-12-05",
     "loc": "Greensburg, IN",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Valeo Production Systems Engineering Intern/Trainee"
    }
   },
@@ -57623,7 +57623,7 @@
     "first_seen": "2026-11-30 17:14 UTC",
     "last_seen": "2026-12-05",
     "loc": "Irving, Texas",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Performance Excellence Operations Intern"
    },
    "40017120": {
@@ -58900,7 +58900,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-05",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Growth & Strategy Internship - Summer 2027"
    },
    "R101358": {
@@ -58920,7 +58920,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-05",
     "loc": "Oak Ridge, TN",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Process Engineering Internship - Summer 2027"
    },
    "R101364": {
@@ -58950,7 +58950,7 @@
     "first_seen": "2026-11-25 19:51 UTC",
     "last_seen": "2026-12-05",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Safety Analysis Intern"
    },
    "R101482": {
@@ -58960,7 +58960,7 @@
     "first_seen": "2026-12-02 21:41 UTC",
     "last_seen": "2026-12-05",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Commercial Strategy & Ops Intern"
    },
    "R101486": {
@@ -58970,7 +58970,7 @@
     "first_seen": "2026-12-03 21:11 UTC",
     "last_seen": "2026-12-05",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Systems Engineering Intern"
    },
    "R101488": {
@@ -58980,7 +58980,7 @@
     "first_seen": "2026-12-04 14:31 UTC",
     "last_seen": "2026-12-05",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Project Controls and Project Management Intern"
    },
    "R101489": {
@@ -58990,7 +58990,7 @@
     "first_seen": "2026-12-03 21:11 UTC",
     "last_seen": "2026-12-05",
     "loc": "Rockville, MD",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Mechanical Engineering Intern"
    }
   },
@@ -59021,7 +59021,7 @@
     "last_seen": "2026-12-05",
     "loc": "2 Locations",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Manufacturing Engineering Intern"
    }
   },
