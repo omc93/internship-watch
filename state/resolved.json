@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.87719,
-  "last_ok": 1796447434,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796448730,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 761,
@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.337713,
-  "last_ok": 1796447434,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796448730,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -703,9 +703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3377154,
-  "last_ok": 1796447434,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796448730,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -1166,9 +1166,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5413136,
-  "last_ok": 1796447434,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796448730,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1682,9 +1682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484064,
-  "last_ok": 1796447434,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796448730,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5443916,
-  "last_ok": 1796447434,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796448730,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 782,
@@ -3546,9 +3546,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.544381,
-  "last_ok": 1796447434,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796448730,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 782,
