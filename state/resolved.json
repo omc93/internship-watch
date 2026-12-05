@@ -1359,9 +1359,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796479267,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796481376,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 776,
@@ -1716,9 +1716,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688332,
-  "last_ok": 1796479267,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796481376,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 790,
@@ -4918,9 +4918,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686668,
-  "last_ok": 1796479267,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796481376,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 790,
