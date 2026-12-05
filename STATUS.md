@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 357 of 536 companies (6 more waiting out a rate limit)
+Working: 360 of 536 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -222,7 +222,7 @@ Working: 357 of 536 companies (6 more waiting out a rate limit)
 | Rolls-Royce | ✅ ok | workday | 0 | config |
 | Leidos | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
-| Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carpenter Technology | ✅ ok | workday | 8 | cache |
 
 ## Robotics & autonomous vehicles
 
@@ -280,7 +280,7 @@ Working: 357 of 536 companies (6 more waiting out a rate limit)
 | Emerson / National Instruments | ✅ ok | oracle | 9 | cache |
 | Flowserve | ✅ ok | workday | 0 | cache |
 | GE Vernova | ✅ ok | workday | 2 | config |
-| Jabil | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Jabil | ✅ ok | workday | 2 | cache |
 | NOV | ✅ ok | oracle | 3 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 1 | config |
 | Xylem | ✅ ok | workday | 1 | cache |
@@ -342,7 +342,7 @@ Working: 357 of 536 companies (6 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | BorgWarner | ✅ ok | workday | 1 | config |
 
 ## Industrial equipment & manufacturing
