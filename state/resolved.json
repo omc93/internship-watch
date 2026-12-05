@@ -113,11 +113,11 @@
    "workday",
    "https://adient.wd3.myworkdayjobs.com/External"
   ],
-  "fails": 3,
+  "fails": 0,
   "last_discovery": 1796461204.9688203,
-  "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -180,11 +180,11 @@
    "workday",
    "https://ag.wd3.myworkdayjobs.com/Airbus"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1796461204.9686081,
-  "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 768,
@@ -815,9 +815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968757,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -955,9 +955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687343,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1328,11 +1328,11 @@
    "workday",
    "https://dyson.wd3.myworkdayjobs.com/dyson_careers"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796453973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 768,
@@ -1576,9 +1576,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688299,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 782,
@@ -1705,9 +1705,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4647129,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -2243,9 +2243,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9706492,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -2305,9 +2305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.969573,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 782,
@@ -2831,9 +2831,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796454173,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3094,9 +3094,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372343,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3857,9 +3857,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796454173,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4096,9 +4096,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9695783,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -4415,9 +4415,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4655592,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4632,9 +4632,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686751,
-  "last_ok": 1796462197,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796464454,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
