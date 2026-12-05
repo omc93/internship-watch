@@ -814,9 +814,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5482798,
-  "last_ok": 1796434377,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796438776,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1944,9 +1944,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3381946,
-  "last_ok": 1796434377,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796438776,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 777,
@@ -2982,9 +2982,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5450768,
-  "last_ok": 1796434377,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796438776,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 770,
@@ -4681,9 +4681,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.54833,
-  "last_ok": 1796434377,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796438776,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -4934,9 +4934,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5426307,
-  "last_ok": 1796434377,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796438776,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
