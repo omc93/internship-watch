@@ -17,9 +17,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.970624,
-  "last_ok": 1796584522,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796586616,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -955,9 +955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687343,
-  "last_ok": 1796584522,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796586616,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1359,9 +1359,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796584521,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796586616,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 826,
@@ -3924,9 +3924,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687133,
-  "last_ok": 1796584521,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796586616,
+  "note": "config",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 847,
@@ -4041,9 +4041,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687257,
-  "last_ok": 1796584522,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796586616,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4454,9 +4454,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687104,
-  "last_ok": 1796584613,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796586616,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
