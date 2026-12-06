@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4635315,
-  "last_ok": 1796514791,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796517656,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 793,
@@ -732,9 +732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.408253,
-  "last_ok": 1796514790,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796517656,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 807,
@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686823,
-  "last_ok": 1796514790,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796517656,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
