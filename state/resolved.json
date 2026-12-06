@@ -17,9 +17,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.970624,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688203,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688275,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -1330,9 +1330,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 819,
@@ -1359,9 +1359,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 819,
@@ -1716,9 +1716,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688332,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 833,
@@ -1810,9 +1810,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687407,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2193,9 +2193,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687068,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2305,9 +2305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.969573,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 833,
@@ -2422,9 +2422,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111678,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 843,
@@ -3077,9 +3077,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 833,
@@ -3733,9 +3733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -3924,9 +3924,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687133,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "config",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 840,
@@ -4621,9 +4621,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111895,
-  "last_ok": 1796569742,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796571929,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
