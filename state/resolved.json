@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687462,
-  "last_ok": 1796527548,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796529954,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687433,
-  "last_ok": 1796527548,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796529954,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -815,9 +815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968757,
-  "last_ok": 1796527548,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796529954,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1307,9 +1307,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686792,
-  "last_ok": 1796527548,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796529954,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 813,
@@ -2411,9 +2411,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.440703,
-  "last_ok": 1796527548,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796529954,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2581,9 +2581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968671,
-  "last_ok": 1796527548,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796529954,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 820,
@@ -4454,9 +4454,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687104,
-  "last_ok": 1796527548,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796529954,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4918,9 +4918,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686668,
-  "last_ok": 1796527548,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796529954,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 813,
@@ -4957,9 +4957,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5480127,
-  "last_ok": 1796527548,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796529954,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 813,
