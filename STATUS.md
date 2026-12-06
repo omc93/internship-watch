@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 356 of 536 companies (6 more waiting out a rate limit)
+Working: 361 of 536 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -216,7 +216,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 |---|---|---|---|---|
 | United Airlines | ❌ error |  |  | phenom failed (ValueError: no Phenom job data on page) / phenom?:https://careers.united.com/us/en/jointalentcommunity Va |
 | JetZero | ❌ error |  |  | greenhouse failed (HTTPError: HTTP Error 404: Not Found) / careers page: HTTPError |
-| AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| AeroVironment | ✅ ok | workday | 0 | cache |
 | Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
@@ -230,7 +230,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | Castelion | ✅ ok | html | 8 | config |
 | CesiumAstro | ✅ ok | lever | 13 | cache |
 | Crane Aerospace & Electronics | ✅ ok | workday | 1 | cache |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | GE Aerospace | ✅ ok | workday | 0 | config |
 | Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
@@ -267,7 +267,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 14 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Spirit AeroSystems | ✅ ok | jibe | 1 | cache |
 | Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
 | Planet Labs | ✅ ok | greenhouse | 0 | cache |
@@ -323,7 +323,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | ATI | ✅ ok | phenom | 25 | cache |
 | Carpenter Technology | ✅ ok | workday | 2 | cache |
 | Williams International | ✅ ok | ukg | 1 | cache |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
 | ThinkOrbital | ✅ ok | ashby | 0 | cache |
 
 ## Robotics & autonomous vehicles
@@ -349,7 +349,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | Machina Labs | ✅ ok | ashby | 1 | cache |
 | Hadrian | ✅ ok | ashby | 1 | cache |
 | Neuralink | ✅ ok | greenhouse | 8 | cache |
-| Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stryker | ✅ ok | workday | 0 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
 | Boston Scientific | ✅ ok | successfactors | 5 | cache |
 | Zimmer Biomet | ✅ ok | phenom | 4 | cache |
