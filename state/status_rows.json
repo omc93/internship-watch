@@ -2603,11 +2603,11 @@
  [
   "Robotics & autonomous vehicles",
   "Boston Dynamics",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  5,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3638,11 +3638,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Allison Transmission",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3863,11 +3863,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Valeo",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3989,11 +3989,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Adient",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4754,11 +4754,11 @@
  [
   "Semiconductor equipment",
   "Entegris",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Semiconductor equipment",
