@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686155,
-  "last_ok": 1796575998,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796579293,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -1139,9 +1139,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968625,
-  "last_ok": 1796575998,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796579293,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -2378,9 +2378,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687037,
-  "last_ok": 1796575998,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796579293,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -3094,9 +3094,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372343,
-  "last_ok": 1796575998,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796579293,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -4454,9 +4454,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687104,
-  "last_ok": 1796575998,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796579293,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
