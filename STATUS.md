@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 361 of 536 companies (1 more waiting out a rate limit)
+Working: 362 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -372,7 +372,7 @@ Working: 361 of 536 companies (1 more waiting out a rate limit)
 | Collaborative Robotics | ✅ ok | ashby | 0 | config |
 | Built Robotics | ✅ ok | ashby | 0 | cache |
 | TerraFirma Robotics | ✅ ok | ashby | 0 | config |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 31 | config |
 | Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
