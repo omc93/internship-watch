@@ -17,9 +17,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.970624,
-  "last_ok": 1796538935,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796540857,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -1821,9 +1821,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688115,
-  "last_ok": 1796538935,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796540857,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -4041,9 +4041,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687257,
-  "last_ok": 1796538935,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796540857,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4304,9 +4304,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687598,
-  "last_ok": 1796538935,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796540857,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4526,9 +4526,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.211061,
-  "last_ok": 1796538935,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796540857,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [

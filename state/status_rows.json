@@ -4322,11 +4322,11 @@
  [
   "Robotics & autonomous vehicles",
   "Trek Bicycle",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4340,11 +4340,11 @@
  [
   "Robotics & autonomous vehicles",
   "Specialized",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4457,11 +4457,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Terex",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4475,11 +4475,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Gentex",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4628,11 +4628,11 @@
  [
   "Industrial equipment & manufacturing",
   "3M",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
