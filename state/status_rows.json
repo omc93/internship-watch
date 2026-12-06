@@ -2351,11 +2351,11 @@
  [
   "Aerospace, space & defense",
   "Draper",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  4,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2855,11 +2855,11 @@
  [
   "Robotics & autonomous vehicles",
   "NVIDIA",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2972,11 +2972,11 @@
  [
   "Robotics & autonomous vehicles",
   "Abbott",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3053,11 +3053,11 @@
  [
   "Robotics & autonomous vehicles",
   "HP",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  2,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3566,20 +3566,20 @@
  [
   "Automotive, trucks & heavy equipment",
   "BorgWarner",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Aptiv",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4205,11 +4205,11 @@
  [
   "Industrial equipment & manufacturing",
   "Xylem",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4358,11 +4358,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Appliances",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  2,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
