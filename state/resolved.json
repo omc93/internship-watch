@@ -4526,9 +4526,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.211061,
-  "last_ok": 1796555074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796557225,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
