@@ -1810,9 +1810,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687407,
-  "last_ok": 1796517610,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796519317,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2068,9 +2068,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484035,
-  "last_ok": 1796517610,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796519317,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 794,
@@ -4946,9 +4946,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9695826,
-  "last_ok": 1796517610,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796519317,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
