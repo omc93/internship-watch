@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4635315,
-  "last_ok": 1796536044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796539441,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 803,
@@ -1189,9 +1189,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687374,
-  "last_ok": 1796536044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796539441,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1330,9 +1330,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796536941,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796539441,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 803,
@@ -1359,9 +1359,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796536044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796539441,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 803,
@@ -1860,9 +1860,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686937,
-  "last_ok": 1796536044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796539441,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 817,
@@ -2831,9 +2831,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796536941,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796539441,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3733,9 +3733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796536941,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796539441,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
