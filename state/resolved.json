@@ -1330,9 +1330,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796555074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796557211,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 812,
@@ -2831,9 +2831,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796555074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796557211,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3077,9 +3077,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796555074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796557211,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 826,
@@ -4682,9 +4682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968824,
-  "last_ok": 1796555074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796557211,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
