@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 361 of 536 companies (1 more waiting out a rate limit)
+Working: 362 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -630,6 +630,6 @@ Working: 361 of 536 companies (1 more waiting out a rate limit)
 |---|---|---|---|---|
 | Allegion | ✅ ok | workday | 0 | cache |
 | GE Vernova | ✅ ok | workday | 0 | config |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | Samsung (US) | ✅ ok | workday | 0 | config |
 | Johnson Controls | ✅ ok | workday | 0 | config |
