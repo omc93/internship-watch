@@ -3125,11 +3125,11 @@
  [
   "Robotics & autonomous vehicles",
   "Logitech",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3314,11 +3314,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Caterpillar",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  120,
+  1,
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",

@@ -955,9 +955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687343,
-  "last_ok": 1796523416,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796525370,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -2650,9 +2650,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687283,
-  "last_ok": 1796523416,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796525370,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 811,
