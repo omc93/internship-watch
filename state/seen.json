@@ -275,7 +275,7 @@
   "ids": {
    "96826540": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Atlanta, Georgia, United States of America",
     "posted_first": "2026-01-23",
     "posted_raw": "2026-01-23T00:00:00.000+0000",
@@ -370,7 +370,7 @@
    },
    "JR00046528": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Florence, South Carolina, United States of America",
     "posted_first": "2026-11-30",
     "posted_raw": "2026-11-30T00:00:00.000+0000",
@@ -392,7 +392,7 @@
    },
    "JR00047125": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Cary, North Carolina, United States of America",
     "posted_first": "2026-11-30",
     "posted_raw": "2026-11-30T00:00:00.000+0000",
@@ -420,7 +420,7 @@
    },
    "JR00047388": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Cleveland, Ohio, United States of America",
     "posted_first": "2026-11-30",
     "posted_raw": "2026-11-30T00:00:00.000+0000",
@@ -509,11 +509,11 @@
    },
    "JR00048430": {
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Raleigh, North Carolina, United States of America",
     "posted_first": "2026-11-10",
     "posted_raw": "2026-12-01T00:00:00.000+0000",
-    "redated_seen": "2026-12-05",
+    "redated_seen": "2026-12-06",
     "title": "Multiphysics & Engineering Intern- Summer 2027"
    },
    "JR00048446": {
@@ -532,11 +532,11 @@
    },
    "JR00048711": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Cary, North Carolina, United States of America",
     "posted_first": "2026-11-04",
     "posted_raw": "2026-12-01T00:00:00.000+0000",
-    "redated_seen": "2026-12-05",
+    "redated_seen": "2026-12-06",
     "title": "AI Engineering, ERP Intern- Summer 2027"
    },
    "JR00048713": {
@@ -549,11 +549,11 @@
    },
    "JR00048714": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Cary, North Carolina, United States of America",
     "posted_first": "2026-11-04",
     "posted_raw": "2026-12-01T00:00:00.000+0000",
-    "redated_seen": "2026-12-05",
+    "redated_seen": "2026-12-06",
     "title": "AI Engineering, Business Systems Intern- Summer 2027"
    },
    "JR00049484": {
@@ -572,16 +572,16 @@
    },
    "JR00049799": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Mebane, North Carolina, United States of America",
     "posted_first": "2026-10-28",
     "posted_raw": "2026-12-01T00:00:00.000+0000",
-    "redated_seen": "2026-12-05",
+    "redated_seen": "2026-12-06",
     "title": "Health, Safety & Environment Intern Mebane, NC - Summer"
    },
    "JR00049917": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Pinetops, North Carolina, United States of America",
     "posted_first": "2026-11-30",
     "posted_raw": "2026-11-30T00:00:00.000+0000",
@@ -652,11 +652,11 @@
    },
    "JR00051091": {
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Mebane, North Carolina, United States of America",
     "posted_first": "2026-11-12",
     "posted_raw": "2026-12-01T00:00:00.000+0000",
-    "redated_seen": "2026-12-05",
+    "redated_seen": "2026-12-06",
     "title": "Electrical Engineering Co-op- Summer 2027"
    },
    "JR00051359": {
@@ -1618,7 +1618,7 @@
      "/job/United-Kingdom---Remote/Strategic-Solutions-and-Marketing-Internship--CRM-_31169172"
     ],
     "first_seen": "2026-12-04 12:05 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "United Kingdom - Remote",
     "posted_raw": "Posted Yesterday",
     "title": "Strategic Solutions and Marketing Internship (CRM)"
@@ -1628,7 +1628,7 @@
      "/job/United-Kingdom---Remote/Strategic-Solutions-and-Marketing-Internship--Neuromodulation-_31169173"
     ],
     "first_seen": "2026-12-04 12:05 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "United Kingdom - Remote",
     "posted_raw": "Posted Yesterday",
     "title": "Strategic Solutions and Marketing Internship (Neuromodulation)"
@@ -1692,7 +1692,7 @@
      "/job/Plymouth-MI/Engineering-Intern_R-29445"
     ],
     "first_seen": "2026-11-24 17:38 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Plymouth, MI",
     "posted_first": "2026-11-24",
     "posted_raw": "Posted 11 Days Ago",
@@ -7502,7 +7502,7 @@
    },
    "R169443": {
     "first_seen": "2026-11-23 13:15 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Broussard, Louisiana, United States of America",
     "posted_first": "2026-11-23",
     "posted_raw": "2026-11-23T00:00:00.000+0000",
@@ -7524,7 +7524,7 @@
      "/job/US-PA-CANONSBURG-400-TECHNOLOGY-DRIVE/Field-Engineering-Intern--Summer-2027-Opportunities_R169855"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Canonsburg, Pennsylvania, United States of America",
     "posted_first": "2026-11-06",
     "posted_raw": "2026-11-06T00:00:00.000+0000",
@@ -8654,7 +8654,7 @@
      "/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783"
     ],
     "first_seen": "2026-12-01 16:00 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Newark, Delaware",
     "posted_first": "2026-12-01",
     "posted_raw": "Posted 4 Days Ago",
@@ -8665,7 +8665,7 @@
      "/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788"
     ],
     "first_seen": "2026-12-03 21:26 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Newark, Delaware",
     "posted_first": "2026-12-03",
     "posted_raw": "Posted 2 Days Ago",
@@ -8676,7 +8676,7 @@
      "/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789"
     ],
     "first_seen": "2026-12-03 21:26 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Newark, Delaware",
     "posted_first": "2026-12-03",
     "posted_raw": "Posted 2 Days Ago",
@@ -8859,7 +8859,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Propulsion-Engineer-I_R70261"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Propulsion Engineer I"
@@ -8869,7 +8869,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Manufacturing-Engineer-I_R70265"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Manufacturing Engineer I"
@@ -8879,7 +8879,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Systems-Engineer-I_R70266"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Aerospace Systems Engineer I"
@@ -8889,7 +8889,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Test-Engineer-I_R70271"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Test Engineer I"
@@ -8899,7 +8899,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Software Development Engineer I"
@@ -8909,7 +8909,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Materials-and-Process-Engineer-I_R70281"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Materials and Process Engineer I"
@@ -8919,7 +8919,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Guidance--Navigation---Control-Engineer-I_R70283"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Guidance, Navigation & Control Engineer I"
@@ -8929,7 +8929,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Mechanical-Engineer-I_R70288"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Mechanical Engineer I"
@@ -8939,7 +8939,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Electronics-Electrical-Systems-Engineer-I_R70292"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Electronics/Electrical Systems Engineer I"
@@ -8949,7 +8949,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Thermal-Engineer-I_R70301"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Thermal Engineer I"
@@ -8959,7 +8959,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Structural-Engineer-I_R70304"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Structural Engineer I"
@@ -8969,7 +8969,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Quality-Engineer-I_R70305"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Quality Engineer I"
@@ -8979,7 +8979,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Aerospace Software Apps Engineer I"
@@ -8989,7 +8989,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Industrial-Engineer-I_R70310"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Industrial Engineer I"
@@ -8999,7 +8999,7 @@
      "/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Fluid-Systems-Engineer-I_R70376"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "9 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2026 Intern Conversion - Fluid Systems Engineer I"
@@ -9229,7 +9229,7 @@
      "/job/Greater-Seattle-Area/Summer-2027-Finance-Intern---Undergraduate_R71499"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Greater Seattle Area",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Finance Intern - Undergraduate"
@@ -9239,7 +9239,7 @@
      "/job/Greater-Seattle-Area/Summer-2027-Finance-Intern---Graduate_R71500"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Greater Seattle Area",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Finance Intern - Graduate"
@@ -9249,7 +9249,7 @@
      "/job/Arlington-VA/Summer-2027-Corporate-Strategy-Intern---Graduate_R71501"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Corporate Strategy Intern - Graduate"
@@ -9259,7 +9259,7 @@
      "/job/Greater-Seattle-Area/Summer-2027-Corporate-Development-Intern---Graduate_R71514"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Greater Seattle Area",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Corporate Development Intern - Graduate"
@@ -9269,7 +9269,7 @@
      "/job/Greater-Seattle-Area/Summer-2027-Education-Programs-and-Outreach-Intern---Undergraduate_R71515"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Greater Seattle Area",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Education Programs and Outreach Intern - Undergraduate"
@@ -13450,7 +13450,7 @@
      "/job/Reading-PA/Reliability-Engineering-Intern_26976"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Reading, PA",
     "posted_raw": "Posted 12 Days Ago",
     "title": "Reliability Engineering Intern"
@@ -13460,7 +13460,7 @@
      "/job/Reading-PA/Technical-Writing-Intern_26977"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Reading, PA",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Engineering Technical Training/Writing Intern",
@@ -13481,7 +13481,7 @@
      "/job/Reading-PA/Maintenance-Intern---Bricklayer-Masonry_26982"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Reading, PA",
     "posted_raw": "Posted 23 Days Ago",
     "title": "Maintenance Intern - Bricklayer/Masonry"
@@ -13491,7 +13491,7 @@
      "/job/Tanner-AL/Project-Engineering-Intern_27044"
     ],
     "first_seen": "2026-11-23 19:52 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Tanner, AL",
     "posted_first": "2026-11-23",
     "posted_raw": "Posted 12 Days Ago",
@@ -13502,7 +13502,7 @@
      "/job/Tanner-AL/Reliability-Engineering-Intern_27045"
     ],
     "first_seen": "2026-11-23 13:36 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Tanner, AL",
     "posted_first": "2026-11-23",
     "posted_raw": "Posted 12 Days Ago",
@@ -13513,7 +13513,7 @@
      "/job/Reading-PA/Metallurgy-Intern_27046"
     ],
     "first_seen": "2026-11-23 19:52 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Reading, PA",
     "posted_first": "2026-11-23",
     "posted_raw": "Posted 12 Days Ago",
@@ -13524,7 +13524,7 @@
      "/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047"
     ],
     "first_seen": "2026-11-24 15:48 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Reading, PA",
     "posted_raw": "Posted 11 Days Ago",
     "title": "Business Continuity Data Analyst & Reporting Intern"
@@ -20981,7 +20981,7 @@
      "/job/USA-Louisville-KY/Finance-Internship--Summer-2027-_REQ-27345"
     ],
     "first_seen": "2026-11-20 16:18 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted Yesterday",
     "title": "Finance Internship (Summer 2027)"
@@ -20991,7 +20991,7 @@
      "/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Industrial Design Internship (Year-Long)"
@@ -21001,7 +21001,7 @@
      "/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Interaction Design Internship (Year-Long)"
@@ -21021,7 +21021,7 @@
      "/job/Hyderabad-SAL-IN/Technology-Intern_REQ-27475"
     ],
     "first_seen": "2026-12-04 09:40 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "2 Locations",
     "posted_raw": "Posted Yesterday",
     "title": "Technology-Intern"
@@ -27100,7 +27100,7 @@
    },
    "JR10284": {
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-11-12",
     "posted_raw": "2026-11-12T00:00:00.000+0000",
@@ -27108,7 +27108,7 @@
    },
    "JR10290": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-09-28",
     "posted_raw": "2026-09-28T00:00:00.000+0000",
@@ -27178,7 +27178,7 @@
    },
    "JR10791": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-10-23",
     "posted_raw": "2026-10-23T00:00:00.000+0000",
@@ -27282,16 +27282,16 @@
    },
    "JR11135": {
     "first_seen": "2026-11-12 01:48 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-11-11",
     "posted_raw": "2026-12-04T00:00:00.000+0000",
-    "redated_seen": "2026-12-05",
+    "redated_seen": "2026-12-06",
     "title": "Quality Engineering Intern"
    },
    "JR11144": {
     "first_seen": "2026-11-16 22:58 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Danvers, Massachusetts, United States of America",
     "posted_first": "2026-11-16",
     "posted_raw": "2026-11-16T00:00:00.000+0000",
@@ -37168,7 +37168,7 @@
      "/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813"
     ],
     "first_seen": "2026-12-03 10:06 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "2 Locations",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Sales Operations Intern - 2027"
@@ -50981,7 +50981,7 @@
      "/job/Greenwood-Village-Colorado/XMLNAME-2027-Finance-Summer-Intern---Colorado_R572729"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Greenwood Village, Colorado",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Summer 2027 Internship - Finance - Colorado"
@@ -51301,7 +51301,7 @@
      "/job/Tempe-Arizona/R-D-Engineering-Intern_R572842"
     ],
     "first_seen": "2026-12-03 19:07 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Tempe, Arizona",
     "posted_raw": "Posted 2 Days Ago",
     "title": "R&D Engineering Intern"
@@ -54372,7 +54372,7 @@
      "/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 11 Days Ago",
     "title": "CX and Customer Lifetime Value - Operations Analyst Intern - The Toro Company"
@@ -54392,7 +54392,7 @@
      "/job/Bloomington-MN/Community-Impact-Intern---The-Toro-Company_JR17931"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 11 Days Ago",
     "title": "Community Impact Intern - The Toro Company"
@@ -54402,7 +54402,7 @@
      "/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 12 Days Ago",
     "title": "Data Science Intern - The Toro Company"
