@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686081,
-  "last_ok": 1796582344,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 825,
@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688275,
-  "last_ok": 1796582344,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -598,9 +598,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2107537,
-  "last_ok": 1796582344,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686823,
-  "last_ok": 1796582748,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1716,9 +1716,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688332,
-  "last_ok": 1796582344,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 839,
@@ -1860,9 +1860,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686937,
-  "last_ok": 1796582748,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 839,
@@ -2389,9 +2389,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111487,
-  "last_ok": 1796582344,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -2411,9 +2411,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.440703,
-  "last_ok": 1796582748,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2797,9 +2797,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686906,
-  "last_ok": 1796582344,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 849,
@@ -3077,9 +3077,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796582344,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 839,
@@ -3733,9 +3733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796582784,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -3857,9 +3857,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796582784,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4454,9 +4454,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687104,
-  "last_ok": 1796582344,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4682,9 +4682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968824,
-  "last_ok": 1796582344,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796584613,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
