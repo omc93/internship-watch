@@ -4946,9 +4946,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9695826,
-  "last_ok": 1796542376,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796544701,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
