@@ -9390,10 +9390,10 @@
      "/job/GBR---RAF-Lossiemouth-United-Kingdom/Test---Evaluation-Intern-2027---12-Month-Placement_JR2026530394"
     ],
     "first_seen": "2026-11-24 15:48 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "2 Locations",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Test & Evaluation Intern 2027 - 12 Month Placement"
    },
    "JR2026530416": {
@@ -9401,9 +9401,9 @@
      "/job/CAN---Ottawa-Canada/Engineering-Intern_JR2026530416-2"
     ],
     "first_seen": "2026-12-01 20:53 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "loc": "5 Locations",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Engineering Intern"
    },
    "https://jobs.boeing.com/job/gdansk/intern-software-engineer/185/103871599200": {
@@ -10437,7 +10437,8 @@
     "last_seen": "2026-12-06",
     "loc": "Wichita, KS, USA, 67209",
     "posted_first": "2026-11-19",
-    "posted_raw": "11/19/26",
+    "posted_raw": "12/4/26",
+    "redated_seen": "2026-12-06",
     "title": "Software Engineering Intern (Year-round)"
    },
    "16801": {
@@ -19045,6 +19046,12 @@
     "last_seen": "2026-12-06",
     "title": "Well Operations Supervisor - Intern"
    },
+   "1427845900": {
+    "first_seen": "2026-12-06 06:18 UTC",
+    "last_seen": "2026-12-06",
+    "posted_first": "2026-12-05",
+    "title": "2027 Internship - Combined Manufacturing Engineering (1H2027)"
+   },
    "1435230600": {
     "first_seen": "2026-11-21 22:08 UTC",
     "last_seen": "2026-12-06",
@@ -25642,7 +25649,7 @@
     "last_seen": "2026-12-06",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-06",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
