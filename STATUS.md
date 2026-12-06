@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 354 of 536 companies (9 more waiting out a rate limit)
+Working: 363 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -228,7 +228,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | Bombardier | ✅ ok | successfactors | 33 | config |
 | Castelion | ✅ ok | html | 8 | config |
 | CesiumAstro | ✅ ok | lever | 13 | cache |
-| Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Crane Aerospace & Electronics | ✅ ok | workday | 6 | cache |
 | Curtiss-Wright | ✅ ok | workday | 3 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | GE Aerospace | ✅ ok | workday | 0 | config |
@@ -332,7 +332,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | Agility Robotics | ✅ ok | greenhouse | 0 | config |
 | Amazon Robotics | ✅ ok | amazon | 8 | config |
 | Apptronik | ✅ ok | greenhouse | 0 | config |
-| Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Boston Dynamics | ✅ ok | workday | 7 | cache |
 | Figure | ✅ ok | greenhouse | 3 | config |
 | Intuitive Surgical | ✅ ok | smartrecruiters | 4 | config |
 | Nuro | ✅ ok | greenhouse | 0 | cache |
@@ -378,14 +378,14 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
-| GE HealthCare | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE HealthCare | ✅ ok | workday | 1 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
 | AMD | ✅ ok | jibe | 0 | config |
 | Silicon Labs | ✅ ok | workday | 0 | config |
 | Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
-| HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| HP | ✅ ok | workday | 5 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 | Peloton | ✅ ok | greenhouse | 0 | cache |
 | SharkNinja | ✅ ok | radancy | 6 | cache |
@@ -410,7 +410,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | Agtonomy | ✅ ok | lever | 0 | cache |
 | Wayve | ✅ ok | ashby | 0 | cache |
 | Pronto | ✅ ok | greenhouse | 0 | cache |
-| Cognex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 2 | cache |
 | Keyence | ✅ ok | successfactors | 0 | cache |
 
@@ -490,7 +490,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | Marelli | ✅ ok | successfactors | 0 | cache |
 | Gentherm | ✅ ok | successfactors | 4 | cache |
 | Stoneridge | ✅ ok | workday | 0 | cache |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 1 | cache |
 | Factorial Energy | ✅ ok | greenhouse | 0 | cache |
 | Amprius | ✅ ok | workable | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
@@ -508,7 +508,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | Celestica | ✅ ok | successfactors | 4 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 10 | cache |
 | Corning | ✅ ok | successfactors | 5 | config |
-| Eaton | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Eaton | ✅ ok | eightfold | 24 | config |
 | Emerson / National Instruments | ✅ ok | oracle | 8 | cache |
 | Fictiv | ✅ ok | greenhouse | 0 | config |
 | Flex | ✅ ok | greenhouse | 0 | cache |
@@ -546,7 +546,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | GE Appliances | ✅ ok | workday | 2 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 5 | config |
 | Micron | ✅ ok | workday | 0 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
@@ -588,7 +588,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | Applied Materials | ✅ ok | radancy | 1 | config |
 | Entegris | ✅ ok | workday | 0 | config |
 | KLA | ✅ ok | workday | 1 | config |
-| Lam Research | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Lam Research | ✅ ok | eightfold | 6 | config |
 
 ## Aerospace, space & defense
 

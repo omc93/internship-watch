@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688203,
-  "last_ok": 1796529802,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796532740,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -793,9 +793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111747,
-  "last_ok": 1796529802,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796532740,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1061,9 +1061,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687314,
-  "last_ok": 1796529802,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796532740,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1139,9 +1139,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968625,
-  "last_ok": 1796529802,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796532740,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1348,9 +1348,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1796529802,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796532740,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [
@@ -1705,9 +1705,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4647129,
-  "last_ok": 1796529802,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796532740,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1945,9 +1945,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.466623,
-  "last_ok": 1796529802,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796532740,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 821,
@@ -2553,9 +2553,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795820116.04403,
-  "last_ok": 1796529802,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796532740,
+  "note": "config",
+  "status": "ok"
  },
  "Lanteris Space Systems": {
   "fails": 814,
@@ -3733,9 +3733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796529802,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796532740,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
