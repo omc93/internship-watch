@@ -1847,11 +1847,11 @@
  [
   "Aerospace, space & defense",
   "Sierra Space",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  8,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2351,11 +2351,11 @@
  [
   "Aerospace, space & defense",
   "Draper",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  4,
+  "config"
  ],
  [
   "Aerospace, space & defense",
