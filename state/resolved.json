@@ -1348,9 +1348,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1796567681,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796569828,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [
@@ -1705,9 +1705,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4647129,
-  "last_ok": 1796567681,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796569828,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1877,9 +1877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687548,
-  "last_ok": 1796567681,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796569828,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -1945,9 +1945,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.466623,
-  "last_ok": 1796567681,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796569828,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 839,
@@ -2842,9 +2842,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9706538,
-  "last_ok": 1796567681,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796569828,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -2894,9 +2894,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686527,
-  "last_ok": 1796567681,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796569828,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 832,
@@ -3094,9 +3094,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795853644.3372343,
-  "last_ok": 1796567821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796569828,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3857,9 +3857,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796567821,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796569828,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
