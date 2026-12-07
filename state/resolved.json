@@ -815,9 +815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968757,
-  "last_ok": 1796661074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686854,
-  "last_ok": 1796661074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 886,
@@ -1683,9 +1683,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4161115,
-  "last_ok": 1796661074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -1694,9 +1694,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111373,
-  "last_ok": 1796661074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1860,9 +1860,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686937,
-  "last_ok": 1796661074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 876,
@@ -1945,9 +1945,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.466623,
-  "last_ok": 1796661074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 883,
@@ -2378,9 +2378,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687037,
-  "last_ok": 1796661074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2831,9 +2831,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796658532,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3698,9 +3698,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796658532,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 862,
@@ -4739,9 +4739,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111607,
-  "last_ok": 1796661074,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796663711,
+  "note": "cache",
+  "status": "ok"
  },
  "Volkswagen": {
   "fails": 886,
