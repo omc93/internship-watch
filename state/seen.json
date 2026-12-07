@@ -6998,6 +6998,14 @@
     "posted_raw": "12/7/26",
     "title": "Production Digitalization (Data / Computer Science) Intern (Summer 2027)"
    },
+   "199510": {
+    "first_seen": "2026-12-07 21:16 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Woodruff, SC, USA,",
+    "posted_first": "2026-12-07",
+    "posted_raw": "12/7/26",
+    "title": "Digitalization Software Developer Intern (Summer 2027)"
+   },
    "199833": {
     "first_seen": "2026-11-10 20:50 UTC",
     "last_seen": "2026-11-23",
@@ -10682,7 +10690,7 @@
     "loc": "Wichita, KS, USA, 67209",
     "posted_first": "2026-11-25",
     "posted_raw": "11/25/26",
-    "title": "Strategy & Data Analyst intern- Wichita, KS",
+    "title": "Strategy & Data Analyst Intern- Wichita, KS",
     "updated_seen": "2026-12-07"
    },
    "16814": {
@@ -14960,6 +14968,11 @@
     "last_seen": "2026-12-07",
     "posted_first": "2026-12-02",
     "title": "Student Intern, Development Engineer"
+   },
+   "1464010833": {
+    "first_seen": "2026-12-07 21:16 UTC",
+    "last_seen": "2026-12-07",
+    "title": "Student Intern, Engineering Project Management"
    }
   },
   "seeded": true
@@ -20907,7 +20920,7 @@
     "posted_first": "2026-11-16",
     "posted_raw": "2026-11-16T15:40:03-05:00",
     "title": "Global Operations MBA Intern (Summer 2027)",
-    "updated_raw": "2026-11-19T09:51:12-05:00"
+    "updated_raw": "2026-12-07T15:53:09-05:00"
    },
    "8385574": {
     "first_seen": "2026-11-16 21:40 UTC",
@@ -25896,7 +25909,13 @@
    "https://jobs.harley-davidson.com",
    "v2"
   ],
-  "ids": {},
+  "ids": {
+   "1456557100": {
+    "first_seen": "2026-12-07 21:16 UTC",
+    "last_seen": "2026-12-07",
+    "title": "Marketing Intern"
+   }
+  },
   "seeded": true
  },
  "Hartzell Propeller": {
@@ -32671,7 +32690,7 @@
      "/job/Atlantic-City-NJ/Systems--Integration-and-Software-Engineer-Intern_R-00194152"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Atlantic City, NJ",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Systems, Integration and Software Engineer Intern"
@@ -32849,9 +32868,9 @@
      "/job/Atlantic-City-NJ/Integration-and-Test-Engineer-Intern_R-00196657"
     ],
     "first_seen": "2026-11-19 20:31 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Atlantic City, NJ",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Integration and Test Engineer Intern"
    },
    "R-00196666": {
@@ -32868,9 +32887,9 @@
      "/job/6314-RemoteTeleworker-US/Chief-Engineer-Intern_R-00196859"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Chief Engineer Intern"
    },
    "R-00196931": {
@@ -32917,9 +32936,9 @@
      "/job/Clarksburg-WV/System-Administration-Cybersecurity-Intern_R-00197267"
     ],
     "first_seen": "2026-11-23 20:45 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Clarksburg, WV",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "System Administration/Cybersecurity Intern"
    },
    "R-00197294": {
@@ -33050,9 +33069,9 @@
      "/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1"
     ],
     "first_seen": "2026-12-02 20:33 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Huntsville, AL",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Aviation Software Engineer Intern"
    },
    "R-00198141": {
@@ -33070,9 +33089,9 @@
      "/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198247"
     ],
     "first_seen": "2026-12-04 20:24 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Technical Intern"
    },
    "R-00198282": {
@@ -33080,10 +33099,10 @@
      "/job/Durham-NC/Power-Delivery-Engineering-Intern_R-00198282"
     ],
     "first_seen": "2026-12-04 20:24 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Durham, NC",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Power Delivery Engineering Intern"
    },
    "R-00198340": {
@@ -36129,6 +36148,16 @@
     "posted_raw": "Posted 4 Days Ago",
     "title": "Intern, IT Computer Science - Data Analytics"
    },
+   "R-26-21773": {
+    "aliases": [
+     "/job/Tewkesbury-GBR/Systems-Engineering-Intern_R-26-21773-1"
+    ],
+    "first_seen": "2026-12-07 21:16 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Tewkesbury, GBR",
+    "posted_raw": "Posted Today",
+    "title": "Systems Engineering Intern"
+   },
    "R-26-21775": {
     "aliases": [
      "/job/Tewkesbury-GBR/Electrical-Engineering-Intern_R-26-21775"
@@ -36554,9 +36583,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI---2026_JR2016035"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Generative AI - 2026"
    },
    "JR2021277": {
@@ -36564,7 +36593,7 @@
      "/job/China-Beijing/Solution-Architect-Manager---Intern-Program_JR2021277"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Solution Architect Manager - Intern Program"
@@ -36574,7 +36603,7 @@
      "/job/Vietnam-Hanoi/AI-Research-Intern--TAO-Multi-Modal-Model-Development---2026_JR2021301"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Research Intern, TAO Multi-Modal Model Development - 2026"
@@ -36584,9 +36613,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-ASIC-Design_JR2023486"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Hardware ASIC Design"
    },
    "JR2023487": {
@@ -36594,9 +36623,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Design-for-Test--DFT-_JR2023487-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Hardware Design for Test (DFT)"
    },
    "JR2023489": {
@@ -36604,9 +36633,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Computer-Architecture_JR2023489"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Computer Architecture"
    },
    "JR2023491": {
@@ -36614,9 +36643,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Deep Learning Computer Architecture"
    },
    "JR2023492": {
@@ -36624,9 +36653,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Systems Software Engineering"
    },
    "JR2023495": {
@@ -36634,9 +36663,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Software Engineering"
    },
    "JR2023496": {
@@ -36644,9 +36673,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Autonomous Vehicles and Robotics"
    },
    "JR2023497": {
@@ -36654,9 +36683,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Deep Learning"
    },
    "JR2023499": {
@@ -36664,9 +36693,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA Spring 2027 Internships: Developer and Performance Technology"
    },
    "JR2023500": {
@@ -36674,9 +36703,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Verification_JR2023500"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Hardware Verification"
    },
    "JR2023501": {
@@ -36684,9 +36713,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Physical-Design---VLSI_JR2023501"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Hardware Physical Design / VLSI"
    },
    "JR2023502": {
@@ -36694,9 +36723,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Mixed-Signal-Design_JR2023502"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Mixed Signal Design"
    },
    "JR2023504": {
@@ -36704,9 +36733,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Digital-Circuit-Design_JR2023504"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Digital Circuit Design"
    },
    "JR2023508": {
@@ -36714,9 +36743,9 @@
      "/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Engineering_JR2023508-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "NVIDIA 2027 Internships: Hardware Engineering"
    },
    "JR2023856": {
@@ -36734,7 +36763,7 @@
      "/job/China-Beijing/AI-Developer-Technology-Engineer-Intern--AI---2027_JR2024002"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Developer Technology Engineer Intern, AI - 2027"
@@ -36764,9 +36793,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024171"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Autonomous Systems and Physical AI Research - 2027"
    },
    "JR2024174": {
@@ -36774,9 +36803,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Circuits - 2027"
    },
    "JR2024258": {
@@ -36784,7 +36813,7 @@
      "/job/China-Beijing/Developer-Technology-Engineering-Intern--AI---2027_JR2024258"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Developer Technology Engineering Intern, AI - 2027"
@@ -36794,9 +36823,9 @@
      "/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "3 Locations",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Developer Technology Engineering Intern - 2027"
    },
    "JR2025022": {
@@ -36805,9 +36834,9 @@
      "/job/China-Shanghai/Physical-Design-Intern--VLSI---2027_JR2025022-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Physical Design Intern, VLSI - 2027"
    },
    "JR2025025": {
@@ -36815,9 +36844,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI-for-Physical-AI---2027_JR2025025"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Physical AI - Foundation Models - 2027"
    },
    "JR2025096": {
@@ -36825,9 +36854,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Security-and-Privacy---2027_JR2025096"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Security and Privacy - 2027"
    },
    "JR2025098": {
@@ -36835,9 +36864,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Networking---2027_JR2025098"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Networking - 2027"
    },
    "JR2025103": {
@@ -36845,9 +36874,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Generalist Embodied Agents Research - 2027"
    },
    "JR2025379": {
@@ -36855,9 +36884,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Programming Systems - 2027"
    },
    "JR2025395": {
@@ -36865,9 +36894,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "3 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Architecture – 2027"
    },
    "JR2025405": {
@@ -36875,9 +36904,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Learning-Embodied-Skills-from-Human-Data---2027_JR2025405"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Learning Embodied Skills from Human Data - 2027"
    },
    "JR2025406": {
@@ -36885,9 +36914,9 @@
      "/job/US-CA-Santa-Clara/Research-Intern--Fundamental-Generative-AI---2027_JR2025406"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Fundamental Generative AI - 2027"
    },
    "JR2025478": {
@@ -36895,9 +36924,9 @@
      "/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Efficient Deep Learning - 2027"
    },
    "JR2025538": {
@@ -36905,7 +36934,7 @@
      "/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Silicon Software Engineer - System and AI (RDSS Intern)"
@@ -36915,7 +36944,7 @@
      "/job/China-Beijing/AI-Infrastructure-and-Frameworks-Intern--Cosmos-Lab---2027_JR2025559"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "3 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Infrastructure and Frameworks Intern, Cosmos Lab - 2027"
@@ -36925,9 +36954,9 @@
      "/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Robotics - Summer 2027"
    },
    "JR2025670": {
@@ -36935,9 +36964,9 @@
      "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Management MBA Intern, Data Center GPU - Summer 2027"
    },
    "JR2025672": {
@@ -36945,9 +36974,9 @@
      "/job/US-CA-Santa-Clara/Product-Marketing-Management-MBA-Intern---Summer-2027_JR2025672"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Marketing Management MBA Intern - Summer 2027"
    },
    "JR2025701": {
@@ -36955,7 +36984,7 @@
      "/job/China-Shanghai/Software-Engineering-Intern--DLFW-Comms---2027_JR2025701"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "3 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Software Engineering Intern, DLFW Comms - 2027"
@@ -36975,9 +37004,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Embodied-and-Agentic-AI---2027_JR2025792"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Embodied and Agentic AI - 2027"
    },
    "JR2025893": {
@@ -36985,9 +37014,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Hardware-and-Systems-Architecture---2027_JR2025893"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Hardware and Systems Architecture - 2027"
    },
    "JR2025905": {
@@ -36995,9 +37024,9 @@
      "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Management MBA Intern, Laptop - Summer 2027"
    },
    "JR2025907": {
@@ -37005,9 +37034,9 @@
      "/job/US-CA-Santa-Clara/Enterprise-Platform-Technical-Marketing-Engineer-Intern---Summer-2027_JR2025907"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Enterprise Platform Technical Marketing Engineer Intern - Summer 2027"
    },
    "JR2026004": {
@@ -37024,7 +37053,7 @@
      "/job/China-Shanghai/Computer-Architecture-Intern---2027_JR2026052"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Computer Architecture Intern - 2027"
@@ -37034,7 +37063,7 @@
      "/job/China-Shanghai/AI-Computing-Software-Development-Intern---2027_JR2026164"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Computing Software Development Intern - 2027"
@@ -37044,7 +37073,7 @@
      "/job/China-Shanghai/AI-Computing-Software-Intern--GPU-Kernel-Libraries---2027_JR2026170"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Computing Software Intern, GPU Kernel Libraries - 2027"
@@ -37054,7 +37083,7 @@
      "/job/China-Shanghai/Performance-Software-Intern--Deep-Learning-Libraries---2027_JR2026171"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Performance Software Intern, Deep Learning Libraries - 2027"
@@ -37064,7 +37093,7 @@
      "/job/China-Shanghai/AI-Computing-Software-Development-Intern--LLM-Inference---2027_JR2026173"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "AI Computing Software Development Intern, LLM Inference - 2027"
@@ -37074,7 +37103,7 @@
      "/job/China-Beijing/Software-Engineering-Intern--Compiler-Verification---Spring-2027_JR2026177"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Software Engineering Intern, Compiler Verification - Spring 2027"
@@ -37104,7 +37133,7 @@
      "/job/China-Shanghai/Deep-Learning-Compiler-Intern---2027_JR2026262"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Deep Learning Compiler Intern - 2027"
@@ -37114,9 +37143,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Electronic-Design-Automation---2027_JR2026471"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Electronic Design Automation - 2027"
    },
    "JR2026499": {
@@ -37124,9 +37153,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--Cross-Disciplinary-Vision-Science---Summer-2027_JR2026499"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "3 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Cross-Disciplinary Vision Science - Summer 2027"
    },
    "JR2026546": {
@@ -37144,9 +37173,9 @@
      "/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Image and Data Processing Libraries Intern"
    },
    "JR2026584": {
@@ -37154,9 +37183,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Accelerator-Design-and-VLSI---2027_JR2026584-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, AI Accelerator Design and VLSI - 2027"
    },
    "JR2026644": {
@@ -37164,9 +37193,9 @@
      "/job/US-CA-Santa-Clara/Systems-Research-Intern--Observability---Summer-2027_JR2026644"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Systems Research Intern, Observability – Summer 2027"
    },
    "JR2026667": {
@@ -37174,9 +37203,9 @@
      "/job/US-CA-Santa-Clara/Technical-Program-Management-Intern---Summer-2027_JR2026667"
     ],
     "first_seen": "2026-12-03 21:26 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Technical Program Management Intern - Summer 2027"
    },
    "JR2026704": {
@@ -37194,9 +37223,9 @@
      "/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Manager MBA Intern, Enterprise AI - Summer 2027"
    },
    "JR2026708": {
@@ -37204,9 +37233,9 @@
      "/job/US-TX-Austin/PCIe-Design-Verification-Intern---Summer-2027_JR2026708"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, TX, Austin",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PCIe Design Verification Intern - Summer 2027"
    },
    "JR2026798": {
@@ -37214,9 +37243,9 @@
      "/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "VLSI Timing Methodology Intern - Summer 2027"
    },
    "JR2026799": {
@@ -37224,9 +37253,9 @@
      "/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "VLSI CAD Timing Intern, Applied AI - Summer 2027"
    },
    "JR2026839": {
@@ -37234,9 +37263,9 @@
      "/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Research Intern, World Models and Synthetic Data for Autonomous Driving - Summer 2027"
    },
    "JR2026887": {
@@ -37254,9 +37283,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Aided-Engineering---2027_JR2026940"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, AI-Aided Engineering – 2027"
    },
    "JR2026949": {
@@ -37264,9 +37293,9 @@
      "/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2026949"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, AI for Climate and Weather Simulation - 2027"
    },
    "JR2026962": {
@@ -37274,9 +37303,9 @@
      "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027"
    },
    "JR2026971": {
@@ -37304,9 +37333,9 @@
      "/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "3 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "PhD Research Intern, Robotic Perception and Learning - 2027"
    },
    "JR2027181": {
@@ -37314,7 +37343,7 @@
      "/job/China-Shanghai/Applied-Deep-Learning-Algorithm-Intern--Autonomous-Driving---2027_JR2027181"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Applied Deep Learning Algorithm Intern, Autonomous Driving - 2027"
@@ -37324,7 +37353,7 @@
      "/job/China-Beijing/Planning-and-Control-Adaptation-Intern--Autonomous-Driving---2027_JR2027182"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Planning and Control Adaptation Intern, Autonomous Driving - 2027"
@@ -37334,9 +37363,9 @@
      "/job/US-CA-Santa-Clara/Research-Intern--Spatial-Intelligence---Summer-2027_JR2027305"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Research Intern, Spatial Intelligence - Summer 2027"
    },
    "JR2027429": {
@@ -37344,9 +37373,9 @@
      "/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Sparse Linear Algebra Libraries Intern - Summer 2027"
    },
    "JR2027548": {
@@ -37354,9 +37383,9 @@
      "/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI - Summer 2027"
    },
    "JR2027561": {
@@ -37394,9 +37423,9 @@
      "/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Relational Foundation Model Intern, Modern Data Stack – 2027"
    },
    "JR2027948": {
@@ -37431,9 +37460,9 @@
      "/job/China-Shenzhen/System-Software-Engineer-Intern--Autonomous-Vehicles---2027_JR2028172"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 29 Days Ago",
+    "posted_raw": "Posted 30 Days Ago",
     "title": "System Software Engineer Intern, Autonomous Vehicles - 2027"
    },
    "JR2028206": {
@@ -37441,9 +37470,9 @@
      "/job/Poland-Warsaw/Math-Device-Extension-Libraries-Intern---2027_JR2028206"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "4 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Math Device Extension Libraries Intern - 2027"
    },
    "JR2028210": {
@@ -37461,9 +37490,9 @@
      "/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "3 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Research and Engineering Intern, Agentic Systems Intelligence – Summer 2027"
    },
    "JR2028449": {
@@ -37471,9 +37500,9 @@
      "/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Math Libraries Intern, cuEST - Summer 2027"
    },
    "JR2028481": {
@@ -37481,7 +37510,7 @@
      "/job/Armenia-Yerevan/Performance-Testing-Engineering-Intern---2027_JR2028481-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Armenia, Yerevan",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Performance Testing Engineering Intern - 2027"
@@ -37511,9 +37540,9 @@
      "/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, WA, Redmond",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Compiler Software Engineering Intern - Summer 2027"
    },
    "JR2028699": {
@@ -37521,9 +37550,9 @@
      "/job/US-CA-Santa-Clara/Product-Marketing-MBA-Intern--AI-Infrastructure---Summer-2027_JR2028699"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Marketing MBA Intern, AI Infrastructure — Summer 2027"
    },
    "JR2028740": {
@@ -37531,9 +37560,9 @@
      "/job/US-CA-Santa-Clara/Human-Resources-Intern---Summer-2027_JR2028740"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Human Resources Intern - Summer 2027"
    },
    "JR2028934": {
@@ -37541,9 +37570,9 @@
      "/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1"
     ],
     "first_seen": "2026-11-20 08:40 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Cost Accountant Intern, Global Operations and Manufacturing - Summer 2027"
    },
    "JR2028995": {
@@ -37551,9 +37580,9 @@
      "/job/US-CA-Santa-Clara/Technical-Product-Marketing-MBA-Intern--AI-Infrastructure---Summer-2027_JR2028995"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Technical Product Marketing MBA Intern, AI Infrastructure - Summer 2027"
    },
    "JR2028999": {
@@ -37561,9 +37590,9 @@
      "/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1"
     ],
     "first_seen": "2026-12-02 05:15 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Deep Learning Software Engineering Intern - Summer 2027"
    },
    "JR2029119": {
@@ -37580,9 +37609,9 @@
      "/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120"
     ],
     "first_seen": "2026-11-30 22:37 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027"
    },
    "JR2029131": {
@@ -37590,9 +37619,9 @@
      "/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131"
     ],
     "first_seen": "2026-11-20 08:40 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Finance AI Engineering Intern - Summer 2027"
    },
    "JR2029155": {
@@ -37600,9 +37629,9 @@
      "/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1"
     ],
     "first_seen": "2026-11-21 06:49 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Accounting AI Solution Engineer Intern - Summer 2027"
    },
    "JR2029220": {
@@ -37640,9 +37669,9 @@
      "/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
     ],
     "first_seen": "2026-12-01 05:59 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027"
    },
    "JR2029456": {
@@ -37650,9 +37679,9 @@
      "/job/US-CA-Santa-Clara/Product-Marketing-Intern--DGX-Products---Summer-2027_JR2029456-1"
     ],
     "first_seen": "2026-11-21 05:55 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Marketing Intern, DGX Products - Summer 2027"
    },
    "JR2029488": {
@@ -37660,9 +37689,9 @@
      "/job/China-Shanghai/Software-Engineering-Intern--NCCL---2027_JR2029488"
     ],
     "first_seen": "2026-11-13 10:58 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Software Engineering Intern, NCCL - 2027"
    },
    "JR2029509": {
@@ -37670,9 +37699,9 @@
      "/job/US-CA-Santa-Clara/Product-Marketing-Manager-MBA-Intern--Digital-Health-AI---Summer-2027_JR2029509"
     ],
     "first_seen": "2026-11-16 23:19 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Marketing Manager MBA Intern, Digital Health AI - Summer 2027"
    },
    "JR2029523": {
@@ -37680,9 +37709,9 @@
      "/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1"
     ],
     "first_seen": "2026-11-11 02:02 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Financial Analyst Intern, Hardware FP&A - Summer 2027"
    },
    "JR2029531": {
@@ -37690,9 +37719,9 @@
      "/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531"
     ],
     "first_seen": "2026-11-25 02:22 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Software Engineering Intern, Simulation Technology - Summer 2027"
    },
    "JR2029532": {
@@ -37700,9 +37729,9 @@
      "/job/US-CA-Santa-Clara/Corporate-Development-MBA-Intern---Summer-2027_JR2029532-1"
     ],
     "first_seen": "2026-11-11 02:02 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Corporate Development MBA Intern - Summer 2027"
    },
    "JR2029541": {
@@ -37710,9 +37739,9 @@
      "/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541"
     ],
     "first_seen": "2026-11-11 02:02 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Performance Engineering Intern, Platform Performance and Power - Spring 2027"
    },
    "JR2029604": {
@@ -37730,9 +37759,9 @@
      "/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Management Space Compute MBA Intern - Summer 2027"
    },
    "JR2029639": {
@@ -37740,9 +37769,9 @@
      "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639"
     ],
     "first_seen": "2026-11-20 03:21 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Product Management MBA Intern, GenAI Data Strategy - Summer 2027"
    },
    "JR2029657": {
@@ -37750,9 +37779,9 @@
      "/job/France-Courbevoie/Go-to-Market-Strategy-Intern_JR2029657"
     ],
     "first_seen": "2026-11-11 12:20 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Go-to-Market Strategy Intern - Summer 2027",
     "updated_seen": "2026-11-16"
    },
@@ -37771,9 +37800,9 @@
      "/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793"
     ],
     "first_seen": "2026-11-21 06:49 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027"
    },
    "JR2029794": {
@@ -37781,9 +37810,9 @@
      "/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794"
     ],
     "first_seen": "2026-12-01 05:59 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Business Operations Innovation Intern, Software and Services Operations – 2027"
    },
    "JR2030004": {
@@ -37791,9 +37820,9 @@
      "/job/UK-Remote/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2030004"
     ],
     "first_seen": "2026-11-17 08:33 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "PhD Research Intern, AI for Climate and Weather Simulation - 2027"
    },
    "JR2030055": {
@@ -37801,9 +37830,9 @@
      "/job/US-CA-Santa-Clara/Influencer-Marketing-MBA-Intern---Summer-2027_JR2030055-1"
     ],
     "first_seen": "2026-11-24 22:43 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Influencer Marketing MBA Intern - Summer 2027"
    },
    "JR2030178": {
@@ -37811,9 +37840,9 @@
      "/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178"
     ],
     "first_seen": "2026-11-24 18:29 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Developer Technology Intern, AI - Summer 2027"
    },
    "JR2030200": {
@@ -37821,9 +37850,9 @@
      "/job/Taiwan-Hsinchu/Mixed-Signal-Analog-Circuit-Designer--RDSS-Intern-_JR2030200"
     ],
     "first_seen": "2026-11-20 16:42 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)"
    },
    "JR2030201": {
@@ -37831,9 +37860,9 @@
      "/job/Taiwan-Taipei/Mixed-Signal-Analog-Circuit-Designer--RDSS-Intern-_JR2030201"
     ],
     "first_seen": "2026-11-20 16:42 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)"
    },
    "JR2030202": {
@@ -37841,9 +37870,9 @@
      "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-intern-_JR2030202"
     ],
     "first_seen": "2026-11-20 16:42 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Mixed Signal Design Engineer (RDSS intern)"
    },
    "JR2030226": {
@@ -37851,9 +37880,9 @@
      "/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
     ],
     "first_seen": "2026-11-23 09:06 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Software Engineering Intern"
    },
    "JR2030233": {
@@ -37861,9 +37890,9 @@
      "/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233"
     ],
     "first_seen": "2026-11-23 09:06 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Armenia, Yerevan",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Applied Research Intern - 2027"
    },
    "JR2030365": {
@@ -37871,9 +37900,9 @@
      "/job/Taiwan-Taipei/Mixed-Signal-Analog-Circuit-Designer--RDSS-Intern-_JR2030365"
     ],
     "first_seen": "2026-12-01 03:40 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)"
    },
    "JR2030447": {
@@ -37881,9 +37910,9 @@
      "/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447"
     ],
     "first_seen": "2026-12-02 18:40 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Software Engineering Intern, AI Inference Systems - Summer 2027"
    },
    "JR2030517": {
@@ -37891,9 +37920,9 @@
      "/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517"
     ],
     "first_seen": "2026-11-24 23:58 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "AI and Quant DevTech Engineering Intern – Summer 2027"
    },
    "JR2030537": {
@@ -37901,9 +37930,9 @@
      "/job/Taiwan-Taipei/Mixed-Signal-Circuit-Designer--RDSS-Intern-_JR2030537"
     ],
     "first_seen": "2026-11-24 03:54 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Mixed Signal Circuit Designer (RDSS Intern)"
    },
    "JR2030619": {
@@ -37911,9 +37940,9 @@
      "/job/US-CA-Santa-Clara/Retail-Intelligence-Marketing-Intern--Retail-Marketing---Summer-2027_JR2030619"
     ],
     "first_seen": "2026-11-30 20:20 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Retail Intelligence Marketing Intern, Retail Marketing - Summer 2027"
    },
    "JR2030717": {
@@ -37921,10 +37950,10 @@
      "/job/Taiwan-Taipei/Signal-and-Power-Integrity-Engineer--RDSS-Intern-_JR2030717"
     ],
     "first_seen": "2026-12-02 03:58 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Signal and Power Integrity Engineer (RDSS Intern)"
    },
    "JR2030726": {
@@ -37932,9 +37961,9 @@
      "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Intern---2027_JR2030726"
     ],
     "first_seen": "2026-12-02 03:58 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Mixed Signal Design Verification Intern - 2027"
    },
    "JR2030779": {
@@ -37952,9 +37981,9 @@
      "/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813"
     ],
     "first_seen": "2026-12-03 10:06 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Sales Operations Intern - 2027"
    },
    "JR2030816": {
@@ -37962,10 +37991,10 @@
      "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Engineer--RDSS-Intern-_JR2030816"
     ],
     "first_seen": "2026-12-02 03:58 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Mixed Signal Design Verification Engineer (RDSS Intern)"
    },
    "JR2030817": {
@@ -37973,10 +38002,10 @@
      "/job/Taiwan-Hsinchu/Digital-Design-Verification-Engineer--RDSS-Intern-_JR2030817-1"
     ],
     "first_seen": "2026-12-02 03:58 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Digital Design Verification Engineer (RDSS Intern)"
    },
    "JR2030927": {
@@ -37997,7 +38026,7 @@
     "first_seen": "2026-12-04 06:26 UTC",
     "last_seen": "2026-12-07",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "PhD Research Intern, User Simulation and Advanced Synthetic Data Generation - Summer 2027"
    }
   },
@@ -38519,6 +38548,11 @@
     "last_seen": "2026-12-07",
     "posted_first": "2026-11-30",
     "title": "Electrical Hardware Engineer (Electronic Control Unit) Co-Op - 2027"
+   },
+   "1456553600": {
+    "first_seen": "2026-12-07 21:16 UTC",
+    "last_seen": "2026-12-07",
+    "title": "Enterprise Application Development and AI Integration - Summer Internship"
    }
   },
   "seeded": true
@@ -44530,9 +44564,9 @@
      "/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/Industrial-Engineering-Co-Op--Spring-Summer-2027-_01879706"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-11-24",
+    "last_seen": "2026-12-07",
     "loc": "US-IA-CEDAR RAPIDS-108 ~ 400 Collins Rd NE ~ BLDG 108",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Industrial Engineering Co-Op (Spring/Summer 2027)"
    },
    "01879739": {
@@ -47642,7 +47676,7 @@
     "posted_first": "2026-09-17",
     "posted_raw": "2026-09-17T16:59:30-04:00",
     "title": "Systems Engineering Intern Summer 2027",
-    "updated_raw": "2026-11-02T17:28:15-05:00"
+    "updated_raw": "2026-12-07T15:32:08-05:00"
    },
    "7990272003": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -55768,7 +55802,7 @@
      "/job/La-Crosse-Wisconsin/Industrial-Engineering---Manufacturing-Execution-Systems-Co-op_JR-10172"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-11-05",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55819,7 +55853,7 @@
      "/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-11703"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-10-06",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55836,7 +55870,7 @@
      "/job/La-Crosse-Wisconsin/Financial-Services-Intern_JR-12967"
     ],
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-09-29",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55847,7 +55881,7 @@
      "/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-13317"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Carrollton, Texas",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55880,9 +55914,9 @@
      "/job/La-Crosse-Wisconsin/Business-Systems-Analyst-Internship_JR-13688"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Crosse, Wisconsin",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Business Systems Analyst Internship"
    },
    "JR-14080": {
@@ -55909,7 +55943,7 @@
      "/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15043-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Miramar, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55920,7 +55954,7 @@
      "/job/Jacksonville-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15046-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Jacksonville, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55931,7 +55965,7 @@
      "/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15047-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Miramar, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55942,7 +55976,7 @@
      "/job/West-Palm-Beach-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15050"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "West Palm Beach, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55953,7 +55987,7 @@
      "/job/Miramar-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15051-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Miramar, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55964,7 +55998,7 @@
      "/job/Maitland-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15052-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Maitland, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55975,7 +56009,7 @@
      "/job/Jacksonville-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15053-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Jacksonville, Florida",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -55992,7 +56026,7 @@
      "/job/Cincinnati-Ohio/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15055-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Cincinnati, Ohio",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56014,7 +56048,7 @@
      "/job/Livonia-Michigan/XMLNAME-2027-Construction-Project-Management-Intern_JR-15069-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Livonia, Michigan",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56036,7 +56070,7 @@
      "/job/Grand-Rapids-Michigan/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15074-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56086,10 +56120,10 @@
      "/job/Livonia-Michigan/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15084"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Livonia, Michigan",
     "posted_first": "2026-08-31",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "redated_seen": "2026-11-27",
     "title": "2027 Technical Sales Intern - Services"
    },
@@ -56098,7 +56132,7 @@
      "/job/Cincinnati-Ohio/XMLNAME-2027-Construction-Project-Management-Intern_JR-15086-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Cincinnati, Ohio",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56120,10 +56154,10 @@
      "/job/Pine-Brook-New-Jersey/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15104-1"
     ],
     "first_seen": "2026-11-18 23:45 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Pine Brook, New Jersey",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "2027 Technical Sales Intern - Services"
    },
    "JR-15106": {
@@ -56142,10 +56176,10 @@
      "/job/Pine-Brook-New-Jersey/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15107-1"
     ],
     "first_seen": "2026-11-18 23:45 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Pine Brook, New Jersey",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15109": {
@@ -56186,7 +56220,7 @@
      "/job/Wilmington-Massachusetts/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15114-1"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Wilmington, Massachusetts",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56197,7 +56231,7 @@
      "/job/East-Syracuse-NY--6211-Molloy/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15115-1"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "East Syracuse NY 6211 Molloy",
     "posted_first": "2026-10-14",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56235,7 +56269,7 @@
      "/job/Davidson-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15131-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Davidson, North Carolina",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56246,7 +56280,7 @@
      "/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15135-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Ashland, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56257,7 +56291,7 @@
      "/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15136-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Ashland, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56268,7 +56302,7 @@
      "/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15151-1"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "King Of Prussia, Pennsylvania",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56279,7 +56313,7 @@
      "/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15152"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Chesapeake, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56290,7 +56324,7 @@
      "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15154-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Mechanicsburg, Pennsylvania",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56301,7 +56335,7 @@
      "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15155-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Mechanicsburg, Pennsylvania",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56312,7 +56346,7 @@
      "/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15157"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "King Of Prussia, Pennsylvania",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56323,7 +56357,7 @@
      "/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15158-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Chesapeake, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56334,7 +56368,7 @@
      "/job/Ashland-Virginia/XMLNAME-2027-Energy-Engineering-Intern_JR-15159-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Ashland, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56345,7 +56379,7 @@
      "/job/Chesapeake-Virginia/XMLNAME-2027-Energy-Engineering-Intern_JR-15161-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Chesapeake, Virginia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56356,7 +56390,7 @@
      "/job/Broken-Arrow-Oklahoma/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15177-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Broken Arrow, Oklahoma",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56373,7 +56407,7 @@
      "/job/Fenton-Missouri/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15181-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Fenton, Missouri",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56424,7 +56458,7 @@
      "/job/Portland-Oregon/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15206-1"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Portland, Oregon",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56435,7 +56469,7 @@
      "/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15209-2"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Bellevue, Washington",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56446,7 +56480,7 @@
      "/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15212-1"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Bellevue, Washington",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56457,7 +56491,7 @@
      "/job/Denver-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15213"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Denver, Colorado",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56468,7 +56502,7 @@
      "/job/Grand-Junction-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15219-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Grand Junction, Colorado",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56499,10 +56533,10 @@
      "/job/North-Charleston-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15260-1"
     ],
     "first_seen": "2026-11-24 23:41 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "North Charleston, South Carolina",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15261": {
@@ -56510,10 +56544,10 @@
      "/job/West-Columbia-SC--111-Lott-Ct/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15261-1"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "West Columbia SC 111 Lott Ct",
     "posted_first": "2026-11-11",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "2027 Technical Sales Intern - Controls",
     "updated_seen": "2026-11-12"
    },
@@ -56522,9 +56556,9 @@
      "/job/West-Columbia-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15262-1"
     ],
     "first_seen": "2026-12-03 17:10 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "West Columbia, South Carolina",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15264": {
@@ -56532,7 +56566,7 @@
      "/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15264-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Charlotte, North Carolina",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56543,7 +56577,7 @@
      "/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15265-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Nashville, Tennessee",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56562,7 +56596,7 @@
      "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15268"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Birmingham, Alabama",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56581,7 +56615,7 @@
      "/job/Greenville-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15270-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Greenville, South Carolina",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56592,7 +56626,7 @@
      "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15271-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Birmingham, Alabama",
     "posted_first": "2026-10-20",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56603,7 +56637,7 @@
      "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15272-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Birmingham, Alabama",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56614,10 +56648,10 @@
      "/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15278-1"
     ],
     "first_seen": "2026-11-18 20:02 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Atlanta, Georgia",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15279": {
@@ -56625,7 +56659,7 @@
      "/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15279-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Charlotte, North Carolina",
     "posted_first": "2026-10-20",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56636,7 +56670,7 @@
      "/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15280-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Nashville, Tennessee",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56653,7 +56687,7 @@
      "/job/Augusta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15283-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Augusta, Georgia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56664,7 +56698,7 @@
      "/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-15286-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Atlanta, Georgia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56675,7 +56709,7 @@
      "/job/Nashville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-15287-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Nashville, Tennessee",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56692,7 +56726,7 @@
      "/job/Fort-Worth-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15309-2"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Fort Worth, Texas",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56703,7 +56737,7 @@
      "/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15311-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Carrollton, Texas",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56720,7 +56754,7 @@
      "/job/Metairie-Louisiana/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15314-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Metairie, Louisiana",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56765,7 +56799,7 @@
      "/job/Sioux-Falls-South-Dakota/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15333-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Sioux Falls, South Dakota",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56782,7 +56816,7 @@
      "/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15335-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Willowbrook, Illinois",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56803,7 +56837,7 @@
      "/job/Fort-Smith-Arkansas/XMLNAME-2027-Engineering-Intern_JR-15416"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Fort Smith, Arkansas",
     "posted_first": "2026-10-06",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56831,7 +56865,7 @@
      "/job/La-Crosse-Wisconsin/Product-Support---Engineering-Co-Op_JR-15936"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-10-12",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56842,7 +56876,7 @@
      "/job/Wichita-Kansas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-16429-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Wichita, Kansas",
     "posted_first": "2026-09-28",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56853,7 +56887,7 @@
      "/job/King-Of-Prussia-Pennsylvania/Intern-Controls-Technician--King-of-Prussia--PA_JR-16956-1"
     ],
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "King Of Prussia, Pennsylvania",
     "posted_first": "2026-10-04",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56864,7 +56898,7 @@
      "/job/Willowbrook-Illinois/XMLNAME-2027-Construction-Project-Management-Intern_JR-17505-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Willowbrook, Illinois",
     "posted_first": "2026-10-08",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56875,7 +56909,7 @@
      "/job/La-Crosse-Wisconsin/Part-Time-Student-Employee_JR-17650"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-11-02",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56886,7 +56920,7 @@
      "/job/Ashland-Virginia/XMLNAME-2027-Construction-Project-Management-Intern-1_JR-17836"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Ashland, Virginia",
     "posted_first": "2026-10-23",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56903,9 +56937,9 @@
      "/job/La-Crosse-Wisconsin/Electronics-Technician-Intern_JR-18168"
     ],
     "first_seen": "2026-12-01 21:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Crosse, Wisconsin",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Electronics Technician Intern"
    },
    "JR-18406": {
@@ -56913,7 +56947,7 @@
      "/job/Towson-Maryland/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-18406"
     ],
     "first_seen": "2026-11-10 20:56 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Towson, Maryland",
     "posted_first": "2026-10-27",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56941,7 +56975,7 @@
      "/job/Greenville-South-Carolina/Engineering-Intern_JR-18684"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Greenville, South Carolina",
     "posted_first": "2026-10-26",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56952,7 +56986,7 @@
      "/job/Kentwood-Michigan/Manufacturing-Engineering-Intern-3_JR-18900"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Kentwood, Michigan",
     "posted_first": "2026-11-02",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56963,7 +56997,7 @@
      "/job/Greenville-South-Carolina/Quality-Engineer-Intern_JR-18912"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Greenville, South Carolina",
     "posted_first": "2026-10-27",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56974,7 +57008,7 @@
      "/job/Greenville-South-Carolina/Engineering-Intern_JR-18914"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Greenville, South Carolina",
     "posted_first": "2026-11-02",
     "posted_raw": "Posted 30+ Days Ago",
@@ -56997,10 +57031,10 @@
      "/job/La-Crosse-Wisconsin/Acoustic-Engineer--Intern-_JR-19717"
     ],
     "first_seen": "2026-11-17 21:44 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-11-17",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "Acoustic Engineer (Intern)"
    },
    "JR-19876": {
@@ -57039,10 +57073,10 @@
      "/job/Minneapolis-Minnesota/Electrical-Engineering-Intern_JR-20044"
     ],
     "first_seen": "2026-11-18 23:24 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Minneapolis, Minnesota",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Electrical Engineering Intern"
    },
    "JR-20263": {
@@ -57050,10 +57084,10 @@
      "/job/Grand-Rapids-Michigan/Controls-Technician-Intern_JR-20263-1"
     ],
     "first_seen": "2026-11-18 21:18 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-11-18",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Controls Technician Intern"
    },
    "JR-20377": {
@@ -57078,10 +57112,10 @@
      "/job/Grand-Rapids-Michigan/Manufacturing-Engineering-Intern_JR-20529"
     ],
     "first_seen": "2026-11-25 19:51 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Grand Rapids, Michigan",
     "posted_first": "2026-11-25",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Manufacturing Engineering Intern"
    },
    "JR-20531": {
@@ -57089,10 +57123,10 @@
      "/job/San-Diego-California/XMLNAME-2027-Technical-Sales-Intern---Services_JR-20531"
     ],
     "first_seen": "2026-11-23 20:45 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "San Diego, California",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "2027 Technical Sales Intern - Services"
    },
    "JR-20968": {
@@ -57100,9 +57134,9 @@
      "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Construction-Project-Management-Intern_JR-20968"
     ],
     "first_seen": "2026-12-02 16:25 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Mechanicsburg, Pennsylvania",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "2027 Construction Project Management Intern"
    },
    "JR-21166": {
@@ -57130,7 +57164,7 @@
      "/job/La-Crosse-Wisconsin/Intern-Technician_JR-644-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-04-15",
     "posted_raw": "Posted 30+ Days Ago",
@@ -57199,7 +57233,7 @@
      "/job/La-Crosse-Wisconsin/Quality-Engineering-Co-op_JR-9382"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Crosse, Wisconsin",
     "posted_first": "2026-10-20",
     "posted_raw": "Posted 30+ Days Ago",
@@ -57210,7 +57244,7 @@
      "/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-9969-1"
     ],
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Atlanta, Georgia",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
@@ -57221,7 +57255,7 @@
      "/job/Knoxville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-9972-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Knoxville, Tennessee",
     "posted_first": "2026-08-31",
     "posted_raw": "Posted 30+ Days Ago",
