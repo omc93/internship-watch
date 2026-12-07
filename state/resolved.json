@@ -221,9 +221,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968752,
-  "last_ok": 1796663481,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796665911,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -532,9 +532,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2106037,
-  "last_ok": 1796663481,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796665911,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686823,
-  "last_ok": 1796663481,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796665911,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1061,9 +1061,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687314,
-  "last_ok": 1796663481,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796665911,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1167,9 +1167,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686286,
-  "last_ok": 1796663481,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796665911,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1877,9 +1877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687548,
-  "last_ok": 1796663481,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796665911,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2193,9 +2193,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687068,
-  "last_ok": 1796663481,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796665911,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -4168,9 +4168,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688177,
-  "last_ok": 1796663481,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796665911,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
@@ -4415,9 +4415,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4655592,
-  "last_ok": 1796663481,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796665911,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
