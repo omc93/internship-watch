@@ -21118,9 +21118,9 @@
      "/job/ITA01-01-Milan-Via-Privata-Galeno-36/WHXR-Modality-Sales-Support-Intern_R4047832-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "ITA01-01-Milan-Via Privata Galeno, 36",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "WHXR Modality Sales Support Intern"
    },
    "R4048064": {
@@ -21168,9 +21168,9 @@
      "/job/ITA01-01-Milan-Via-Privata-Galeno-36/Tender-and-Quote-Intern_R4048759-2"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "ITA01-01-Milan-Via Privata Galeno, 36",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Tender and Quote Intern"
    },
    "R4048808": {
@@ -52108,7 +52108,8 @@
     "loc": "Prai, Penang, 07, MYS, 13600",
     "posted_first": "2026-11-13",
     "posted_raw": "11/13/26",
-    "title": "R&D/PRODUCT DVL INTERN (ELECTRICAL)"
+    "title": "R&D/PRODUCT DVL INTERN",
+    "updated_seen": "2026-12-07"
    },
    "163047": {
     "first_seen": "2026-11-25 19:51 UTC",
