@@ -25833,7 +25833,7 @@
     "last_seen": "2026-12-07",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-07",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -33791,9 +33791,9 @@
      "/job/Eindhoven-Noord-Brabant-Netherlands/NextGen-Academy-Intern--Sales_R71339-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "NextGen Academy Intern: Field Support"
    },
    "R76021": {
@@ -33819,9 +33819,9 @@
      "/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Clinical Technologist Intern - Cardiovascular"
    },
    "R78501": {
@@ -33829,9 +33829,9 @@
      "/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "50 Locations",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Associate Clinical Experience (ACE) Intern – Summer 2027"
    },
    "R78587": {
@@ -33839,7 +33839,7 @@
      "/job/Minneapolis-Minnesota-United-States-of-America/MBA-Internship---Summer-2027_R78587-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Minneapolis, Minnesota, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "MBA Internship - Summer 2027"
@@ -33859,7 +33859,7 @@
      "/job/Minneapolis-Minnesota-United-States-of-America/Summer-2027-Corporate-Development-Intern--MBA-_R79679-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Minneapolis, Minnesota, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Corporate Development Intern (MBA)"
@@ -49761,7 +49761,7 @@
      "/job/Austin/Summer-2027-Internships----Design-Engineering_21049-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Austin",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Internships - Design Engineering"
@@ -49771,7 +49771,7 @@
      "/job/Austin/Summer-2027-Internships_21056-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Austin",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Internships"
@@ -52436,6 +52436,11 @@
     "last_seen": "2026-12-07",
     "posted_first": "2026-12-02",
     "title": "Welding Engineer Intern"
+   },
+   "1456288300": {
+    "first_seen": "2026-12-07 09:22 UTC",
+    "last_seen": "2026-12-07",
+    "title": "Intern/Apprentice People & Culture"
    }
   },
   "seeded": true
