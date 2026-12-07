@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 355 of 536 companies (6 more waiting out a rate limit)
+Working: 359 of 536 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -379,7 +379,7 @@ Working: 355 of 536 companies (6 more waiting out a rate limit)
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
 | Abbott | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
-| Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 1 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
@@ -544,7 +544,7 @@ Working: 355 of 536 companies (6 more waiting out a rate limit)
 | Trane Technologies | ✅ ok | workday | 2 | config |
 | Carrier | ✅ ok | workday | 0 | config |
 | Whirlpool | ✅ ok | eightfold | 4 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Samsung (US) | ✅ ok | workday | 0 | config |
@@ -604,7 +604,7 @@ Working: 355 of 536 companies (6 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 
 ## Semiconductor equipment
 
@@ -629,7 +629,7 @@ Working: 355 of 536 companies (6 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Caterpillar | ✅ ok | workday | 0 | config |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 | Vermeer | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
