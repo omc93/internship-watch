@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688203,
-  "last_ok": 1796631586,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796633749,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -955,9 +955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687343,
-  "last_ok": 1796631586,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796633749,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1359,9 +1359,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796631586,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796633749,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 848,
@@ -2068,9 +2068,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484035,
-  "last_ok": 1796631586,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796633749,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 848,
@@ -3190,13 +3190,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1796631586.3169456,
-  "last_ok": 1796631586,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1796633749.965319,
+  "last_ok": 1796633749,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -3698,9 +3698,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796631586,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796633749,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 848,
@@ -4682,9 +4682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968824,
-  "last_ok": 1796631586,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796633749,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
