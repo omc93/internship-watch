@@ -2286,6 +2286,26 @@
     "loc": "Sunrise, FL",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Cyber Internship"
+   },
+   "9513": {
+    "aliases": [
+     "/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513"
+    ],
+    "first_seen": "2026-12-07 22:21 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Simi Valley, CA",
+    "posted_raw": "Posted Today",
+    "title": "Data Analytics and GenAI Intern"
+   },
+   "9515": {
+    "aliases": [
+     "/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515"
+    ],
+    "first_seen": "2026-12-07 22:21 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Albuquerque, NM",
+    "posted_raw": "Posted Today",
+    "title": "Data Analytics and GenAI Intern"
    }
   },
   "seeded": true
@@ -6694,6 +6714,14 @@
     "posted_raw": "12/7/26",
     "title": "Environmental Management Intern (Summer 2027)"
    },
+   "191061": {
+    "first_seen": "2026-12-07 22:21 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-07",
+    "posted_raw": "12/7/26",
+    "title": "Manufacturing Systems & Strategic Volume Planning Intern (Summer 2027)"
+   },
    "191203": {
     "first_seen": "2026-12-07 16:58 UTC",
     "last_seen": "2026-12-07",
@@ -7124,6 +7152,14 @@
     "posted_first": "2026-12-07",
     "posted_raw": "12/7/26",
     "title": "Paint Shop Process Planning Intern Summer 2027"
+   },
+   "200304": {
+    "first_seen": "2026-12-07 22:21 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-07",
+    "posted_raw": "12/7/26",
+    "title": "Material Control Overseas Intern (Summer 2027)"
    },
    "200311": {
     "first_seen": "2026-11-25 19:51 UTC",
@@ -7863,9 +7899,9 @@
      "/job/La-Aurora-Heredia/Internship--Collections_JR-212554"
     ],
     "first_seen": "2026-11-20 23:06 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "La Aurora, Heredia",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship, Collections"
    },
    "JR-213219": {
@@ -7873,9 +7909,9 @@
      "/job/Kuala-Lumpur/Accounting-Intern_JR-213219"
     ],
     "first_seen": "2026-11-11 04:51 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Kuala Lumpur",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "Accounting Intern"
    },
    "JR-213316": {
@@ -7893,10 +7929,10 @@
      "/job/Skaneateles-NY/Co-op-Mechanical-Engineering-R-D_JR-213518-1"
     ],
     "first_seen": "2026-11-23 21:36 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Skaneateles, NY",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Co-op Mechanical Engineering R&D"
    },
    "JR-213630": {
@@ -12078,7 +12114,7 @@
    },
    "1451609900": {
     "first_seen": "2026-11-17 22:46 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-07",
     "title": "R&D Research Data Science Intern"
    },
    "1451721700": {
@@ -18509,7 +18545,7 @@
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-12-07",
     "loc": "Chaska, MN",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "NPI Engineering Co-Op"
    },
    "REQ-14427": {
@@ -21576,9 +21612,9 @@
      "/job/IND-Bangalore-KA/Co-op-Intern_REQ-26671"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "2 Locations",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Co-op/Intern"
    },
    "REQ-26924": {
@@ -21586,7 +21622,7 @@
      "/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--May-2027-Start-_REQ-26924"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Commercial Year-Round Co-Op (May 2027 Start)"
@@ -26205,7 +26241,7 @@
      "/job/USA---UT--Salt-Lake-City-Matrix/Engineering-Intern_R020612"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA - UT- Salt Lake City Matrix",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -26215,7 +26251,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020730"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -26225,7 +26261,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020731"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -26235,7 +26271,7 @@
      "/job/USA---MA---Amesbury/Operational-Excellence---Continuous-Improvement-Intern_R020750"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA - MA - Amesbury",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Operational Excellence / Continuous Improvement Intern"
@@ -43661,10 +43697,10 @@
      "/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Engineering--Summer-2027-_01868898"
     ],
     "first_seen": "2026-12-02 14:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Intern: Quality Engineering (Summer 2027)"
    },
    "01868899": {
