@@ -6537,7 +6537,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -6575,7 +6575,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -6585,10 +6585,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -6596,10 +6596,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -6607,10 +6607,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -6618,10 +6618,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560842"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "https://jobs.bd.com/en/job/columbus/controls-tech-intern/159/102302041376": {
@@ -6674,6 +6674,22 @@
     "posted_first": "2026-07-02",
     "posted_raw": "7/2/26",
     "title": "SF1-CS-S-GR,Collections Intern"
+   },
+   "190969": {
+    "first_seen": "2026-12-07 15:48 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-07",
+    "posted_raw": "12/7/26",
+    "title": "Environmental Management Intern (Summer 2027)"
+   },
+   "191206": {
+    "first_seen": "2026-12-07 15:48 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-07",
+    "posted_raw": "12/7/26",
+    "title": "Security, Emergency Services, and Investigations Intern (Summer 2027)"
    },
    "192989": {
     "first_seen": "2026-11-14 03:46 UTC",
@@ -7016,6 +7032,22 @@
     "posted_first": "2026-12-07",
     "posted_raw": "12/7/26",
     "title": "Packaging Planning Intern"
+   },
+   "200221": {
+    "first_seen": "2026-12-07 15:48 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Woodruff, SC, USA,",
+    "posted_first": "2026-12-07",
+    "posted_raw": "12/7/26",
+    "title": "Battery Manufacturing Quality Intern Summer 2027"
+   },
+   "200222": {
+    "first_seen": "2026-12-07 15:48 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Woodruff, SC, USA,",
+    "posted_first": "2026-12-07",
+    "posted_raw": "12/7/26",
+    "title": "Battery Manufacturing Quality Intern Summer 2027"
    },
    "200225": {
     "first_seen": "2026-11-12 17:38 UTC",
@@ -11833,7 +11865,7 @@
    },
    "1433729500": {
     "first_seen": "2026-11-21 22:08 UTC",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-07",
     "title": "Supply Chain Material Management Intern"
    },
    "1434574600": {
@@ -29855,6 +29887,14 @@
     "posted_raw": "2026-10-26T19:54:00+0000",
     "title": "2027 Internship - Cybersecurity Software Developer"
    },
+   "60308": {
+    "first_seen": "2026-12-07 15:48 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Laurel, Maryland, United States",
+    "posted_first": "2026-12-07",
+    "posted_raw": "2026-12-07T15:14:00+0000",
+    "title": "2027 Internship – Autonomous Systems Design Engineer: Controls, Navigation, Sensors, and Simulation"
+   },
    "60339": {
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-01",
@@ -43329,8 +43369,9 @@
      "/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Materials---Processes-and-Mechanical-Disciplines-Engineering-Intern--Summer-2027---Onsite-_01871669"
     ],
     "first_seen": "2026-11-17 23:59 UTC",
-    "last_seen": "2026-11-18",
-    "posted_raw": "Posted Yesterday",
+    "last_seen": "2026-12-07",
+    "loc": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
+    "posted_raw": "Posted Today",
     "title": "Materials & Processes and Mechanical Disciplines Engineering Intern (Summer 2027) (Onsite)"
    },
    "01871696": {
@@ -58007,10 +58048,20 @@
      "/job/Irving-Texas/Performance-Excellence-Operations-Intern_40017071"
     ],
     "first_seen": "2026-11-30 17:14 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Irving, Texas",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Performance Excellence Operations Intern"
+   },
+   "40017096": {
+    "aliases": [
+     "/job/Bellingham-Plant/Intern_40017096"
+    ],
+    "first_seen": "2026-12-07 15:48 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Bellingham Plant",
+    "posted_raw": "Posted Today",
+    "title": "Intern"
    },
    "40017120": {
     "aliases": [
@@ -58021,6 +58072,16 @@
     "loc": "Irving, Texas",
     "posted_raw": "Posted Today",
     "title": "Intern"
+   },
+   "40017121": {
+    "aliases": [
+     "/job/Austin-Texas/Intern---Undergraduate_40017121"
+    ],
+    "first_seen": "2026-12-07 15:48 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Austin, Texas",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Undergraduate"
    }
   },
   "seeded": true
