@@ -2161,10 +2161,10 @@
      "/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201"
     ],
     "first_seen": "2026-12-02 19:54 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "San Diego, CA",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Mechanical Engineering Intern -Titan"
    },
    "9217": {
@@ -17404,7 +17404,7 @@
     "last_seen": "2026-12-07",
     "loc": "Cambridge, MA",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Systems Concepts & Design Intern (Summer 2027)"
    },
    "JR003212": {
@@ -25031,6 +25031,16 @@
     ],
     "first_seen": "2026-12-02 16:25 UTC",
     "last_seen": "2026-12-03",
+    "loc": "Sofia, Sofia, Bulgaria",
+    "posted_raw": "Posted Today",
+    "title": "AI Transformation & Automation Intern"
+   },
+   "UNI4365": {
+    "aliases": [
+     "/job/Sofia-Sofia-Bulgaria/AI-Transformation---Automation-Intern_UNI4365-2"
+    ],
+    "first_seen": "2026-12-07 15:21 UTC",
+    "last_seen": "2026-12-07",
     "loc": "Sofia, Sofia, Bulgaria",
     "posted_raw": "Posted Today",
     "title": "AI Transformation & Automation Intern"
@@ -59409,7 +59419,18 @@
    "workday",
    "https://yeticoolers.wd5.myworkdayjobs.com/YETI"
   ],
-  "ids": {},
+  "ids": {
+   "JR102563": {
+    "aliases": [
+     "/job/Austin-Texas/Technology-Business-Analyst-Intern_JR102563"
+    ],
+    "first_seen": "2026-12-07 15:21 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Austin, Texas",
+    "posted_raw": "Posted Today",
+    "title": "Technology Business Analyst Intern"
+   }
+  },
   "seeded": true
  },
  "Yamaha Motor USA": {
