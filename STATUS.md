@@ -1,20 +1,7 @@
 # Internship watch status
 
-Working: 356 of 536 companies (6 more waiting out a rate limit)
+Working: 362 of 536 companies
 
-
-## New this run
-
-- **Firefly Aerospace**: [Internship - Engine Test - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Engine-Test---Summer-2027_JR100483) Briggs, TX
-- **Firefly Aerospace**: [Internship - Test - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Test---Summer-2027_JR100484) Briggs, TX
-- **Firefly Aerospace**: [Internship - Materials & Processes - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Materials---Processes---Summer-2027_JR100496) Briggs, TX
-- **Firefly Aerospace**: [Internship - Ground Support Equipment - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Ground-Support-Equipment---Summer-2027_JR100487) Briggs, TX; Cedar Park, TX
-- **Firefly Aerospace**: [Internship - Launch Site Development - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Launch-Site-Development---Summer-2027_JR100486) Cedar Park, TX
-- **Firefly Aerospace**: [Internship - Manufacturing (Tooling Design) - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497) Briggs, TX
-- **Firefly Aerospace**: [Internship - Mission Operations (Spacecraft) - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Mission-Operations--Spacecraft----Summer-2027_JR100504) Cedar Park, TX
-- **Firefly Aerospace**: [Internship - Assembly, Integration, & Test (Spacecraft) - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Assembly--Integration----Test--Spacecraft----Summer-2027_JR100503) Cedar Park, TX
-- **Firefly Aerospace**: [Internship - Mechanical Engineering - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507) Cedar Park, TX
-- **MIT Lincoln Laboratory**: [RDTEU - Mechanical Fabrication CO-OP Student](https://careers.ll.mit.edu/job/Lexington-RDTEU-Mechanical-Fabrication-CO-OP-Student-MA-02420/1456442700/) Lexington, MA
 
 ## Aerospace, space & defense
 
@@ -255,7 +242,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
@@ -264,7 +251,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 |---|---|---|---|---|
 | Flowserve | ✅ ok | workday | 1 | cache |
 | Jabil | ✅ ok | workday | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Dow | ✅ ok | workday | 0 | config |
 | Samsung (US) | ✅ ok | workday | 0 | config |
@@ -279,7 +266,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 
@@ -292,7 +279,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 1 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
@@ -340,7 +327,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 14 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Spirit AeroSystems | ✅ ok | jibe | 1 | cache |
 | Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
 | Planet Labs | ✅ ok | greenhouse | 0 | cache |
@@ -542,7 +529,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | BRP | ✅ ok | phenom | 0 | cache |
 | Tenneco | ✅ ok | successfactors | 0 | cache |
 | Schaeffler | ✅ ok | successfactors | 5 | config |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Nexteer | ✅ ok | successfactors | 7 | cache |
 | Garrett Motion | ✅ ok | oracle | 0 | cache |
 | Timken | ✅ ok | successfactors | 1 | cache |
