@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686081,
-  "last_ok": 1796642238,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796643660,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 853,
@@ -704,9 +704,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.210533,
-  "last_ok": 1796642239,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796643660,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -1139,9 +1139,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968625,
-  "last_ok": 1796642238,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796643660,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -2411,9 +2411,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.440703,
-  "last_ok": 1796642239,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796643660,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2894,9 +2894,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686527,
-  "last_ok": 1796642239,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796643660,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 867,
@@ -3547,9 +3547,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686584,
-  "last_ok": 1796642239,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796643660,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 874,
