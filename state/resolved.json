@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4635315,
-  "last_ok": 1796642239,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796645753,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 854,
