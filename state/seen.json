@@ -2884,6 +2884,17 @@
     "title": "Internship Student - Illustrator",
     "updated_seen": "2026-12-04"
    },
+   "JR10458415": {
+    "aliases": [
+     "/job/Mobile-Area-AL/Long-term-Internship---Cabin-Engineering_JR10458415"
+    ],
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Mobile Area, AL",
+    "posted_first": "2026-12-07",
+    "posted_raw": "Posted Today",
+    "title": "Long-term Internship - Cabin Engineering"
+   },
    "JR10458424": {
     "aliases": [
      "/job/Subang/Intern_JR10458424"
@@ -11708,6 +11719,14 @@
     "posted_first": "2026-12-07",
     "posted_raw": "2026-12-07T15:48:32.609Z",
     "title": "Quality Engineering Co-op 2027"
+   },
+   "744000165828909": {
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Pittsburgh, PA, us",
+    "posted_first": "2026-12-07",
+    "posted_raw": "2026-12-07T19:28:42.576Z",
+    "title": "AI for Embedded System Intern"
    }
   },
   "seeded": true
@@ -11842,6 +11861,16 @@
     "loc": "Waltham Office (POST)",
     "posted_first": "2026-12-03",
     "title": "Actuation Mechanical Engineer Co-Op"
+   },
+   "R3465": {
+    "aliases": [
+     "/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465"
+    ],
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Waltham Office (POST)",
+    "posted_first": "2026-12-07",
+    "title": "Platform Electrical Engineer Co-Op"
    }
   },
   "seeded": true
@@ -15983,7 +16012,7 @@
     "first_seen": "2026-11-30 22:01 UTC",
     "last_seen": "2026-12-07",
     "loc": "Burbank, California",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "HR Intern"
    },
    "JR102918": {
@@ -16026,7 +16055,7 @@
     "last_seen": "2026-12-07",
     "loc": "Lynnwood, Washington",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Electrical Engineer Intern – Power Electronics"
    },
    "JR102977": {
@@ -16047,7 +16076,7 @@
     "last_seen": "2026-12-07",
     "loc": "Fort Walton Beach, Florida",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Mechanical Engineering Intern- Summer of 2027"
    },
    "JR103013": {
@@ -16091,7 +16120,7 @@
     "last_seen": "2026-12-07",
     "loc": "70900-USA7900 VS USA_TWINSBURG-OH",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Engineering Intern"
    },
    "JR103034": {
@@ -16101,7 +16130,7 @@
     "first_seen": "2026-12-04 19:11 UTC",
     "last_seen": "2026-12-07",
     "loc": "Fort Walton Beach, Florida",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Electrical Engineering Intern- Power Electronics"
    },
    "JR103036": {
@@ -16111,7 +16140,7 @@
     "first_seen": "2026-12-04 22:38 UTC",
     "last_seen": "2026-12-07",
     "loc": "Lynnwood, Washington",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Software Engineering Intern"
    }
   },
@@ -22679,6 +22708,17 @@
     "posted_raw": "Posted 6 Days Ago",
     "title": "GEV Cores and Castings Materials Internship – 2027"
    },
+   "R5059628": {
+    "aliases": [
+     "/job/Schenectady/GE-Vernova-Materials-Lean-Internship---Summer-2027_R5059628-1"
+    ],
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Schenectady",
+    "posted_first": "2026-12-07",
+    "posted_raw": "Posted Today",
+    "title": "GE Vernova Materials Lean Internship – Summer 2027"
+   },
    "R5059697": {
     "aliases": [
      "/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2"
@@ -28956,6 +28996,14 @@
     "posted_first": "2026-12-01",
     "posted_raw": "2026-12-02T00:18:05.357Z",
     "title": "Manufacturing & Label Engineering Intern"
+   },
+   "744000165830379": {
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-07",
+    "posted_raw": "2026-12-07T19:43:14.440Z",
+    "title": "Computer Vision Engineering Intern"
    }
   },
   "seeded": true
@@ -30698,9 +30746,9 @@
      "/job/Burlington-Massachusetts-United-States-of-America/Mechanical-Engineering-Co-Op_EB00075405"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Burlington-Massachusetts-United States of America",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Mechanical Engineering Co-Op"
    },
    "EB00075406": {
@@ -30708,9 +30756,9 @@
      "/job/Burlington-Massachusetts-United-States-of-America/Manufacturing-Engineering-Co-Op_EB00075406"
     ],
     "first_seen": "2026-12-01 21:50 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Burlington-Massachusetts-United States of America",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Manufacturing Engineering Co-Op"
    },
    "EB00075408": {
@@ -30718,9 +30766,9 @@
      "/job/Burlington-Massachusetts-United-States-of-America/Software-Engineering-Co-Op_EB00075408"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Burlington-Massachusetts-United States of America",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Software Engineering Co-Op"
    },
    "EB00075409": {
@@ -30738,7 +30786,7 @@
      "/job/Milwaukee-Wisconsin-United-States-of-America/Accounting---Finance-Intern_WD30278457"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Milwaukee-Wisconsin-United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Accounting & Finance Intern"
@@ -30748,7 +30796,7 @@
      "/job/Airside-Center-of-Excellence/Supply-Chain-Intern_WD30278669"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Airside Center of Excellence",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Supply Chain Intern"
@@ -30758,7 +30806,7 @@
      "/job/Lubbock-Texas-United-States-of-America/Supply-Chain-Intern_WD30278671"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Lubbock-Texas-United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Supply Chain & Operations Intern"
@@ -30786,7 +30834,7 @@
      "/job/Columbia-South-Carolina-United-States-of-America/Controls-Tech-Intern_WD30283265-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Columbia-South Carolina-United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Controls Tech Intern"
@@ -30836,9 +30884,9 @@
      "/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140"
     ],
     "first_seen": "2026-11-18 15:17 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "York-Pennsylvania-United States of America",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Air Handling Product Management & Engineering Intern",
     "updated_seen": "2026-11-18"
    },
@@ -30857,9 +30905,9 @@
      "/job/Irving-Texas-United-States-of-America/BEST-Sales-Intern---HVAC_WD30285251"
     ],
     "first_seen": "2026-11-17 16:59 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Irving-Texas-United States of America",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "BEST Sales Intern - HVAC"
    },
    "WD30285253": {
@@ -30867,9 +30915,9 @@
      "/job/Irving-Texas-United-States-of-America/BEST-Sales-Intern---HVAC_WD30285253"
     ],
     "first_seen": "2026-11-17 16:59 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Irving-Texas-United States of America",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "BEST Sales Intern - HVAC"
    },
    "WD30285272": {
@@ -30887,9 +30935,9 @@
      "/job/Irving-Texas-United-States-of-America/BEST-Sales-Intern---HVAC_WD30285364"
     ],
     "first_seen": "2026-11-18 01:41 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Irving-Texas-United States of America",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "BEST Sales Intern - HVAC"
    },
    "WD30285443": {
@@ -30897,9 +30945,9 @@
      "/job/Milwaukee-Wisconsin-United-States-of-America/Public-Relations-and-Media-Intern_WD30285443"
     ],
     "first_seen": "2026-11-25 20:45 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Milwaukee-Wisconsin-United States of America",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Public Relations and Media Intern"
    },
    "WD30285567": {
@@ -30917,10 +30965,10 @@
      "/job/Charlotte-North-Carolina-United-States-of-America/Controls-Tech-Intern_WD30285952-1"
     ],
     "first_seen": "2026-12-01 16:00 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "Charlotte-North Carolina-United States of America",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Controls Tech Intern"
    },
    "WD30286070": {
@@ -30939,10 +30987,10 @@
      "/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512"
     ],
     "first_seen": "2026-12-03 15:23 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "New Freedom-Pennsylvania-United States of America",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Digital Engineering Intern"
    }
   },
@@ -33434,8 +33482,9 @@
     "loc": "Amsterdam, NH",
     "posted_first": "2026-11-30",
     "posted_raw": "2026-11-30T10:56:37-05:00",
-    "title": "Business Operations Intern",
-    "updated_raw": "2026-12-07T06:26:48-05:00"
+    "title": "PMO & Strategic Projects Intern",
+    "updated_raw": "2026-12-07T14:22:06-05:00",
+    "updated_seen": "2026-12-07"
    },
    "5306844007": {
     "first_seen": "2026-11-26 15:35 UTC",
@@ -33829,6 +33878,17 @@
     "last_seen": "2026-12-07",
     "posted_first": "2026-12-07",
     "title": "RDTEU - Mechanical Fabrication CO-OP Student"
+   },
+   "1456506000": {
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "title": "Summer Research Program Intern 2027, Tactical Autonomy (Group 10-03)"
+   },
+   "1456507200": {
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "posted_first": "2026-12-07",
+    "title": "Summer Research Program Intern 2027, Systems Engineering (Group 07-75)"
    }
   },
   "seeded": true
@@ -41681,9 +41741,9 @@
      "/job/OT516-NPW---Landover-MD-5000-Philadelphia-Way-Lanham-MD-20706-USA/Field-Operations-Field-Supervisor-Interns_20168815"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "14 Locations",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Field Operations/Field Supervisor Interns"
    },
    "20168823": {
@@ -41691,9 +41751,9 @@
      "/job/OT423-TD---DALLAS-TX-2421-State-Highway-161-Frontage-Road-Irving-TX-75062-USA/Field-Project-Management-Interns_20168823"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "10 Locations",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Field Project Management Interns"
    },
    "20168987": {
@@ -41729,9 +41789,9 @@
      "/job/OT363-SO---Phoenix-AZ-4405-East-Baseline-Rd-Phoenix-AZ-85042-USA/Sales-Intern_20170789"
     ],
     "first_seen": "2026-11-19 16:31 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "loc": "OT363: SO - Phoenix, AZ 4405 East Baseline Rd, Phoenix, AZ, 85042 USA",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Sales Intern"
    }
   },
@@ -42424,6 +42484,12 @@
     "first_seen": "2026-12-05 01:32 UTC",
     "last_seen": "2026-12-07",
     "title": "Purchasing Accounting Internship - Summer 2027 1"
+   },
+   "1464001533": {
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "posted_first": "2026-12-07",
+    "title": "Summer Internship 2027 - Vehicle Validation Engineer"
    }
   },
   "seeded": true
@@ -60401,6 +60467,17 @@
     "posted_raw": "Posted 5 Days Ago",
     "title": "2027 Summer Internship (US) - Product Management"
    },
+   "JR103661": {
+    "aliases": [
+     "/job/USA---Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Machine-Vision-Application-Engineer_JR103661"
+    ],
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "USA - Holtsville, New York",
+    "posted_first": "2026-12-07",
+    "posted_raw": "Posted Today",
+    "title": "2027 Summer Internship (US) - Machine Vision Application Engineer"
+   },
    "JR103913": {
     "aliases": [
      "/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer--Advanced-Data-Capture_JR103913"
@@ -60431,6 +60508,16 @@
     "loc": "Holtsville, New York",
     "posted_raw": "Posted 4 Days Ago",
     "title": "2027 Summer Internship (US) - Interior Design"
+   },
+   "JR104265": {
+    "aliases": [
+     "/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265"
+    ],
+    "first_seen": "2026-12-07 20:09 UTC",
+    "last_seen": "2026-12-07",
+    "loc": "Lincolnshire, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "2027 Summer Internship (US) - Firmware / Software Engineer"
    }
   },
   "seeded": true
