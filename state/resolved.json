@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688203,
-  "last_ok": 1796618295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687433,
-  "last_ok": 1796618295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -815,9 +815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968757,
-  "last_ok": 1796618295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1330,9 +1330,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796618652,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 842,
@@ -1694,9 +1694,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111373,
-  "last_ok": 1796618295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -2305,9 +2305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.969573,
-  "last_ok": 1796618295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 856,
@@ -2797,9 +2797,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686906,
-  "last_ok": 1796618295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 866,
@@ -3077,9 +3077,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796618295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 856,
@@ -4621,9 +4621,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111895,
-  "last_ok": 1796618295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -4935,9 +4935,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9697075,
-  "last_ok": 1796618295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796621865,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
