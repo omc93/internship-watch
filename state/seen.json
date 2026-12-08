@@ -4051,6 +4051,11 @@
     "last_seen": "2026-11-17",
     "title": "Manufacturing Engineering College Co-Op",
     "updated_seen": "2026-11-11"
+   },
+   "https://careers.dauch.com/en/job/three-rivers/production-college-co-op/44944/104349150016": {
+    "first_seen": "2026-12-08 18:15 UTC",
+    "last_seen": "2026-12-08",
+    "title": "Production College Co-Op"
    }
   },
   "seeded": true
@@ -16403,7 +16408,7 @@
     "last_seen": "2026-12-08",
     "loc": "Fort Walton Beach, Florida",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Manufacturing Engineering Intern- Summer 2027"
    },
    "JR102972": {
@@ -16414,7 +16419,7 @@
     "last_seen": "2026-12-08",
     "loc": "Lynnwood, Washington",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Electrical Engineer Intern – Power Electronics"
    },
    "JR102977": {
@@ -16424,7 +16429,7 @@
     "first_seen": "2026-12-01 18:34 UTC",
     "last_seen": "2026-12-08",
     "loc": "Lynnwood, Washington",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Intern Data Analytics - IT programs"
    },
    "JR103011": {
@@ -16446,7 +16451,7 @@
     "last_seen": "2026-12-08",
     "loc": "Fort Walton Beach, Florida",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Quality Engineering Intern- Summer of 2027"
    },
    "JR103015": {
@@ -26715,7 +26720,7 @@
     "last_seen": "2026-12-08",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-08",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -29462,6 +29467,14 @@
     "posted_first": "2026-12-08",
     "posted_raw": "2026-12-08T16:14:25.793Z",
     "title": "Manufacturing Engineering Intern"
+   },
+   "744000166040699": {
+    "first_seen": "2026-12-08 18:15 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-08T18:03:04.976Z",
+    "title": "Mechanical Engineering Intern – Intuitive Foundation"
    }
   },
   "seeded": true
@@ -36921,10 +36934,11 @@
      "/job/JPL-Campus/Task-Order-Management-Intern_R6159"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-08",
     "loc": "Pasadena, California, United States of America",
     "posted_first": "2026-10-19",
-    "posted_raw": "2026-10-19T00:00:00.000+0000",
+    "posted_raw": "2026-12-08T00:00:00.000+0000",
+    "redated_seen": "2026-12-08",
     "title": "Task Order Management Intern"
    },
    "R6194": {
@@ -43164,6 +43178,11 @@
     "last_seen": "2026-12-08",
     "posted_first": "2026-12-08",
     "title": "Summer Internship 2027 - Materials Analysis"
+   },
+   "1464397233": {
+    "first_seen": "2026-12-08 18:15 UTC",
+    "last_seen": "2026-12-08",
+    "title": "Summer Internship - Product & Market Intelligence"
    }
   },
   "seeded": true
