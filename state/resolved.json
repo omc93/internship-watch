@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688203,
-  "last_ok": 1796705738,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686823,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686854,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 909,
@@ -2378,9 +2378,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687037,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2411,9 +2411,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.440703,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2797,9 +2797,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686906,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 909,
@@ -2983,9 +2983,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686997,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 899,
@@ -3698,9 +3698,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 885,
@@ -3902,9 +3902,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4190,9 +4190,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686878,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 906,
@@ -4632,9 +4632,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686751,
-  "last_ok": 1796709815,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796711355,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
