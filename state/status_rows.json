@@ -1577,11 +1577,11 @@
  [
   "Aerospace, space & defense",
   "AeroVironment",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1613,11 +1613,11 @@
  [
   "Aerospace, space & defense",
   "Axiom Space",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1649,11 +1649,11 @@
  [
   "Aerospace, space & defense",
   "Boeing",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -1703,11 +1703,11 @@
  [
   "Aerospace, space & defense",
   "Firefly Aerospace",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  19,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -1829,20 +1829,20 @@
  [
   "Aerospace, space & defense",
   "Sierra Nevada Corporation",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  2,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Sierra Space",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  3,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -1937,11 +1937,11 @@
  [
   "Aerospace, space & defense",
   "Woodward",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2279,11 +2279,11 @@
  [
   "Aerospace, space & defense",
   "KBR",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2315,11 +2315,11 @@
  [
   "Aerospace, space & defense",
   "Vantor",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2333,11 +2333,11 @@
  [
   "Aerospace, space & defense",
   "Draper",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  3,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -4007,11 +4007,11 @@
  [
   "Industrial equipment & manufacturing",
   "Eaton",
-  "blocked",
+  "ok",
   "eightfold",
-  0,
-  0,
-  "eightfold is rate-limiting this run; will retry from a fresh machine"
+  154,
+  25,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
