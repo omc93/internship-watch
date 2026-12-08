@@ -1,17 +1,7 @@
 # Internship watch status
 
-Working: 353 of 536 companies (8 more waiting out a rate limit)
+Working: 356 of 536 companies (5 more waiting out a rate limit)
 
-
-## New this run
-
-- **Intuitive Surgical**: [Manufacturing Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000166016920) Blacksburg, VA, us
-- **Baxter**: [Intern, Pharma R&D](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern--Pharma-R-D_JR-214460-1) Round Lake, Illinois
-- **Oshkosh**: [Engineer Intern - Mechanical (Year Round)](https://careers.oshkoshcorp.com/us/en/job/R52567) Clearwater, Florida, United States of America
-- **PACCAR / Peterbilt / Kenworth**: [Summer Internship 2027 - Materials Analysis](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Materials-Analysis-WA-98273-9671/1464372233/) Mount Vernon, WA
-- **Cooper Standard**: [Intern - Advanced Product Development](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Livonia-Michigan/Intern---Advanced-Product-Development_R018636) Livonia, Michigan; Northville, Michigan
-- **Bloom Energy**: [Manufacturing Engineer Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647) San Jose, California
-- **Bloom Energy**: [Mechanical Engineering Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813) San Jose, California
 
 ## Aerospace, space & defense
 
@@ -245,14 +235,14 @@ Working: 353 of 536 companies (8 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Moog | ✅ ok | workday | 7 | cache |
 
 ## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 
@@ -662,4 +652,4 @@ Working: 353 of 536 companies (8 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Globus Medical | ✅ ok | workday | 2 | cache |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
