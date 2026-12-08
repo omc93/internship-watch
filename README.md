@@ -53,6 +53,22 @@ The alert window is set by the repository variable `ALERT_MODE`
 `today` (default), `last_48_hours` or `newly_discovered`.
 Days are counted in America/Chicago.
 
+## How alerts reach you
+
+- **Top companies** (repository variable `TOP_COMPANIES`, comma-separated; default
+  `Firefly Aerospace`): one **urgent** ntfy push per company listing every new role,
+  a **GitHub issue** that @mentions you (GitHub emails you and pushes to the GitHub
+  mobile app), and an **email** if the secret `ALERT_EMAIL` is set.
+- **Other alerts**: one high-priority ntfy push per role.
+- **Review list**: one quiet digest at most every 6 hours.
+- To test every channel: Actions → "Internship watch" → Run workflow → tick `test_alert`.
+  To see what the ntfy server holds for your topic: run "Notification delivery check".
+
+For urgent pushes to break through Focus / Do Not Disturb, the ntfy app must be allowed
+to: on iPhone, Settings → Notifications → ntfy → Time Sensitive Notifications on, and
+Immediate Delivery (not Scheduled Summary); on Android, ntfy → Settings → keep "instant
+delivery" on and exempt ntfy from battery optimization.
+
 Optional secret `HANDLED_IDS`: requisition IDs you already applied to or
 skipped (comma separated). They are never alerted again. Keep this in the
 secret, not in the repo.

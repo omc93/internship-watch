@@ -7,6 +7,7 @@ import os
 import shutil
 import sys
 import tempfile
+import time
 import unittest
 import urllib.error
 from datetime import datetime, timezone
@@ -159,10 +160,12 @@ def run_flow(test, http_fake, companies, runs=1, mode="today"):
     sent = []
     saved = {k: getattr(watch, k) for k in ("http", "notify", "COMPANIES", "ROOT", "STATE_DIR", "SEEN_FILE",
                                              "RESOLVED_FILE", "STATUS_FILE", "ALERTS_FILE", "REVIEW_FILE", "ROWS_FILE",
-                                             "AUDIT_FILE", "ALERT_MODE")}
+                                             "AUDIT_FILE", "ALERT_MODE", "NOTIFY_STATE_FILE", "open_issue")}
     test.addCleanup(lambda: [setattr(watch, k, v) for k, v in saved.items()])
     watch.http = http_fake
-    watch.notify = lambda title, msg, click=None, **k: sent.append((title, msg, click))
+    watch.notify = lambda title, msg, click=None, **k: sent.append((title, msg, click, k)) or True
+    test.issues = []
+    watch.open_issue = lambda title, body: test.issues.append((title, body)) or True
     watch.COMPANIES = companies
     watch.ROOT, watch.STATE_DIR = work, os.path.join(work, "state")
     watch.SEEN_FILE = os.path.join(watch.STATE_DIR, "seen.json")
@@ -172,6 +175,7 @@ def run_flow(test, http_fake, companies, runs=1, mode="today"):
     watch.ALERTS_FILE = os.path.join(work, "ALERTS.md")
     watch.REVIEW_FILE = os.path.join(work, "REVIEW.md")
     watch.AUDIT_FILE = os.path.join(watch.STATE_DIR, "alerts.jsonl")
+    watch.NOTIFY_STATE_FILE = os.path.join(watch.STATE_DIR, "notify.json")
     watch.ALERT_MODE = mode
     argv, sys.argv = sys.argv, ["watch.py"]
     test.addCleanup(setattr, sys, "argv", argv)
@@ -500,6 +504,59 @@ class RefreshedDates(unittest.TestCase):
         self.assertIsNone(watch._foreign("Gentherm", site))
         r = watch.check(cos[1], resolved)
         self.assertEqual((r["status"], r.get("drop_cache")), ("unresolved", True))
+
+
+class Delivery(unittest.TestCase):
+    """Dec 7 2026: Firefly's Summer 2027 drop was detected within ~20 minutes, but went out
+    as ordinary pushes among routine ones and was not seen until the next day."""
+
+    def site(self, rounds):
+        def fake(url, data=None, headers=None, method=None, as_json=True):
+            if "/wday/cxs/" in url and url.endswith("/jobs"):
+                return {"total": len(rounds[self.round]), "jobPostings": rounds[self.round]}
+            m = [j for j in rounds[self.round] if url.endswith(j["externalPath"])]
+            if m:
+                return {"jobPostingInfo": {"title": m[0]["title"], "jobReqId": m[0]["bulletFields"][0],
+                                           "startDate": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                                           "country": {"descriptor": "United States of America"},
+                                           "location": "Cedar Park, TX", "jobDescription": "Apply"}}
+            not_found(url)
+        return fake
+
+    def job(self, req, title):
+        return {"title": title, "externalPath": f"/job/Cedar-Park-TX/{req}", "postedOn": "Posted Today",
+                "locationsText": "Cedar Park, TX", "bulletFields": [req]}
+
+    def test_firefly_drop_is_urgent_and_opens_an_issue(self):
+        self.round = 0
+        old = self.job("JR100180", "Internship - Mechanical Engineering - Spring 2027")
+        new = [self.job("JR100507", "Internship - Mechanical Engineering - Summer 2027"),
+               self.job("JR100483", "Internship - Engine Test - Summer 2027"),
+               self.job("JR100505", "Internship - Supply Chain - Summer 2027")]
+        ff = dict(name="Firefly Aerospace", careers="x", group="g",
+                  ats=("workday", "https://fireflyspace.wd115.myworkdayjobs.com/Firefly"))
+        sent, _ = run_flow(self, self.site([[old], [old] + new]), [ff])
+        watch.main()
+        self.round = 1
+        watch.main()
+        title, body, click, kw = sent[0]
+        self.assertTrue(title.startswith("FIREFLY AEROSPACE: 2 new internships"), title)
+        self.assertEqual(kw.get("priority"), "urgent")
+        self.assertTrue(kw.get("email"))
+        self.assertIn("Mechanical Engineering - Summer 2027", body)
+        self.assertNotIn("Supply Chain", body)
+        self.assertEqual(len(self.issues), 1)
+        self.assertTrue(all(k.get("priority") == "high" for *_, k in sent[1:3]))
+
+    def test_review_digest_is_batched(self):
+        sent, work = run_flow(self, lambda *a, **k: not_found(a[0]), [])
+        os.makedirs(watch.STATE_DIR, exist_ok=True)
+        watch.save(watch.NOTIFY_STATE_FILE, {"pending_review": ["X: y (z)"], "last_review_digest": time.time()})
+        watch.main()
+        self.assertFalse([t for t, *_ in sent if t.startswith("To review")])
+        watch.save(watch.NOTIFY_STATE_FILE, {"pending_review": ["X: y (z)"], "last_review_digest": 0})
+        watch.main()
+        self.assertTrue([t for t, *_ in sent if t.startswith("To review")])
 
 
 if __name__ == "__main__":

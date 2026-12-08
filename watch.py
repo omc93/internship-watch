@@ -53,6 +53,14 @@ ALERTS_FILE = os.path.join(ROOT, "ALERTS.md")
 REVIEW_FILE = os.path.join(ROOT, "REVIEW.md")
 AUDIT_FILE = os.path.join(STATE_DIR, "alerts.jsonl")
 MAX_ALERTS_PER_RUN = 20
+NOTIFY_STATE_FILE = os.path.join(STATE_DIR, "notify.json")
+# Companies whose drops must not be missed: urgent phone alert (breaks through Focus /
+# Do Not Disturb when the ntfy app is allowed to), plus a GitHub issue that @mentions you
+# (GitHub email + GitHub mobile push), plus email if ALERT_EMAIL is set.
+TOP_COMPANIES = {c.strip() for c in (os.environ.get("TOP_COMPANIES") or "Firefly Aerospace").split(",")
+                 if c.strip()}
+ALERT_EMAIL = (os.environ.get("ALERT_EMAIL") or "").strip()
+REVIEW_DIGEST_HOURS = 6      # the low-priority review list is batched, so real alerts stand out
 REDISCOVER_HOURS = 24
 # Bump when search logic changes, so companies re-record silently instead of
 # alerting on postings that were there all along.
@@ -1136,30 +1144,65 @@ def older_evidence(kind, p, ids, present, now_dt):
     return out
 
 
-def notify(title, message, click=None, tags="briefcase", priority="default"):
+def notify(title, message, click=None, tags="briefcase", priority="default", email=False):
+    """Send one push via ntfy. Retries once; returns True if the server accepted it."""
     topic = (os.environ.get("NTFY_TOPIC") or "").strip().strip("/")
     if not topic:
         print(f"[no NTFY_TOPIC] {title}: {message}")
-        return
+        return False
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
     topic = topic.rsplit("/", 1)[-1]   # accept "ntfy.sh/name" or a full URL too
     headers = {"Title": title.encode("utf-8").decode("latin-1", "replace"),
                "Tags": tags, "Priority": priority, "Content-Type": "text/plain; charset=utf-8"}
     if click:
         headers["Click"] = click
-    req = urllib.request.Request(f"{server}/{topic}", data=message.encode("utf-8"),
-                                 headers=headers, method="POST")
+    if email and ALERT_EMAIL:
+        headers["Email"] = ALERT_EMAIL
+    for attempt in (1, 2):
+        req = urllib.request.Request(f"{server}/{topic}", data=message.encode("utf-8"),
+                                     headers=headers, method="POST")
+        try:
+            urllib.request.urlopen(req, timeout=TIMEOUT).read()
+            return True
+        except Exception as e:
+            print(f"notify failed (attempt {attempt}): {e}")
+            time.sleep(5)
+    return False
+
+
+def open_issue(title, body):
+    """Second delivery channel for top-company drops: a GitHub issue that @mentions the
+    repository owner, so GitHub emails them and pushes to the GitHub mobile app."""
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not token or not repo:
+        print(f"[no GitHub token] issue: {title}")
+        return False
+    owner = os.environ.get("ALERT_GITHUB_USER") or os.environ.get("GITHUB_REPOSITORY_OWNER", "")
+    data = json.dumps({"title": title[:250], "body": (f"@{owner}\n\n" if owner else "") + body}).encode()
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/issues", data=data, method="POST",
+                                 headers={"Authorization": f"Bearer {token}",
+                                          "Accept": "application/vnd.github+json",
+                                          "Content-Type": "application/json", "User-Agent": "internship-watch"})
     try:
         urllib.request.urlopen(req, timeout=TIMEOUT).read()
+        return True
     except Exception as e:
-        print(f"notify failed: {e}")
+        print(f"issue failed: {e}")
+        return False
 
 
 def main():
     args = sys.argv[1:]
     if "--test" in args:
-        notify("Internship watch is connected",
-               "Test alert. New internship postings will show up here.", tags="white_check_mark")
+        ok = notify("TEST: urgent internship alert",
+                    "This is how a top-company drop (e.g. Firefly) arrives: urgent priority. "
+                    "If this popped up on your lock screen without opening the ntfy app, phone delivery works.",
+                    tags="rotating_light,rocket", priority="urgent", email=True)
+        issue = open_issue("TEST: urgent internship alert (close me)",
+                           "Delivery test. A real top-company drop opens an issue like this, which GitHub "
+                           "emails to you and pushes to the GitHub mobile app.")
+        print(f"push {'sent' if ok else 'FAILED'}; email {'requested' if ALERT_EMAIL else 'not set up'}; "
+              f"issue {'opened' if issue else 'FAILED'}")
         return
     only = args[args.index("--only") + 1].lower() if "--only" in args else None
 
@@ -1305,27 +1348,49 @@ def main():
                 f"{triage.describe_date(p.get('posted'), p.get('date_source', ''), now_dt)} | "
                 f"found {local_now} | ID {p.get('req') or p['id'][:40]} | {p.get('status', 'unverified')}")
 
+    # Top companies first, and loudly: one urgent summary per company (phone, email if set,
+    # GitHub issue), then the individual roles.
+    rank = {"strong fit": 0, "fit": 1}
+    for top in sorted({n for n, _ in alerts if n in TOP_COMPANIES}):
+        roles = sorted([p for n, p in alerts if n == top],
+                       key=lambda p: rank.get(triage.relevance(p["title"])[0], 2))
+        listing = "\n".join(f"- {p['title']} ({p.get('location') or 'location unstated'}) {p['url']}"
+                            for p in roles)
+        head = f"{top.upper()}: {len(roles)} new internship{'s' if len(roles) > 1 else ''} up now - apply today"
+        ok = notify(head, listing, click=roles[0]["url"], tags="rotating_light,rocket", priority="urgent",
+                    email=True)
+        issue = open_issue(head, f"Found {local_now}.\n\n{listing}\n\n"
+                                 "Close this issue once you've applied or decided to skip.")
+        print(f"TOP  {head} (push {'sent' if ok else 'FAILED'}, issue {'opened' if issue else 'FAILED'})")
+
     for name, p in alerts[:MAX_ALERTS_PER_RUN]:
         flags = [f for f in p.get("flags", []) if "unstated" not in f]
         body = summary_line(p).replace(" | ", "\n") + ("\nNote: " + "; ".join(flags) if flags else "")
         if p.get("retitled_from"):
             body = f"Same posting, new term. Was: {p['retitled_from']}\n" + body
-        notify(f"{name}: {p['title']}", body, click=p["url"])
-        print(f"NEW  {name}: {p['title']}  {p['url']}")
+        ok = notify(f"{name}: {p['title']}", body, click=p["url"], priority="high")
+        print(f"NEW  {name}: {p['title']}  {p['url']}" + ("" if ok else "  (push FAILED)"))
     if len(alerts) > MAX_ALERTS_PER_RUN:
         rest = alerts[MAX_ALERTS_PER_RUN:]
         names = sorted({n for n, _ in rest})
         notify(f"+{len(rest)} more new internships",
                "Also new at: " + ", ".join(names) + ". See ALERTS.md in your repo.",
-               tags="briefcase")
-    if review:
-        lines = [f"{n}: {p['title']} ({'; '.join(why)})" for n, p, why in review[:12]]
-        more = f"\n+{len(review) - 12} more in REVIEW.md" if len(review) > 12 else ""
-        notify(f"To review: {len(review)} newly found posting(s)",
-               "Found now, but not confirmed as posted in the alert window:\n" + "\n".join(lines) + more,
-               tags="mag", priority="low")
-        for n, p, why in review:
-            print(f"REVIEW  {n}: {p['title']}  [{'; '.join(why)}]  {p['url']}")
+               tags="briefcase", priority="high")
+
+    # The review list is batched into one quiet digest every few hours.
+    nstate = load(NOTIFY_STATE_FILE, {"pending_review": [], "last_review_digest": 0})
+    for n, p, why in review:
+        print(f"REVIEW  {n}: {p['title']}  [{'; '.join(why)}]  {p['url']}")
+        nstate["pending_review"].append(f"{n}: {p['title']} ({'; '.join(why)})")
+    nstate["pending_review"] = nstate["pending_review"][-60:]
+    pending = nstate["pending_review"]
+    if pending and time.time() - nstate.get("last_review_digest", 0) >= REVIEW_DIGEST_HOURS * 3600:
+        more = f"\n+{len(pending) - 15} more in REVIEW.md" if len(pending) > 15 else ""
+        if notify(f"To review: {len(pending)} posting(s) from the last few hours",
+                  "Found, but not confirmed as same-day or as a clear fit:\n" + "\n".join(pending[:15]) + more,
+                  tags="mag", priority="low"):
+            nstate.update(pending_review=[], last_review_digest=time.time())
+    save(NOTIFY_STATE_FILE, nstate)
 
     # One summary (never one alert per company) when companies that used to work have
     # failed 24 checks in a row, i.e. for roughly a day.
@@ -1334,7 +1399,7 @@ def main():
     if broken:
         notify(f"{len(broken)} company check(s) failing for about a day",
                ", ".join(broken[:12]) + (f" and {len(broken) - 12} more" if len(broken) > 12 else "")
-               + ". Details are in STATUS.md. Ask Claude to look at it.", tags="warning", priority="low")
+               + ". Details are in STATUS.md. Ask Claude to look at it.", tags="warning", priority="min")
     # If Workday refused a large share of companies, ask the workflow for an early re-run.
     wd_total = sum(1 for _, r in results if (r.get("ats") or [""])[0] == "workday")
     # "blocked" below means rate-limited on this machine, by Workday or another site
