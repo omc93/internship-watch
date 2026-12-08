@@ -1296,9 +1296,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796669321.4484866,
-  "last_ok": 1796764707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796767222,
+  "note": "config",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
@@ -2422,9 +2422,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111678,
-  "last_ok": 1796764707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796767222,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 935,
@@ -3077,9 +3077,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796764706,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796767222,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 925,
