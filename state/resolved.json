@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686081,
-  "last_ok": 1796693021,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796694708,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 877,
@@ -1694,9 +1694,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111373,
-  "last_ok": 1796692736,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796694708,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -3857,9 +3857,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796693165,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796694708,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
