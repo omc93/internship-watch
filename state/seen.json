@@ -1543,7 +1543,7 @@
      "/job/United-States---Minnesota---St-Paul/XMLNAME-2027-Winter-Engineering-Co-Op_31161074"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "7 Locations",
     "posted_first": "2026-09-03",
     "posted_raw": "Posted Today",
@@ -8105,9 +8105,9 @@
      "/job/La-Aurora-Heredia/Internship--Collections_JR-212554"
     ],
     "first_seen": "2026-11-20 23:06 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "La Aurora, Heredia",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Internship, Collections"
    },
    "JR-213219": {
@@ -8171,6 +8171,16 @@
     "posted_raw": "Posted Today",
     "title": "Intern - Marketing"
    },
+   "JR-214282": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern--Pharma-R-D_JR-214282-1"
+    ],
+    "first_seen": "2026-12-08 22:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Round Lake, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Pharma R&D"
+   },
    "JR-214381": {
     "aliases": [
      "/job/La-Aurora-Heredia/Internship--Credit_JR-214381"
@@ -8192,6 +8202,36 @@
     "posted_raw": "Posted Today",
     "title": "Intern, Pharma R&D"
    },
+   "JR-214561": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern---Analytical-Chemistry_JR-214561-2"
+    ],
+    "first_seen": "2026-12-08 22:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Round Lake, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Analytical Chemistry"
+   },
+   "JR-214562": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern--R-D_JR-214562-1"
+    ],
+    "first_seen": "2026-12-08 22:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Round Lake, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern, R&D"
+   },
+   "JR-214576": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern--R-D_JR-214576-1"
+    ],
+    "first_seen": "2026-12-08 22:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Round Lake, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern, R&D"
+   },
    "JR-214618": {
     "aliases": [
      "/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1"
@@ -8201,6 +8241,16 @@
     "loc": "Round Lake, Illinois",
     "posted_raw": "Posted Today",
     "title": "Intern - Data Science"
+   },
+   "JR-214804": {
+    "aliases": [
+     "/job/Deerfield-Illinois/Advanced-Surgery-R-D-Intern---NMI_JR-214804-1"
+    ],
+    "first_seen": "2026-12-08 22:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Deerfield, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Advanced Surgery R&D Intern - NMI"
    },
    "https://jobs.baxter.com/en/job/kuala-lumpur/accounting-intern/152/103148853024": {
     "first_seen": "2026-11-21 07:50 UTC",
@@ -22045,9 +22095,9 @@
      "/job/IND-Bangalore-KA/Co-op-Intern_REQ-26671"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "2 Locations",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Co-op/Intern"
    },
    "REQ-26924": {
@@ -22055,7 +22105,7 @@
      "/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--May-2027-Start-_REQ-26924"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Commercial Year-Round Co-Op (May 2027 Start)"
