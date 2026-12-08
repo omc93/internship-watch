@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686854,
-  "last_ok": 1796731040,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796733511,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 919,
@@ -3077,9 +3077,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796731260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796733511,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 909,
