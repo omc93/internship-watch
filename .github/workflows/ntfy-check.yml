@@ -1,0 +1,38 @@
+name: Notification delivery check
+# Shows what the ntfy server has cached for the alert topic (about the last 12 hours),
+# and can send a test alert. Read-only otherwise.
+on:
+  workflow_dispatch:
+    inputs:
+      send_test:
+        description: "Also send a test alert (priority: default, high or urgent)"
+        default: ""
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      SEND_TEST: ${{ inputs.send_test }}
+    steps:
+      - name: Inspect ntfy topic
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, time
+          topic = os.environ["NTFY_TOPIC"].strip().strip("/").rsplit("/", 1)[-1]
+          print("topic length:", len(topic), "chars")
+          if os.environ.get("SEND_TEST"):
+              pr = os.environ["SEND_TEST"]
+              req = urllib.request.Request(f"https://ntfy.sh/{topic}",
+                  data=f"Delivery test sent {time.strftime('%H:%M UTC')} with priority {pr}. If this popped up on your lock screen without opening the app, phone delivery works.".encode(),
+                  headers={"Title": "Internship watch: delivery test", "Priority": pr, "Tags": "rotating_light"}, method="POST")
+              r = urllib.request.urlopen(req, timeout=20)
+              print("test sent:", r.status, r.read().decode()[:300])
+          with urllib.request.urlopen(f"https://ntfy.sh/{topic}/json?poll=1&since=all", timeout=30) as r:
+              rows = [json.loads(l) for l in r.read().decode().splitlines() if l.strip()]
+          print(len(rows), "messages cached on the server:")
+          for m in rows:
+              print(time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime(m["time"])), "| priority", m.get("priority", 3), "|", m.get("title", "")[:90])
+          PY
