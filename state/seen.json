@@ -600,10 +600,11 @@
    },
    "JR00049918": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "loc": "Pinetops, North Carolina, United States of America",
     "posted_first": "2026-11-09",
-    "posted_raw": "2026-11-09T00:00:00.000+0000",
+    "posted_raw": "2026-12-08T00:00:00.000+0000",
+    "redated_seen": "2026-12-08",
     "title": "Environmental Specialist Intern- Summer 2027"
    },
    "JR00049932": {
@@ -7372,6 +7373,14 @@
     "posted_raw": "11/24/26",
     "title": "Internship Finance"
    },
+   "201540": {
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-08",
+    "posted_raw": "12/8/26",
+    "title": "Material Flow/ Line Side Planning Intern (Summer 2027)"
+   },
    "201699": {
     "first_seen": "2026-12-03 22:32 UTC",
     "last_seen": "2026-12-08",
@@ -8075,6 +8084,26 @@
     "posted_raw": "Posted 4 Days Ago",
     "title": "Co-op Connected Monitoring"
    },
+   "JR-213645": {
+    "aliases": [
+     "/job/Deerfield-Illinois/Intern--Marketing--Global-IV-Solutions_JR-213645-1"
+    ],
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Deerfield, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Marketing- Global IV Solutions"
+   },
+   "JR-213987": {
+    "aliases": [
+     "/job/Deerfield-Illinois/Intern---Marketing_JR-213987-1"
+    ],
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Deerfield, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Marketing"
+   },
    "JR-214381": {
     "aliases": [
      "/job/La-Aurora-Heredia/Internship--Credit_JR-214381"
@@ -8084,6 +8113,17 @@
     "loc": "La Aurora, Heredia",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Internship, Credit"
+   },
+   "JR-214460": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern--Pharma-R-D_JR-214460-1"
+    ],
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Round Lake, Illinois",
+    "posted_first": "2026-12-08",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Pharma R&D"
    },
    "https://jobs.baxter.com/en/job/kuala-lumpur/accounting-intern/152/103148853024": {
     "first_seen": "2026-11-21 07:50 UTC",
@@ -8726,6 +8766,16 @@
     "posted_raw": "Posted 18 Days Ago",
     "title": "Utilities Analyst Intern"
    },
+   "JR-25349": {
+    "aliases": [
+     "/job/San-Jose-California/Energy-Transition-Solutions-Intern--MBA-_JR-25349"
+    ],
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "San Jose, California",
+    "posted_raw": "Posted Today",
+    "title": "Energy Transition Solutions Intern (MBA)"
+   },
    "JR-25354": {
     "aliases": [
      "/job/San-Jose-California/Commercial-Operations-Intern_JR-25354"
@@ -8928,6 +8978,16 @@
     "posted_raw": "Posted 13 Days Ago",
     "title": "Electrical Engineering Intern"
    },
+   "JR-25455": {
+    "aliases": [
+     "/job/San-Jose-California/AI-Ecosystem-Sales-Associate-Intern_JR-25455"
+    ],
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "San Jose, California",
+    "posted_raw": "Posted Today",
+    "title": "AI Ecosystem Sales Associate Intern"
+   },
    "JR-25456": {
     "aliases": [
      "/job/San-Jose-California/Energy-Transition-Solutions-Intern_JR-25456"
@@ -9033,6 +9093,17 @@
     "posted_raw": "Posted 13 Days Ago",
     "title": "Equipment Engineering Intern"
    },
+   "JR-25647": {
+    "aliases": [
+     "/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647"
+    ],
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "San Jose, California",
+    "posted_first": "2026-12-08",
+    "posted_raw": "Posted Today",
+    "title": "Manufacturing Engineer Intern"
+   },
    "JR-25650": {
     "aliases": [
      "/job/San-Jose-California/Controls-Engineering-Intern_JR-25650"
@@ -9043,6 +9114,16 @@
     "posted_first": "2026-12-04",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Controls Engineering Intern"
+   },
+   "JR-25722": {
+    "aliases": [
+     "/job/San-Jose-California/Program-Management-Intern_JR-25722"
+    ],
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "San Jose, California",
+    "posted_raw": "Posted Today",
+    "title": "Program Management Intern"
    },
    "JR-25723": {
     "aliases": [
@@ -9098,6 +9179,17 @@
     "posted_first": "2026-12-03",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Manufacturing Engineering Intern"
+   },
+   "JR-25813": {
+    "aliases": [
+     "/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813"
+    ],
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "San Jose, California",
+    "posted_first": "2026-12-08",
+    "posted_raw": "Posted Today",
+    "title": "Mechanical Engineering Intern"
    }
   },
   "seeded": true
@@ -12094,6 +12186,11 @@
     "last_seen": "2026-12-08",
     "title": "Packaging Engineering Co-op - Fall 2027"
    },
+   "1432263500": {
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "title": "Software Engineer Intern"
+   },
    "1432952100": {
     "first_seen": "2026-11-24 08:38 UTC",
     "last_seen": "2026-11-26",
@@ -13851,7 +13948,7 @@
      "/job/Reading-PA/Maintenance-Intern---Electrical_26884"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Electrical"
@@ -13861,7 +13958,7 @@
      "/job/Reading-PA/Maintenance-Intern---Mechanical_26885"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Mechanical"
@@ -13871,7 +13968,7 @@
      "/job/Reading-PA/Maintenance-Intern---Machinist_26886"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Machinist"
@@ -13881,7 +13978,7 @@
      "/job/Reading-PA/R-D-Materials-Characterization-Intern_26966"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "R&D Materials Characterization Intern"
@@ -13891,7 +13988,7 @@
      "/job/Tanner-AL/Metallurgy-Intern_26967"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Tanner, AL",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Metallurgy Intern"
@@ -13901,7 +13998,7 @@
      "/job/Reading-PA/Corporate-Accounting-Intern_26970"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Corporate Accounting Intern"
@@ -13932,7 +14029,7 @@
      "/job/Reading-PA/Process-Engineering-Intern_26978"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Process Engineering Intern"
@@ -15698,6 +15795,17 @@
     "loc": "Northville, Michigan",
     "posted_raw": "Posted Yesterday",
     "title": "AI & Digital Tools Intern, Fluids Product Development"
+   },
+   "R018636": {
+    "aliases": [
+     "/job/Livonia-Michigan/Intern---Advanced-Product-Development_R018636"
+    ],
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "2 Locations",
+    "posted_first": "2026-12-08",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Advanced Product Development"
    },
    "R018641": {
     "aliases": [
@@ -18656,7 +18764,7 @@
      "/job/Chaska-MN/Business-Process-Architect-Co-Op_REQ-14407"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Chaska, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Business Process Architect Co-Op"
@@ -18781,9 +18889,9 @@
      "/job/Chaska-MN/Environmental-Health---Safety-Co-Op_REQ-14449"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Chaska, MN",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "Environmental Health & Safety Co-Op"
    },
    "REQ-14450": {
@@ -18820,9 +18928,9 @@
      "/job/Hillsboro-OR/Operations-Co-Op_REQ-14453"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Hillsboro, OR",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Operations Co-Op"
    },
    "REQ-14456": {
@@ -18869,7 +18977,7 @@
      "/job/Billerica-MA/Industrial-Engineering-Co-Op_REQ-14462"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Industrial Engineering Co-Op"
@@ -18917,9 +19025,9 @@
      "/job/Chaska-MN/Customer-Service-Co-Op_REQ-14481"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Chaska, MN",
-    "posted_raw": "Posted 28 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Customer Service Co-Op"
    },
    "REQ-14482": {
@@ -18947,9 +19055,9 @@
      "/job/Rockrimmon-Colorado-Springs-CO/Process-Engineering-Co-Op_REQ-14485"
     ],
     "first_seen": "2026-11-16 20:40 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Rockrimmon, Colorado Springs, CO",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Process Engineering Co-Op"
    },
    "REQ-14487": {
@@ -19052,9 +19160,9 @@
      "/job/Bedford-MA/New-Product-Introduction-Intern_REQ-15833"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Bedford, MA",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "New Product Introduction Intern"
    },
    "REQ-15834": {
@@ -19062,9 +19170,9 @@
      "/job/Billerica-MA/Mechanical-Engineering-Intern_REQ-15834"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Mechanical Engineering Intern"
    },
    "REQ-15835": {
@@ -19072,9 +19180,9 @@
      "/job/Aurora-IL/Manufacturing-Engineering-Intern---Summer-2027_REQ-15835-1"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Manufacturing Engineering Intern - Summer 2027"
    },
    "REQ-15836": {
@@ -19082,9 +19190,9 @@
      "/job/Aurora-IL/Research-Scientist-Intern---Summer-2027_REQ-15836"
     ],
     "first_seen": "2026-11-16 20:40 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Research Scientist Intern - Summer 2027"
    },
    "REQ-15837": {
@@ -19092,9 +19200,9 @@
      "/job/Danbury-CT/Production-Planning-Intern_REQ-15837"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Danbury, CT",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Production Planning Intern"
    },
    "REQ-15838": {
@@ -19102,9 +19210,9 @@
      "/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Rockrimmon, Colorado Springs, CO",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Product Management Intern"
    },
    "REQ-15839": {
@@ -19121,9 +19229,9 @@
      "/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Filtration Portfolio Automation Intern"
    },
    "REQ-15841": {
@@ -19131,9 +19239,9 @@
      "/job/Aurora-IL/Power-Platform---Copilot-Studio-Intern---AI---Summer-Intern_REQ-15841"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Power Platform / Copilot Studio Intern – AI - Summer Intern"
    },
    "REQ-15842": {
@@ -19141,9 +19249,9 @@
      "/job/Billerica-MA/Microanalysis-Scientist-Intern_REQ-15842"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Microanalysis Scientist Intern"
    },
    "REQ-15843": {
@@ -19151,9 +19259,9 @@
      "/job/Chaska-MN/Technical-Marketing-Intern_REQ-15843"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Chaska, MN",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Technical Marketing Intern"
    },
    "REQ-15844": {
@@ -19161,9 +19269,9 @@
      "/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Chaska, MN",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Associate Product Manager Intern"
    },
    "REQ-15846": {
@@ -19171,9 +19279,9 @@
      "/job/San-Luis-Obispo-CA/Quality-Intern---Summer-2027_REQ-15846"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "San Luis Obispo, CA",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Quality Intern - Summer 2027"
    },
    "REQ-15847": {
@@ -19191,9 +19299,9 @@
      "/job/Chaska-MN/Product-Engineering-Intern_REQ-15848"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Chaska, MN",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Product Engineering Intern"
    },
    "REQ-15849": {
@@ -19201,9 +19309,9 @@
      "/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15849"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Research Associate Intern - Summer 2027"
    },
    "REQ-15850": {
@@ -19211,9 +19319,9 @@
      "/job/Franklin-MA/Quality-Engineering-Intern_REQ-15850"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Franklin, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Quality Engineering Intern"
    },
    "REQ-15851": {
@@ -19221,9 +19329,9 @@
      "/job/Rockrimmon-Colorado-Springs-CO/Facilities-Technician-Intern---Summer-2027_REQ-15851"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Rockrimmon, Colorado Springs, CO",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Facilities Technician Intern - Summer 2027"
    },
    "REQ-15852": {
@@ -19231,9 +19339,9 @@
      "/job/Bloomington-MN/Continuous-Improvement-Intern_REQ-15852"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Continuous Improvement Intern"
    },
    "REQ-15853": {
@@ -19241,9 +19349,9 @@
      "/job/Chaska-MN/Continuous-Improvement-Intern---Summer-2027_REQ-15853"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Chaska, MN",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Continuous Improvement Intern - Summer 2027"
    },
    "REQ-15854": {
@@ -19251,9 +19359,9 @@
      "/job/Billerica-MA/Global-Service-Intern_REQ-15854"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Global Service Intern"
    },
    "REQ-15855": {
@@ -19261,9 +19369,9 @@
      "/job/Danbury-CT/Analytical-Chemist-Intern_REQ-15855"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Danbury, CT",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Analytical Chemist Intern"
    },
    "REQ-15856": {
@@ -19271,9 +19379,9 @@
      "/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856"
     ],
     "first_seen": "2026-11-16 23:19 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Materials Solutions Engineering Intern - Summer 2027"
    },
    "REQ-15857": {
@@ -19281,9 +19389,9 @@
      "/job/Franklin-MA/R-D-Intern_REQ-15857-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Franklin, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "R&D Intern"
    },
    "REQ-15858": {
@@ -19291,9 +19399,9 @@
      "/job/Rockrimmon-Colorado-Springs-CO/Automation-and-Controls-Interns_REQ-15858-1"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Rockrimmon, Colorado Springs, CO",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Automation and Controls Intern",
     "updated_seen": "2026-11-17"
    },
@@ -19302,9 +19410,9 @@
      "/job/San-Luis-Obispo-CA/Research---Development-Intern---Summer-2027_REQ-15859"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "San Luis Obispo, CA",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Research & Development Intern - Summer 2027"
    },
    "REQ-15860": {
@@ -19322,9 +19430,9 @@
      "/job/Billerica-MA/Continuous-Improvement-Intern_REQ-15861"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Continuous Improvement Intern"
    },
    "REQ-15862": {
@@ -19332,9 +19440,9 @@
      "/job/Bedford-MA/Continuous-Improvement-Intern_REQ-15862"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Bedford, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Continuous Improvement Intern"
    },
    "REQ-15863": {
@@ -19342,9 +19450,9 @@
      "/job/Aurora-IL/IC-Metals-Slurry-Development-Intern---Summer-2027_REQ-15863"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "IC Metals Slurry Development Intern - Summer 2027"
    },
    "REQ-15864": {
@@ -19352,9 +19460,9 @@
      "/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Research Associate Intern - Summer 2027"
    },
    "REQ-15865": {
@@ -19372,9 +19480,9 @@
      "/job/San-Luis-Obispo-CA/Mechanical-Engineering-Intern---Summer-2027_REQ-15866"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "San Luis Obispo, CA",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Mechanical Engineering Intern - Summer 2027"
    },
    "REQ-15867": {
@@ -19382,9 +19490,9 @@
      "/job/Colorado-Springs-CO/Quality-Engineering-Intern_REQ-15867"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Colorado Springs, CO",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Quality Engineering Intern"
    },
    "REQ-15868": {
@@ -19392,9 +19500,9 @@
      "/job/San-Luis-Obispo-CA/Research-and-Development-Intern---Summer-2027_REQ-15868"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "San Luis Obispo, CA",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Research and Development Intern - Summer 2027"
    },
    "REQ-15869": {
@@ -19402,9 +19510,9 @@
      "/job/Aurora-IL/Commercial-IT-Summer-Intern---Summer-2027_REQ-15869"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Commercial IT Summer Intern - Summer 2027"
    },
    "REQ-15870": {
@@ -19421,9 +19529,9 @@
      "/job/Colorado-Springs-CO/Manufacturing-Engineer-Intern_REQ-15871"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Colorado Springs, CO",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Manufacturing Engineer Intern"
    },
    "REQ-15872": {
@@ -19431,9 +19539,9 @@
      "/job/Billerica-MA/Organic-Scientist-Intern_REQ-15872"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Organic Scientist Intern"
    },
    "REQ-15873": {
@@ -19441,9 +19549,9 @@
      "/job/Billerica-MA/Analytical-Metrology-Scientist-Intern_REQ-15873"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Analytical/Metrology Scientist Intern"
    },
    "REQ-15874": {
@@ -19451,9 +19559,9 @@
      "/job/Billerica-MA/Metrology-Scientist-Intern_REQ-15874"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Metrology Scientist Intern"
    },
    "REQ-15875": {
@@ -19461,9 +19569,9 @@
      "/job/Chaska-MN/Product-Development-Engineering-Intern_REQ-15875"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Chaska, MN",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Product Development Engineering Intern"
    },
    "REQ-15876": {
@@ -19481,9 +19589,9 @@
      "/job/Colorado-Springs-CO/Product-Design-R-D-Intern---Summer-2027_REQ-15877"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Colorado Springs, CO",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Product Design R&D Intern - Summer 2027"
    },
    "REQ-15878": {
@@ -19491,9 +19599,9 @@
      "/job/Chaska-MN/Quality-Engineering-Intern_REQ-15878"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Chaska, MN",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Quality Engineering Intern"
    },
    "REQ-15879": {
@@ -19501,9 +19609,9 @@
      "/job/Aurora-IL/Manufacturing-Engineer-Intern---Summer-2027_REQ-15879"
     ],
     "first_seen": "2026-11-16 20:40 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Manufacturing Engineer Intern - Summer 2027"
    },
    "REQ-15880": {
@@ -19511,9 +19619,9 @@
      "/job/Colorado-Springs-CO/New-Product-Introduction-Engineering-Intern_REQ-15880"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Colorado Springs, CO",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "New Product Introduction Engineering Intern"
    },
    "REQ-15882": {
@@ -19521,9 +19629,9 @@
      "/job/Rockrimmon-Colorado-Springs-CO/Equipment-Engineering-Intern_REQ-15882"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Rockrimmon, Colorado Springs, CO",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Equipment Engineering Intern"
    },
    "REQ-15883": {
@@ -19531,9 +19639,9 @@
      "/job/Billerica-MA/Equipment-Engineering-Intern_REQ-15883"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Equipment Engineering Intern"
    },
    "REQ-15884": {
@@ -19541,9 +19649,9 @@
      "/job/Billerica-MA/Solutions-Engineering-Intern_REQ-15884"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Billerica, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Solutions Engineering Intern"
    },
    "REQ-15885": {
@@ -19551,9 +19659,9 @@
      "/job/Bloomington-MN/Supply-Planning-Intern---Summer-2027_REQ-15885-1"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Supply Planning Intern - Summer 2027"
    },
    "REQ-15886": {
@@ -19561,9 +19669,9 @@
      "/job/Bedford-MA/Manufacturing-Engineer-Intern_REQ-15886-1"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Bedford, MA",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Manufacturing Engineer Intern"
    }
   },
@@ -26561,7 +26669,7 @@
     "last_seen": "2026-12-08",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-08",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -29292,6 +29400,14 @@
     "posted_first": "2026-12-07",
     "posted_raw": "2026-12-07T19:43:14.440Z",
     "title": "Computer Vision Engineering Intern"
+   },
+   "744000166016920": {
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Blacksburg, VA, us",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-08T16:14:25.793Z",
+    "title": "Manufacturing Engineering Intern"
    }
   },
   "seeded": true
@@ -36139,7 +36255,7 @@
     "first_seen": "2026-11-24 18:29 UTC",
     "last_seen": "2026-12-08",
     "loc": "Torrance, CA",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Intern, EHS"
    },
    "R-26-19827": {
@@ -36377,7 +36493,7 @@
     "first_seen": "2026-11-24 14:57 UTC",
     "last_seen": "2026-12-08",
     "loc": "Buffalo, NY",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Intern, EHS"
    },
    "R-26-21620": {
@@ -36388,7 +36504,7 @@
     "last_seen": "2026-12-08",
     "loc": "Buffalo, NY",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Intern, Electrical Engineering - FPGA Design"
    },
    "R-26-21699": {
@@ -36420,7 +36536,7 @@
     "last_seen": "2026-12-08",
     "loc": "Buffalo, NY",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Intern, Project Engineering"
    },
    "R-26-21766": {
@@ -36481,7 +36597,7 @@
      "/job/Jackson-Michigan/Manufacturing-Engineer-Co-op_JR103391-4"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Jackson, Michigan",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineer Co-op"
@@ -42155,6 +42271,14 @@
     "posted_first": "2026-12-07",
     "posted_raw": "2026-12-07T00:00:00.000+0000",
     "title": "Digital Manufacturing Intern - Summer"
+   },
+   "R52567": {
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Clearwater, Florida, United States of America",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-08T00:00:00.000+0000",
+    "title": "Engineer Intern - Mechanical (Year Round)"
    }
   },
   "seeded": true
@@ -42939,6 +43063,17 @@
     "last_seen": "2026-12-08",
     "posted_first": "2026-12-07",
     "title": "Summer Internship 2027 - Vehicle Validation Engineer"
+   },
+   "1464371133": {
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "title": "Information Technology Intern Spring 2027"
+   },
+   "1464372233": {
+    "first_seen": "2026-12-08 16:32 UTC",
+    "last_seen": "2026-12-08",
+    "posted_first": "2026-12-08",
+    "title": "Summer Internship 2027 - Materials Analysis"
    }
   },
   "seeded": true
@@ -59066,14 +59201,24 @@
    "https://vst.wd5.myworkdayjobs.com/vistra_careers"
   ],
   "ids": {
+   "/job/Bellingham-Plant/Intern_40017096": {
+    "aliases": [
+     "/job/Bellingham-Plant/Intern_40017096"
+    ],
+    "first_seen": "2026-12-07 15:48 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Bellingham Plant",
+    "posted_raw": "Posted Yesterday",
+    "title": "Intern"
+   },
    "40016923": {
     "aliases": [
      "/job/Davis-Besse/Spring-Co-op-Undergrad---Engineering--Operations---Chemistry_40016923"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Davis-Besse",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Spring Co-op Undergrad — Engineering, Operations & Chemistry"
    },
    "40016924": {
@@ -59091,9 +59236,9 @@
      "/job/Lake-Road-Plant/Plant-Intern---Summer_40017021"
     ],
     "first_seen": "2026-11-18 22:08 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Lake Road Plant",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "Plant Intern - Summer"
    },
    "40017071": {
@@ -59101,20 +59246,10 @@
      "/job/Irving-Texas/Performance-Excellence-Operations-Intern_40017071"
     ],
     "first_seen": "2026-11-30 17:14 UTC",
-    "last_seen": "2026-12-07",
-    "loc": "Irving, Texas",
-    "posted_raw": "Posted 7 Days Ago",
-    "title": "Performance Excellence Operations Intern"
-   },
-   "40017096": {
-    "aliases": [
-     "/job/Bellingham-Plant/Intern_40017096"
-    ],
-    "first_seen": "2026-12-07 15:48 UTC",
     "last_seen": "2026-12-08",
-    "loc": "Bellingham Plant",
-    "posted_raw": "Posted Yesterday",
-    "title": "Intern"
+    "loc": "Irving, Texas",
+    "posted_raw": "Posted 8 Days Ago",
+    "title": "Performance Excellence Operations Intern"
    },
    "40017120": {
     "aliases": [
