@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687433,
-  "last_ok": 1796697141,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796699121,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
