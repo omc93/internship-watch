@@ -2909,7 +2909,7 @@
      "/job/Mobile-Area-AL/Long-term-Internship---Cabin-Engineering_JR10458415"
     ],
     "first_seen": "2026-12-07 20:09 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Mobile Area, AL",
     "posted_first": "2026-12-07",
     "posted_raw": "Posted Today",
@@ -18680,7 +18680,7 @@
      "/job/Round-Rock-TX/Procurement-Solutions---Process-Development-Co-Op_REQ-14456"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Round Rock, TX",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Procurement Solutions – Process Development Co-Op"
@@ -21692,7 +21692,7 @@
      "/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 7 Days Ago",
     "title": "Industrial Design Internship (Year-Long)"
@@ -21702,7 +21702,7 @@
      "/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 7 Days Ago",
     "title": "Interaction Design Internship (Year-Long)"
@@ -40698,7 +40698,7 @@
      "/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Manufacturing-Process-Engineering-Intern---Rolling-Meadows-IL_R10263213"
     ],
     "first_seen": "2026-12-07 20:40 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "United States-Illinois-Rolling Meadows",
     "posted_first": "2026-12-07",
     "posted_raw": "Posted Today",
@@ -40709,7 +40709,7 @@
      "/job/United-States-California-San-Diego/XMLNAME-2027-Manufacturing-Engineering-Intern---San-Diego-CA_R10263238"
     ],
     "first_seen": "2026-12-07 21:19 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "United States-California-San Diego",
     "posted_first": "2026-12-07",
     "posted_raw": "Posted Today",
@@ -40720,7 +40720,7 @@
      "/job/United-States-California-San-Diego/XMLNAME-2027-Industrial-Engineering-Intern---San-Diego-CA_R10263245"
     ],
     "first_seen": "2026-12-07 21:19 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "United States-California-San Diego",
     "posted_first": "2026-12-07",
     "posted_raw": "Posted Today",
@@ -40735,6 +40735,17 @@
     "loc": "United States-Virginia-Falls Church",
     "posted_raw": "Posted Today",
     "title": "2027 AI and Data Analyst Intern - Falls Church VA"
+   },
+   "R10263275": {
+    "aliases": [
+     "/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10263275"
+    ],
+    "first_seen": "2026-12-08 00:49 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "United States-Illinois-Rolling Meadows",
+    "posted_first": "2026-12-07",
+    "posted_raw": "Posted Today",
+    "title": "2027 Test Engineer Intern - Rolling Meadows IL"
    }
   },
   "seeded": true
@@ -49723,7 +49734,7 @@
      "/job/Shell-Centre-Kuala-Lumpur/Tax-Associate-Intern_R214968"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Shell Centre Kuala Lumpur",
     "posted_raw": "Posted 3 Days Ago",
     "title": "Tax Associate Intern"
