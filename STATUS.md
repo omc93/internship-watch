@@ -1,13 +1,7 @@
 # Internship watch status
 
-Working: 344 of 536 companies (17 more waiting out a rate limit)
+Working: 346 of 536 companies (15 more waiting out a rate limit)
 
-
-## New this run
-
-- **Zimmer Biomet**: [2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus)](https://careers.zimmerbiomet.com/us/en/job/14045/2027-Spring-Co-Op-Surgical-Development-Engineer-Hardware-Electrical-Engineering-Focus) Broadview Heights, Ohio, United States
-- **ITW**: [Design Engineering Intern](https://careers.itw.com/us/en/job/JR11595) Zeeland, Michigan, United States of America
-- **RTX (Collins, Pratt & Whitney, Raytheon)**: [Tool Design Engineering Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Tool-Design-Engineering-Intern--Summer-2027-_01893061) US-CT-WINDSOR LOCKS-B1 ~ 1 Hamilton Rd ~ BLDG 1
 
 ## Aerospace, space & defense
 
@@ -416,7 +410,7 @@ Working: 344 of 536 companies (17 more waiting out a rate limit)
 | Whoop | ✅ ok | ashby | 0 | cache |
 | YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 1 | cache |
-| Fox Factory | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Fox Factory | ✅ ok | workday | 0 | cache |
 | Toyota Research Institute | ✅ ok | lever | 24 | config |
 | RAI Institute | ✅ ok | lever | 2 | cache |
 | Blue River Technology | ✅ ok | greenhouse | 0 | cache |
@@ -604,7 +598,7 @@ Working: 344 of 536 companies (17 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Rolls-Royce | ✅ ok | workday | 0 | config |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | GE Aerospace | ✅ ok | workday | 10 | config |
 | Northrop Grumman | ✅ ok | workday | 3 | config |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 1 | config |
