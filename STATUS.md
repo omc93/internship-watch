@@ -1,14 +1,7 @@
 # Internship watch status
 
-Working: 333 of 536 companies (28 more waiting out a rate limit)
+Working: 334 of 536 companies (27 more waiting out a rate limit)
 
-
-## New this run
-
-- **Baxter**: [Intern, R&D](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern--R-D_JR-214576-1) Round Lake, Illinois
-- **Baxter**: [Intern, R&D](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern--R-D_JR-214562-1) Round Lake, Illinois
-- **Baxter**: [Intern, Pharma R&D](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern--Pharma-R-D_JR-214282-1) Round Lake, Illinois
-- **Baxter**: [Advanced Surgery R&D Intern - NMI](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Advanced-Surgery-R-D-Intern---NMI_JR-214804-1) Deerfield, Illinois
 
 ## Aerospace, space & defense
 
@@ -319,7 +312,7 @@ Working: 333 of 536 companies (28 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 14 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Spirit AeroSystems | ✅ ok | jibe | 1 | cache |
 | Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
 | Planet Labs | ✅ ok | greenhouse | 0 | cache |
