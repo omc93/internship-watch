@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 357 of 536 companies (4 more waiting out a rate limit)
+Working: 361 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -255,7 +255,7 @@ Working: 357 of 536 companies (4 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Caterpillar | ✅ ok | workday | 0 | config |
-| General Motors | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| General Motors | ✅ ok | workday | 5 | config |
 | Nissan | ✅ ok | workday | 0 | config |
 | BorgWarner | ✅ ok | workday | 0 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
@@ -297,13 +297,13 @@ Working: 357 of 536 companies (4 more waiting out a rate limit)
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 0 | cache |
 | Otis | ✅ ok | workday | 0 | found on careers page |
-| Generac | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Generac | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 27 | config |
 | Toro | ✅ ok | workday | 10 | cache |
 | Graco | ✅ ok | workday | 2 | cache |
 | Plug Power | ✅ ok | workday | 0 | cache |
 | Vistra | ✅ ok | workday | 0 | cache |
-| Hexcel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Hexcel | ✅ ok | workday | 1 | cache |
 
 ## Semiconductor equipment
 
@@ -371,7 +371,7 @@ Working: 357 of 536 companies (4 more waiting out a rate limit)
 | Loft Orbital | ✅ ok | lever | 0 | config |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 24 | cache |
-| RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Shield AI | ✅ ok | greenhouse | 0 | cache |
 | Sierra Nevada Corporation | ✅ ok | workday | 2 | cache |
 | Skydio | ✅ ok | ashby | 11 | cache |
