@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686081,
-  "last_ok": 1796762453,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796764955,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 910,
@@ -1330,9 +1330,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796762805,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796764955,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 910,
@@ -2305,9 +2305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.969573,
-  "last_ok": 1796762453,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796764955,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 924,
@@ -2581,9 +2581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968671,
-  "last_ok": 1796762453,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796764955,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 931,
@@ -3733,9 +3733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796762453,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796764955,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4415,9 +4415,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4655592,
-  "last_ok": 1796762453,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796764955,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4621,9 +4621,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111895,
-  "last_ok": 1796762805,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796764955,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
