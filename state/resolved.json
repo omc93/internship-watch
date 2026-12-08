@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688203,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9685938,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 876,
@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686081,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 876,
@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686823,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1330,9 +1330,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 876,
@@ -2243,9 +2243,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9706492,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -2389,9 +2389,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111487,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -2581,9 +2581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968671,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 897,
@@ -3698,9 +3698,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 876,
@@ -4454,9 +4454,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687104,
-  "last_ok": 1796690971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796693021,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
