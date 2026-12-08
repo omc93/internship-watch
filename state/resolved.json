@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9685938,
-  "last_ok": 1796718338,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796720333,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 889,
@@ -955,9 +955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687343,
-  "last_ok": 1796718338,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796720333,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1672,9 +1672,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968723,
-  "last_ok": 1796718338,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796720333,
+  "note": "cache",
+  "status": "ok"
  },
  "GE Aerospace": {
   "ats": [
@@ -4526,9 +4526,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.211061,
-  "last_ok": 1796718338,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796720333,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
