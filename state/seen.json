@@ -1047,6 +1047,11 @@
     "last_seen": "2026-12-08",
     "posted_first": "2026-12-03",
     "title": "Engineering Intern"
+   },
+   "1456759200": {
+    "first_seen": "2026-12-08 15:27 UTC",
+    "last_seen": "2026-12-08",
+    "title": "Supply Chain Intern - Spring 2027"
    }
   },
   "seeded": true
@@ -6614,7 +6619,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -6652,7 +6657,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -6662,10 +6667,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -6673,10 +6678,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -6684,10 +6689,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -6695,10 +6700,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560842"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "https://jobs.bd.com/en/job/columbus/controls-tech-intern/159/102302041376": {
@@ -15674,6 +15679,16 @@
    "https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard"
   ],
   "ids": {
+   "R018593": {
+    "aliases": [
+     "/job/New-Philadelphia-Ohio/Program-Engineering-Intern_R018593"
+    ],
+    "first_seen": "2026-12-08 15:27 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "New Philadelphia, Ohio",
+    "posted_raw": "Posted Today",
+    "title": "Program Engineering Intern"
+   },
    "R018594": {
     "aliases": [
      "/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594"
@@ -16497,6 +16512,16 @@
     "loc": "US-PA-Aston (ESCO)",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Program Management Summer Intern (3 months)"
+   },
+   "JR14495": {
+    "aliases": [
+     "/job/US-OH-Brecksville-Farris/Intern--Supply-Chain---Operations_JR14495-1"
+    ],
+    "first_seen": "2026-12-08 15:27 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "US-OH-Brecksville (Farris)",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Supply Chain & Operations"
    },
    "JR1907": {
     "aliases": [
@@ -17379,9 +17404,9 @@
      "/job/Midland-MI-USA/Local-College-Co-op--Remediation---Restoration-Admin-Support_R2069671"
     ],
     "first_seen": "2026-11-20 20:41 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-08",
     "loc": "Midland (MI, USA)",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Local College Co-op- Remediation & Restoration Admin Support"
    },
    "R2069986": {
@@ -34585,6 +34610,16 @@
    "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers"
   ],
   "ids": {
+   "R70695": {
+    "aliases": [
+     "/job/Heerlen-Limburg-Netherlands/Intern-Business-Support-Benelux_R70695-1"
+    ],
+    "first_seen": "2026-12-08 15:27 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
+    "title": "Business Support Intern Benelux"
+   },
    "R71339": {
     "aliases": [
      "/job/Eindhoven-Noord-Brabant-Netherlands/NextGen-Academy-Intern--Sales_R71339-1"
@@ -36350,9 +36385,9 @@
      "/job/Wolverhampton-GBR/Finance-intern_R-26-21699"
     ],
     "first_seen": "2026-12-02 16:31 UTC",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-08",
     "loc": "Wolverhampton, GBR",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted Today",
     "title": "Finance intern"
    },
    "R-26-21718": {
@@ -49748,10 +49783,22 @@
     "last_seen": "2026-11-11",
     "title": "Spring 2027: Product Design Engineering Co-op, Shark (January to June)"
    },
+   "https://careers.sharkninja.com/job/needham/spring-2027-product-development-co-op-ninja-january-to-june/47204/104342903072": {
+    "first_seen": "2026-12-08 15:27 UTC",
+    "last_seen": "2026-12-08",
+    "posted_first": "2026-12-08",
+    "title": "Spring 2027: Product Development Co-op, Ninja (January to June)"
+   },
    "https://careers.sharkninja.com/job/needham/spring-2027-product-development-co-op-shark-january-through-june/47204/102871166352": {
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-01",
     "title": "Spring 2027: Product Development Co-op, Shark (January through June)"
+   },
+   "https://careers.sharkninja.com/job/needham/spring-2027-product-development-co-op-shark-january-to-june/47204/104342903136": {
+    "first_seen": "2026-12-08 15:27 UTC",
+    "last_seen": "2026-12-08",
+    "posted_first": "2026-12-08",
+    "title": "Spring 2027: Product Development Co-op, Shark (January to June)"
    },
    "https://careers.sharkninja.com/job/needham/spring-2027-product-integrity-co-op-january-through-june/47204/102871166448": {
     "first_seen": "2026-11-11 04:32 UTC",
@@ -56164,7 +56211,7 @@
     "first_seen": "2026-12-03 21:11 UTC",
     "last_seen": "2026-12-08",
     "loc": "Minneapolis, Minnesota",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Applied Mechanics Intern"
    },
    "JR-10435": {
