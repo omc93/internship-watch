@@ -26873,7 +26873,7 @@
     "last_seen": "2026-12-08",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-08",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -44178,7 +44178,35 @@
    "greenhouse",
    "planetlabs"
   ],
-  "ids": {},
+  "ids": {
+   "8458229": {
+    "first_seen": "2026-12-08 23:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-08T17:53:34-05:00",
+    "title": "Intern, Spacecraft Systems Engineering",
+    "updated_raw": "2026-12-08T17:53:34-05:00"
+   },
+   "8458233": {
+    "first_seen": "2026-12-08 23:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-08T17:52:53-05:00",
+    "title": "Intern, Inventory and Procurement Operations",
+    "updated_raw": "2026-12-08T17:52:53-05:00"
+   },
+   "8458771": {
+    "first_seen": "2026-12-08 23:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-08T17:53:20-05:00",
+    "title": "Intern, Spacecraft Systems Engineer",
+    "updated_raw": "2026-12-08T17:53:20-05:00"
+   }
+  },
   "seeded": true
  },
  "Plug Power": {
@@ -62352,6 +62380,14 @@
     "posted_first": "2026-11-02",
     "posted_raw": "1793643768579",
     "title": "Hardware Engineer Intern, Vehicle Development [Summer 2027]"
+   },
+   "0bb7b3e0-d003-4c08-a00e-c21f6a697c6d": {
+    "first_seen": "2026-12-08 23:32 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Foster City, CA",
+    "posted_first": "2026-12-08",
+    "posted_raw": "1796770425483",
+    "title": "UX Researcher Intern, Rider Experience [Summer 2027]"
    },
    "0c32245b-f51d-40d2-8e57-a0be1b744c5b": {
     "first_seen": "2026-11-10 16:13 UTC",
