@@ -696,7 +696,7 @@
    },
    "JR00054027": {
     "first_seen": "2026-12-02 22:10 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "loc": "Estonia",
     "posted_first": "2026-11-25",
     "posted_raw": "2026-11-25T00:00:00.000+0000",
@@ -37868,6 +37868,16 @@
     "posted_raw": "Posted 7 Days Ago",
     "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027"
    },
+   "JR2029396": {
+    "aliases": [
+     "/job/US-CA-Santa-Clara/Product-Marketing-Manager-for-Local-AI-MBA-Intern--Summer-2027_JR2029396"
+    ],
+    "first_seen": "2026-12-08 11:57 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "US, CA, Santa Clara",
+    "posted_raw": "Posted Today",
+    "title": "Product Marketing Manager for Local AI MBA Intern, Summer 2027"
+   },
    "JR2029456": {
     "aliases": [
      "/job/US-CA-Santa-Clara/Product-Marketing-Intern--DGX-Products---Summer-2027_JR2029456-1"
@@ -51699,10 +51709,11 @@
    },
    "24085003": {
     "first_seen": "2026-11-10 20:50 UTC",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "loc": "Amsterdam, Noord Holland, NL",
     "posted_first": "2026-10-29",
-    "posted_raw": "2026-10-29T10:04:04",
+    "posted_raw": "2026-12-08T06:04:01",
+    "redated_seen": "2026-12-08",
     "title": "Supply Chain Intern"
    },
    "24085370": {
