@@ -16883,6 +16883,11 @@
     "first_seen": "2026-12-01 22:36 UTC",
     "last_seen": "2026-12-08",
     "title": "Marketing and Communications Intern"
+   },
+   "1456726900": {
+    "first_seen": "2026-12-08 14:05 UTC",
+    "last_seen": "2026-12-08",
+    "title": "Talent Acquisition Co-op"
    }
   },
   "seeded": true
@@ -38350,10 +38355,11 @@
    },
    "60456": {
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-08",
     "loc": "Lisle, Illinois, United States",
     "posted_first": "2026-11-10",
-    "posted_raw": "2026-11-10T21:49:00+0000",
+    "posted_raw": "2026-12-08T13:44:00+0000",
+    "redated_seen": "2026-12-08",
     "title": "AI/ML Intern"
    },
    "60457": {
@@ -38366,10 +38372,11 @@
    },
    "60661": {
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-08",
     "loc": "Lisle, Illinois, United States",
     "posted_first": "2026-11-10",
-    "posted_raw": "2026-11-10T20:55:00+0000",
+    "posted_raw": "2026-12-08T13:46:00+0000",
+    "redated_seen": "2026-12-08",
     "title": "IT Security Intern"
    },
    "60706": {
