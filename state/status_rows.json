@@ -3008,11 +3008,11 @@
  [
   "Robotics & autonomous vehicles",
   "Illumina",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
