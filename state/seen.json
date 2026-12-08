@@ -17791,6 +17791,17 @@
     "posted_first": "2026-12-04",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Machine Intelligence Intern (Summer 2027)"
+   },
+   "JR003219": {
+    "aliases": [
+     "/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219"
+    ],
+    "first_seen": "2026-12-08 16:04 UTC",
+    "last_seen": "2026-12-08",
+    "loc": "Cambridge, MA",
+    "posted_first": "2026-12-08",
+    "posted_raw": "Posted Today",
+    "title": "Systems Concepts and Design Intern (Summer 2027)"
    }
   },
   "seeded": true
@@ -18916,9 +18927,9 @@
      "/job/Aurora-IL/Research-Associate-Co-Op---ICPS_REQ-14482"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-08",
     "loc": "Aurora, IL",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Research Associate Co-Op - ICPS"
    },
    "REQ-14484": {
@@ -60903,6 +60914,11 @@
     "first_seen": "2026-12-08 10:34 UTC",
     "last_seen": "2026-12-08",
     "title": "Software Developer Intern"
+   },
+   "1464347533": {
+    "first_seen": "2026-12-08 16:04 UTC",
+    "last_seen": "2026-12-08",
+    "title": "Intern University Relations"
    }
   },
   "seeded": true
