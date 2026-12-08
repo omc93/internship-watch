@@ -1307,9 +1307,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686792,
-  "last_ok": 1796718338,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796720289,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 903,
@@ -2581,9 +2581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968671,
-  "last_ok": 1796718338,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796720289,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 910,
@@ -2797,9 +2797,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686906,
-  "last_ok": 1796718338,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796720289,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 913,
@@ -4918,9 +4918,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686668,
-  "last_ok": 1796718338,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796720289,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 903,
