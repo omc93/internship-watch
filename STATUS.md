@@ -1,13 +1,7 @@
 # Internship watch status
 
-Working: 327 of 536 companies (33 more waiting out a rate limit)
+Working: 329 of 536 companies (31 more waiting out a rate limit)
 
-
-## New this run
-
-- **SharkNinja**: [Spring 2027: Product Development Co-op, Shark (January to June)](https://careers.sharkninja.com/job/needham/spring-2027-product-development-co-op-shark-january-to-june/47204/104342903136) Needham, MA
-- **SharkNinja**: [Spring 2027: Product Development Co-op, Ninja (January to June)](https://careers.sharkninja.com/job/needham/spring-2027-product-development-co-op-ninja-january-to-june/47204/104342903072) Needham, MA
-- **Cooper Standard**: [Program Engineering Intern](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/New-Philadelphia-Ohio/Program-Engineering-Intern_R018593) New Philadelphia, Ohio
 
 ## Aerospace, space & defense
 
@@ -268,7 +262,7 @@ Working: 327 of 536 companies (33 more waiting out a rate limit)
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
-| Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Axiom Space | ✅ ok | workday | 0 | cache |
 | BAE Systems | ✅ ok | phenom | 6 | config |
 | Bell Flight | ✅ ok | taleo | 1 | config |
 | Blue Origin | ✅ ok | workday | 0 | config |
@@ -429,7 +423,7 @@ Working: 327 of 536 companies (33 more waiting out a rate limit)
 | Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | GE HealthCare | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Thermo Fisher | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Illumina | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Illumina | ✅ ok | workday | 0 | config |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
 | AMD | ✅ ok | jibe | 0 | config |
 | Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
