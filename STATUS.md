@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 354 of 536 companies (7 more waiting out a rate limit)
+Working: 357 of 536 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -321,7 +321,7 @@ Working: 354 of 536 companies (7 more waiting out a rate limit)
 | Globus Medical | ✅ ok | workday | 2 | cache |
 | Baxter | ✅ ok | workday | 2 | config |
 | Illumina | ✅ ok | workday | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
 | Fox Factory | ✅ ok | workday | 0 | cache |
 
@@ -337,7 +337,7 @@ Working: 354 of 536 companies (7 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | Samsung (US) | ✅ ok | workday | 0 | config |
 | Hexcel | ✅ ok | workday | 1 | cache |
 
@@ -346,7 +346,7 @@ Working: 354 of 536 companies (7 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Airbus | ✅ ok | workday | 0 | config |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 
