@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688275,
-  "last_ok": 1796798668,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796802834,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -4168,9 +4168,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688177,
-  "last_ok": 1796800935,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796802834,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
