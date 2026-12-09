@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686081,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 942,
@@ -532,9 +532,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2106037,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687433,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -815,9 +815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968757,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1094,9 +1094,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.969703,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 963,
@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686854,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 966,
@@ -3698,9 +3698,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 942,
@@ -3857,9 +3857,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796825761,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4002,9 +4002,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687161,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4041,9 +4041,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687257,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4946,9 +4946,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9695826,
-  "last_ok": 1796830155,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796832546,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
