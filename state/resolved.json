@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9685938,
-  "last_ok": 1796852336,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 952,
@@ -598,9 +598,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2107537,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687433,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -848,9 +848,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687638,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -1576,9 +1576,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688299,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 966,
@@ -1705,9 +1705,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4647129,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1877,9 +1877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687548,
-  "last_ok": 1796852431,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2650,9 +2650,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687283,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 966,
@@ -2894,9 +2894,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686527,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 966,
@@ -3547,9 +3547,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686584,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 973,
@@ -4041,9 +4041,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687257,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4190,9 +4190,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686878,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 973,
@@ -4304,9 +4304,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687598,
-  "last_ok": 1796852336,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4682,9 +4682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968824,
-  "last_ok": 1796851471,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796854330,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
