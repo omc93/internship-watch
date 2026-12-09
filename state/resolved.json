@@ -1778,9 +1778,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.211151,
-  "last_ok": 1796813402,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796816376,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -4682,9 +4682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968824,
-  "last_ok": 1796813402,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796816376,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
