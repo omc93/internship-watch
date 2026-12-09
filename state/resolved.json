@@ -1061,9 +1061,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687314,
-  "last_ok": 1796783729,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796786010,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1330,9 +1330,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796781437,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796786010,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 920,
@@ -1576,9 +1576,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688299,
-  "last_ok": 1796783729,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796786010,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 934,
@@ -3077,9 +3077,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796781437,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796786010,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 934,
@@ -4190,9 +4190,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686878,
-  "last_ok": 1796783729,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796786010,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 941,
@@ -4526,9 +4526,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.211061,
-  "last_ok": 1796783729,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796786010,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
