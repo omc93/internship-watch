@@ -298,9 +298,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.224447,
-  "last_ok": 1796853962,
-  "note": "workable is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "cache",
+  "status": "ok"
  },
  "Anduril": {
   "ats": [
@@ -1139,9 +1139,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968625,
-  "last_ok": 1796853962,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1307,9 +1307,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686792,
-  "last_ok": 1796853962,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 967,
@@ -1438,9 +1438,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.1850536,
-  "last_ok": 1796853962,
-  "note": "workable is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "config",
+  "status": "ok"
  },
  "ExxonMobil": {
   "ats": [
@@ -1860,9 +1860,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686937,
-  "last_ok": 1796853962,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 967,
@@ -2581,9 +2581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968671,
-  "last_ok": 1796853962,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 974,
@@ -3000,9 +3000,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.161981,
-  "last_ok": 1796853962,
-  "note": "workable is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "config",
+  "status": "ok"
  },
  "Navistar (International)": {
   "ats": [
@@ -3033,9 +3033,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796086334.5319335,
-  "last_ok": 1796853962,
-  "note": "workable is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "cache",
+  "status": "ok"
  },
  "NextEra Energy": {
   "ats": [
@@ -3271,9 +3271,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796449359.6765459,
-  "last_ok": 1796853962,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "cache",
+  "status": "ok"
  },
  "Pacific Fusion": {
   "ats": [
@@ -3902,9 +3902,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796853962,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796855053,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
