@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 356 of 536 companies (4 more waiting out a rate limit)
+Working: 357 of 536 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -436,7 +436,7 @@ Working: 356 of 536 companies (4 more waiting out a rate limit)
 | AGCO | ✅ ok | successfactors | 4 | config |
 | BMW | ✅ ok | successfactors | 23 | config |
 | Bosch | ✅ ok | smartrecruiters | 11 | config |
-| Caterpillar | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Caterpillar | ✅ ok | workday | 1 | config |
 | CNH | ✅ ok | successfactors | 46 | config |
 | Ford | ✅ ok | radancy | 0 | config |
 | General Motors | ✅ ok | workday | 8 | config |
