@@ -1698,7 +1698,7 @@
      "/job/Plymouth-MI/IT-Intern_R-29354"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-09",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Intern"
@@ -1749,7 +1749,7 @@
      "/job/Plymouth-MI/IT-Intern_R-29529"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-09",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Intern"
@@ -2169,7 +2169,7 @@
      "/job/San-Diego-CA/Electrical-Engineering-Intern_9143"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "San Diego, CA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Electrical Engineering Intern"
@@ -30608,10 +30608,10 @@
      "/job/Santo-Domingo/Document-Control-Intern_J2472935"
     ],
     "first_seen": "2026-11-25 15:16 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Santo Domingo",
     "posted_first": "2026-11-25",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Document Control Intern"
    },
    "J2472943": {
@@ -41878,6 +41878,17 @@
     "posted_first": "2026-12-07",
     "posted_raw": "Posted Yesterday",
     "title": "2027 Industrial Engineering Intern - San Diego CA"
+   },
+   "R10263252": {
+    "aliases": [
+     "/job/United-States-Maryland-Baltimore/XMLNAME-2027-Facilities-Industrial-Engineer-Intern---Baltimore-MD_R10263252"
+    ],
+    "first_seen": "2026-12-09 17:57 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "United States-Maryland-Baltimore",
+    "posted_first": "2026-12-09",
+    "posted_raw": "Posted Today",
+    "title": "2027 Facilities Industrial Engineer Intern - Baltimore MD"
    },
    "R10263262": {
     "aliases": [
