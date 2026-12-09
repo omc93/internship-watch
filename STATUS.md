@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 353 of 536 companies (8 more waiting out a rate limit)
+Working: 355 of 536 companies (6 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -253,7 +253,7 @@ Working: 353 of 536 companies (8 more waiting out a rate limit)
 | Bombardier | ✅ ok | successfactors | 32 | config |
 | Castelion | ✅ ok | html | 8 | config |
 | CesiumAstro | ✅ ok | lever | 13 | cache |
-| Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Crane Aerospace & Electronics | ✅ ok | workday | 6 | cache |
 | Firefly Aerospace | ✅ ok | workday | 19 | config |
 | GE Aerospace | ✅ ok | workday | 0 | config |
 | Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
@@ -263,7 +263,7 @@ Working: 353 of 536 companies (8 more waiting out a rate limit)
 | Impulse Space | ✅ ok | ashby | 1 | cache |
 | L3Harris | ✅ ok | radancy | 0 | config |
 | Loft Orbital | ✅ ok | lever | 0 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 2 | cache |
 | Northrop Grumman | ✅ ok | workday | 3 | config |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 24 | cache |
