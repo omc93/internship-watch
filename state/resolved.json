@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688203,
-  "last_ok": 1796769164,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796779510,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -732,9 +732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.408253,
-  "last_ok": 1796777578,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796779510,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 931,
@@ -1167,9 +1167,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686286,
-  "last_ok": 1796777578,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796779510,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -2650,9 +2650,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687283,
-  "last_ok": 1796777578,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796779510,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 931,
@@ -3902,9 +3902,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796777578,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796779510,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
