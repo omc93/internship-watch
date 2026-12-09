@@ -598,9 +598,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2107537,
-  "last_ok": 1796783729,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796786057,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -4002,9 +4002,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687161,
-  "last_ok": 1796783729,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796786057,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [

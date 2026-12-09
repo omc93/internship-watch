@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 341 of 536 companies (20 more waiting out a rate limit)
+Working: 343 of 536 companies (18 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -393,7 +393,7 @@ Working: 341 of 536 companies (20 more waiting out a rate limit)
 | Flock Safety | ✅ ok | ashby | 0 | cache |
 | Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | BD | ✅ ok | workday | 1 | config |
-| Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Baxter | ✅ ok | workday | 4 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
@@ -401,7 +401,7 @@ Working: 341 of 536 companies (20 more waiting out a rate limit)
 | AMD | ✅ ok | jibe | 0 | config |
 | Silicon Labs | ✅ ok | workday | 2 | config |
 | HP | ✅ ok | workday | 4 | config |
-| Sonos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sonos | ✅ ok | workday | 0 | config |
 | Peloton | ✅ ok | greenhouse | 0 | cache |
 | SharkNinja | ✅ ok | radancy | 7 | cache |
 | Oura | ✅ ok | greenhouse | 0 | cache |
