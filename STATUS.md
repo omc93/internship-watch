@@ -1,13 +1,7 @@
 # Internship watch status
 
-Working: 334 of 536 companies (27 more waiting out a rate limit)
+Working: 335 of 536 companies (26 more waiting out a rate limit)
 
-
-## New this run
-
-- **Howmet Aerospace**: [Continuous Improvement Intern Summer 2027](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120853) Rochester, NY, United States
-- **PACCAR / Peterbilt / Kenworth**: [Summer 2027 - Mechanical Design Engineer Intern (Engines)](https://jobs.paccar.com/job/Kirkland-Summer-2027-Mechanical-Design-Engineer-Intern-%28Engines%29-WA-98033/1464800233/) Kirkland, WA
-- **Trane Technologies**: [Mechanical Design Intern](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/La-Crosse-Wisconsin/Mechanical-Design-Intern_JR-14126) La Crosse, Wisconsin
 
 ## Aerospace, space & defense
 
@@ -402,7 +396,7 @@ Working: 334 of 536 companies (27 more waiting out a rate limit)
 | Elroy Air | ✅ ok | lever | 0 | cache |
 | Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 4 | cache |
-| KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KBR | ✅ ok | workday | 0 | config |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
 | Atomos Space | ✅ ok | ashby | 0 | config |
