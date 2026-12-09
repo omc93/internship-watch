@@ -12327,6 +12327,14 @@
     "posted_first": "2026-12-09",
     "posted_raw": "2026-12-09T15:26:55.932Z",
     "title": "HR Intern - Winter 2027"
+   },
+   "744000166268159": {
+    "first_seen": "2026-12-09 16:43 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Pittsburgh, PA, us",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T16:11:27.863Z",
+    "title": "Scalable Firmware Update Systems Intern"
    }
   },
   "seeded": true
@@ -14324,7 +14332,7 @@
      "/job/Reading-PA/Maintenance-Intern---Electrical_26884"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Electrical"
@@ -14334,7 +14342,7 @@
      "/job/Reading-PA/Maintenance-Intern---Mechanical_26885"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Mechanical"
@@ -14344,7 +14352,7 @@
      "/job/Reading-PA/Maintenance-Intern---Machinist_26886"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Machinist"
@@ -14354,7 +14362,7 @@
      "/job/Reading-PA/R-D-Materials-Characterization-Intern_26966"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "R&D Materials Characterization Intern"
@@ -14364,7 +14372,7 @@
      "/job/Tanner-AL/Metallurgy-Intern_26967"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Tanner, AL",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Metallurgy Intern"
@@ -14374,7 +14382,7 @@
      "/job/Reading-PA/Corporate-Accounting-Intern_26970"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Corporate Accounting Intern"
@@ -14405,7 +14413,7 @@
      "/job/Reading-PA/Process-Engineering-Intern_26978"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Process Engineering Intern"
@@ -26441,7 +26449,7 @@
     "first_seen": "2026-12-05 02:46 UTC",
     "last_seen": "2026-12-09",
     "loc": "Corvallis, Oregon, United States of America",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling"
    },
    "UNI4799": {
@@ -27142,7 +27150,7 @@
     "last_seen": "2026-12-09",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-09",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -37324,7 +37332,7 @@
      "/job/Jackson-Michigan/Manufacturing-Engineer-Co-op_JR103391-4"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Jackson, Michigan",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineer Co-op"
@@ -42358,7 +42366,7 @@
     "last_seen": "2026-12-09",
     "loc": "Mc Connellsburg, Pennsylvania, United States of America",
     "posted_first": "2026-10-23",
-    "posted_raw": "2026-12-01T00:00:00.000+0000",
+    "posted_raw": "2026-12-09T00:00:00.000+0000",
     "redated_seen": "2026-12-09",
     "title": "Product Safety Training Intern"
    },
@@ -42392,10 +42400,11 @@
    },
    "R49546": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-09",
     "loc": "Hagerstown, Maryland, United States of America",
     "posted_first": "2026-10-13",
-    "posted_raw": "2026-10-13T00:00:00.000+0000",
+    "posted_raw": "2026-12-09T00:00:00.000+0000",
+    "redated_seen": "2026-12-09",
     "title": "Product Safety Engineer Intern"
    },
    "R49547": {
@@ -42858,8 +42867,10 @@
    },
    "R50270": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-11-18",
-    "posted_raw": "2026-11-11T00:00:00.000+0000",
+    "last_seen": "2026-12-09",
+    "loc": "Oshkosh, Wisconsin, United States of America",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T00:00:00.000+0000",
     "title": "Global Procurement & Supply Chain Intern"
    },
    "R50271": {
@@ -47730,6 +47741,17 @@
     "loc": "2 Locations",
     "posted_raw": "Posted 5 Days Ago",
     "title": "MBA Intern: Collins Aerospace Strategy & Business Development (Summer 2027)"
+   },
+   "01893750": {
+    "aliases": [
+     "/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750"
+    ],
+    "first_seen": "2026-12-09 16:43 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY BLDG, Tewksbury Tb2 200 Sudbury",
+    "posted_first": "2026-12-09",
+    "posted_raw": "Posted Today",
+    "title": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)"
    }
   },
   "seeded": true
@@ -58579,6 +58601,16 @@
     "posted_raw": "Posted 21 Days Ago",
     "title": "Acoustic Engineer (Intern)"
    },
+   "JR-19850": {
+    "aliases": [
+     "/job/Mobile-Alabama/Controls-Technician-Intern_JR-19850-1"
+    ],
+    "first_seen": "2026-12-09 16:43 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Mobile, Alabama",
+    "posted_raw": "Posted Today",
+    "title": "Controls Technician Intern"
+   },
    "JR-19876": {
     "aliases": [
      "/job/Carrollton-Texas/Trane-Technical-Co-Op_JR-19876-1"
@@ -60243,9 +60275,9 @@
      "/job/Davis-Besse/Spring-Co-op-Undergrad---Engineering--Operations---Chemistry_40016923"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Davis-Besse",
-    "posted_raw": "Posted 28 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Spring Co-op Undergrad — Engineering, Operations & Chemistry"
    },
    "40016924": {
@@ -60263,9 +60295,9 @@
      "/job/Lake-Road-Plant/Plant-Intern---Summer_40017021"
     ],
     "first_seen": "2026-11-18 22:08 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Lake Road Plant",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Plant Intern - Summer"
    },
    "40017071": {
