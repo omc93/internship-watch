@@ -7451,7 +7451,8 @@
     "last_seen": "2026-12-09",
     "loc": "Spartanburg, SC, USA,",
     "posted_first": "2026-12-07",
-    "posted_raw": "12/7/26",
+    "posted_raw": "12/9/26",
+    "redated_seen": "2026-12-09",
     "title": "Material Control Overseas Intern (Summer 2027)"
    },
    "200307": {
@@ -7564,6 +7565,14 @@
     "posted_first": "2026-12-07",
     "posted_raw": "12/7/26",
     "title": "Overseas Packaging Plant Intern: Operations, Quality, Packaging and Process Engineering-Summer 2027"
+   },
+   "201149": {
+    "first_seen": "2026-12-09 19:36 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-09",
+    "posted_raw": "12/9/26",
+    "title": "Body Shop Process Planning Intern (Summer 2027)"
    },
    "201178": {
     "first_seen": "2026-11-20 08:40 UTC",
@@ -8373,6 +8382,16 @@
     "loc": "Round Lake, Illinois",
     "posted_raw": "Posted Yesterday",
     "title": "Intern, R&D"
+   },
+   "JR-214585": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern---Product-Development-Engineering_JR-214585-1"
+    ],
+    "first_seen": "2026-12-09 19:36 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Round Lake, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Product Development Engineering"
    },
    "JR-214618": {
     "aliases": [
@@ -14498,6 +14517,16 @@
     "posted_first": "2026-12-04",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Mechanical Engineering Intern"
+   },
+   "27063": {
+    "aliases": [
+     "/job/Latrobe-PA/Design-Engineer-Intern_27063"
+    ],
+    "first_seen": "2026-12-09 19:36 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Latrobe, PA",
+    "posted_raw": "Posted Today",
+    "title": "Design Engineer Intern"
    }
   },
   "seeded": true
@@ -36744,7 +36773,7 @@
     "first_seen": "2026-12-07 17:11 UTC",
     "last_seen": "2026-12-09",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Intern - Advanced Packaging TD, Package Health"
    },
    "JR120077": {
@@ -39372,6 +39401,14 @@
     "posted_raw": "2026-12-01T16:12:00+0000",
     "title": "Communications Intern"
    },
+   "62125": {
+    "first_seen": "2026-12-09 19:36 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Lisle, Illinois, United States",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T19:14:00+0000",
+    "title": "Operations Intern"
+   },
    "62126": {
     "first_seen": "2026-12-09 18:54 UTC",
     "last_seen": "2026-12-09",
@@ -39386,7 +39423,24 @@
     "loc": "New Carlisle, Indiana, United States",
     "posted_first": "2026-12-09",
     "posted_raw": "2026-12-09T18:25:00+0000",
-    "title": "College Intern"
+    "title": "Operations Intern",
+    "updated_seen": "2026-12-09"
+   },
+   "62129": {
+    "first_seen": "2026-12-09 19:36 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "New Carlisle, Indiana, United States",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T19:24:00+0000",
+    "title": "Operations Intern"
+   },
+   "62132": {
+    "first_seen": "2026-12-09 19:36 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Lisle, Illinois, United States",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T19:20:00+0000",
+    "title": "Engineering intern"
    }
   },
   "seeded": true
@@ -43185,9 +43239,9 @@
      "/job/OT516-NPW---Landover-MD-5000-Philadelphia-Way-Lanham-MD-20706-USA/Field-Operations-Field-Supervisor-Interns_20168815"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "14 Locations",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Field Operations/Field Supervisor Interns"
    },
    "20168823": {
@@ -43195,9 +43249,9 @@
      "/job/OT423-TD---DALLAS-TX-2421-State-Highway-161-Frontage-Road-Irving-TX-75062-USA/Field-Project-Management-Interns_20168823"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "10 Locations",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Field Project Management Interns"
    },
    "20168987": {
@@ -52019,7 +52073,7 @@
     "posted_first": "2026-12-08",
     "posted_raw": "2026-12-08T19:08:02-05:00",
     "title": "Intern",
-    "updated_raw": "2026-12-08T19:08:02-05:00"
+    "updated_raw": "2026-12-09T14:07:48-05:00"
    }
   },
   "seeded": true
@@ -61341,6 +61395,11 @@
     "last_seen": "2026-12-09",
     "posted_first": "2026-12-08",
     "title": "Summer Intern - I&O Delivery and Process"
+   },
+   "1457281100": {
+    "first_seen": "2026-12-09 19:36 UTC",
+    "last_seen": "2026-12-09",
+    "title": "Summer Intern - Reporting & Analytics"
    }
   },
   "seeded": true
@@ -62307,6 +62366,16 @@
     "loc": "2 Locations",
     "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship (US) - Digital Marketing Projects"
+   },
+   "JR103626": {
+    "aliases": [
+     "/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626"
+    ],
+    "first_seen": "2026-12-09 19:36 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Holtsville, New York",
+    "posted_raw": "Posted Today",
+    "title": "2027 Summer Internship (US) - Software Engineer"
    },
    "JR103641": {
     "aliases": [
