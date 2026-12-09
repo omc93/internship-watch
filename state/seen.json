@@ -1635,8 +1635,9 @@
      "/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-General-Business-Cancer-Diagnostics-Internship_31163482"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-16",
-    "posted_raw": "2026-10-05T00:00:00.000+0000",
+    "last_seen": "2026-12-09",
+    "loc": "United States > Madison : 1 Exact Lane",
+    "posted_raw": "Posted Today",
     "title": "2027 General Business Cancer Diagnostics Internship"
    },
    "31164972": {
@@ -6779,7 +6780,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -6817,7 +6818,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -6827,10 +6828,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -6838,10 +6839,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -6849,10 +6850,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -8283,7 +8284,7 @@
     "first_seen": "2026-12-04 22:07 UTC",
     "last_seen": "2026-12-09",
     "loc": "Skaneateles, NY",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Co-op Connected Monitoring"
    },
    "JR-213645": {
@@ -8918,6 +8919,12 @@
     "last_seen": "2026-11-23",
     "loc": "Bedford, Massachusetts",
     "title": "Spring 2027 Robot Learning R&D Co-op"
+   },
+   "804": {
+    "first_seen": "2026-12-09 15:29 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Bedford, Massachusetts",
+    "title": "Spring 2027 Quality Co-op"
    }
   },
   "seeded": true
@@ -12296,6 +12303,14 @@
     "posted_first": "2026-12-08",
     "posted_raw": "2026-12-08T18:51:04.573Z",
     "title": "Mechanical Design Engineering Intern"
+   },
+   "744000166246749": {
+    "first_seen": "2026-12-09 15:29 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Farmington Hills, MI, us",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T14:52:32.339Z",
+    "title": "HR Service Intern (Year Round)"
    }
   },
   "seeded": true
@@ -12470,6 +12485,24 @@
     "loc": "Waltham Office (POST)",
     "posted_first": "2026-12-09",
     "title": "Supplier Quality Intern"
+   },
+   "R3495": {
+    "aliases": [
+     "/job/Waltham-Office-POST/Supplier-Development-Intern_R3495"
+    ],
+    "first_seen": "2026-12-09 15:29 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Waltham Office (POST)",
+    "title": "Supplier Development Intern"
+   },
+   "R3496": {
+    "aliases": [
+     "/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496"
+    ],
+    "first_seen": "2026-12-09 15:29 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Waltham Office (POST)",
+    "title": "Supplier Development Co-Op"
    }
   },
   "seeded": true
@@ -27061,7 +27094,7 @@
     "last_seen": "2026-12-09",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-09",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -50220,7 +50253,8 @@
     "loc": "Cedar Rapids, Iowa, United States",
     "posted_first": "2026-10-28",
     "posted_raw": "October 28, 2026",
-    "title": "Summer 2027 Mechanical Engineer Co-Op"
+    "title": "Mechanical Engineer Co-Op",
+    "updated_seen": "2026-12-09"
    },
    "140298": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -50436,6 +50470,14 @@
     "posted_first": "2026-12-09",
     "posted_raw": "December 9, 2026",
     "title": "Summer 2027 Firmware/Software Engineer Intern"
+   },
+   "145215": {
+    "first_seen": "2026-12-09 15:29 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Cedar Rapids, Iowa, United States",
+    "posted_first": "2026-12-09",
+    "posted_raw": "December 9, 2026",
+    "title": "Summer 2027 Electrical Engineer Lab Intern"
    },
    "145241": {
     "first_seen": "2026-12-02 00:01 UTC",
