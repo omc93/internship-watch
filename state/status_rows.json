@@ -1577,20 +1577,20 @@
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Valeo",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  80,
+  1,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
