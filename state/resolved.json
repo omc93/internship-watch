@@ -793,9 +793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111747,
-  "last_ok": 1796796449,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796798812,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -815,9 +815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968757,
-  "last_ok": 1796796449,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796798812,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1330,9 +1330,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796796449,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796798812,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 926,
@@ -1348,9 +1348,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1796795879,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796798812,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [
@@ -1672,9 +1672,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968723,
-  "last_ok": 1796796449,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796798812,
+  "note": "cache",
+  "status": "ok"
  },
  "GE Aerospace": {
   "ats": [
@@ -2831,9 +2831,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796796631,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796798812,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3077,9 +3077,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796795029,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796798812,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 940,
@@ -4682,9 +4682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968824,
-  "last_ok": 1796796449,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796798812,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
