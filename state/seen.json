@@ -17718,7 +17718,7 @@
     "posted_first": "2026-09-08",
     "posted_raw": "2026-09-08T18:34:01-04:00",
     "title": "Summer 2027 Engineering Intern",
-    "updated_raw": "2026-12-03T19:44:19-05:00"
+    "updated_raw": "2026-12-09T17:34:40-05:00"
    },
    "5376576008": {
     "first_seen": "2026-11-24 19:24 UTC",
@@ -17727,7 +17727,7 @@
     "posted_first": "2026-11-24",
     "posted_raw": "2026-11-24T13:57:24-05:00",
     "title": "Summer 2027 Legal Intern",
-    "updated_raw": "2026-12-03T19:44:19-05:00"
+    "updated_raw": "2026-12-09T17:34:40-05:00"
    },
    "5393519008": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -17736,7 +17736,7 @@
     "posted_first": "2026-10-30",
     "posted_raw": "2026-10-30T18:42:23-04:00",
     "title": "Summer 2027 Business Intelligence Intern",
-    "updated_raw": "2026-12-03T19:44:19-05:00"
+    "updated_raw": "2026-12-09T17:34:40-05:00"
    },
    "5393537008": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -17745,7 +17745,7 @@
     "posted_first": "2026-11-02",
     "posted_raw": "2026-11-02T15:54:23-05:00",
     "title": "Summer 2027 Data & Process Analytics Intern",
-    "updated_raw": "2026-12-03T19:44:19-05:00"
+    "updated_raw": "2026-12-09T17:34:40-05:00"
    },
    "5393542008": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -17754,7 +17754,7 @@
     "posted_first": "2026-10-29",
     "posted_raw": "2026-10-29T12:14:24-04:00",
     "title": "Summer 2027 Learning Architecture and Design Intern",
-    "updated_raw": "2026-12-03T19:44:19-05:00"
+    "updated_raw": "2026-12-09T17:34:40-05:00"
    },
    "5393546008": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -17763,7 +17763,7 @@
     "posted_first": "2026-09-08",
     "posted_raw": "2026-09-08T18:32:29-04:00",
     "title": "Summer 2027 Supply Chain Intern",
-    "updated_raw": "2026-12-03T19:44:19-05:00"
+    "updated_raw": "2026-12-09T17:34:40-05:00"
    }
   },
   "seeded": true
@@ -20926,6 +20926,16 @@
     "loc": "Cedar Park, TX",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Internship - Human Resources - Summer 2027"
+   },
+   "JR100534": {
+    "aliases": [
+     "/job/Cedar-Park-TX/Internship---Marketing---Summer-2027_JR100534"
+    ],
+    "first_seen": "2026-12-09 23:14 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Cedar Park, TX",
+    "posted_raw": "Posted Today",
+    "title": "Internship - Marketing - Summer 2027"
    }
   },
   "seeded": true
@@ -23855,6 +23865,16 @@
     "loc": "2 Locations",
     "posted_raw": "Posted Today",
     "title": "Decarbonization Analyst Intern – Scope 3 Category 11 & SBTi"
+   },
+   "R5061397": {
+    "aliases": [
+     "/job/Greenville/GE-Vernova-Gas-Power-Greenville-Manufacturing-Summer-2027-Internship_R5061397-2"
+    ],
+    "first_seen": "2026-12-09 23:14 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Greenville",
+    "posted_raw": "Posted Today",
+    "title": "GE Vernova Gas Power Greenville Manufacturing Summer 2027 Internship"
    }
   },
   "seeded": true
@@ -35501,6 +35521,37 @@
     "loc": "Sao Bernardo Do Campo, São Paulo, BR",
     "posted_raw": "Posted 6 Days Ago",
     "title": "Finance Intern"
+   },
+   "R00272326": {
+    "aliases": [
+     "/job/Highland-Park-Michigan-US/Quality-Engineer-Internship_R00272326"
+    ],
+    "first_seen": "2026-12-09 23:14 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Highland Park, Michigan, US",
+    "posted_first": "2026-12-09",
+    "posted_raw": "Posted Today",
+    "title": "Quality Engineer Internship"
+   },
+   "R00273062": {
+    "aliases": [
+     "/job/Highland-Park-Michigan-US/Intern--IT_R00273062"
+    ],
+    "first_seen": "2026-12-09 23:14 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Highland Park, Michigan, US",
+    "posted_raw": "Posted Today",
+    "title": "Intern, IT"
+   },
+   "R00273270": {
+    "aliases": [
+     "/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270"
+    ],
+    "first_seen": "2026-12-09 23:14 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Highland Park, Michigan, US",
+    "posted_raw": "Posted Today",
+    "title": "AI & Business Process Improvement Intern"
    }
   },
   "seeded": true
@@ -55248,7 +55299,7 @@
      "/job/US-SD-Watertown/Manufacturing-Engineer-Intern_REQ-14323"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-09",
     "loc": "US-SD Watertown",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineer Intern"
@@ -55258,7 +55309,7 @@
      "/job/US-SD-Watertown/Design-Engineer-Intern_REQ-14324"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-09",
     "loc": "US-SD Watertown",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Design Engineer Intern"
@@ -55268,7 +55319,7 @@
      "/job/USA-SD-Watertown/ME-Intern--Training--Part-time_REQ-14433"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-09",
     "loc": "USA, SD, Watertown",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "ME Intern, Training, Part-time"
@@ -60071,6 +60122,16 @@
     "posted_raw": "Posted 21 Days Ago",
     "title": "R&D Co-Op"
    },
+   "REQ2026083077": {
+    "aliases": [
+     "/job/Reno-NV/Process-Engineering-Intern_REQ2026083077"
+    ],
+    "first_seen": "2026-12-09 23:14 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Reno, NV",
+    "posted_raw": "Posted Today",
+    "title": "Process Engineering Intern"
+   },
    "REQ2026083507": {
     "aliases": [
      "/job/San-Mateo-CA/Purchasing-Intern--Year-Round-_REQ2026083507"
@@ -60668,6 +60729,14 @@
     "posted_first": "2026-12-08",
     "posted_raw": "2026-12-08T21:33:00+0000",
     "title": "Software Engineer Intern"
+   },
+   "13019": {
+    "first_seen": "2026-12-09 23:14 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Carlsbad, California, United States",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T22:57:00+0000",
+    "title": "Full-Stack Software Engineer Intern"
    },
    "6691": {
     "first_seen": "2026-11-14 15:23 UTC",
@@ -63554,8 +63623,8 @@
     "loc": "Foster City, CA",
     "posted_first": "2026-11-18",
     "posted_raw": "1795040834579",
-    "title": "Process Improvement Intern (L) [Summer 2027]",
-    "updated_seen": "2026-11-23"
+    "title": "Process Improvement Intern [Summer 2027]",
+    "updated_seen": "2026-12-09"
    },
    "85c6aec7-8da2-445d-9c4d-812365dbce97": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -63612,8 +63681,8 @@
     "loc": "Foster City, CA",
     "posted_first": "2026-11-06",
     "posted_raw": "1794010836768",
-    "title": "Process Improvement Intern (A) [ Summer 2027]",
-    "updated_seen": "2026-11-24"
+    "title": "Process Improvement Intern [Summer 2027]",
+    "updated_seen": "2026-12-09"
    }
   },
   "seeded": true
