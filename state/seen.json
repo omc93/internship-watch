@@ -18791,6 +18791,14 @@
     "posted_raw": "1796755456",
     "title": "Manufacturing Engineer Co-op"
    },
+   "687240714828": {
+    "first_seen": "2026-12-09 22:06 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Grand Rapids, Michigan, USA, 49512",
+    "posted_first": "2026-12-09",
+    "posted_raw": "1796849370",
+    "title": "Engineering Co-Op"
+   },
    "687240717184": {
     "first_seen": "2026-12-08 19:35 UTC",
     "last_seen": "2026-12-09",
@@ -24716,12 +24724,13 @@
    },
    "JR-202618863": {
     "aliases": [
+     "/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863",
      "/job/Detroit-Michigan-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
-    "loc": "7 Locations",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-09",
+    "loc": "Buffalo, New York, United States of America",
+    "posted_raw": "Posted Today",
     "title": "2027 Co-Op – Manufacturing Controls Engineer"
    },
    "JR-202619201": {
@@ -24767,22 +24776,24 @@
    },
    "JR-202619290": {
     "aliases": [
-     "/job/Arlington-Texas-United-States-of-America/XMLNAME-2027-Co-op---Mechanical-Engineer_JR-202619290"
+     "/job/Arlington-Texas-United-States-of-America/XMLNAME-2027-Co-op---Mechanical-Engineer_JR-202619290",
+     "/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-op---Mechanical-Engineer_JR-202619290"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
-    "loc": "9 Locations",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-09",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
     "title": "2027 Co-op – Mechanical Engineer"
    },
    "JR-202619309": {
     "aliases": [
-     "/job/Bay-City-Michigan-United-States-of-America/XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309"
+     "/job/Bay-City-Michigan-United-States-of-America/XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309",
+     "/job/Rochester-New-York-United-States-of-America/XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
-    "loc": "4 Locations",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-09",
+    "loc": "Rochester, New York, United States of America",
+    "posted_raw": "Posted Today",
     "title": "2027 Co-Op Student – Manufacturing Quality Engineer"
    },
    "JR-202619314": {
@@ -24810,9 +24821,9 @@
      "/job/Flint-Michigan-United-States-of-America/XMLNAME-2027-Co-op---Manufacturing-Industrial-Engineering_JR-202619464"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-09",
     "loc": "2 Locations",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "2027 Co-op – Manufacturing Industrial Engineering"
    },
    "JR-202619467": {
@@ -32993,6 +33004,17 @@
     "loc": "Milpitas, CA",
     "posted_first": "2026-12-04",
     "posted_raw": "Posted 5 Days Ago",
+    "title": "Systems Engineering Intern"
+   },
+   "2643794": {
+    "aliases": [
+     "/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1"
+    ],
+    "first_seen": "2026-12-09 22:06 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Milpitas, CA",
+    "posted_first": "2026-12-09",
+    "posted_raw": "Posted Today",
     "title": "Systems Engineering Intern"
    }
   },
@@ -55139,6 +55161,18 @@
     "first_seen": "2026-12-08 20:40 UTC",
     "last_seen": "2026-12-09",
     "title": "Software Engineering Intern, Summer 2027, (Teradyne, North Reading, MA)"
+   },
+   "1457375200": {
+    "first_seen": "2026-12-09 22:06 UTC",
+    "last_seen": "2026-12-09",
+    "posted_first": "2026-12-09",
+    "title": "Factory Applications Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)"
+   },
+   "1457377100": {
+    "first_seen": "2026-12-09 22:06 UTC",
+    "last_seen": "2026-12-09",
+    "posted_first": "2026-12-09",
+    "title": "Factory Applications Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)"
    }
   },
   "seeded": true
@@ -56749,6 +56783,16 @@
     "last_seen": "2026-11-18",
     "posted_raw": "Posted 4 Days Ago",
     "title": "2027 IT & Digital Internship"
+   },
+   "R-01366577": {
+    "aliases": [
+     "/job/Hillsboro-Oregon-USA/Sr-Co-op--Research---Development_R-01366577-1"
+    ],
+    "first_seen": "2026-12-09 22:06 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Hillsboro, Oregon, USA",
+    "posted_raw": "Posted Today",
+    "title": "Sr. Co-op, Research & Development"
    },
    "R-01366580": {
     "aliases": [
