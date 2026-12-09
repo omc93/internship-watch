@@ -1877,9 +1877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687548,
-  "last_ok": 1796806991,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796812041,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2831,9 +2831,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796807257,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796812041,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4041,9 +4041,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687257,
-  "last_ok": 1796806991,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796812041,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4415,9 +4415,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4655592,
-  "last_ok": 1796806991,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796812041,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
