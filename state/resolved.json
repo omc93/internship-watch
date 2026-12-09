@@ -3891,9 +3891,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968663,
-  "last_ok": 1796806991,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796808683,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
