@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 356 of 536 companies (5 more waiting out a rate limit)
+Working: 359 of 536 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -227,7 +227,7 @@ Working: 356 of 536 companies (5 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
@@ -515,7 +515,7 @@ Working: 356 of 536 companies (5 more waiting out a rate limit)
 | Factorial Energy | ✅ ok | greenhouse | 0 | cache |
 | Amprius | ✅ ok | workable | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
-| Vermeer | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vermeer | ✅ ok | workday | 1 | cache |
 | Gillig | ✅ ok | greenhouse | 0 | cache |
 | New Flyer / NFI | ✅ ok | workable | 0 | cache |
 
@@ -613,7 +613,7 @@ Working: 356 of 536 companies (5 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Michelin North America | ✅ ok | workday | 0 | config |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 1 | cache |
 | Adient | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
