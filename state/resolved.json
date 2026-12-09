@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688203,
-  "last_ok": 1796822046,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1139,9 +1139,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968625,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1307,9 +1307,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686792,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 955,
@@ -1359,9 +1359,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 941,
@@ -1860,9 +1860,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686937,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 955,
@@ -2378,9 +2378,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687037,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2650,9 +2650,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687283,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 955,
@@ -2797,9 +2797,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686906,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 965,
@@ -2983,9 +2983,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686997,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 955,
@@ -3733,9 +3733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4682,9 +4682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968824,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -4918,9 +4918,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686668,
-  "last_ok": 1796828642,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796830479,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 955,
