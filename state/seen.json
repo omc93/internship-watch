@@ -18121,7 +18121,7 @@
      "/job/Engineering-Internship_JR39384"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "posted_raw": "Posted Yesterday",
     "title": "2027 Internship Intake"
    }
@@ -30010,6 +30010,16 @@
     "posted_raw": "Posted 19 Days Ago",
     "title": "Business Development & Intake Intern"
    },
+   "J2468995": {
+    "aliases": [
+     "/job/Penang/QA-Intern_J2468995"
+    ],
+    "first_seen": "2026-12-09 01:57 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Penang",
+    "posted_raw": "Posted Today",
+    "title": "QA Intern"
+   },
    "J2469027": {
     "aliases": [
      "/job/Monument-CO/Manufacturing-Engineering-Intern---Medical-Device-Manufacturing_J2469027"
@@ -30407,6 +30417,16 @@
     "posted_raw": "Posted 13 Days Ago",
     "title": "Supply Chain Analyst Intern (Responsible Sourcing)"
    },
+   "J2474225": {
+    "aliases": [
+     "/job/Penang/Purchasing-Intern_J2474225"
+    ],
+    "first_seen": "2026-12-09 01:57 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Penang",
+    "posted_raw": "Posted Today",
+    "title": "Purchasing Intern"
+   },
    "J2474282": {
     "aliases": [
      "/job/Clinton-MA/Plastics-Engineering-Intern_J2474282"
@@ -30426,6 +30446,16 @@
     "loc": "St. Petersburg/Tampa, FL",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Talent Acquisition Intern"
+   },
+   "J2474393": {
+    "aliases": [
+     "/job/Penang/Intern--L-D-_J2474393"
+    ],
+    "first_seen": "2026-12-09 01:57 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Penang",
+    "posted_raw": "Posted Today",
+    "title": "Intern (L&D)"
    }
   },
   "seeded": true
@@ -59443,6 +59473,15 @@
     "posted_raw": "2026-12-07T12:47:37-05:00",
     "title": "Supply Chain Internship - Summer 2027",
     "updated_raw": "2026-12-07T12:47:37-05:00"
+   },
+   "8227114003": {
+    "first_seen": "2026-12-09 01:57 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "El Segundo, California, United States",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-08T20:33:23-05:00",
+    "title": "Structures Engineering Internship - Spring 2027",
+    "updated_raw": "2026-12-08T20:33:23-05:00"
    }
   },
   "seeded": true
