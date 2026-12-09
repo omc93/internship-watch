@@ -1058,6 +1058,12 @@
     "first_seen": "2026-12-08 15:27 UTC",
     "last_seen": "2026-12-09",
     "title": "Supply Chain Intern - Spring 2027"
+   },
+   "1457392800": {
+    "first_seen": "2026-12-09 22:23 UTC",
+    "last_seen": "2026-12-09",
+    "posted_first": "2026-12-09",
+    "title": "Engineering Intern"
    }
   },
   "seeded": true
@@ -16597,6 +16603,11 @@
     "last_seen": "2026-12-09",
     "posted_first": "2026-12-04",
     "title": "Automation Engineering Intern"
+   },
+   "1457386500": {
+    "first_seen": "2026-12-09 22:23 UTC",
+    "last_seen": "2026-12-09",
+    "title": "Finance Intern"
    }
   },
   "seeded": true
@@ -20566,6 +20577,16 @@
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship - Ground Support Equipment - Spring 2027"
+   },
+   "JR100179": {
+    "aliases": [
+     "/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179"
+    ],
+    "first_seen": "2026-12-09 22:23 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
+    "title": "Internship - Propulsion Engineering - Spring 2027"
    },
    "JR100180": {
     "aliases": [
@@ -50872,7 +50893,8 @@
     "loc": "Andover, Massachusetts, United States",
     "posted_first": "2026-11-12",
     "posted_raw": "November 12, 2026",
-    "title": "Summer 2027 Power Electronics Intern"
+    "title": "Power Electronics Intern",
+    "updated_seen": "2026-12-09"
    },
    "141728": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -54956,6 +54978,13 @@
     "posted_first": "2026-12-03",
     "posted_raw": "12/3/26",
     "title": "CO-OP/INTERN"
+   },
+   "163817": {
+    "first_seen": "2026-12-09 22:23 UTC",
+    "last_seen": "2026-12-09",
+    "posted_first": "2026-12-09",
+    "posted_raw": "12/9/26",
+    "title": "FINANCE ANALYST II-COMMERCIAL/PM FINANCE - Intern"
    }
   },
   "seeded": true
