@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 352 of 536 companies (9 more waiting out a rate limit)
+Working: 354 of 536 companies (7 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -621,7 +621,7 @@ Working: 352 of 536 companies (9 more waiting out a rate limit)
 | BD | ✅ ok | workday | 1 | config |
 | Baxter | ✅ ok | workday | 6 | config |
 | GE HealthCare | ✅ ok | workday | 1 | config |
-| Thermo Fisher | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Silicon Labs | ✅ ok | workday | 2 | config |
 | Sonos | ✅ ok | workday | 0 | config |
@@ -646,7 +646,7 @@ Working: 352 of 536 companies (9 more waiting out a rate limit)
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
 

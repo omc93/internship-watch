@@ -4415,9 +4415,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4655592,
-  "last_ok": 1796788108,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796790725,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4621,9 +4621,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111895,
-  "last_ok": 1796788108,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796790725,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
