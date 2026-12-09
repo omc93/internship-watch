@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 345 of 536 companies (16 more waiting out a rate limit)
+Working: 346 of 536 companies (15 more waiting out a rate limit)
 
-
-## New this run
-
-- **Boston Dynamics**: [Supplier Quality Intern](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Quality-Intern_R3494) Waltham Office (POST)
 
 ## Aerospace, space & defense
 
@@ -507,7 +503,7 @@ Working: 345 of 536 companies (16 more waiting out a rate limit)
 | Group14 | ✅ ok | greenhouse | 0 | cache |
 | ChargePoint | ✅ ok | greenhouse | 1 | cache |
 | Blue Bird | ✅ ok | ukg | 2 | config |
-| Brunswick | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Brunswick | ✅ ok | workday | 0 | config |
 | BRP | ✅ ok | phenom | 0 | cache |
 | Gentex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Tenneco | ✅ ok | successfactors | 1 | cache |
