@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 338 of 536 companies (23 more waiting out a rate limit)
+Working: 339 of 536 companies (22 more waiting out a rate limit)
 
-
-## New this run
-
-- **Northrop Grumman**: [2027 Material Process Engineer Intern- Redondo Beach CA](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Material-Process-Engineer-Intern--Redondo-Beach-CA_R10263434) United States-California-Redondo Beach
 
 ## Aerospace, space & defense
 
@@ -269,7 +265,7 @@ Working: 338 of 536 companies (23 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Caterpillar | ✅ ok | workday | 0 | config |
-| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BorgWarner | ✅ ok | workday | 0 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 0 | cache |
 
