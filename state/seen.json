@@ -799,6 +799,11 @@
     "first_seen": "2026-11-23 13:15 UTC",
     "last_seen": "2026-12-09",
     "title": "Transactional Buyer, Operational Excellence, EME - Finnish Speaking intern"
+   },
+   "1457334100": {
+    "first_seen": "2026-12-09 20:55 UTC",
+    "last_seen": "2026-12-09",
+    "title": "Field Operations & Agronomy Marketing Intern - Summer 2027"
    }
   },
   "seeded": true
@@ -27214,7 +27219,7 @@
     "last_seen": "2026-12-09",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-09",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -33697,7 +33702,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-09",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted Today",
     "title": "Business Systems AI Intern"
    },
    "R-00193767": {
@@ -34169,6 +34174,17 @@
     "posted_raw": "Posted 2 Days Ago",
     "title": "Power Delivery Engineering Intern"
    },
+   "R-00198293": {
+    "aliases": [
+     "/job/Richmond-VA/Power-Delivery-Engineering-Intern_R-00198293"
+    ],
+    "first_seen": "2026-12-09 20:55 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Richmond, VA",
+    "posted_first": "2026-12-09",
+    "posted_raw": "Posted Today",
+    "title": "Power Delivery Engineering Intern"
+   },
    "R-00198340": {
     "aliases": [
      "/job/Denver-CO/Gas-Utilities-Intern_R-00198340"
@@ -34246,7 +34262,7 @@
      "/job/Cincinnati-OH/Gas-Utilities-Intern_R-00198748-1"
     ],
     "first_seen": "2026-12-08 20:40 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "loc": "Cincinnati, OH",
     "posted_raw": "Posted Today",
     "title": "Gas Utilities Intern"
@@ -34397,6 +34413,15 @@
     "posted_raw": "2026-12-01T14:09:32-05:00",
     "title": "Intern, IT Infrastructure, Summer 2027",
     "updated_raw": "2026-12-01T14:09:32-05:00"
+   },
+   "5290774007": {
+    "first_seen": "2026-12-09 20:55 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Newark, CA",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T15:37:39-05:00",
+    "title": "Intern, IT Salesforce Engineering, Summer 2027",
+    "updated_raw": "2026-12-09T15:37:39-05:00"
    },
    "5290776007": {
     "first_seen": "2026-12-08 19:01 UTC",
@@ -34760,6 +34785,15 @@
     "posted_raw": "2026-12-09T14:38:16-05:00",
     "title": "Intern, Supply Chain - Summer 2027",
     "updated_raw": "2026-12-09T14:38:16-05:00"
+   },
+   "5321869007": {
+    "first_seen": "2026-12-09 20:55 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Phoenix, AZ",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T15:14:07-05:00",
+    "title": "Intern, Supply Chain - Summer 2027",
+    "updated_raw": "2026-12-09T15:14:07-05:00"
    }
   },
   "seeded": true
@@ -39501,6 +39535,14 @@
     "posted_first": "2026-12-09",
     "posted_raw": "2026-12-09T19:46:00+0000",
     "title": "Program Management Intern"
+   },
+   "62123": {
+    "first_seen": "2026-12-09 20:55 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "Elmendorf, Texas, United States",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T20:30:00+0000",
+    "title": "Entry-Level Autonomous Vehicle Validation Test Engineer Data analyst Intern"
    },
    "62125": {
     "first_seen": "2026-12-09 19:36 UTC",
@@ -47891,6 +47933,16 @@
     "loc": "IN-DL-NEW DELHI-WM2 ~ Asset Area No 8 ~ WORLDMARK 2, Unit No 505 & 506, 5th Flr",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Company Secretary (ICSI ) & Legal Intern"
+   },
+   "01892718": {
+    "aliases": [
+     "/job/US-CT-FARMINGTON-0004--4-Farm-Springs-Rd--4-FARM-SPRINGS/Application-Resiliency---Governance-Intern--Summer-2027-_01892718"
+    ],
+    "first_seen": "2026-12-09 20:55 UTC",
+    "last_seen": "2026-12-09",
+    "loc": "US-CT-FARMINGTON-0004 ~ 4 Farm Springs Rd ~ 4 FARM SPRINGS",
+    "posted_raw": "Posted Today",
+    "title": "Application Resiliency & Governance Intern (Summer 2027)"
    },
    "01892756": {
     "aliases": [
@@ -61646,7 +61698,8 @@
     "loc": "Pontiac, MI",
     "posted_first": "2026-12-08",
     "posted_raw": "2026-12-08T20:55:30.358Z",
-    "title": "(4) Intern - Full Stack Developer (Summer 2027)"
+    "title": "Intern - Full Stack Developer (Summer 2027)",
+    "updated_seen": "2026-12-09"
    },
    "b32157b3-b676-4fde-b127-bbfff6fc118c": {
     "first_seen": "2026-11-17 19:22 UTC",
