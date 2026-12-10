@@ -1075,6 +1075,11 @@
     "first_seen": "2026-12-10 02:02 UTC",
     "last_seen": "2026-12-10",
     "title": "Engineering Automation and AI Intern"
+   },
+   "1457779100": {
+    "first_seen": "2026-12-10 22:11 UTC",
+    "last_seen": "2026-12-10",
+    "title": "Accounting Intern - Winter"
    }
   },
   "seeded": true
@@ -4036,6 +4041,14 @@
     "last_seen": "2026-11-13",
     "posted_raw": "October 28, 2026",
     "title": "2027 Applied Science Internship - Robotics - United States"
+   },
+   "10597127": {
+    "first_seen": "2026-12-10 22:11 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Seattle, Washington, USA",
+    "posted_first": "2026-11-05",
+    "posted_raw": "November 5, 2026",
+    "title": "2027 Applied Scientist Intern, PhD Student Science Recruiting"
    },
    "10604778": {
     "first_seen": "2026-11-13 23:52 UTC",
@@ -7943,6 +7956,12 @@
     "last_seen": "2026-12-09",
     "posted_first": "2026-12-08",
     "title": "Intern, Facilities Engineer"
+   },
+   "1457778700": {
+    "first_seen": "2026-12-10 22:11 UTC",
+    "last_seen": "2026-12-10",
+    "posted_first": "2026-12-10",
+    "title": "Structural Design Intern"
    }
   },
   "seeded": true
@@ -12550,6 +12569,14 @@
     "posted_first": "2026-12-10",
     "posted_raw": "2026-12-10T21:05:23.413Z",
     "title": "A.I. Integration Intern"
+   },
+   "744000166537239": {
+    "first_seen": "2026-12-10 22:11 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Farmington Hills, MI, us",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10T21:22:52.824Z",
+    "title": "Motorsport Engineering Internship - 2027"
    }
   },
   "seeded": true
@@ -17889,6 +17916,14 @@
     "posted_raw": "2026-11-19",
     "title": "Undergraduate Intern"
    },
+   "302202": {
+    "first_seen": "2026-12-10 22:11 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Panama",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10",
+    "title": "Undergraduate Intern"
+   },
    "302216": {
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-11-12",
@@ -22772,7 +22807,7 @@
      "/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--May-2027-Start-_REQ-26924"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Commercial Year-Round Co-Op (May 2027 Start)"
@@ -22810,9 +22845,9 @@
      "/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "loc": "USA, Louisville, KY",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Industrial Design Internship (Year-Long)"
    },
    "REQ-27422": {
@@ -22820,9 +22855,9 @@
      "/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "loc": "USA, Louisville, KY",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Interaction Design Internship (Year-Long)"
    },
    "REQ-27474": {
@@ -27533,7 +27568,7 @@
      "/job/USA---UT--Salt-Lake-City-Matrix/Engineering-Intern_R020612"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "loc": "USA - UT- Salt Lake City Matrix",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -27543,7 +27578,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020730"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -27553,7 +27588,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020731"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -27563,7 +27598,7 @@
      "/job/USA---MA---Amesbury/Operational-Excellence---Continuous-Improvement-Intern_R020750"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "loc": "USA - MA - Amesbury",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Operational Excellence / Continuous Improvement Intern"
@@ -40711,6 +40746,12 @@
     "first_seen": "2026-12-07 21:16 UTC",
     "last_seen": "2026-12-10",
     "title": "Enterprise Application Development and AI Integration - Summer Internship"
+   },
+   "1457770000": {
+    "first_seen": "2026-12-10 22:11 UTC",
+    "last_seen": "2026-12-10",
+    "posted_first": "2026-12-10",
+    "title": "Electrical Applications Engineer Co-Op (2026)"
    }
   },
   "seeded": true
@@ -63565,6 +63606,16 @@
     "loc": "Lincolnshire, Illinois",
     "posted_raw": "Posted 20 Days Ago",
     "title": "2027 Summer Internship (US) - Social Media"
+   },
+   "JR103618": {
+    "aliases": [
+     "/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Solutions-Marketing--LATAM_JR103618"
+    ],
+    "first_seen": "2026-12-10 22:11 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Lincolnshire, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "2027 Summer Internship (US) - Solutions Marketing, LATAM"
    },
    "JR103619": {
     "aliases": [
