@@ -22118,6 +22118,14 @@
     "posted_raw": "2026-12-01",
     "title": "Facility Assessment Intern"
    },
+   "11436": {
+    "first_seen": "2026-12-10 12:42 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Remote, France",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10",
+    "title": "HR Intern – Southern Europe"
+   },
    "11452": {
     "first_seen": "2026-12-09 21:24 UTC",
     "last_seen": "2026-12-10",
@@ -30356,7 +30364,7 @@
      "/job/Penang/Intern---Talent-Acquisition--Campus-Outreach-_J2454758"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Penang",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Talent Acquisition (Campus Outreach)"
@@ -30366,7 +30374,7 @@
      "/job/Penang/Intern---Project-Coordinator_J2460354"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Penang",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Project Coordinator"
@@ -39663,6 +39671,17 @@
     "posted_first": "2026-12-09",
     "posted_raw": "Posted Yesterday",
     "title": "Mixed Signal Design Engineer (RDSS Intern)"
+   },
+   "JR2031053": {
+    "aliases": [
+     "/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1"
+    ],
+    "first_seen": "2026-12-10 12:42 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "2 Locations",
+    "posted_first": "2026-12-10",
+    "posted_raw": "Posted Today",
+    "title": "Deep Learning Algorithm Engineering Intern - 2027"
    }
   },
   "seeded": true
@@ -51467,7 +51486,7 @@
    },
    "https://careers.sharkninja.com/job/needham/spring-2027-control-systems-and-algorithms-co-op-january-to-june/47204/103185025840": {
     "first_seen": "2026-11-12 01:48 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "title": "Spring 2027: Control Systems & Algorithms Co-op (January to June)"
    },
    "https://careers.sharkninja.com/job/needham/spring-2027-cost-engineering-co-op-january-to-june/47204/103515702576": {
