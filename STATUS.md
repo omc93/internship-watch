@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 352 of 536 companies (9 more waiting out a rate limit)
+Working: 357 of 536 companies (4 more waiting out a rate limit)
 
-
-## New this run
-
-- **Viasat**: [Digital and Programmable Logic Engineer Intern](https://careers.viasat.com/jobs/7088) Tempe, Arizona, United States
 
 ## Aerospace, space & defense
 
@@ -231,7 +227,7 @@ Working: 352 of 536 companies (9 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | AeroVironment | ✅ ok | workday | 0 | cache |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
@@ -311,13 +307,13 @@ Working: 352 of 536 companies (9 more waiting out a rate limit)
 | Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 4 | cache |
 | Leidos | ✅ ok | workday | 0 | config |
-| KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KBR | ✅ ok | workday | 0 | config |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
 | Atomos Space | ✅ ok | ashby | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
 | Reflect Orbital | ✅ ok | ashby | 1 | cache |
-| Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Draper | ✅ ok | workday | 4 | config |
 | General Dynamics Mission Systems | ✅ ok | jibe | 48 | cache |
 | AST SpaceMobile | ✅ ok | greenhouse | 0 | cache |
 | Capella Space | ✅ ok | greenhouse | 0 | cache |
@@ -441,7 +437,7 @@ Working: 352 of 536 companies (9 more waiting out a rate limit)
 | CNH | ✅ ok | successfactors | 46 | config |
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | Ford | ✅ ok | radancy | 0 | config |
-| General Motors | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| General Motors | ✅ ok | workday | 7 | config |
 | Honda | ✅ ok | phenom | 0 | cache |
 | John Deere | ✅ ok | successfactors | 3 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
@@ -600,7 +596,7 @@ Working: 352 of 536 companies (9 more waiting out a rate limit)
 | Applied Materials | ✅ ok | radancy | 2 | config |
 | Entegris | ✅ ok | workday | 31 | config |
 | KLA | ✅ ok | workday | 3 | config |
-| Lam Research | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Lam Research | ✅ ok | eightfold | 5 | config |
 
 ## Robotics & autonomous vehicles
 

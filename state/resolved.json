@@ -1307,9 +1307,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686792,
-  "last_ok": 1796916852,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796919373,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 997,
@@ -1810,9 +1810,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687407,
-  "last_ok": 1796916852,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796919373,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2411,9 +2411,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.440703,
-  "last_ok": 1796916852,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796919373,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2553,9 +2553,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795820116.04403,
-  "last_ok": 1796916852,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1796919373,
+  "note": "config",
+  "status": "ok"
  },
  "Lanteris Space Systems": {
   "fails": 997,
@@ -3698,9 +3698,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796915488,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796919373,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 983,
