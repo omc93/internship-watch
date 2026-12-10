@@ -35910,6 +35910,16 @@
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Magna Engineered Glass: Co-Op Technician"
    },
+   "R00263492": {
+    "aliases": [
+     "/job/Clinton-Tennessee-US/Recrutiign-Intern_R00263492"
+    ],
+    "first_seen": "2026-12-10 21:03 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Clinton, Tennessee, US",
+    "posted_raw": "Posted Today",
+    "title": "Recruiting Intern"
+   },
    "R00265600": {
     "aliases": [
      "/job/Northwood-Ohio-US/Supply-Chain-Intern_R00265600"
@@ -37444,6 +37454,17 @@
     "loc": "MTI - WASHINGTON DC - 25 Mass - Office",
     "posted_raw": "Posted Yesterday",
     "title": "Intern - Government & Public Affairs (Global Policy)"
+   },
+   "JR120379": {
+    "aliases": [
+     "/job/San-Jose-CA/Intern---Design-Engineer_JR120379"
+    ],
+    "first_seen": "2026-12-10 21:03 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "San Jose, CA",
+    "posted_first": "2026-12-10",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Design Engineer"
    }
   },
   "seeded": true
@@ -38035,6 +38056,17 @@
     "loc": "Wolverhampton, GBR",
     "posted_raw": "Posted Today",
     "title": "Test Systems Intern"
+   },
+   "R-26-21955": {
+    "aliases": [
+     "/job/Blacksburg-VA/Intern--Design-Engineering_R-26-21955"
+    ],
+    "first_seen": "2026-12-10 21:03 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Blacksburg, VA",
+    "posted_first": "2026-12-10",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Design Engineering"
    }
   },
   "seeded": true
@@ -39969,6 +40001,16 @@
     "posted_first": "2026-12-10",
     "posted_raw": "Posted Today",
     "title": "Deep Learning Algorithm Engineering Intern - 2027"
+   },
+   "JR2031238": {
+    "aliases": [
+     "/job/US-CA-Santa-Clara/Segment-Sales-Intern--NVIDIA-Cloud-Partner---Summer-2027_JR2031238-1"
+    ],
+    "first_seen": "2026-12-10 21:03 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "US, CA, Santa Clara",
+    "posted_raw": "Posted Today",
+    "title": "Segment Sales Intern, NVIDIA Cloud Partner - Summer 2027"
    }
   },
   "seeded": true
@@ -47433,6 +47475,17 @@
     "posted_raw": "Posted 3 Days Ago",
     "title": "Software Engineering Intern (Summer 2027)"
    },
+   "01885556": {
+    "aliases": [
+     "/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Manufacturing-Execution-System--MES--Co-Op--Spring-Summer-2027-_01885556"
+    ],
+    "first_seen": "2026-12-10 21:03 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd NE ~ BLDG 105",
+    "posted_first": "2026-12-10",
+    "posted_raw": "Posted Today",
+    "title": "Manufacturing Execution System (MES) Co-Op (Spring/Summer 2027)"
+   },
    "01885577": {
     "aliases": [
      "/job/US-FL-ST-PETERSBURG-381BD--7401-22nd-Ave-N--BLDG-D/Systems-Engineering-Intern--BMC2--Onsite-_01885577"
@@ -48693,10 +48746,10 @@
      "/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892807"
     ],
     "first_seen": "2026-12-03 16:01 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "US-MA-MARLBOROUGH-MA1 ~ 1001 Boston Post Rd ~ BLDG 1",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Mechanical Engineering Intern (Summer 2027) (Onsite)"
    },
    "01892812": {
