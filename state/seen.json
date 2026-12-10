@@ -8258,8 +8258,8 @@
  "Baxter": {
   "fp": [
    3,
-   "workday",
-   "https://baxter.wd1.myworkdayjobs.com/baxter"
+   "radancy",
+   "https://jobs.baxter.com"
   ],
   "ids": {
    "JR-207560": {
@@ -8454,6 +8454,12 @@
     "posted_raw": "Posted Yesterday",
     "title": "Advanced Surgery R&D Intern - NMI"
    },
+   "https://jobs.baxter.com/en/job/deerfield/advanced-surgery-r-and-d-intern-nmi/152/104359416240": {
+    "first_seen": "2026-12-10 07:56 UTC",
+    "last_seen": "2026-12-10",
+    "posted_first": "2026-12-08",
+    "title": "Advanced Surgery R&D Intern - NMI"
+   },
    "https://jobs.baxter.com/en/job/kuala-lumpur/accounting-intern/152/103148853024": {
     "first_seen": "2026-11-21 07:50 UTC",
     "last_seen": "2026-11-21",
@@ -8463,6 +8469,43 @@
     "first_seen": "2026-11-21 07:50 UTC",
     "last_seen": "2026-11-21",
     "title": "Finance Intern"
+   },
+   "https://jobs.baxter.com/en/job/raleigh/intern-digital-applications-sw-systems/152/104400922784": {
+    "first_seen": "2026-12-10 07:56 UTC",
+    "last_seen": "2026-12-10",
+    "title": "Intern, Digital Applications SW-Systems"
+   },
+   "https://jobs.baxter.com/en/job/round-lake/intern-analytical-chemistry/152/104359416400": {
+    "first_seen": "2026-12-10 07:56 UTC",
+    "last_seen": "2026-12-10",
+    "title": "Intern - Analytical Chemistry"
+   },
+   "https://jobs.baxter.com/en/job/round-lake/intern-data-science/152/104359416208": {
+    "first_seen": "2026-12-10 07:56 UTC",
+    "last_seen": "2026-12-10",
+    "title": "Intern - Data Science"
+   },
+   "https://jobs.baxter.com/en/job/round-lake/intern-pharma-r-and-d/152/104359416464": {
+    "first_seen": "2026-12-10 07:56 UTC",
+    "last_seen": "2026-12-10",
+    "posted_first": "2026-12-08",
+    "title": "Intern, Pharma R&D"
+   },
+   "https://jobs.baxter.com/en/job/round-lake/intern-product-development-engineering/152/104394011280": {
+    "first_seen": "2026-12-10 07:56 UTC",
+    "last_seen": "2026-12-10",
+    "posted_first": "2026-12-09",
+    "title": "Intern - Product Development Engineering"
+   },
+   "https://jobs.baxter.com/en/job/round-lake/intern-r-and-d/152/104359416368": {
+    "first_seen": "2026-12-10 07:56 UTC",
+    "last_seen": "2026-12-10",
+    "title": "Intern, R&D"
+   },
+   "https://jobs.baxter.com/en/job/round-lake/intern-r-and-d/152/104359416432": {
+    "first_seen": "2026-12-10 07:56 UTC",
+    "last_seen": "2026-12-10",
+    "title": "Intern, R&D"
    },
    "https://jobs.baxter.com/en/job/skaneateles-falls/associate-data-scientist-co-op/152/100677616768": {
     "first_seen": "2026-12-05 08:24 UTC",
