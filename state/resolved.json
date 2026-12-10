@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9685938,
-  "last_ok": 1796888849,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 970,
@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688275,
-  "last_ok": 1796889364,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -532,9 +532,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2106037,
-  "last_ok": 1796889364,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -1167,9 +1167,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686286,
-  "last_ok": 1796888849,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1810,9 +1810,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687407,
-  "last_ok": 1796889364,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -1945,9 +1945,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.466623,
-  "last_ok": 1796889364,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 991,
@@ -2305,9 +2305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.969573,
-  "last_ok": 1796889364,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 984,
@@ -3902,9 +3902,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796889364,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4190,9 +4190,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686878,
-  "last_ok": 1796889364,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 991,
@@ -4957,9 +4957,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5480127,
-  "last_ok": 1796889364,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796891931,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 984,
