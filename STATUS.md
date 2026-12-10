@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 356 of 536 companies (5 more waiting out a rate limit)
+Working: 358 of 536 companies (3 more waiting out a rate limit)
 
-
-## New this run
-
-- **Bosch**: [A.I. Integration Intern](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) Albion, IN, us
-- **Carrier**: [Mechanical Engineering – Co-op](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Mechanical-Engineering---Co-op_30223795) CAV20: ALC - Virginia, 4948 Dominion Boulevard, Glen Allen, VA, 23060 USA
 
 ## Aerospace, space & defense
 
@@ -262,7 +257,7 @@ Working: 356 of 536 companies (5 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 1 | config |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
@@ -397,7 +392,7 @@ Working: 356 of 536 companies (5 more waiting out a rate limit)
 | Flock Safety | ✅ ok | ashby | 0 | cache |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
 | AMD | ✅ ok | jibe | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Peloton | ✅ ok | greenhouse | 0 | cache |
 | SharkNinja | ✅ ok | radancy | 5 | cache |
 | Oura | ✅ ok | greenhouse | 0 | cache |
