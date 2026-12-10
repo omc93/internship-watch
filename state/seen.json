@@ -6840,7 +6840,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -6878,7 +6878,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -6888,10 +6888,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -6899,10 +6899,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -6910,10 +6910,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -8393,6 +8393,17 @@
     "loc": "Round Lake, Illinois",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Intern, Pharma R&D"
+   },
+   "JR-214296": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Materials-Development-R-D-Intern_JR-214296-1"
+    ],
+    "first_seen": "2026-12-10 15:34 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Round Lake, Illinois",
+    "posted_first": "2026-12-10",
+    "posted_raw": "Posted Today",
+    "title": "Materials Development R&D Intern"
    },
    "JR-214381": {
     "aliases": [
@@ -32372,6 +32383,27 @@
     "posted_first": "2026-12-03",
     "posted_raw": "Posted 6 Days Ago",
     "title": "Digital Engineering Intern"
+   },
+   "WD30286676": {
+    "aliases": [
+     "/job/Edison-New-Jersey-United-States-of-America/HVAC-Controls-Systems-Intern---Summer-2027_WD30286676"
+    ],
+    "first_seen": "2026-12-10 15:34 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Edison-New Jersey-United States of America",
+    "posted_first": "2026-12-10",
+    "posted_raw": "Posted Today",
+    "title": "HVAC Controls Systems Intern - Summer 2027"
+   },
+   "WD30287196": {
+    "aliases": [
+     "/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196"
+    ],
+    "first_seen": "2026-12-10 15:34 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Glendale-Wisconsin-United States of America",
+    "posted_raw": "Posted Today",
+    "title": "Software Engineering Intern"
    }
   },
   "seeded": true
@@ -52125,6 +52157,16 @@
     "last_seen": "2026-11-12",
     "posted_raw": "Posted 28 Days Ago",
     "title": "Program Management Intern - Summer 2027 (For SNC Summer 2026 Interns Only)"
+   },
+   "R0031102": {
+    "aliases": [
+     "/job/Sparks-NV/Project-Management-Intern_R0031102"
+    ],
+    "first_seen": "2026-12-10 15:34 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Sparks, NV",
+    "posted_raw": "Posted Today",
+    "title": "Project Management Intern"
    },
    "R0031103": {
     "aliases": [
