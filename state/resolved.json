@@ -732,9 +732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.408253,
-  "last_ok": 1796942221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796944029,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1009,
