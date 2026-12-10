@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 342 of 536 companies (19 more waiting out a rate limit)
+Working: 345 of 536 companies (16 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -482,7 +482,7 @@ Working: 342 of 536 companies (19 more waiting out a rate limit)
 | Allison Transmission | ✅ ok | workday | 2 | cache |
 | Dana | ✅ ok | successfactors | 7 | config |
 | American Axle | ✅ ok | radancy | 2 | cache |
-| Goodyear | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Goodyear | ✅ ok | workday | 0 | cache |
 | Navistar (International) | ✅ ok | jibe | 8 | cache |
 | Redwood Materials | ✅ ok | greenhouse | 0 | cache |
 | QuantumScape | ✅ ok | successfactors | 0 | cache |
@@ -549,7 +549,7 @@ Working: 342 of 536 companies (19 more waiting out a rate limit)
 | ExxonMobil | ✅ ok | successfactors | 3 | config |
 | Chevron | ✅ ok | radancy | 0 | cache |
 | Shell USA | ✅ ok | workday | 0 | config |
-| ConocoPhillips | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Phillips 66 | ✅ ok | successfactors | 0 | cache |
 | Halliburton | ✅ ok | radancy | 0 | cache |
 | Helion Energy | ✅ ok | ashby | 1 | cache |
@@ -628,7 +628,7 @@ Working: 342 of 536 companies (19 more waiting out a rate limit)
 | Illumina | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
-| Fox Factory | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Fox Factory | ✅ ok | workday | 0 | cache |
 
 ## Automotive, trucks & heavy equipment
 
