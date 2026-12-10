@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 351 of 536 companies (9 more waiting out a rate limit)
+Working: 352 of 536 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -619,7 +619,7 @@ Working: 351 of 536 companies (9 more waiting out a rate limit)
 | Cooper Standard | ✅ ok | workday | 2 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
-| Vermeer | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vermeer | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
