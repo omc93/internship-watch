@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688275,
-  "last_ok": 1796919222,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796922484,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -932,9 +932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.542634,
-  "last_ok": 1796919222,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796922484,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -2068,9 +2068,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.5484035,
-  "last_ok": 1796919222,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796922484,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 984,
