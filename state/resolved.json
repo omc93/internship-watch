@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4635315,
-  "last_ok": 1796927934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796931484,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 989,
@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9685938,
-  "last_ok": 1796927934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796931484,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 989,
@@ -598,9 +598,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796903139.3689845,
-  "last_ok": 1796927934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796931484,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -1167,9 +1167,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686286,
-  "last_ok": 1796927934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796931484,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1307,9 +1307,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686792,
-  "last_ok": 1796927934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796931484,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1003,
@@ -1359,9 +1359,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796927934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796931484,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 989,
@@ -1683,9 +1683,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4161115,
-  "last_ok": 1796927934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796931484,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -2581,9 +2581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968671,
-  "last_ok": 1796927934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796931484,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1010,
@@ -4632,9 +4632,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686751,
-  "last_ok": 1796927934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796931484,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
