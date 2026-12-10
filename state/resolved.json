@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687433,
-  "last_ok": 1796924171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796926166,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -1359,9 +1359,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1796924171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796926166,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 986,
@@ -1810,9 +1810,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687407,
-  "last_ok": 1796924171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796926166,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -1860,9 +1860,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686937,
-  "last_ok": 1796924171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796926166,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1000,
@@ -1945,9 +1945,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.466623,
-  "last_ok": 1796924171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796926166,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1007,
@@ -2831,9 +2831,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1796924171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796926166,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
