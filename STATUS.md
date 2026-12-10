@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 354 of 536 companies (7 more waiting out a rate limit)
+Working: 358 of 536 companies (3 more waiting out a rate limit)
 
-
-## New this run
-
-- **RTX (Collins, Pratt & Whitney, Raytheon)**: [Trident General Engineering Intern](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871) US-MA-PITTSFIELD-540-CUST ~ 540 Merrill Rd ~ MERRILL (External Site)
 
 ## Aerospace, space & defense
 
@@ -282,8 +278,8 @@ Working: 354 of 536 companies (7 more waiting out a rate limit)
 | Sierra Space | ✅ ok | workday | 11 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
+| Leidos | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Carpenter Technology | ✅ ok | workday | 6 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
@@ -307,7 +303,7 @@ Working: 354 of 536 companies (7 more waiting out a rate limit)
 | Sonos | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
 | Fox Factory | ✅ ok | workday | 0 | cache |
-| Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Specialized | ✅ ok | workday | 0 | cache |
 | Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 1 | cache |
 
@@ -635,7 +631,7 @@ Working: 354 of 536 companies (7 more waiting out a rate limit)
 | Kairos Power | ✅ ok | greenhouse | 5 | cache |
 | Radiant Industries | ✅ ok | ashby | 0 | cache |
 | Whirlpool | ✅ ok | eightfold | 4 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | Daikin Comfort Technologies | ✅ ok | ukg | 0 | config |
 | Mitsubishi Power Americas | ✅ ok | successfactors | 2 | cache |
 | Ingersoll Rand | ✅ ok | successfactors | 4 | config |
