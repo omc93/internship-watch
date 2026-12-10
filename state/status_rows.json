@@ -1856,11 +1856,11 @@
  [
   "Aerospace, space & defense",
   "Sierra Nevada Corporation",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  2,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2297,11 +2297,11 @@
  [
   "Aerospace, space & defense",
   "KBR",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2333,11 +2333,11 @@
  [
   "Aerospace, space & defense",
   "Vantor",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2846,11 +2846,11 @@
  [
   "Robotics & autonomous vehicles",
   "NVIDIA",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  80,
+  2,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2999,11 +2999,11 @@
  [
   "Robotics & autonomous vehicles",
   "GE HealthCare",
-  "blocked",
+  "ok",
   "workday",
+  120,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4214,11 +4214,11 @@
  [
   "Industrial equipment & manufacturing",
   "Stanley Black & Decker",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4277,11 +4277,11 @@
  [
   "Industrial equipment & manufacturing",
   "ConocoPhillips",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
