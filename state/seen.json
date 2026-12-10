@@ -567,6 +567,14 @@
     "redated_seen": "2026-12-10",
     "title": "AI Engineering, Business Systems Intern- Summer 2027"
    },
+   "JR00048883": {
+    "first_seen": "2026-12-10 22:37 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Greenville, South Carolina, United States of America",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10T00:00:00.000+0000",
+    "title": "Computer Engineering Intern - Summer 2027"
+   },
    "JR00049484": {
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-12-10",
@@ -1080,6 +1088,12 @@
     "first_seen": "2026-12-10 22:11 UTC",
     "last_seen": "2026-12-10",
     "title": "Accounting Intern - Winter"
+   },
+   "1457785100": {
+    "first_seen": "2026-12-10 22:37 UTC",
+    "last_seen": "2026-12-10",
+    "posted_first": "2026-12-10",
+    "title": "Winter Engineering Intern"
    }
   },
   "seeded": true
@@ -7291,6 +7305,14 @@
     "posted_raw": "9/24/26",
     "title": "Intern Sales Analytics & Marketing"
    },
+   "197304": {
+    "first_seen": "2026-12-10 22:37 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Woodcliff Lake, NJ, USA,",
+    "posted_first": "2026-12-10",
+    "posted_raw": "12/10/26",
+    "title": "Intern, Sales Channel Development and Training - Spring 2027"
+   },
    "197437": {
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-11-23",
@@ -7962,6 +7984,12 @@
     "last_seen": "2026-12-10",
     "posted_first": "2026-12-10",
     "title": "Structural Design Intern"
+   },
+   "1457782000": {
+    "first_seen": "2026-12-10 22:37 UTC",
+    "last_seen": "2026-12-10",
+    "posted_first": "2026-12-10",
+    "title": "Computational Multiphysics Research Engineering Intern"
    }
   },
   "seeded": true
@@ -18391,6 +18419,17 @@
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Systems Engineering Co-Op (Spring 2027)"
+   },
+   "JR002883": {
+    "aliases": [
+     "/job/Cambridge-MA/Electro-Mechanical-Instrument-Co-op--Spring-2027-_JR002883-1"
+    ],
+    "first_seen": "2026-12-10 22:37 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Cambridge, MA",
+    "posted_first": "2026-12-10",
+    "posted_raw": "Posted Today",
+    "title": "Electro-Mechanical Instrument Co-op (Spring 2027)"
    },
    "JR002884": {
     "aliases": [
@@ -31755,6 +31794,14 @@
     "posted_first": "2026-12-07",
     "posted_raw": "2026-12-07T14:07:00+0000",
     "title": "2027 Internship - Engineering/Science - Signals Exploitation Systems"
+   },
+   "59993": {
+    "first_seen": "2026-12-10 22:37 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Laurel, Maryland, United States",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10T22:25:00+0000",
+    "title": "2027 Internship – Electrical & Computer Engineer - Miniature Device Technologies"
    },
    "59996": {
     "first_seen": "2026-11-23 21:36 UTC",
@@ -45260,14 +45307,18 @@
    },
    "51632": {
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-13",
-    "posted_raw": "2026-10-09T21:03:00+0000",
+    "last_seen": "2026-12-10",
+    "loc": "Sparks, Nevada, United States",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10T22:14:00+0000",
     "title": "Controls Engineering Intern"
    },
    "51633": {
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-11-13",
-    "posted_raw": "2026-10-09T17:05:00+0000",
+    "last_seen": "2026-12-10",
+    "loc": "Sparks, Nevada, United States",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10T22:10:00+0000",
     "title": "Manufacturing Engineering Intern"
    },
    "51634": {
@@ -45732,6 +45783,15 @@
     "posted_raw": "2026-12-08T17:53:20-05:00",
     "title": "Intern, Spacecraft Systems Engineer",
     "updated_raw": "2026-12-08T17:53:20-05:00"
+   },
+   "8460727": {
+    "first_seen": "2026-12-10 22:37 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10T17:19:50-05:00",
+    "title": "Intern, Content Marketing (Customer Storytelling)",
+    "updated_raw": "2026-12-10T17:19:50-05:00"
    }
   },
   "seeded": true
@@ -51197,6 +51257,11 @@
     "last_seen": "2026-12-10",
     "posted_first": "2026-12-09",
     "title": "Co-Op/Intern - Design Engineering - Aerospace (May 2027; 16 months)"
+   },
+   "1465263633": {
+    "first_seen": "2026-12-10 22:37 UTC",
+    "last_seen": "2026-12-10",
+    "title": "Co-Op/Intern - Logistics - Automotive (May 2027; 8 - 16 months)"
    }
   },
   "seeded": true
@@ -53571,7 +53636,7 @@
     "posted_first": "2026-08-03",
     "posted_raw": "2026-08-03T13:40:55-04:00",
     "title": "Summer 2027 Engineering Internship/Co-op",
-    "updated_raw": "2026-12-10T14:50:37-05:00"
+    "updated_raw": "2026-12-10T17:18:29-05:00"
    },
    "8621749002": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -53589,7 +53654,7 @@
     "posted_first": "2026-08-03",
     "posted_raw": "2026-08-03T13:41:19-04:00",
     "title": "Summer 2027 Graduate Engineer Internship/Co-op",
-    "updated_raw": "2026-12-10T14:50:37-05:00"
+    "updated_raw": "2026-12-10T17:19:38-05:00"
    },
    "8621756002": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -60129,6 +60194,16 @@
     "posted_first": "2026-11-02",
     "posted_raw": "Posted Yesterday",
     "title": "Engineering Co-op"
+   },
+   "JR-8554": {
+    "aliases": [
+     "/job/Columbia-South-Carolina/Product-Support-Co-op_JR-8554"
+    ],
+    "first_seen": "2026-12-10 22:37 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "Columbia, South Carolina",
+    "posted_raw": "Posted Today",
+    "title": "Product Support Co-op"
    },
    "JR-8684": {
     "first_seen": "2026-11-10 16:34 UTC",
