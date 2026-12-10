@@ -294,11 +294,11 @@
    },
    "JR00027244": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Fort Smith, Arkansas, United States of America",
     "posted_first": "2026-11-04",
     "posted_raw": "2026-12-01T00:00:00.000+0000",
-    "redated_seen": "2026-12-09",
+    "redated_seen": "2026-12-10",
     "title": "Global Customer Support Intern- Summer 2027"
    },
    "JR00038667": {
@@ -705,7 +705,7 @@
    },
    "JR00054095": {
     "first_seen": "2026-12-06 21:33 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Fort Smith, Arkansas, United States of America",
     "posted_first": "2026-12-06",
     "posted_raw": "2026-12-06T00:00:00.000+0000",
@@ -1646,7 +1646,7 @@
      "/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-General-Business-Cancer-Diagnostics-Internship_31163482"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "United States > Madison : 1 Exact Lane",
     "posted_raw": "Posted Today",
     "title": "2027 General Business Cancer Diagnostics Internship"
@@ -6663,10 +6663,11 @@
    },
    "131955BR": {
     "first_seen": "2026-11-23 21:36 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-10",
     "loc": "Wayne, New Jersey, United States",
     "posted_first": "2026-11-10",
-    "posted_raw": "2026-11-11T05:02:31.530+0000",
+    "posted_raw": "2026-12-02T13:05:50.227+0000",
+    "redated_seen": "2026-12-10",
     "title": "Supply Chain Intern III (Summer 2027) - Wayne, NJ"
    },
    "131991BR": {
@@ -20869,7 +20870,7 @@
      "/job/Cedar-Park-TX/Internship---Assembly--Integration----Test--Spacecraft----Summer-2027_JR100503"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
     "posted_raw": "Posted 2 Days Ago",
@@ -22546,7 +22547,7 @@
      "/job/Hyderabad-SAL-IN/Technology-Intern_REQ-27475"
     ],
     "first_seen": "2026-12-04 09:40 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "2 Locations",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Technology-Intern"
@@ -26338,7 +26339,7 @@
      "/job/Spring-Texas-United-States-of-America/Engineering---Technical-Internship-Roles---HP-Solutions--HPS-_3167904-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "4 Locations",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Engineering & Technical Internship Roles - HP Solutions (HPS)"
@@ -26620,7 +26621,7 @@
      "/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1"
     ],
     "first_seen": "2026-12-05 02:46 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Corvallis, Oregon, United States of America",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling"
@@ -30478,7 +30479,7 @@
      "/job/Penang/QA-Intern_J2468995"
     ],
     "first_seen": "2026-12-09 01:57 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Penang",
     "posted_raw": "Posted Today",
     "title": "QA Intern"
@@ -30885,7 +30886,7 @@
      "/job/Penang/Purchasing-Intern_J2474225"
     ],
     "first_seen": "2026-12-09 01:57 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Penang",
     "posted_raw": "Posted Today",
     "title": "Purchasing Intern"
@@ -30915,7 +30916,7 @@
      "/job/Penang/Intern--L-D-_J2474393"
     ],
     "first_seen": "2026-12-09 01:57 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Penang",
     "posted_raw": "Posted Today",
     "title": "Intern (L&D)"
@@ -34501,7 +34502,7 @@
      "/job/Hong-Kong/Marketing-Intern_148850"
     ],
     "first_seen": "2026-11-25 08:14 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Hong Kong",
     "posted_raw": "Posted 14 Days Ago",
     "title": "Marketing Intern"
@@ -52469,7 +52470,7 @@
      "/job/Rennes/Software-Engineering-Internship--Stage-Ingnieur_21187-1"
     ],
     "first_seen": "2026-11-23 09:06 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Rennes",
     "posted_raw": "Posted 16 Days Ago",
     "title": "Software Engineering Internship, Stage Ingénieur"
@@ -52489,7 +52490,7 @@
      "/job/Rennes/RF-Validation-Engineering-Internship_21193-1"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Rennes",
     "posted_raw": "Posted 27 Days Ago",
     "title": "RF Validation Engineering Internship"
@@ -52499,7 +52500,7 @@
      "/job/Espoo/Summer-Internship--Module-Hardware-2027_21196-1"
     ],
     "first_seen": "2026-11-23 08:16 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Espoo",
     "posted_first": "2026-11-23",
     "posted_raw": "Posted 16 Days Ago",
@@ -60149,7 +60150,7 @@
      "/job/Reno-NV/Process-Engineering-Intern_REQ2026083077"
     ],
     "first_seen": "2026-12-09 23:14 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Reno, NV",
     "posted_raw": "Posted Today",
     "title": "Process Engineering Intern"
@@ -60560,7 +60561,7 @@
      "/job/Pella-Iowa-USA---The-Center/Design-Engineer-Intern---Summer-2027_REQ-22139"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "loc": "Pella, Iowa, USA - The Center",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Design Engineer Intern - Summer 2027"
@@ -62412,7 +62413,7 @@
    },
    "1432069533": {
     "first_seen": "2026-11-26 02:31 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "posted_first": "2026-11-26",
     "title": "Engineering Intern"
    },
