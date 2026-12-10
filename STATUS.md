@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 275 of 536 companies (86 more waiting out a rate limit)
+Working: 278 of 536 companies (83 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -228,7 +228,7 @@ Working: 275 of 536 companies (86 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 1 | config |
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Draper | ✅ ok | workday | 2 | config |
 
@@ -263,7 +263,7 @@ Working: 275 of 536 companies (86 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Entegris | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| KLA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KLA | ✅ ok | workday | 1 | config |
 
 ## Robotics & autonomous vehicles
 
@@ -294,7 +294,7 @@ Working: 275 of 536 companies (86 more waiting out a rate limit)
 | Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | BAE Systems | ✅ ok | phenom | 14 | config |
 | Bell Flight | ✅ ok | taleo | 2 | config |
-| Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Blue Origin | ✅ ok | workday | 0 | config |
 | Bombardier | ✅ ok | successfactors | 32 | config |
 | Castelion | ✅ ok | html | 9 | config |
 | CesiumAstro | ✅ ok | lever | 13 | cache |
