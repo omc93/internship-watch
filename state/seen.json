@@ -47651,8 +47651,9 @@
      "/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-13",
-    "posted_raw": "Posted 3 Days Ago",
+    "last_seen": "2026-12-10",
+    "loc": "US-VA-STERLING-291 ~ 22640 Davis Dr ~ DAVIS",
+    "posted_raw": "Posted Today",
     "title": "Software Engineering Intern (E2D-IN-1)"
    },
    "01888022": {
@@ -48502,6 +48503,16 @@
     "posted_first": "2026-12-09",
     "posted_raw": "Posted Yesterday",
     "title": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)"
+   },
+   "01893871": {
+    "aliases": [
+     "/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871"
+    ],
+    "first_seen": "2026-12-10 14:27 UTC",
+    "last_seen": "2026-12-10",
+    "loc": "US-MA-PITTSFIELD-540-CUST ~ 540 Merrill Rd ~ MERRILL (External Site)",
+    "posted_raw": "Posted Today",
+    "title": "Trident General Engineering Intern"
    }
   },
   "seeded": true
