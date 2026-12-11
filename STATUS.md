@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 344 of 536 companies (17 more waiting out a rate limit)
+Working: 345 of 536 companies (16 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -234,7 +234,7 @@ Working: 344 of 536 companies (17 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 
