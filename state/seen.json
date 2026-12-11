@@ -1094,6 +1094,11 @@
     "last_seen": "2026-12-11",
     "posted_first": "2026-12-10",
     "title": "Winter Engineering Intern"
+   },
+   "1458100700": {
+    "first_seen": "2026-12-11 22:19 UTC",
+    "last_seen": "2026-12-11",
+    "title": "CNC Student Intern"
    }
   },
   "seeded": true
@@ -8495,9 +8500,9 @@
      "/job/Deerfield-Illinois/Intern--Marketing--Global-IV-Solutions_JR-213645-1"
     ],
     "first_seen": "2026-12-08 16:32 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Deerfield, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern, Marketing- Global IV Solutions"
    },
    "JR-213987": {
@@ -8505,9 +8510,9 @@
      "/job/Deerfield-Illinois/Intern---Marketing_JR-213987-1"
     ],
     "first_seen": "2026-12-08 16:32 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Deerfield, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - Marketing"
    },
    "JR-214282": {
@@ -8517,7 +8522,7 @@
     "first_seen": "2026-12-08 22:32 UTC",
     "last_seen": "2026-12-11",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern, Pharma R&D"
    },
    "JR-214296": {
@@ -8546,10 +8551,10 @@
      "/job/Round-Lake-Illinois/Intern--Pharma-R-D_JR-214460-1"
     ],
     "first_seen": "2026-12-08 16:32 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Round Lake, Illinois",
     "posted_first": "2026-12-08",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern, Pharma R&D"
    },
    "JR-214561": {
@@ -8559,7 +8564,7 @@
     "first_seen": "2026-12-08 22:32 UTC",
     "last_seen": "2026-12-11",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - Analytical Chemistry"
    },
    "JR-214562": {
@@ -8569,7 +8574,7 @@
     "first_seen": "2026-12-08 22:32 UTC",
     "last_seen": "2026-12-11",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern, R&D"
    },
    "JR-214575": {
@@ -8589,7 +8594,7 @@
     "first_seen": "2026-12-08 22:32 UTC",
     "last_seen": "2026-12-11",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern, R&D"
    },
    "JR-214585": {
@@ -8619,7 +8624,7 @@
     "first_seen": "2026-12-08 22:32 UTC",
     "last_seen": "2026-12-11",
     "loc": "Deerfield, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Advanced Surgery R&D Intern - NMI"
    },
    "https://jobs.baxter.com/en/job/deerfield/advanced-surgery-r-and-d-intern-nmi/152/104359416240": {
@@ -12916,6 +12921,11 @@
     "last_seen": "2026-12-03",
     "title": "Commercial Sales & Marketing Intern - Endoscopy"
    },
+   "1436084700": {
+    "first_seen": "2026-12-11 22:19 UTC",
+    "last_seen": "2026-12-11",
+    "title": "Project Management Business Process Intern (IO&E)"
+   },
    "1436501700": {
     "first_seen": "2026-12-11 20:21 UTC",
     "last_seen": "2026-12-11",
@@ -16948,6 +16958,16 @@
     "last_seen": "2026-12-11",
     "posted_first": "2026-12-11",
     "title": "Optical Engineering Intern"
+   },
+   "1458104900": {
+    "first_seen": "2026-12-11 22:19 UTC",
+    "last_seen": "2026-12-11",
+    "title": "Supply Chain Intern"
+   },
+   "1458125300": {
+    "first_seen": "2026-12-11 22:19 UTC",
+    "last_seen": "2026-12-11",
+    "title": "IMS Intern"
    }
   },
   "seeded": true
@@ -17845,6 +17865,16 @@
     "loc": "Fort Mill, SC US",
     "posted_raw": "Posted 8 Days Ago",
     "title": "Transportation Strategy Engineering Intern"
+   },
+   "DT-21076": {
+    "aliases": [
+     "/job/Portland-OR-US/Technical-Business-Analyst-Intern_DT-21076"
+    ],
+    "first_seen": "2026-12-11 22:19 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Portland, OR US",
+    "posted_raw": "Posted Today",
+    "title": "Technical Business Analyst Intern"
    }
   },
   "seeded": true
@@ -22997,7 +23027,7 @@
      "/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--May-2027-Start-_REQ-26924"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "USA, Louisville, KY",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Commercial Year-Round Co-Op (May 2027 Start)"
@@ -23035,9 +23065,9 @@
      "/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "USA, Louisville, KY",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Industrial Design Internship (Year-Long)"
    },
    "REQ-27422": {
@@ -23045,9 +23075,9 @@
      "/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422"
     ],
     "first_seen": "2026-11-30 14:51 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "USA, Louisville, KY",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Interaction Design Internship (Year-Long)"
    },
    "REQ-27474": {
@@ -24113,7 +24143,7 @@
     "first_seen": "2026-11-11 02:02 UTC",
     "last_seen": "2026-12-11",
     "loc": "Remote",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "GE Vernova Technical Field Advisor Intern - 2027"
    },
    "R5058298": {
@@ -27889,7 +27919,7 @@
      "/job/USA---UT--Salt-Lake-City-Matrix/Engineering-Intern_R020612"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "USA - UT- Salt Lake City Matrix",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -27899,7 +27929,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020730"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -27909,7 +27939,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020731"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -27919,7 +27949,7 @@
      "/job/USA---MA---Amesbury/Operational-Excellence---Continuous-Improvement-Intern_R020750"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "USA - MA - Amesbury",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Operational Excellence / Continuous Improvement Intern"
@@ -40757,6 +40787,14 @@
     "posted_raw": "2026-12-09T20:30:00+0000",
     "title": "Entry-Level Autonomous Vehicle Validation Test Engineer Data analyst Intern"
    },
+   "62124": {
+    "first_seen": "2026-12-11 22:19 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "New Carlisle, Indiana, United States",
+    "posted_first": "2026-12-11",
+    "posted_raw": "2026-12-11T21:54:00+0000",
+    "title": "Validation Intern"
+   },
    "62125": {
     "first_seen": "2026-12-09 19:36 UTC",
     "last_seen": "2026-12-11",
@@ -43458,6 +43496,16 @@
     "loc": "United States-Virginia-Chantilly",
     "posted_raw": "Posted Today",
     "title": "2027 Software Engineer Intern - Chantilly VA"
+   },
+   "R10263952": {
+    "aliases": [
+     "/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952"
+    ],
+    "first_seen": "2026-12-11 22:19 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "United States-Florida-Melbourne",
+    "posted_raw": "Posted Today",
+    "title": "2027 Intern Software Engineer"
    }
   },
   "seeded": true
@@ -50201,7 +50249,7 @@
    },
    "33804": {
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Plymouth, Michigan, United States",
     "posted_first": "2026-09-21",
     "posted_raw": "2026-09-21T22:20:00+0000",
@@ -64393,6 +64441,16 @@
     "loc": "Holtsville, New York",
     "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture"
+   },
+   "JR103651": {
+    "aliases": [
+     "/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651"
+    ],
+    "first_seen": "2026-12-11 22:19 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Lincolnshire, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "2027 Summer Internship (US) - Software Engineer"
    },
    "JR103655": {
     "aliases": [
