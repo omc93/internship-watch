@@ -34719,10 +34719,10 @@
      "/job/Chesapeake-VA/Naval-Architecture-and-Marine-Engineering-Intern_R-00194266"
     ],
     "first_seen": "2026-12-04 20:24 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Chesapeake, VA",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Naval Architecture and Marine Engineering Intern"
    },
    "R-00195057": {
@@ -34995,9 +34995,9 @@
      "/job/Fort-Belvoir-VA/Systems-Engineer-Intern_R-00197398"
     ],
     "first_seen": "2026-11-19 20:31 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Fort Belvoir, VA",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Systems Engineer Intern"
    },
    "R-00197399": {
@@ -35005,9 +35005,9 @@
      "/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1"
     ],
     "first_seen": "2026-11-19 20:31 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Fort Belvoir, VA",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Software Developer Intern"
    },
    "R-00197462": {
@@ -35088,9 +35088,9 @@
      "/job/Odenton-MD/IT-COOP-Disaster-Recovery-Specialist_R-00197776"
     ],
     "first_seen": "2026-12-01 20:20 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Odenton, MD",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "IT COOP/Disaster Recovery Specialist"
    },
    "R-00197802": {
@@ -35150,9 +35150,9 @@
      "/job/Denver-CO/Gas-Utilities-Intern_R-00198340"
     ],
     "first_seen": "2026-12-04 20:24 UTC",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "loc": "8 Locations",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted Today",
     "title": "Gas Utilities Intern"
    },
    "R-00198355": {
@@ -35202,9 +35202,9 @@
      "/job/Huntsville-AL/Finance-and-Business-Operations-Intern_R-00198612-1"
     ],
     "first_seen": "2026-12-08 20:40 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Huntsville, AL",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Finance and Business Operations Intern"
    },
    "R-00198704": {
@@ -35212,9 +35212,9 @@
      "/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704"
     ],
     "first_seen": "2026-12-08 20:40 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Fort Belvoir, VA",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Data Engineer Intern"
    },
    "R-00198748": {
@@ -38535,6 +38535,17 @@
     "posted_first": "2026-12-11",
     "posted_raw": "Posted Today",
     "title": "Intern, Manufacturing/Industrial Engineering"
+   },
+   "R-26-21971": {
+    "aliases": [
+     "/job/Buffalo-NY/Intern--Mechanical-Analysis-Engineering_R-26-21971"
+    ],
+    "first_seen": "2026-12-11 20:50 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Buffalo, NY",
+    "posted_first": "2026-12-11",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Mechanical Analysis Engineering"
    }
   },
   "seeded": true
