@@ -16149,6 +16149,14 @@
     "posted_raw": "1789517041194",
     "title": "Summer 2027 - Mechanical Engineering Internship"
    },
+   "cc0469fd-0e86-4d39-88ce-2dfc4ede1cc8": {
+    "first_seen": "2026-12-11 21:32 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Huntsville, AL",
+    "posted_first": "2026-12-11",
+    "posted_raw": "1797024264546",
+    "title": "Summer 2027 - GNC Internship"
+   },
    "ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c": {
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-11",
@@ -26323,6 +26331,12 @@
     "posted_first": "2026-10-05",
     "title": "Product Development & Application Engineer Intern"
    },
+   "606889017": {
+    "first_seen": "2026-12-11 21:32 UTC",
+    "last_seen": "2026-12-11",
+    "posted_first": "2026-12-05",
+    "title": "Engineering Intern"
+   },
    "606984517": {
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-12-11",
@@ -28013,7 +28027,7 @@
     "last_seen": "2026-12-11",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-11",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -49588,7 +49602,7 @@
     "posted_first": "2026-12-11",
     "posted_raw": "2026-12-11T12:51:52-05:00",
     "title": "Power Systems Intern",
-    "updated_raw": "2026-12-11T12:51:52-05:00"
+    "updated_raw": "2026-12-11T16:23:36-05:00"
    }
   },
   "seeded": true

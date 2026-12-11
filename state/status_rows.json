@@ -1566,1847 +1566,11 @@
   "greenhouse failed (HTTPError: HTTP Error 404: Not Found) | no job system found on careers page"
  ],
  [
-  "Automotive, trucks & heavy equipment",
-  "Michelin North America",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Valeo",
-  "ok",
-  "workday",
-  60,
-  1,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Adient",
-  "ok",
-  "workday",
-  20,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Baker Hughes",
-  "ok",
-  "phenom",
-  613,
-  11,
-  "cache"
- ],
- [
   "Industrial equipment & manufacturing",
   "GE Appliances",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Aerospace, space & defense",
-  "Dassault Falcon Jet",
-  "ok",
-  "ukg",
-  48,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Anduril",
-  "ok",
-  "greenhouse",
-  2641,
-  23,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Astranis",
-  "ok",
-  "greenhouse",
-  164,
-  26,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Astro Mechanica",
-  "ok",
-  "ashby",
-  48,
-  5,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "BAE Systems",
-  "ok",
-  "phenom",
-  815,
-  14,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Bell Flight",
-  "ok",
-  "taleo",
-  5,
-  2,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Bombardier",
-  "ok",
-  "successfactors",
-  269,
-  29,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Castelion",
-  "ok",
-  "html",
-  267,
-  9,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "CesiumAstro",
-  "ok",
-  "lever",
-  442,
-  13,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Gulfstream Aerospace",
-  "ok",
-  "sfxml",
-  367,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Hermeus",
-  "ok",
-  "lever",
-  81,
-  14,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Honeywell",
-  "ok",
-  "oracle",
-  359,
-  17,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Howmet Aerospace",
-  "ok",
-  "oracle",
-  277,
-  15,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Impulse Space",
-  "ok",
-  "ashby",
-  2,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "L3Harris",
-  "ok",
-  "radancy",
-  60,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Loft Orbital",
-  "ok",
-  "lever",
-  79,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Relativity Space",
-  "ok",
-  "greenhouse",
-  403,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Rocket Lab",
-  "ok",
-  "greenhouse",
-  554,
-  24,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Shield AI",
-  "ok",
-  "greenhouse",
-  21,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Skydio",
-  "ok",
-  "ashby",
-  189,
-  11,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "SpaceX",
-  "ok",
-  "greenhouse",
-  3478,
-  8,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Stoke Space",
-  "ok",
-  "greenhouse",
-  65,
-  1,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Stratolaunch",
-  "ok",
-  "greenhouse",
-  84,
-  3,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Textron (Textron Aviation, Bell, university hiring)",
-  "ok",
-  "taleo",
-  15,
-  8,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Triumph Group",
-  "ok",
-  "successfactors",
-  36,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "True Anomaly",
-  "ok",
-  "greenhouse",
-  205,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "United Launch Alliance",
-  "ok",
-  "successfactors",
-  168,
-  1,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Vast Space",
-  "ok",
-  "greenhouse",
-  203,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Zipline",
-  "ok",
-  "greenhouse",
-  286,
-  3,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "BETA Technologies",
-  "ok",
-  "greenhouse",
-  122,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Varda Space",
-  "ok",
-  "greenhouse",
-  120,
-  10,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Apex Space",
-  "ok",
-  "ashby",
-  135,
-  3,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "K2 Space",
-  "ok",
-  "greenhouse",
-  246,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Venus Aerospace",
-  "ok",
-  "lever",
-  24,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Ursa Major",
-  "ok",
-  "greenhouse",
-  134,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Reliable Robotics",
-  "ok",
-  "ashby",
-  72,
-  13,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Spirit AeroSystems",
-  "ok",
-  "jibe",
-  2,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Planet Labs",
-  "ok",
-  "greenhouse",
-  122,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Spire Global",
-  "ok",
-  "greenhouse",
-  21,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Muon Space",
-  "ok",
-  "greenhouse",
-  116,
-  6,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Albedo",
-  "ok",
-  "greenhouse",
-  12,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Starfish Space",
-  "ok",
-  "ashby",
-  15,
-  4,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Inversion Space",
-  "ok",
-  "greenhouse",
-  52,
-  4,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Northwood Space",
-  "ok",
-  "ashby",
-  71,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Portal Space Systems",
-  "ok",
-  "greenhouse",
-  23,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Outpost Space",
-  "ok",
-  "ashby",
-  12,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Electra.aero",
-  "ok",
-  "greenhouse",
-  30,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Natilus",
-  "ok",
-  "workable",
-  10,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Momentus",
-  "ok",
-  "greenhouse",
-  14,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Southwest Airlines",
-  "ok",
-  "phenom",
-  17,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Amazon Project Kuiper",
-  "ok",
-  "amazon",
-  0,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Amazon Prime Air",
-  "ok",
-  "amazon",
-  1,
-  1,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Terran Orbital",
-  "ok",
-  "greenhouse",
-  19,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Lunar Outpost",
-  "ok",
-  "bamboohr",
-  7,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Voyager Technologies",
-  "ok",
-  "greenhouse",
-  200,
-  3,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Benchmark Space Systems",
-  "ok",
-  "breezy",
-  3,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Astra",
-  "ok",
-  "ashby",
-  4,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Skyryse",
-  "ok",
-  "greenhouse",
-  25,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Merlin Labs",
-  "ok",
-  "lever",
-  0,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Pyka",
-  "ok",
-  "lever",
-  17,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Elroy Air",
-  "ok",
-  "lever",
-  6,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Wing",
-  "ok",
-  "greenhouse",
-  39,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Saronic",
-  "ok",
-  "ashby",
-  323,
-  4,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Slingshot Aerospace",
-  "ok",
-  "ashby",
-  4,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Turion Space",
-  "ok",
-  "ashby",
-  15,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Atomos Space",
-  "ok",
-  "ashby",
-  1,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Reflect Orbital",
-  "ok",
-  "ashby",
-  17,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "General Dynamics Mission Systems",
-  "ok",
-  "jibe",
-  82,
-  48,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "AST SpaceMobile",
-  "ok",
-  "greenhouse",
-  263,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Capella Space",
-  "ok",
-  "greenhouse",
-  14,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "BlackSky",
-  "ok",
-  "greenhouse",
-  31,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "HawkEye 360",
-  "ok",
-  "greenhouse",
-  36,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Astroscale US",
-  "ok",
-  "ashby",
-  0,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Gravitics",
-  "ok",
-  "greenhouse",
-  18,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Orbit Fab",
-  "ok",
-  "rippling",
-  4,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Interlune",
-  "ok",
-  "breezy",
-  5,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Karman Space & Defense",
-  "ok",
-  "greenhouse",
-  275,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Quantum Space",
-  "ok",
-  "greenhouse",
-  61,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Regent Craft",
-  "ok",
-  "ashby",
-  85,
-  12,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Whisper Aero",
-  "ok",
-  "greenhouse",
-  13,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Heart Aerospace",
-  "ok",
-  "greenhouse",
-  0,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Viasat",
-  "ok",
-  "jibe",
-  10,
-  6,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Astronics",
-  "ok",
-  "greenhouse",
-  84,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "ATI",
-  "ok",
-  "phenom",
-  216,
-  24,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Williams International",
-  "ok",
-  "ukg",
-  108,
-  1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "ThinkOrbital",
-  "ok",
-  "ashby",
-  4,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "1X",
-  "ok",
-  "ashby",
-  130,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "ABB",
-  "ok",
-  "phenom",
-  600,
-  10,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Aeva",
-  "ok",
-  "lever",
-  47,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Agility Robotics",
-  "ok",
-  "greenhouse",
-  59,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Amazon Robotics",
-  "ok",
-  "amazon",
-  17,
-  8,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Apptronik",
-  "ok",
-  "greenhouse",
-  77,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Figure",
-  "ok",
-  "greenhouse",
-  112,
-  3,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Intuitive Surgical",
-  "ok",
-  "smartrecruiters",
-  136,
-  5,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Nuro",
-  "ok",
-  "greenhouse",
-  90,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Symbotic",
-  "ok",
-  "html",
-  135,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Teradyne",
-  "ok",
-  "successfactors",
-  247,
-  6,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Dexterity",
-  "ok",
-  "lever",
-  10,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Path Robotics",
-  "ok",
-  "greenhouse",
-  71,
-  1,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Locus Robotics",
-  "ok",
-  "greenhouse",
-  9,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Carbon Robotics",
-  "ok",
-  "ashby",
-  7,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Machina Labs",
-  "ok",
-  "ashby",
-  33,
-  1,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Hadrian",
-  "ok",
-  "ashby",
-  199,
-  1,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Neuralink",
-  "ok",
-  "greenhouse",
-  79,
-  8,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Boston Scientific",
-  "ok",
-  "successfactors",
-  250,
-  4,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Zimmer Biomet",
-  "ok",
-  "phenom",
-  390,
-  4,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Gecko Robotics",
-  "ok",
-  "ashby",
-  21,
-  1,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Formic",
-  "ok",
-  "greenhouse",
-  73,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Bright Machines",
-  "ok",
-  "lever",
-  11,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Dusty Robotics",
-  "ok",
-  "rippling",
-  2,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Serve Robotics",
-  "ok",
-  "ashby",
-  19,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Collaborative Robotics",
-  "ok",
-  "ashby",
-  11,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Built Robotics",
-  "ok",
-  "ashby",
-  7,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "TerraFirma Robotics",
-  "ok",
-  "ashby",
-  40,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Dell Technologies",
-  "ok",
-  "oracle",
-  240,
-  1,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Texas Instruments",
-  "ok",
-  "oracle",
-  339,
-  29,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Diligent Robotics",
-  "ok",
-  "greenhouse",
-  2,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Pickle Robot",
-  "ok",
-  "lever",
-  12,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Plus One Robotics",
-  "ok",
-  "bamboohr",
-  2,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Outrider",
-  "ok",
-  "greenhouse",
-  16,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Applied Intuition",
-  "ok",
-  "ashby",
-  260,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Physical Intelligence",
-  "ok",
-  "ashby",
-  43,
-  1,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Sanctuary AI",
-  "ok",
-  "ashby",
-  5,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Berkshire Grey",
-  "ok",
-  "bamboohr",
-  21,
-  1,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Exotec",
-  "ok",
-  "workable",
-  75,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Brinc",
-  "ok",
-  "ashby",
-  27,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Flock Safety",
-  "ok",
-  "ashby",
-  11,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Amazon Lab126",
-  "ok",
-  "amazon",
-  0,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "AMD",
-  "ok",
-  "jibe",
-  18,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Peloton",
-  "ok",
-  "greenhouse",
-  50,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "SharkNinja",
-  "ok",
-  "radancy",
-  61,
-  3,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Oura",
-  "ok",
-  "greenhouse",
-  108,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Whoop",
-  "ok",
-  "ashby",
-  101,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Toyota Research Institute",
-  "ok",
-  "lever",
-  53,
-  23,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "RAI Institute",
-  "ok",
-  "lever",
-  25,
-  2,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Blue River Technology",
-  "ok",
-  "greenhouse",
-  11,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Bedrock Robotics",
-  "ok",
-  "ashby",
-  63,
-  6,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Overland AI",
-  "ok",
-  "rippling",
-  70,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Field AI",
-  "ok",
-  "lever",
-  69,
-  1,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "The Bot Company",
-  "ok",
-  "ashby",
-  8,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Mytra",
-  "ok",
-  "rippling",
-  42,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Standard Bots",
-  "ok",
-  "ashby",
-  23,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Viam",
-  "ok",
-  "greenhouse",
-  9,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Nimble Robotics",
-  "ok",
-  "greenhouse",
-  31,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "RightHand Robotics",
-  "ok",
-  "breezy",
-  3,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Agtonomy",
-  "ok",
-  "lever",
-  8,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Wayve",
-  "ok",
-  "ashby",
-  142,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Pronto",
-  "ok",
-  "greenhouse",
-  39,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Keyence",
-  "ok",
-  "successfactors",
-  10,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "AGCO",
-  "ok",
-  "successfactors",
-  87,
-  4,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "BMW",
-  "ok",
-  "successfactors",
-  197,
-  24,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Bosch",
-  "ok",
-  "smartrecruiters",
-  143,
-  13,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "CNH",
-  "ok",
-  "successfactors",
-  286,
-  46,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Ford",
-  "ok",
-  "radancy",
-  60,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Honda",
-  "ok",
-  "phenom",
-  303,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "John Deere",
-  "ok",
-  "successfactors",
-  124,
-  3,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Komatsu",
-  "ok",
-  "successfactors",
-  131,
-  4,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Lucid Motors",
-  "ok",
-  "greenhouse",
-  564,
-  8,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Oshkosh",
-  "ok",
-  "phenom",
-  511,
-  26,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "PACCAR / Peterbilt / Kenworth",
-  "ok",
-  "successfactors",
-  231,
-  30,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Rivian",
-  "ok",
-  "jibe",
-  44,
-  15,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Toyota",
-  "ok",
-  "phenom",
-  107,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Volvo Group",
-  "ok",
-  "successfactors",
-  203,
-  2,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Zoox",
-  "ok",
-  "lever",
-  260,
-  8,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Kodiak Robotics",
-  "ok",
-  "greenhouse",
-  43,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Scout Motors",
-  "ok",
-  "greenhouse",
-  193,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Slate Auto",
-  "ok",
-  "ashby",
-  1,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Divergent",
-  "ok",
-  "greenhouse",
-  153,
-  2,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Harley-Davidson",
-  "ok",
-  "successfactors",
-  34,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Stellantis",
-  "ok",
-  "cws",
-  44,
-  3,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Motional",
-  "ok",
-  "greenhouse",
-  74,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "May Mobility",
-  "ok",
-  "greenhouse",
-  32,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Torc Robotics",
-  "ok",
-  "greenhouse",
-  43,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Stack AV",
-  "ok",
-  "greenhouse",
-  12,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Harbinger Motors",
-  "ok",
-  "greenhouse",
-  77,
-  2,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Lear",
-  "ok",
-  "successfactors",
-  84,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "ZF",
-  "ok",
-  "successfactors",
-  250,
-  10,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Dana",
-  "ok",
-  "successfactors",
-  83,
-  7,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "American Axle",
-  "ok",
-  "radancy",
-  62,
-  2,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Navistar (International)",
-  "ok",
-  "jibe",
-  24,
-  9,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Redwood Materials",
-  "ok",
-  "greenhouse",
-  102,
-  1,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "QuantumScape",
-  "ok",
-  "successfactors",
-  17,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Panasonic Energy of North America",
-  "ok",
-  "jibe",
-  26,
-  4,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Manitowoc",
-  "ok",
-  "oracle",
-  65,
-  3,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Wabtec",
-  "ok",
-  "smartrecruiters",
-  142,
-  4,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Hyliion",
-  "ok",
-  "greenhouse",
-  19,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Volvo Cars",
-  "ok",
-  "successfactors",
-  28,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Our Next Energy",
-  "ok",
-  "ukg",
-  19,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Sila Nanotechnologies",
-  "ok",
-  "greenhouse",
-  40,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Solid Power",
-  "ok",
-  "greenhouse",
-  7,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Group14",
-  "ok",
-  "greenhouse",
-  7,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "ChargePoint",
-  "ok",
-  "greenhouse",
-  42,
-  1,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Blue Bird",
-  "ok",
-  "ukg",
-  28,
-  1,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "BRP",
-  "ok",
-  "phenom",
-  58,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Tenneco",
-  "ok",
-  "successfactors",
-  10,
-  1,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Schaeffler",
-  "ok",
-  "successfactors",
-  288,
-  12,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Nexteer",
-  "ok",
-  "successfactors",
-  22,
-  7,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Garrett Motion",
-  "ok",
-  "oracle",
-  49,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Timken",
-  "ok",
-  "successfactors",
-  38,
-  1,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Gates",
-  "ok",
-  "successfactors",
-  61,
+  20,
   0,
   "cache"
  ],
@@ -3420,582 +1584,6 @@
   "Workday is rate-limiting this run; will retry next run"
  ],
  [
-  "Automotive, trucks & heavy equipment",
-  "Waabi",
-  "ok",
-  "lever",
-  69,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Plus",
-  "ok",
-  "lever",
-  42,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Textron Specialized Vehicles",
-  "ok",
-  "taleo",
-  26,
-  9,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Jaguar Land Rover North America",
-  "ok",
-  "successfactors",
-  20,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Faraday Future",
-  "ok",
-  "greenhouse",
-  68,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Marelli",
-  "ok",
-  "successfactors",
-  15,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Gentherm",
-  "ok",
-  "successfactors",
-  45,
-  4,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Factorial Energy",
-  "ok",
-  "greenhouse",
-  8,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Amprius",
-  "ok",
-  "workable",
-  19,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Gillig",
-  "ok",
-  "greenhouse",
-  0,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "New Flyer / NFI",
-  "ok",
-  "workable",
-  11,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "AMETEK",
-  "ok",
-  "successfactors",
-  250,
-  13,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Celestica",
-  "ok",
-  "successfactors",
-  250,
-  5,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Commonwealth Fusion Systems",
-  "ok",
-  "lever",
-  139,
-  9,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Corning",
-  "ok",
-  "successfactors",
-  250,
-  4,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Eaton",
-  "ok",
-  "eightfold",
-  156,
-  24,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Emerson / National Instruments",
-  "ok",
-  "oracle",
-  326,
-  6,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Fictiv",
-  "ok",
-  "greenhouse",
-  99,
-  0,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Flex",
-  "ok",
-  "greenhouse",
-  41,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Formlabs",
-  "ok",
-  "greenhouse",
-  280,
-  11,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Fortive",
-  "ok",
-  "oracle",
-  171,
-  4,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Hubbell",
-  "ok",
-  "successfactors",
-  185,
-  18,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Infinitum",
-  "ok",
-  "greenhouse",
-  14,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "ITW",
-  "ok",
-  "phenom",
-  599,
-  26,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "NOV",
-  "ok",
-  "oracle",
-  217,
-  3,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Re:Build Manufacturing",
-  "ok",
-  "greenhouse",
-  134,
-  2,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Schneider Electric",
-  "ok",
-  "jibe",
-  335,
-  19,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "TE Connectivity",
-  "ok",
-  "successfactors",
-  384,
-  10,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "TechnipFMC",
-  "ok",
-  "successfactors",
-  121,
-  5,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "ExxonMobil",
-  "ok",
-  "successfactors",
-  229,
-  3,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Chevron",
-  "ok",
-  "radancy",
-  60,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Phillips 66",
-  "ok",
-  "successfactors",
-  15,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Halliburton",
-  "ok",
-  "radancy",
-  60,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Helion Energy",
-  "ok",
-  "ashby",
-  58,
-  1,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "TAE Technologies",
-  "ok",
-  "ashby",
-  12,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Form Energy",
-  "ok",
-  "ashby",
-  178,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Fervo Energy",
-  "ok",
-  "greenhouse",
-  58,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Kairos Power",
-  "ok",
-  "greenhouse",
-  84,
-  5,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Radiant Industries",
-  "ok",
-  "ashby",
-  127,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Whirlpool",
-  "ok",
-  "eightfold",
-  18,
-  4,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Daikin Comfort Technologies",
-  "ok",
-  "ukg",
-  177,
-  0,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Mitsubishi Power Americas",
-  "ok",
-  "successfactors",
-  154,
-  2,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Ingersoll Rand",
-  "ok",
-  "successfactors",
-  104,
-  4,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Pentair",
-  "ok",
-  "phenom",
-  127,
-  1,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Chart Industries",
-  "ok",
-  "successfactors",
-  10,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "First Solar",
-  "ok",
-  "oracle",
-  222,
-  13,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Oklo",
-  "ok",
-  "greenhouse",
-  49,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "TerraPower",
-  "ok",
-  "greenhouse",
-  103,
-  5,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Westinghouse",
-  "ok",
-  "successfactors",
-  247,
-  12,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "BWX Technologies",
-  "ok",
-  "successfactors",
-  129,
-  10,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Zap Energy",
-  "ok",
-  "rippling",
-  23,
-  0,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Thea Energy",
-  "ok",
-  "greenhouse",
-  6,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Pacific Fusion",
-  "ok",
-  "greenhouse",
-  47,
-  6,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Antora Energy",
-  "ok",
-  "greenhouse",
-  47,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Oceaneering",
-  "ok",
-  "oracle",
-  187,
-  10,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Bechtel",
-  "ok",
-  "phenom",
-  602,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Oncor",
-  "ok",
-  "ukg",
-  6,
-  2,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "CenterPoint Energy",
-  "ok",
-  "successfactors",
-  13,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "NextEra Energy",
-  "ok",
-  "successfactors",
-  150,
-  19,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "NASA JPL",
-  "ok",
-  "phenom",
-  142,
-  1,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Johns Hopkins APL",
-  "ok",
-  "jibe",
-  113,
-  26,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "MIT Lincoln Laboratory",
-  "ok",
-  "successfactors",
-  250,
-  28,
-  "cache"
- ],
- [
-  "Semiconductor equipment",
-  "Applied Materials",
-  "ok",
-  "radancy",
-  60,
-  0,
-  "config"
- ],
- [
-  "Semiconductor equipment",
-  "Lam Research",
-  "ok",
-  "eightfold",
-  34,
-  5,
-  "config"
- ],
- [
   "Aerospace, space & defense",
   "AeroVironment",
   "blocked",
@@ -4003,24 +1591,6 @@
   0,
   0,
   "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Aerospace, space & defense",
-  "Airbus",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Axiom Space",
-  "ok",
-  "workday",
-  20,
-  0,
-  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -4034,11 +1604,11 @@
  [
   "Aerospace, space & defense",
   "Boeing",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -4052,45 +1622,18 @@
  [
   "Aerospace, space & defense",
   "Curtiss-Wright",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Aerospace, space & defense",
-  "Firefly Aerospace",
   "ok",
   "workday",
-  20,
-  1,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "GE Aerospace",
-  "ok",
-  "workday",
-  20,
-  2,
-  "config"
+  40,
+  0,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Northrop Grumman",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Aerospace, space & defense",
-  "RTX (Collins, Pratt & Whitney, Raytheon)",
   "ok",
   "workday",
-  20,
+  40,
   0,
   "config"
  ],
@@ -4111,15 +1654,6 @@
   0,
   0,
   "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Aerospace, space & defense",
-  "Wisk Aero",
-  "ok",
-  "workday",
-  0,
-  0,
-  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -4817,6 +2351,2472 @@
  [
   "Industrial equipment & manufacturing",
   "Samsung (US)",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Airbus",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Anduril",
+  "ok",
+  "greenhouse",
+  2641,
+  23,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Astranis",
+  "ok",
+  "greenhouse",
+  164,
+  26,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Astro Mechanica",
+  "ok",
+  "ashby",
+  48,
+  5,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "BAE Systems",
+  "ok",
+  "phenom",
+  831,
+  14,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Bell Flight",
+  "ok",
+  "taleo",
+  5,
+  2,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Bombardier",
+  "ok",
+  "successfactors",
+  269,
+  29,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Castelion",
+  "ok",
+  "html",
+  267,
+  9,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "CesiumAstro",
+  "ok",
+  "lever",
+  443,
+  14,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Gulfstream Aerospace",
+  "ok",
+  "sfxml",
+  367,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Hermeus",
+  "ok",
+  "lever",
+  81,
+  14,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Honeywell",
+  "ok",
+  "oracle",
+  359,
+  17,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Howmet Aerospace",
+  "ok",
+  "oracle",
+  279,
+  15,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Impulse Space",
+  "ok",
+  "ashby",
+  2,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "L3Harris",
+  "ok",
+  "radancy",
+  60,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Loft Orbital",
+  "ok",
+  "lever",
+  79,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Relativity Space",
+  "ok",
+  "greenhouse",
+  403,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Rocket Lab",
+  "ok",
+  "greenhouse",
+  555,
+  24,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Shield AI",
+  "ok",
+  "greenhouse",
+  21,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Skydio",
+  "ok",
+  "ashby",
+  189,
+  11,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "SpaceX",
+  "ok",
+  "greenhouse",
+  3479,
+  8,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Stoke Space",
+  "ok",
+  "greenhouse",
+  67,
+  1,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Stratolaunch",
+  "ok",
+  "greenhouse",
+  84,
+  3,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Textron (Textron Aviation, Bell, university hiring)",
+  "ok",
+  "taleo",
+  15,
+  8,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Triumph Group",
+  "ok",
+  "successfactors",
+  36,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "True Anomaly",
+  "ok",
+  "greenhouse",
+  205,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "United Launch Alliance",
+  "ok",
+  "successfactors",
+  169,
+  1,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Vast Space",
+  "ok",
+  "greenhouse",
+  204,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Zipline",
+  "ok",
+  "greenhouse",
+  286,
+  3,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "BETA Technologies",
+  "ok",
+  "greenhouse",
+  122,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Varda Space",
+  "ok",
+  "greenhouse",
+  120,
+  10,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Apex Space",
+  "ok",
+  "ashby",
+  136,
+  3,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "K2 Space",
+  "ok",
+  "greenhouse",
+  246,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Venus Aerospace",
+  "ok",
+  "lever",
+  24,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Ursa Major",
+  "ok",
+  "greenhouse",
+  134,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Reliable Robotics",
+  "ok",
+  "ashby",
+  72,
+  13,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Spirit AeroSystems",
+  "ok",
+  "jibe",
+  2,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Dassault Falcon Jet",
+  "ok",
+  "ukg",
+  48,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Planet Labs",
+  "ok",
+  "greenhouse",
+  122,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Spire Global",
+  "ok",
+  "greenhouse",
+  21,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Muon Space",
+  "ok",
+  "greenhouse",
+  116,
+  6,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Albedo",
+  "ok",
+  "greenhouse",
+  12,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Starfish Space",
+  "ok",
+  "ashby",
+  15,
+  4,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Inversion Space",
+  "ok",
+  "greenhouse",
+  52,
+  4,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Northwood Space",
+  "ok",
+  "ashby",
+  71,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Portal Space Systems",
+  "ok",
+  "greenhouse",
+  23,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Outpost Space",
+  "ok",
+  "ashby",
+  12,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Electra.aero",
+  "ok",
+  "greenhouse",
+  30,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Natilus",
+  "ok",
+  "workable",
+  10,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Momentus",
+  "ok",
+  "greenhouse",
+  14,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Southwest Airlines",
+  "ok",
+  "phenom",
+  17,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Amazon Project Kuiper",
+  "ok",
+  "amazon",
+  0,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Amazon Prime Air",
+  "ok",
+  "amazon",
+  1,
+  1,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Terran Orbital",
+  "ok",
+  "greenhouse",
+  19,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Lunar Outpost",
+  "ok",
+  "bamboohr",
+  7,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Voyager Technologies",
+  "ok",
+  "greenhouse",
+  199,
+  3,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Benchmark Space Systems",
+  "ok",
+  "breezy",
+  3,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Astra",
+  "ok",
+  "ashby",
+  4,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Skyryse",
+  "ok",
+  "greenhouse",
+  25,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Merlin Labs",
+  "ok",
+  "lever",
+  0,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Pyka",
+  "ok",
+  "lever",
+  17,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Elroy Air",
+  "ok",
+  "lever",
+  6,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Wing",
+  "ok",
+  "greenhouse",
+  39,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Saronic",
+  "ok",
+  "ashby",
+  323,
+  4,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Slingshot Aerospace",
+  "ok",
+  "ashby",
+  4,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Turion Space",
+  "ok",
+  "ashby",
+  15,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Atomos Space",
+  "ok",
+  "ashby",
+  1,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Reflect Orbital",
+  "ok",
+  "ashby",
+  17,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "General Dynamics Mission Systems",
+  "ok",
+  "jibe",
+  82,
+  48,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "AST SpaceMobile",
+  "ok",
+  "greenhouse",
+  263,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Capella Space",
+  "ok",
+  "greenhouse",
+  14,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "BlackSky",
+  "ok",
+  "greenhouse",
+  31,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "HawkEye 360",
+  "ok",
+  "greenhouse",
+  36,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Astroscale US",
+  "ok",
+  "ashby",
+  0,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Gravitics",
+  "ok",
+  "greenhouse",
+  18,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Orbit Fab",
+  "ok",
+  "rippling",
+  4,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Interlune",
+  "ok",
+  "breezy",
+  5,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Karman Space & Defense",
+  "ok",
+  "greenhouse",
+  275,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Quantum Space",
+  "ok",
+  "greenhouse",
+  61,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Regent Craft",
+  "ok",
+  "ashby",
+  85,
+  12,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Whisper Aero",
+  "ok",
+  "greenhouse",
+  13,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Heart Aerospace",
+  "ok",
+  "greenhouse",
+  0,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Viasat",
+  "ok",
+  "jibe",
+  10,
+  6,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Astronics",
+  "ok",
+  "greenhouse",
+  84,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "ATI",
+  "ok",
+  "phenom",
+  209,
+  23,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Williams International",
+  "ok",
+  "ukg",
+  108,
+  1,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "ThinkOrbital",
+  "ok",
+  "ashby",
+  4,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "1X",
+  "ok",
+  "ashby",
+  130,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "ABB",
+  "ok",
+  "phenom",
+  597,
+  10,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Aeva",
+  "ok",
+  "lever",
+  47,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Agility Robotics",
+  "ok",
+  "greenhouse",
+  58,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Amazon Robotics",
+  "ok",
+  "amazon",
+  17,
+  8,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Apptronik",
+  "ok",
+  "greenhouse",
+  77,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Figure",
+  "ok",
+  "greenhouse",
+  112,
+  3,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Intuitive Surgical",
+  "ok",
+  "smartrecruiters",
+  135,
+  5,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Nuro",
+  "ok",
+  "greenhouse",
+  90,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Symbotic",
+  "ok",
+  "html",
+  135,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Teradyne",
+  "ok",
+  "successfactors",
+  247,
+  6,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Dexterity",
+  "ok",
+  "lever",
+  10,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Path Robotics",
+  "ok",
+  "greenhouse",
+  71,
+  1,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Locus Robotics",
+  "ok",
+  "greenhouse",
+  9,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Carbon Robotics",
+  "ok",
+  "ashby",
+  7,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Machina Labs",
+  "ok",
+  "ashby",
+  33,
+  1,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Hadrian",
+  "ok",
+  "ashby",
+  199,
+  1,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Neuralink",
+  "ok",
+  "greenhouse",
+  79,
+  8,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Boston Scientific",
+  "ok",
+  "successfactors",
+  247,
+  4,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Zimmer Biomet",
+  "ok",
+  "phenom",
+  388,
+  4,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Gecko Robotics",
+  "ok",
+  "ashby",
+  21,
+  1,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Formic",
+  "ok",
+  "greenhouse",
+  73,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Bright Machines",
+  "ok",
+  "lever",
+  11,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Dusty Robotics",
+  "ok",
+  "rippling",
+  2,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Serve Robotics",
+  "ok",
+  "ashby",
+  19,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Collaborative Robotics",
+  "ok",
+  "ashby",
+  11,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Built Robotics",
+  "ok",
+  "ashby",
+  7,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "TerraFirma Robotics",
+  "ok",
+  "ashby",
+  40,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Dell Technologies",
+  "ok",
+  "oracle",
+  240,
+  1,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Texas Instruments",
+  "ok",
+  "oracle",
+  339,
+  29,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Diligent Robotics",
+  "ok",
+  "greenhouse",
+  2,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Pickle Robot",
+  "ok",
+  "lever",
+  12,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Plus One Robotics",
+  "ok",
+  "bamboohr",
+  2,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Outrider",
+  "ok",
+  "greenhouse",
+  16,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Applied Intuition",
+  "ok",
+  "ashby",
+  260,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Physical Intelligence",
+  "ok",
+  "ashby",
+  43,
+  1,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Sanctuary AI",
+  "ok",
+  "ashby",
+  5,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Berkshire Grey",
+  "ok",
+  "bamboohr",
+  21,
+  1,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Exotec",
+  "ok",
+  "workable",
+  75,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Brinc",
+  "ok",
+  "ashby",
+  27,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Flock Safety",
+  "ok",
+  "ashby",
+  11,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Amazon Lab126",
+  "ok",
+  "amazon",
+  0,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "AMD",
+  "ok",
+  "jibe",
+  18,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Peloton",
+  "ok",
+  "greenhouse",
+  50,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "SharkNinja",
+  "ok",
+  "radancy",
+  61,
+  3,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Oura",
+  "ok",
+  "greenhouse",
+  107,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Whoop",
+  "ok",
+  "ashby",
+  101,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Toyota Research Institute",
+  "ok",
+  "lever",
+  53,
+  23,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "RAI Institute",
+  "ok",
+  "lever",
+  25,
+  2,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Blue River Technology",
+  "ok",
+  "greenhouse",
+  11,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Bedrock Robotics",
+  "ok",
+  "ashby",
+  63,
+  6,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Overland AI",
+  "ok",
+  "rippling",
+  70,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Field AI",
+  "ok",
+  "lever",
+  69,
+  1,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "The Bot Company",
+  "ok",
+  "ashby",
+  8,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Mytra",
+  "ok",
+  "rippling",
+  42,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Standard Bots",
+  "ok",
+  "ashby",
+  22,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Viam",
+  "ok",
+  "greenhouse",
+  9,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Nimble Robotics",
+  "ok",
+  "greenhouse",
+  31,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "RightHand Robotics",
+  "ok",
+  "breezy",
+  3,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Agtonomy",
+  "ok",
+  "lever",
+  8,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Wayve",
+  "ok",
+  "ashby",
+  142,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Pronto",
+  "ok",
+  "greenhouse",
+  39,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Keyence",
+  "ok",
+  "successfactors",
+  10,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "AGCO",
+  "ok",
+  "successfactors",
+  87,
+  4,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "BMW",
+  "ok",
+  "successfactors",
+  197,
+  24,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Bosch",
+  "ok",
+  "smartrecruiters",
+  143,
+  13,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "CNH",
+  "ok",
+  "successfactors",
+  287,
+  46,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Ford",
+  "ok",
+  "radancy",
+  60,
+  0,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Honda",
+  "ok",
+  "phenom",
+  297,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "John Deere",
+  "ok",
+  "successfactors",
+  124,
+  3,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Komatsu",
+  "ok",
+  "successfactors",
+  131,
+  4,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Lucid Motors",
+  "ok",
+  "greenhouse",
+  564,
+  8,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Oshkosh",
+  "ok",
+  "phenom",
+  509,
+  27,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "PACCAR / Peterbilt / Kenworth",
+  "ok",
+  "successfactors",
+  229,
+  29,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Rivian",
+  "ok",
+  "jibe",
+  43,
+  15,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Toyota",
+  "ok",
+  "phenom",
+  107,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Volvo Group",
+  "ok",
+  "successfactors",
+  203,
+  2,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Zoox",
+  "ok",
+  "lever",
+  259,
+  8,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Kodiak Robotics",
+  "ok",
+  "greenhouse",
+  43,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Scout Motors",
+  "ok",
+  "greenhouse",
+  193,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Slate Auto",
+  "ok",
+  "ashby",
+  1,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Divergent",
+  "ok",
+  "greenhouse",
+  152,
+  2,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Harley-Davidson",
+  "ok",
+  "successfactors",
+  34,
+  0,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Stellantis",
+  "ok",
+  "cws",
+  44,
+  3,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Motional",
+  "ok",
+  "greenhouse",
+  74,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "May Mobility",
+  "ok",
+  "greenhouse",
+  32,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Torc Robotics",
+  "ok",
+  "greenhouse",
+  43,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Stack AV",
+  "ok",
+  "greenhouse",
+  12,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Harbinger Motors",
+  "ok",
+  "greenhouse",
+  77,
+  2,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Lear",
+  "ok",
+  "successfactors",
+  84,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "ZF",
+  "ok",
+  "successfactors",
+  250,
+  10,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Dana",
+  "ok",
+  "successfactors",
+  83,
+  7,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "American Axle",
+  "ok",
+  "radancy",
+  62,
+  2,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Michelin North America",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Navistar (International)",
+  "ok",
+  "jibe",
+  24,
+  9,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Redwood Materials",
+  "ok",
+  "greenhouse",
+  102,
+  1,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "QuantumScape",
+  "ok",
+  "successfactors",
+  17,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Panasonic Energy of North America",
+  "ok",
+  "jibe",
+  26,
+  4,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Manitowoc",
+  "ok",
+  "oracle",
+  65,
+  3,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Wabtec",
+  "ok",
+  "smartrecruiters",
+  142,
+  4,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Hyliion",
+  "ok",
+  "greenhouse",
+  19,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Volvo Cars",
+  "ok",
+  "successfactors",
+  28,
+  0,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Our Next Energy",
+  "ok",
+  "ukg",
+  19,
+  0,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Sila Nanotechnologies",
+  "ok",
+  "greenhouse",
+  40,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Solid Power",
+  "ok",
+  "greenhouse",
+  7,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Group14",
+  "ok",
+  "greenhouse",
+  7,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "ChargePoint",
+  "ok",
+  "greenhouse",
+  42,
+  1,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Blue Bird",
+  "ok",
+  "ukg",
+  28,
+  1,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "BRP",
+  "ok",
+  "phenom",
+  58,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Tenneco",
+  "ok",
+  "successfactors",
+  10,
+  1,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Schaeffler",
+  "ok",
+  "successfactors",
+  288,
+  12,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Valeo",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Nexteer",
+  "ok",
+  "successfactors",
+  22,
+  7,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Garrett Motion",
+  "ok",
+  "oracle",
+  49,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Timken",
+  "ok",
+  "successfactors",
+  38,
+  1,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Gates",
+  "ok",
+  "successfactors",
+  61,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Waabi",
+  "ok",
+  "lever",
+  69,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Plus",
+  "ok",
+  "lever",
+  42,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Textron Specialized Vehicles",
+  "ok",
+  "taleo",
+  26,
+  9,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Jaguar Land Rover North America",
+  "ok",
+  "successfactors",
+  20,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Faraday Future",
+  "ok",
+  "greenhouse",
+  68,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Marelli",
+  "ok",
+  "successfactors",
+  15,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Gentherm",
+  "ok",
+  "successfactors",
+  45,
+  5,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Adient",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Factorial Energy",
+  "ok",
+  "greenhouse",
+  8,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Amprius",
+  "ok",
+  "workable",
+  19,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Gillig",
+  "ok",
+  "greenhouse",
+  0,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "New Flyer / NFI",
+  "ok",
+  "workable",
+  11,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "AMETEK",
+  "ok",
+  "successfactors",
+  250,
+  13,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Baker Hughes",
+  "ok",
+  "phenom",
+  614,
+  11,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Celestica",
+  "ok",
+  "successfactors",
+  250,
+  5,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Commonwealth Fusion Systems",
+  "ok",
+  "lever",
+  139,
+  9,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Corning",
+  "ok",
+  "successfactors",
+  250,
+  4,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Eaton",
+  "ok",
+  "eightfold",
+  156,
+  24,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Emerson / National Instruments",
+  "ok",
+  "oracle",
+  326,
+  6,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Fictiv",
+  "ok",
+  "greenhouse",
+  99,
+  0,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Flex",
+  "ok",
+  "greenhouse",
+  41,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Formlabs",
+  "ok",
+  "greenhouse",
+  280,
+  11,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Fortive",
+  "ok",
+  "oracle",
+  171,
+  4,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Hubbell",
+  "ok",
+  "successfactors",
+  185,
+  18,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Infinitum",
+  "ok",
+  "greenhouse",
+  14,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "ITW",
+  "ok",
+  "phenom",
+  602,
+  26,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "NOV",
+  "ok",
+  "oracle",
+  217,
+  3,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Re:Build Manufacturing",
+  "ok",
+  "greenhouse",
+  134,
+  2,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Schneider Electric",
+  "ok",
+  "jibe",
+  335,
+  19,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "TE Connectivity",
+  "ok",
+  "successfactors",
+  384,
+  10,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "TechnipFMC",
+  "ok",
+  "successfactors",
+  121,
+  5,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "ExxonMobil",
+  "ok",
+  "successfactors",
+  229,
+  3,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Chevron",
+  "ok",
+  "radancy",
+  60,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Phillips 66",
+  "ok",
+  "successfactors",
+  15,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Halliburton",
+  "ok",
+  "radancy",
+  60,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Helion Energy",
+  "ok",
+  "ashby",
+  58,
+  1,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "TAE Technologies",
+  "ok",
+  "ashby",
+  12,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Form Energy",
+  "ok",
+  "ashby",
+  178,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Fervo Energy",
+  "ok",
+  "greenhouse",
+  58,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Kairos Power",
+  "ok",
+  "greenhouse",
+  84,
+  5,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Radiant Industries",
+  "ok",
+  "ashby",
+  127,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Whirlpool",
+  "ok",
+  "eightfold",
+  18,
+  4,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Daikin Comfort Technologies",
+  "ok",
+  "ukg",
+  176,
+  0,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Mitsubishi Power Americas",
+  "ok",
+  "successfactors",
+  154,
+  2,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Ingersoll Rand",
+  "ok",
+  "successfactors",
+  104,
+  4,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Pentair",
+  "ok",
+  "phenom",
+  134,
+  1,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Chart Industries",
+  "ok",
+  "successfactors",
+  10,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "First Solar",
+  "ok",
+  "oracle",
+  222,
+  13,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Oklo",
+  "ok",
+  "greenhouse",
+  49,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "TerraPower",
+  "ok",
+  "greenhouse",
+  103,
+  5,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Westinghouse",
+  "ok",
+  "successfactors",
+  250,
+  13,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "BWX Technologies",
+  "ok",
+  "successfactors",
+  129,
+  10,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Zap Energy",
+  "ok",
+  "rippling",
+  23,
+  0,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Thea Energy",
+  "ok",
+  "greenhouse",
+  6,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Pacific Fusion",
+  "ok",
+  "greenhouse",
+  47,
+  6,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Antora Energy",
+  "ok",
+  "greenhouse",
+  47,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Oceaneering",
+  "ok",
+  "oracle",
+  187,
+  10,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Bechtel",
+  "ok",
+  "phenom",
+  601,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Oncor",
+  "ok",
+  "ukg",
+  6,
+  2,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "CenterPoint Energy",
+  "ok",
+  "successfactors",
+  13,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "NextEra Energy",
+  "ok",
+  "successfactors",
+  156,
+  19,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "NASA JPL",
+  "ok",
+  "phenom",
+  142,
+  1,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Johns Hopkins APL",
+  "ok",
+  "jibe",
+  113,
+  26,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "MIT Lincoln Laboratory",
+  "ok",
+  "successfactors",
+  250,
+  28,
+  "cache"
+ ],
+ [
+  "Semiconductor equipment",
+  "Applied Materials",
+  "ok",
+  "radancy",
+  60,
+  0,
+  "config"
+ ],
+ [
+  "Semiconductor equipment",
+  "Lam Research",
+  "ok",
+  "eightfold",
+  34,
+  5,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Firefly Aerospace",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Wisk Aero",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Axiom Space",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "GE Aerospace",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "RTX (Collins, Pratt & Whitney, Raytheon)",
   "blocked",
   "workday",
   0,
