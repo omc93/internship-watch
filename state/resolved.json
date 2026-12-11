@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686155,
-  "last_ok": 1797021456,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797022726,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -1688,9 +1688,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4161115,
-  "last_ok": 1797021456,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797022726,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -3552,9 +3552,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686584,
-  "last_ok": 1797021456,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797022726,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1053,
