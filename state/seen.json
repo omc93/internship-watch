@@ -608,11 +608,11 @@
    },
    "JR00049918": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Pinetops, North Carolina, United States of America",
     "posted_first": "2026-11-09",
     "posted_raw": "2026-12-08T00:00:00.000+0000",
-    "redated_seen": "2026-12-10",
+    "redated_seen": "2026-12-11",
     "title": "Environmental Specialist Intern- Summer 2027"
    },
    "JR00049932": {
@@ -21111,7 +21111,7 @@
      "/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Cedar Park, TX",
     "posted_raw": "Posted 3 Days Ago",
     "title": "Internship - Software Engineering - Summer 2027"
@@ -21231,10 +21231,10 @@
      "/job/Cedar-Park-TX/Internship---Assembly--Integration----Test--Spacecraft----Summer-2027_JR100503"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Internship - Assembly, Integration, & Test (Spacecraft) - Summer 2027"
    },
    "JR100504": {
@@ -21253,7 +21253,7 @@
      "/job/Cedar-Park-TX/Internship---Supply-Chain---Summer-2027_JR100505"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Cedar Park, TX",
     "posted_raw": "Posted 3 Days Ago",
     "title": "Internship - Supply Chain - Summer 2027"
@@ -21263,7 +21263,7 @@
      "/job/Cedar-Park-TX/Internship---Accounting---Summer-2027_JR100506"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Cedar Park, TX",
     "posted_raw": "Posted 3 Days Ago",
     "title": "Internship - Accounting - Summer 2027"
@@ -23173,6 +23173,16 @@
     "last_seen": "2026-11-16",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova Power Conversion & Storage Engineering Intern/Co-Op - Summer 2027"
+   },
+   "R5049907": {
+    "aliases": [
+     "/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2"
+    ],
+    "first_seen": "2026-12-11 01:38 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
+    "title": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027"
    },
    "R5049954": {
     "aliases": [
@@ -27756,7 +27766,7 @@
     "last_seen": "2026-12-11",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-11",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -40101,6 +40111,16 @@
     "posted_raw": "Posted 7 Days Ago",
     "title": "PhD Research Intern, User Simulation and Advanced Synthetic Data Generation - Summer 2027"
    },
+   "JR2030956": {
+    "aliases": [
+     "/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956"
+    ],
+    "first_seen": "2026-12-11 01:38 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "US, CA, Santa Clara",
+    "posted_raw": "Posted Today",
+    "title": "Research Intern, AI Agent Evaluation and Generation - Summer 2027"
+   },
    "JR2031027": {
     "aliases": [
      "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027"
@@ -45768,6 +45788,15 @@
    "planetlabs"
   ],
   "ids": {
+   "8448489": {
+    "first_seen": "2026-12-11 01:38 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10T20:14:30-05:00",
+    "title": "Intern, Software Engineer - Enterprise AI",
+    "updated_raw": "2026-12-10T20:14:30-05:00"
+   },
    "8458229": {
     "first_seen": "2026-12-08 23:32 UTC",
     "last_seen": "2026-12-11",
