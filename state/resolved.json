@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1796996984,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797003365,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1037,
@@ -4912,9 +4912,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1797001784,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797003365,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
