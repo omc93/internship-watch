@@ -704,9 +704,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.210533,
-  "last_ok": 1797014761,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797017235,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -932,9 +932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.542634,
-  "last_ok": 1797014761,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797017235,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -2586,9 +2586,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968671,
-  "last_ok": 1797014761,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797017235,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1050,
@@ -2988,9 +2988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686997,
-  "last_ok": 1797014761,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797017235,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1043,
