@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 357 of 536 companies (5 more waiting out a rate limit)
+Working: 358 of 536 companies (4 more waiting out a rate limit)
 
-
-## New this run
-
-- **Teradyne**: [Digital Design Engineering Intern, Summer 2027, (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Digital-Design-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457942600/) North Reading, MA
 
 ## Aerospace, space & defense
 
@@ -493,7 +489,7 @@ Working: 357 of 536 companies (5 more waiting out a rate limit)
 | Collaborative Robotics | ✅ ok | ashby | 0 | config |
 | Built Robotics | ✅ ok | ashby | 0 | cache |
 | TerraFirma Robotics | ✅ ok | ashby | 0 | config |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 29 | config |
 | Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
