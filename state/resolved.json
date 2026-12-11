@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687462,
-  "last_ok": 1797008189,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797011565,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -1581,9 +1581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9688299,
-  "last_ok": 1797008189,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797011565,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 1040,
@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795249012.7152379,
-  "last_ok": 1797008189,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797011565,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1040,
@@ -3862,9 +3862,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1797007477,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797011565,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -3929,9 +3929,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687133,
-  "last_ok": 1797008189,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797011565,
+  "note": "config",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 1047,
