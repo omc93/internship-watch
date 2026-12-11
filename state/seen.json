@@ -7516,7 +7516,8 @@
     "loc": "Spartanburg, SC, USA,",
     "posted_first": "2026-12-07",
     "posted_raw": "12/7/26",
-    "title": "Packaging Planning Intern"
+    "title": "Packaging Planning Intern (Summer 2027)",
+    "updated_seen": "2026-12-11"
    },
    "200221": {
     "first_seen": "2026-12-07 15:48 UTC",
@@ -23145,7 +23146,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-11",
     "loc": "Barueri",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "GoldSeal Operations Intern"
    },
    "R4048759": {
@@ -24699,6 +24700,27 @@
     "loc": "Waukesha, WI - USA",
     "posted_raw": "Posted 30 Days Ago",
     "title": "Intern Human Resources Shared Services"
+   },
+   "JR19046": {
+    "aliases": [
+     "/job/Trenton-SC---USA/Operations-Engineering-Intern_JR19046"
+    ],
+    "first_seen": "2026-12-11 18:14 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Trenton, SC - USA",
+    "posted_first": "2026-12-11",
+    "posted_raw": "Posted Today",
+    "title": "Operations Engineering Intern"
+   },
+   "JR19048": {
+    "aliases": [
+     "/job/Trenton-SC---USA/Operations-Intern_JR19048-1"
+    ],
+    "first_seen": "2026-12-11 18:14 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Trenton, SC - USA",
+    "posted_raw": "Posted Today",
+    "title": "Operations Intern"
    }
   },
   "seeded": true
@@ -27346,6 +27368,11 @@
     "last_seen": "2026-12-04",
     "title": "Computational Geoscience Internship"
    },
+   "https://careers.halliburton.com/job/abingdon/geoscience-internship-ai-machine-learning/543/104479078304": {
+    "first_seen": "2026-12-11 18:14 UTC",
+    "last_seen": "2026-12-11",
+    "title": "Geoscience Internship (AI, Machine Learning )"
+   },
    "https://careers.halliburton.com/job/khobar/a427-esg-intern/543/103108297696": {
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-11-16",
@@ -27919,7 +27946,7 @@
     "last_seen": "2026-12-11",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-11",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -49401,7 +49428,17 @@
    "greenhouse",
    "redwoodmaterials"
   ],
-  "ids": {},
+  "ids": {
+   "6285969004": {
+    "first_seen": "2026-12-11 18:14 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "San Francisco, California, United States",
+    "posted_first": "2026-12-11",
+    "posted_raw": "2026-12-11T12:51:52-05:00",
+    "title": "Power Systems Intern",
+    "updated_raw": "2026-12-11T12:51:52-05:00"
+   }
+  },
   "seeded": true
  },
  "Reflect Orbital": {
@@ -55944,8 +55981,9 @@
    },
    "156164": {
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-11-11",
-    "posted_raw": "9/11/26",
+    "last_seen": "2026-12-11",
+    "posted_first": "2026-12-11",
+    "posted_raw": "12/11/26",
     "title": "Product Marketing Intern"
    },
    "156168": {
@@ -58389,7 +58427,7 @@
      "/job/Bloomington-MN/Technical-Writer-Intern---The-Toro-Company_JR17013"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Technical Writer Intern - The Toro Company"
@@ -58399,7 +58437,7 @@
      "/job/Bloomington-MN/Mechatronics-Engineering-Co-Op_JR17153"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechatronics Engineering Co-Op"
@@ -58439,7 +58477,7 @@
      "/job/Bloomington-MN/Spatial-Data-R-D-Intern---The-Toro-Company_JR17187"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Spatial Data R&D Intern - The Toro Company"
@@ -58449,7 +58487,7 @@
      "/job/Iron-Mountain-MI/EHS-Intern---BOSS-Snowplow_JR17203"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Iron Mountain, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "EHS Intern - BOSS Snowplow"
@@ -58459,7 +58497,7 @@
      "/job/Perry-OK/Video-and-Interactive-Training-Production-Intern---Ditch-Witch_JR17214"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Perry, OK",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Video and Interactive Training Production Intern - Ditch Witch"
@@ -58469,7 +58507,7 @@
      "/job/Bloomington-MN/Technical-Writer-Intern---The-Toro-Company_JR17379"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Technical Writer Intern - The Toro Company"
@@ -58479,9 +58517,9 @@
      "/job/Lake-Mills-WI/Mechanical-Engineering-Intern---HammerHead_JR17392"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Lake Mills, WI",
-    "posted_raw": "Posted 28 Days Ago",
+    "posted_raw": "Posted 29 Days Ago",
     "title": "Mechanical Engineering Intern - HammerHead"
    },
    "JR17543": {
@@ -58499,7 +58537,7 @@
      "/job/Bloomington-MN/Electronics-Technician-Intern---The-Toro-Company_JR17552"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Electronics Technician Intern - The Toro Company"
@@ -58519,7 +58557,7 @@
      "/job/Tomah-WI/Operations-Management-Intern---The-Toro-Company_JR17598"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Tomah, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Operations Management Intern - The Toro Company"
@@ -58529,7 +58567,7 @@
      "/job/Perry-OK/IT-Business-Analyst-Intern---Ditch-Witch_JR17608"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Perry, OK",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Business Analyst Intern - Ditch Witch"
@@ -58539,7 +58577,7 @@
      "/job/Bloomington-MN/IBP-ISC-Data-Management-Intern---The-Toro-Company_JR17609"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IBP ISC Data Management Intern - The Toro Company"
@@ -58549,7 +58587,7 @@
      "/job/Lake-Mills-WI/Manufacturing-Engineering-Intern---HammerHead_JR17635"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Lake Mills, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineering Intern - HammerHead"
@@ -58570,7 +58608,7 @@
      "/job/Bloomington-MN/Social-Community-Intern---The-Toro-Company_JR17639"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Social Community Intern - The Toro Company"
@@ -58580,7 +58618,7 @@
      "/job/Bloomington-MN/Marketing-Intern--Mass-Retail---The-Toro-Company_JR17701"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Marketing Intern, Mass Retail - The Toro Company"
@@ -58590,7 +58628,7 @@
      "/job/Beatrice-NE/Manufacturing-Engineer-Intern---Exmark_JR17707"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Beatrice, NE",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineer Intern - Exmark"
@@ -58600,7 +58638,7 @@
      "/job/Bloomington-MN/Information-Technology-Unified-Communications-Intern---The-Toro-Company_JR17713"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Information Technology Unified Communications Intern - The Toro Company"
@@ -58610,7 +58648,7 @@
      "/job/Bloomington-MN/Parts-Business-Operations---Marketing-Intern---The-Toro-Company_JR17726"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Parts Business Operations & Marketing Intern - The Toro Company"
@@ -58630,9 +58668,9 @@
      "/job/Bloomington-MN/Advanced-Manufacturing-Engineering-Intern---The-Toro-Company_JR17845"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Advanced Manufacturing Engineering Intern - The Toro Company"
    },
    "JR17931": {
@@ -60999,6 +61037,15 @@
     "posted_raw": "2026-11-13T14:45:15-05:00",
     "title": "2027 Summer Ballistics Analyst Intern",
     "updated_raw": "2026-11-19T14:12:32-05:00"
+   },
+   "4763137005": {
+    "first_seen": "2026-12-11 18:14 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Berthoud, Colorado",
+    "posted_first": "2026-12-11",
+    "posted_raw": "2026-12-11T12:19:22-05:00",
+    "title": "2027 Summer Accounting Intern",
+    "updated_raw": "2026-12-11T12:19:22-05:00"
    }
   },
   "seeded": true
