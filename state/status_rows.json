@@ -1595,11 +1595,11 @@
  [
   "Aerospace, space & defense",
   "Airbus",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  120,
+  1,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2945,11 +2945,11 @@
  [
   "Robotics & autonomous vehicles",
   "Baxter",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  3,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2990,11 +2990,11 @@
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3080,11 +3080,11 @@
  [
   "Robotics & autonomous vehicles",
   "Fox Factory",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3611,11 +3611,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Michelin North America",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4106,11 +4106,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Vernova",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  160,
+  3,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4178,11 +4178,11 @@
  [
   "Industrial equipment & manufacturing",
   "Stanley Black & Decker",
-  "blocked",
+  "ok",
   "workday",
+  57,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4340,11 +4340,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Appliances",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4358,20 +4358,20 @@
  [
   "Industrial equipment & manufacturing",
   "Dow",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "Samsung (US)",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4592,11 +4592,11 @@
  [
   "Industrial equipment & manufacturing",
   "Vistra",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4781,11 +4781,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Goodyear",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
