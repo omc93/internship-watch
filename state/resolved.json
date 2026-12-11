@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9685938,
-  "last_ok": 1796971631,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1009,
@@ -221,9 +221,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.968752,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -793,9 +793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111747,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686854,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1033,
@@ -1167,9 +1167,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686286,
-  "last_ok": 1796971631,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1421,9 +1421,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111654,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 1009,
@@ -1683,9 +1683,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4161115,
-  "last_ok": 1796972517,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -1877,9 +1877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687548,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2193,9 +2193,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687068,
-  "last_ok": 1796971631,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -3547,9 +3547,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686584,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1030,
@@ -3902,9 +3902,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4476,9 +4476,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9709806,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "cache",
+  "status": "ok"
  },
  "Toyota": {
   "ats": [
@@ -4935,9 +4935,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9697075,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
@@ -4946,9 +4946,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9695826,
-  "last_ok": 1796972430,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796974497,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
