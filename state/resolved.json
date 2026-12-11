@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686823,
-  "last_ok": 1797021456,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797024805,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -3276,9 +3276,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796449359.6765459,
-  "last_ok": 1797021456,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797024805,
+  "note": "cache",
+  "status": "ok"
  },
  "Pacific Fusion": {
   "ats": [
