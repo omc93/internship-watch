@@ -8023,6 +8023,12 @@
     "last_seen": "2026-12-11",
     "posted_first": "2026-12-10",
     "title": "Computational Multiphysics Research Engineering Intern"
+   },
+   "1458139100": {
+    "first_seen": "2026-12-11 23:33 UTC",
+    "last_seen": "2026-12-11",
+    "posted_first": "2026-12-11",
+    "title": "Intern, Facilities Engineer"
    }
   },
   "seeded": true
@@ -13127,6 +13133,12 @@
     "last_seen": "2026-12-09",
     "posted_first": "2026-12-04",
     "title": "Design Assurance Engineer Intern"
+   },
+   "1458134700": {
+    "first_seen": "2026-12-11 23:33 UTC",
+    "last_seen": "2026-12-11",
+    "posted_first": "2026-12-11",
+    "title": "Product Performance Engineering Intern/Co-op"
    }
   },
   "seeded": true
@@ -22716,10 +22728,10 @@
      "/job/Evendale/US-Communications-Intern---Summer-2027_R5039319-1"
     ],
     "first_seen": "2026-11-30 17:14 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "loc": "Evendale",
     "posted_first": "2026-11-30",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "US Communications Intern - Summer 2027"
    },
    "R5040302": {
@@ -22753,7 +22765,7 @@
      "/job/Hooksett/Environmental-Health-Safety-Intern---Hooksett--NH---Summer-2027_R5041385-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "loc": "Hooksett",
     "posted_first": "2026-10-13",
     "posted_raw": "Posted 30+ Days Ago",
@@ -22844,9 +22856,9 @@
      "/job/Subang/Intern---Quality-Control_R5042513-2"
     ],
     "first_seen": "2026-11-20 05:14 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "loc": "Subang",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Intern - Quality Control"
    },
    "R5042754": {
@@ -22907,10 +22919,10 @@
      "/job/Bohemia/Digital-Systems-Engineering-Intern---Bohemia--NY---Summer-2027_R5042961-1"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "loc": "Bohemia",
     "posted_first": "2026-11-13",
-    "posted_raw": "Posted 26 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Digital Systems Engineering Intern - Bohemia, NY - Summer 2027"
    },
    "R5043004": {
@@ -22918,10 +22930,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Controls---Optimization-Internship--2027_R5043004-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "loc": "Niskayuna",
     "posted_first": "2026-11-17",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "GE Aerospace Research - Controls & Optimization Internship, 2027"
    },
    "R5043209": {
@@ -22939,10 +22951,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Composites-Internship--2027_R5043408"
     ],
     "first_seen": "2026-11-17 20:54 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "loc": "Niskayuna",
     "posted_first": "2026-11-17",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "GE Aerospace Research - Composites Internship, 2027"
    },
    "R5043479": {
@@ -22992,10 +23004,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1"
     ],
     "first_seen": "2026-12-01 17:34 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "loc": "Niskayuna",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "GE Aerospace Research - 2027 Internship: Enterprise Optimization"
    },
    "R5044049": {
@@ -24475,12 +24487,13 @@
    },
    "R5060591": {
     "aliases": [
-     "/job/Findlay-Township/GE-Vernova-PCS-Sourcing---Procurement-Internship---Spring-2027_R5060591-2"
+     "/job/Findlay-Township/GE-Vernova-PCS-Sourcing---Procurement-Internship---Spring-2027_R5060591-2",
+     "/job/Remote/GE-Vernova-PCS-Sourcing---Procurement-Internship---Spring-2027_R5060591-2"
     ],
     "first_seen": "2026-12-01 18:34 UTC",
-    "last_seen": "2026-12-08",
-    "loc": "Findlay Township",
-    "posted_raw": "Posted 6 Days Ago",
+    "last_seen": "2026-12-11",
+    "loc": "Remote",
+    "posted_raw": "Posted Today",
     "title": "GE Vernova PCS Sourcing & Procurement Internship - Spring 2027"
    },
    "R5060866": {
@@ -28084,7 +28097,7 @@
     "last_seen": "2026-12-11",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-11",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
