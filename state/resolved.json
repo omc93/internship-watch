@@ -3547,9 +3547,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686584,
-  "last_ok": 1796993432,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796995222,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1040,
@@ -3698,9 +3698,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6079102,
-  "last_ok": 1796990550,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796995222,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1019,
