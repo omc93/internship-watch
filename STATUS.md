@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 359 of 536 companies (3 more waiting out a rate limit)
+Working: 362 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -597,7 +597,7 @@ Working: 359 of 536 companies (3 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Stryker | ✅ ok | workday | 0 | config |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Abbott | ✅ ok | workday | 1 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
@@ -619,7 +619,7 @@ Working: 359 of 536 companies (3 more waiting out a rate limit)
 |---|---|---|---|---|
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | GE Appliances | ✅ ok | workday | 0 | cache |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Toro | ✅ ok | workday | 9 | cache |
 | Plug Power | ✅ ok | workday | 0 | cache |
 
@@ -639,7 +639,7 @@ Working: 359 of 536 companies (3 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
