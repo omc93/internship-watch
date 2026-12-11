@@ -1729,7 +1729,7 @@
      "/job/Plymouth-MI/Purchasing-Intern_R-28958"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Purchasing Intern"
@@ -1739,7 +1739,7 @@
      "/job/Plymouth-MI/IT-Intern_R-29354"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Intern"
@@ -1759,7 +1759,7 @@
      "/job/Plymouth-MI/Supply-Chain-Intern_R-29400-1"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Supply Chain Intern"
@@ -1772,7 +1772,7 @@
     "last_seen": "2026-12-11",
     "loc": "Plymouth, MI",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Engineering Intern"
    },
    "R-29447": {
@@ -1780,7 +1780,7 @@
      "/job/Plymouth-MI/Trim-Engineering-Intern_R-29447"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Trim Engineering Intern"
@@ -1790,7 +1790,7 @@
      "/job/Plymouth-MI/IT-Intern_R-29529"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Intern"
@@ -1800,7 +1800,7 @@
      "/job/Plymouth-MI/Lean-Manufacturing-Intern_R-29531"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Lean Manufacturing Intern"
@@ -1810,7 +1810,7 @@
      "/job/Plymouth-MI/Manufacturing-Intern_R-29532"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Intern"
@@ -7469,6 +7469,14 @@
     "posted_first": "2026-12-07",
     "posted_raw": "12/7/26",
     "title": "IT Innovation & Research Intern (Summer 2027)"
+   },
+   "200115": {
+    "first_seen": "2026-12-11 17:39 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-11",
+    "posted_raw": "12/11/26",
+    "title": "Recruiting Intern (Summer 2027)"
    },
    "200120": {
     "first_seen": "2026-12-08 20:00 UTC",
@@ -17289,6 +17297,16 @@
     "posted_raw": "Posted Yesterday",
     "title": "Quality Intern"
    },
+   "JR103072": {
+    "aliases": [
+     "/job/Lynnwood-Washington/Marketing---Communications-Intern_JR103072"
+    ],
+    "first_seen": "2026-12-11 17:39 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Lynnwood, Washington",
+    "posted_raw": "Posted Today",
+    "title": "Marketing & Communications Intern"
+   },
    "JR103098": {
     "aliases": [
      "/job/Lynnwood-Washington/Supplier-Quality-Intern_JR103098"
@@ -22884,11 +22902,21 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1"
     ],
     "first_seen": "2026-12-02 14:32 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "loc": "Niskayuna",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "GE Aerospace Research - 2027 Internship: Electric Machines and Systems"
+   },
+   "R5044534": {
+    "aliases": [
+     "/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1"
+    ],
+    "first_seen": "2026-12-11 17:39 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Niskayuna",
+    "posted_raw": "Posted Today",
+    "title": "GE Aerospace Research - 2027 Internship: Power Controls & Systems"
    }
   },
   "seeded": true
@@ -28683,6 +28711,14 @@
     "posted_first": "2026-12-03",
     "posted_raw": "2026-12-03",
     "title": "Manufacturing Engineering Intern"
+   },
+   "121076": {
+    "first_seen": "2026-12-11 17:39 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Dover, NJ, United States",
+    "posted_first": "2026-12-11",
+    "posted_raw": "2026-12-11",
+    "title": "2026 Winter Intern – Accounting"
    }
   },
   "seeded": true
@@ -37475,9 +37511,9 @@
      "/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "loc": "San Jose, CA",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Intern – CMBU Product Management"
    },
    "JR115942": {
@@ -50864,6 +50900,15 @@
     "posted_raw": "2026-12-01T17:33:27-05:00",
     "title": "RF Design Intern",
     "updated_raw": "2026-12-01T17:33:27-05:00"
+   },
+   "8232634003": {
+    "first_seen": "2026-12-11 17:39 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Long Beach, CA",
+    "posted_first": "2026-12-11",
+    "posted_raw": "2026-12-11T12:04:34-05:00",
+    "title": "Flight Software Intern Summer 2027",
+    "updated_raw": "2026-12-11T12:04:34-05:00"
    }
   },
   "seeded": true
