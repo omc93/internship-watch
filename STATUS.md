@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 359 of 536 companies (2 more waiting out a rate limit)
+Working: 361 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -227,7 +227,7 @@ Working: 359 of 536 companies (2 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 1 | cache |
 
 ## Aerospace, space & defense
 
@@ -644,7 +644,7 @@ Working: 359 of 536 companies (2 more waiting out a rate limit)
 |---|---|---|---|---|
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 
