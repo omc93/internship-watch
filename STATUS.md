@@ -3,10 +3,6 @@
 Working: 359 of 536 companies (2 more waiting out a rate limit)
 
 
-## New this run
-
-- **HP**: [Intern - Personal Systems Trends & CMF](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770-1) Palo Alto, California, United States of America
-
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
