@@ -18815,8 +18815,13 @@
   "seeded": false
  },
  "Dusty Robotics": {
+  "fp": [
+   3,
+   "rippling",
+   "dusty-robotics-inc"
+  ],
   "ids": {},
-  "seeded": false
+  "seeded": true
  },
  "Dyson": {
   "fp": [
@@ -58824,6 +58829,14 @@
     "posted_first": "2026-10-29",
     "posted_raw": "1793302356586",
     "title": "Human Interactive Driving Research Intern, World Models"
+   },
+   "84e8a9b2-9835-4e89-ab1a-f7915341237e": {
+    "first_seen": "2026-12-11 15:35 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Los Altos, CA",
+    "posted_first": "2026-12-11",
+    "posted_raw": "1797001853433",
+    "title": "Human-Centered AI Research Intern, Human Computer Interaction"
    },
    "86e6a285-bb0a-4e84-8bf9-bd498d45c33d": {
     "first_seen": "2026-11-14 15:23 UTC",
