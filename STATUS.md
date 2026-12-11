@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 350 of 536 companies (9 more waiting out a rate limit)
+Working: 352 of 536 companies (7 more waiting out a rate limit)
 
-
-## New this run
-
-- **Navistar (International)**: [Validation Intern](https://careers.navistar.com/jobs/62124) New Carlisle, Indiana, United States
 
 ## Aerospace, space & defense
 
@@ -259,7 +255,7 @@ Working: 350 of 536 companies (9 more waiting out a rate limit)
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 1 | config |
 | HP | ✅ ok | workday | 2 | config |
 | Sonos | ✅ ok | workday | 0 | config |
@@ -305,7 +301,7 @@ Working: 350 of 536 companies (9 more waiting out a rate limit)
 | Carrier | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Intel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 3 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
