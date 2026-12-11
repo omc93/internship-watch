@@ -23128,6 +23128,16 @@
     "posted_raw": "Posted Today",
     "title": "Field Engineer Intern"
    },
+   "R5034250": {
+    "aliases": [
+     "/job/Noida/Sales-Intern_R5034250-1"
+    ],
+    "first_seen": "2026-12-11 08:43 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Noida",
+    "posted_raw": "Posted Today",
+    "title": "Sales Intern"
+   },
    "R5048156": {
     "aliases": [
      "/job/Lagos/Customer-Support-Engineering-Intern---ECGIP_R5048156-2"
@@ -39971,7 +39981,7 @@
     "first_seen": "2026-12-09 15:04 UTC",
     "last_seen": "2026-12-11",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Global Marketing MBA Intern, Campaign and Partner Marketing - Summer 2027"
    },
    "JR2030365": {
@@ -40135,7 +40145,7 @@
     "first_seen": "2026-12-11 01:38 UTC",
     "last_seen": "2026-12-11",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Research Intern, AI Agent Evaluation and Generation - Summer 2027"
    },
    "JR2031027": {
@@ -40146,7 +40156,7 @@
     "last_seen": "2026-12-11",
     "loc": "2 Locations",
     "posted_first": "2026-12-09",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Mixed Signal Design Engineer (RDSS Intern)"
    },
    "JR2031053": {
@@ -40157,7 +40167,7 @@
     "last_seen": "2026-12-11",
     "loc": "2 Locations",
     "posted_first": "2026-12-10",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Deep Learning Algorithm Engineering Intern - 2027"
    },
    "JR2031238": {
@@ -40167,7 +40177,7 @@
     "first_seen": "2026-12-10 21:03 UTC",
     "last_seen": "2026-12-11",
     "loc": "US, CA, Santa Clara",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Segment Sales Intern, NVIDIA Cloud Partner - Summer 2027"
    }
   },
@@ -41894,7 +41904,7 @@
     "first_seen": "2026-11-23 16:56 UTC",
     "last_seen": "2026-12-11",
     "loc": "United States-Maryland-Linthicum",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Software Engineer Intern - Linthicum Maryland"
    },
    "R10249196": {
@@ -41904,7 +41914,7 @@
     "first_seen": "2026-12-02 17:35 UTC",
     "last_seen": "2026-12-11",
     "loc": "United States-Florida-Tampa",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Cyber Systems Engineer Intern-Tampa FL"
    },
    "R10249471": {
@@ -42588,7 +42598,7 @@
     "first_seen": "2026-11-25 00:46 UTC",
     "last_seen": "2026-12-11",
     "loc": "United States-Maryland-Linthicum",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Human Resources Intern - Linthicum MD",
     "updated_seen": "2026-12-10"
    },
@@ -42933,7 +42943,7 @@
     "last_seen": "2026-12-11",
     "loc": "United States-Florida-Apopka",
     "posted_first": "2026-12-10",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 H/W Mechanical Engineering Intern – Apopka FL"
    },
    "R10263120": {
@@ -42944,7 +42954,7 @@
     "last_seen": "2026-12-11",
     "loc": "United States-Florida-Apopka",
     "posted_first": "2026-12-10",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 H/W Electronics Engineering Intern – Apopka FL"
    },
    "R10263128": {
@@ -42955,7 +42965,7 @@
     "last_seen": "2026-12-11",
     "loc": "United States-Florida-Apopka",
     "posted_first": "2026-12-10",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Systems Engineering Intern – Apopka FL"
    },
    "R10263213": {
@@ -52481,7 +52491,7 @@
     "first_seen": "2026-12-09 10:17 UTC",
     "last_seen": "2026-12-11",
     "loc": "Texas - Houston - One Thousand Main",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Meteorology Intern"
    },
    "R216237": {
@@ -52501,7 +52511,7 @@
     "first_seen": "2026-12-08 04:16 UTC",
     "last_seen": "2026-12-11",
     "loc": "Kuala Lumpur - Menara Shell",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Vehicle Care Business Intern"
    }
   },
