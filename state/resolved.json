@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686155,
-  "last_ok": 1796956662,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -955,9 +955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687343,
-  "last_ok": 1796954982,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1061,9 +1061,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687314,
-  "last_ok": 1796954982,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1330,9 +1330,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1796954982,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1002,
@@ -1694,9 +1694,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111373,
-  "last_ok": 1796955326,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1877,9 +1877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687548,
-  "last_ok": 1796954982,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2411,9 +2411,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.440703,
-  "last_ok": 1796956707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -3733,9 +3733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.878619,
-  "last_ok": 1796954982,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -3857,9 +3857,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.69267,
-  "last_ok": 1796955326,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4739,9 +4739,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111607,
-  "last_ok": 1796954982,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "cache",
+  "status": "ok"
  },
  "Volkswagen": {
   "fails": 1026,
@@ -4946,9 +4946,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9695826,
-  "last_ok": 1796954982,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1796959782,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
