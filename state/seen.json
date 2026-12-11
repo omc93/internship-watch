@@ -7786,6 +7786,14 @@
     "posted_raw": "12/7/26",
     "title": "Process Quality Intern(Summer 2027)"
    },
+   "202471": {
+    "first_seen": "2026-12-11 18:46 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-11",
+    "posted_raw": "12/11/26",
+    "title": "Launch Planning and Steering Co-op (Summer 2027)"
+   },
    "202497": {
     "first_seen": "2026-12-03 13:29 UTC",
     "last_seen": "2026-12-11",
@@ -22343,6 +22351,15 @@
     "posted_raw": "2026-12-10T10:49:10-05:00",
     "title": "Marketing Events Logistics Intern (Winter/Spring 2027)",
     "updated_raw": "2026-12-10T10:49:50-05:00"
+   },
+   "8474744": {
+    "first_seen": "2026-12-11 18:46 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Somerville, MA",
+    "posted_first": "2026-12-11",
+    "posted_raw": "2026-12-11T13:15:07-05:00",
+    "title": "Industrial Design Intern (Summer 2027)",
+    "updated_raw": "2026-12-11T13:15:07-05:00"
    }
   },
   "seeded": true
@@ -27946,7 +27963,7 @@
     "last_seen": "2026-12-11",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-11",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -28746,6 +28763,14 @@
     "posted_first": "2026-12-11",
     "posted_raw": "2026-12-11",
     "title": "2026 Winter Intern – Accounting"
+   },
+   "121081": {
+    "first_seen": "2026-12-11 18:46 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Cleveland, OH, United States",
+    "posted_first": "2026-12-11",
+    "posted_raw": "2026-12-11",
+    "title": "Human Resource Intern"
    }
   },
   "seeded": true
@@ -38377,7 +38402,7 @@
     "first_seen": "2026-12-07 21:16 UTC",
     "last_seen": "2026-12-11",
     "loc": "Tewkesbury, GBR",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Systems Engineering Intern"
    },
    "R-26-21775": {
@@ -38387,7 +38412,7 @@
     "first_seen": "2026-12-07 20:40 UTC",
     "last_seen": "2026-12-11",
     "loc": "Tewkesbury, GBR",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Electrical Engineering Intern"
    },
    "R-26-21781": {
@@ -58722,6 +58747,16 @@
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Logistics and Order Services Intern - The Toro Company"
+   },
+   "JR18069": {
+    "aliases": [
+     "/job/Lake-Mills-WI/Digital-Marketing-Intern---HammerHead_JR18069"
+    ],
+    "first_seen": "2026-12-11 18:46 UTC",
+    "last_seen": "2026-12-11",
+    "loc": "Lake Mills, WI",
+    "posted_raw": "Posted Today",
+    "title": "Digital Marketing Intern - HammerHead"
    }
   },
   "seeded": true
