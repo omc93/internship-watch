@@ -4205,11 +4205,11 @@
  [
   "Robotics & autonomous vehicles",
   "Stryker",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4286,11 +4286,11 @@
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4394,11 +4394,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Nissan",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4628,11 +4628,11 @@
  [
   "Industrial equipment & manufacturing",
   "Micron",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
