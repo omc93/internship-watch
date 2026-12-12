@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 357 of 536 companies (5 more waiting out a rate limit)
+Working: 360 of 536 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -235,7 +235,7 @@ Working: 357 of 536 companies (5 more waiting out a rate limit)
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 0 | found on careers page |
 | Bloom Energy | ✅ ok | workday | 25 | config |
-| Plug Power | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Plug Power | ✅ ok | workday | 0 | cache |
 | Hexcel | ✅ ok | workday | 1 | cache |
 
 ## Aerospace, space & defense
@@ -244,7 +244,7 @@ Working: 357 of 536 companies (5 more waiting out a rate limit)
 |---|---|---|---|---|
 | Draper | ✅ ok | workday | 1 | config |
 | AeroVironment | ✅ ok | workday | 1 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
@@ -626,7 +626,7 @@ Working: 357 of 536 companies (5 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Xylem | ✅ ok | workday | 0 | cache |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
