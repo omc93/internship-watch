@@ -180,11 +180,11 @@
    "workday",
    "https://ag.wd3.myworkdayjobs.com/Airbus"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797068973.8283892,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797071149,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1054,
@@ -2834,11 +2834,11 @@
    "workday",
    "https://michelinhr.wd3.myworkdayjobs.com/Michelin"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797056396,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797071149,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
