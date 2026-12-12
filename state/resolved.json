@@ -532,9 +532,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8322046,
-  "last_ok": 1797089719,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797092145,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290467,
-  "last_ok": 1797089719,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797092145,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1088,
@@ -1688,9 +1688,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578642,
-  "last_ok": 1797089719,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797092145,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -4007,9 +4007,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573368,
-  "last_ok": 1797089719,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797092145,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4923,9 +4923,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828401,
-  "last_ok": 1797089719,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797092145,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1078,
