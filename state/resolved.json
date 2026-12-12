@@ -2427,9 +2427,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796459071.2111678,
-  "last_ok": 1797046196,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797048605,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 1068,
@@ -3907,9 +3907,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795252740.8787549,
-  "last_ok": 1797046196,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797048605,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4923,9 +4923,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686668,
-  "last_ok": 1797046196,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797048605,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1058,
