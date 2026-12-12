@@ -15,11 +15,11 @@
    "workday",
    "https://3m.wd1.myworkdayjobs.com/Search"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797066406.5574255,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797069825,
+  "note": "cache",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -219,11 +219,11 @@
    "workday",
    "https://allisontransmission.wd1.myworkdayjobs.com/ATI-External"
   ],
-  "fails": 3,
-  "last_discovery": 1797066406.557372,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "fails": 0,
+  "last_discovery": 1797069825.571723,
+  "last_ok": 1797069825,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -791,11 +791,11 @@
    "workday",
    "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
   ],
-  "fails": 3,
-  "last_discovery": 1797066406.557312,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "fails": 0,
+  "last_discovery": 1797069825.5687542,
+  "last_ok": 1797069825,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -2425,11 +2425,11 @@
    "workday",
    "https://kla.wd1.myworkdayjobs.com/Search"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797067346.257857,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797069825,
+  "note": "cache",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 1077,
@@ -2800,11 +2800,11 @@
    "workday",
    "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers"
   ],
-  "fails": 3,
+  "fails": 0,
   "last_discovery": 1797067346.2572515,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797069825,
+  "note": "cache",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1077,
@@ -3927,11 +3927,11 @@
    "workday",
    "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1797066406.5573335,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797069825,
+  "note": "cache",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 1074,
@@ -4005,11 +4005,11 @@
    "workday",
    "https://sonos.wd1.myworkdayjobs.com/Sonos"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797066406.5573368,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797069825,
+  "note": "cache",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4099,11 +4099,11 @@
    "workday",
    "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1797066406.5574083,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797069825,
+  "note": "cache",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -4193,11 +4193,11 @@
    "workday",
    "https://stryker.wd1.myworkdayjobs.com/StrykerCareers"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797067346.2572482,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797069825,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1074,
