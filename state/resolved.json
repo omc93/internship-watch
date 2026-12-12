@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115598,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -221,9 +221,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797069825.571723,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115598,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573668,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115598,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -1335,9 +1335,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290617,
-  "last_ok": 1797112904,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115598,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1075,
@@ -1865,9 +1865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.829059,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115598,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1089,
@@ -2836,9 +2836,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115598,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115598,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1089,
@@ -3195,13 +3195,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1797109299.6940491,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1797115598.3129594,
+  "last_ok": 1797115598,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -3552,9 +3552,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.263402,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115598,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1096,
