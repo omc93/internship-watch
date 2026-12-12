@@ -1335,9 +1335,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686968,
-  "last_ok": 1797034127,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797036181,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1038,
@@ -2836,9 +2836,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795250614.8206787,
-  "last_ok": 1797034486,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797036181,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
