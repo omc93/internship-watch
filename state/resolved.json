@@ -1950,9 +1950,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.466623,
-  "last_ok": 1797042035,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797044985,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1063,
@@ -2383,9 +2383,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687037,
-  "last_ok": 1797042035,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797044985,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
