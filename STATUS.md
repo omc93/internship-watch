@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 356 of 536 companies (6 more waiting out a rate limit)
+Working: 361 of 536 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -529,7 +529,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | Crane Aerospace & Electronics | ✅ ok | workday | 0 | cache |
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | GE Aerospace | ✅ ok | workday | 2 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 8 | cache |
 | Northrop Grumman | ✅ ok | workday | 0 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 2 | cache |
 | Sierra Space | ✅ ok | workday | 10 | config |
@@ -549,9 +549,9 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | Boston Dynamics | ✅ ok | workday | 8 | cache |
 | Stryker | ✅ ok | workday | 0 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
-| Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Globus Medical | ✅ ok | workday | 2 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | NVIDIA | ✅ ok | workday | 1 | config |
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
 | Abbott | ✅ ok | workday | 0 | config |
@@ -578,7 +578,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | General Motors | ✅ ok | workday | 0 | config |
 | Nissan | ✅ ok | workday | 26 | config |
-| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BorgWarner | ✅ ok | workday | 1 | config |
 | Aptiv | ✅ ok | workday | 23 | config |
 | Magna | ✅ ok | workday | 1 | config |
 | Allison Transmission | ✅ ok | workday | 1 | cache |
@@ -587,7 +587,7 @@ Working: 356 of 536 companies (6 more waiting out a rate limit)
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 2 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
