@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2598102,
-  "last_ok": 1797068973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797070833,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1054,
@@ -1333,11 +1333,11 @@
    "workday",
    "https://dyson.wd3.myworkdayjobs.com/dyson_careers"
   ],
-  "fails": 3,
+  "fails": 0,
   "last_discovery": 1797068973.8290617,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797070833,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1054,
@@ -1697,11 +1697,11 @@
    "workday",
    "https://haier.wd3.myworkdayjobs.com/GE_Appliances"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1797066406.5574226,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797070833,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1815,9 +1815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573614,
-  "last_ok": 1797068973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797070833,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -4046,9 +4046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573483,
-  "last_ok": 1797068973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797070833,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4624,11 +4624,11 @@
    "workday",
    "https://valeo.wd3.myworkdayjobs.com/valeo_jobs"
   ],
-  "fails": 4,
+  "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797059069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797070833,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
