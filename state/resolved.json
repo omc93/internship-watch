@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797100693,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797102306,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -704,9 +704,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283913,
-  "last_ok": 1797100693,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797102306,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -732,9 +732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621865,
-  "last_ok": 1797100693,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797102306,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1083,
@@ -2836,9 +2836,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797100693,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797102306,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4626,9 +4626,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797100693,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797102306,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
