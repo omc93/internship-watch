@@ -6904,8 +6904,8 @@
  "BD": {
   "fp": [
    3,
-   "workday",
-   "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA"
+   "radancy",
+   "https://jobs.bd.com"
   ],
   "ids": {
    "R-553921": {
@@ -10448,8 +10448,8 @@
  "Boeing": {
   "fp": [
    3,
-   "workday",
-   "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS"
+   "radancy",
+   "https://jobs.boeing.com"
   ],
   "ids": {
    "JR2026521717": {
@@ -14875,8 +14875,8 @@
  "Carrier": {
   "fp": [
    3,
-   "workday",
-   "https://carrier.wd5.myworkdayjobs.com/jobs"
+   "radancy",
+   "https://jobs.carrier.com"
   ],
   "ids": {
    "30217242": {
@@ -15251,6 +15251,12 @@
     "last_seen": "2026-11-21",
     "title": "Electrical Engineering Intern - Summer"
    },
+   "https://jobs.carrier.com/en/job/glen-allen/mechanical-engineering-co-op/29289/104447409792": {
+    "first_seen": "2026-12-12 08:35 UTC",
+    "last_seen": "2026-12-12",
+    "posted_first": "2026-12-11",
+    "title": "Mechanical Engineering – Co-op"
+   },
    "https://jobs.carrier.com/en/job/glen-allen/project-engineering-intern-summer/29289/102526895792": {
     "first_seen": "2026-11-21 07:50 UTC",
     "last_seen": "2026-11-21",
@@ -15345,6 +15351,12 @@
     "first_seen": "2026-11-21 07:50 UTC",
     "last_seen": "2026-11-21",
     "title": "Building Automation Field Engineer Intern - Summer"
+   },
+   "https://jobs.carrier.com/en/job/lisle/building-automation-systems-engineer-intern-summer/29289/104484802992": {
+    "first_seen": "2026-12-12 08:35 UTC",
+    "last_seen": "2026-12-12",
+    "posted_first": "2026-12-11",
+    "title": "Building Automation Systems Engineer Intern - Summer"
    },
    "https://jobs.carrier.com/en/job/palm-beach-gardens/digital-technology-intern-summer/29289/103577871216": {
     "first_seen": "2026-11-21 07:50 UTC",
@@ -21150,7 +21162,7 @@
     "first_seen": "2026-12-09 22:23 UTC",
     "last_seen": "2026-12-12",
     "loc": "2 Locations",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Internship - Propulsion Engineering - Spring 2027"
    },
    "JR100180": {
@@ -21251,7 +21263,7 @@
     "last_seen": "2026-12-12",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Engine Test - Summer 2027"
    },
    "JR100484": {
@@ -21262,7 +21274,7 @@
     "last_seen": "2026-12-12",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Test - Summer 2027"
    },
    "JR100485": {
@@ -21273,7 +21285,7 @@
     "last_seen": "2026-12-12",
     "loc": "Vandenberg, CA",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Launch Site - Summer 2027"
    },
    "JR100486": {
@@ -21306,7 +21318,7 @@
     "last_seen": "2026-12-12",
     "loc": "2 Locations",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Propulsion Engineering - Summer 2027"
    },
    "JR100491": {
@@ -21327,7 +21339,7 @@
     "last_seen": "2026-12-12",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Guidance, Navigation, & Controls (GNC) - Summer 2027"
    },
    "JR100493": {
@@ -21338,7 +21350,7 @@
     "last_seen": "2026-12-12",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Electrical Engineering - Summer 2027"
    },
    "JR100494": {
@@ -21349,7 +21361,7 @@
     "last_seen": "2026-12-12",
     "loc": "2 Locations",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Systems Engineering - Summer 2027"
    },
    "JR100495": {
@@ -21360,7 +21372,7 @@
     "last_seen": "2026-12-12",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Quality Assurance - Summer 2027"
    },
    "JR100496": {
@@ -21371,7 +21383,7 @@
     "last_seen": "2026-12-12",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Materials & Processes - Summer 2027"
    },
    "JR100497": {
@@ -21393,7 +21405,7 @@
     "last_seen": "2026-12-12",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Manufacturing - (Machine Shop) - Summer 2027"
    },
    "JR100499": {
@@ -21404,7 +21416,7 @@
     "last_seen": "2026-12-12",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Structures Manufacturing (Composites) - Summer 2027"
    },
    "JR100500": {
@@ -21415,7 +21427,7 @@
     "last_seen": "2026-12-12",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Propulsion Manufacturing - Summer 2027"
    },
    "JR100501": {
@@ -21426,7 +21438,7 @@
     "last_seen": "2026-12-12",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Electrical Components Manufacturing - Summer 2027"
    },
    "JR100503": {
@@ -21479,7 +21491,7 @@
     "last_seen": "2026-12-12",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Mechanical Engineering - Summer 2027"
    },
    "JR100509": {
@@ -21489,7 +21501,7 @@
     "first_seen": "2026-12-07 18:11 UTC",
     "last_seen": "2026-12-12",
     "loc": "Cedar Park, TX",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Human Resources - Summer 2027"
    },
    "JR100534": {
@@ -21499,7 +21511,7 @@
     "first_seen": "2026-12-09 23:14 UTC",
     "last_seen": "2026-12-12",
     "loc": "Cedar Park, TX",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Internship - Marketing - Summer 2027"
    }
   },
@@ -26570,7 +26582,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-12",
     "loc": "Anoka, Minnesota, USA",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "CNC Machine Mechanic Intern"
    },
    "R0023360": {
@@ -38703,7 +38715,7 @@
     "first_seen": "2026-11-18 17:58 UTC",
     "last_seen": "2026-12-12",
     "loc": "Fort Wayne, Indiana",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Engineering Internship – General Interest"
    }
   },
@@ -46638,8 +46650,8 @@
  "RTX (Collins, Pratt & Whitney, Raytheon)": {
   "fp": [
    3,
-   "workday",
-   "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway"
+   "phenom",
+   "https://careers.rtx.com/global/en"
   ],
   "ids": {
    "/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage---Gestion-des-Programmes---Hiver-2027-Internship---Operations-Program-Management---Winter-2027_01873718": {
@@ -46738,9 +46750,10 @@
      "/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/XMLNAME-2027-Summer-Fall-Co-op---Systems-Engineering--Onsite-_01868438"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-11",
-    "loc": "US-IA-CEDAR RAPIDS-131 ~ 5450 C Ave NE ~ BLDG 131",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-12",
+    "loc": "cedar rapids, Iowa, United States of America",
+    "posted_first": "2026-09-27",
+    "posted_raw": "2026-09-27T00:00:00.000+0000",
     "title": "2027 Summer-Fall Co-op - Systems Engineering (Onsite)"
    },
    "01868612": {
@@ -47194,9 +47207,10 @@
      "/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/CH-53K-Systems-Engineering-Co-Op---Summer-Fall-2027---Onsite_01872672"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-11",
-    "loc": "US-IA-CEDAR RAPIDS-182 ~ 1100 Cimmie Ave Ne ~ BLDG 182",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-12",
+    "loc": "cedar rapids, Iowa, United States of America",
+    "posted_first": "2026-09-21",
+    "posted_raw": "2026-09-21T00:00:00.000+0000",
     "title": "CH-53K Systems Engineering Co-Op - Summer/Fall 2027 - Onsite"
    },
    "01872686": {
@@ -47264,9 +47278,10 @@
      "/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Systems-Engineering-Co-Op--Summer-Fall-2027-_01873117"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-11",
-    "loc": "US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd NE ~ BLDG 105",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-12",
+    "loc": "cedar rapids, Iowa, United States of America",
+    "posted_first": "2026-09-24",
+    "posted_raw": "2026-09-24T00:00:00.000+0000",
     "title": "Systems Engineering Co-Op (Summer/Fall 2027)"
    },
    "01873169": {
@@ -47536,9 +47551,10 @@
      "/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Avionics-Test-Engineering--Systems-Engineer-Intern--Onsite-_01876518"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-11",
-    "loc": "US-IA-CEDAR RAPIDS-112 ~ 400 Collins Rd NE ~ BLDG 112",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-12",
+    "loc": "cedar rapids, Iowa, United States of America",
+    "posted_first": "2026-10-03",
+    "posted_raw": "2026-10-03T00:00:00.000+0000",
     "title": "Avionics Test Engineering -Systems Engineer Intern (Onsite)"
    },
    "01876770": {
@@ -47662,9 +47678,10 @@
      "/job/US-RI-MIDDLETOWN-201--127-John-Clarke-Rd--BBN-MIDDLETOWN-Ste-3/System-Administrator-Intern--Summer-2027-_01879679"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-11",
-    "loc": "US-RI-MIDDLETOWN-201 ~ 127 John Clarke Rd ~ BBN MIDDLETOWN, Ste 3",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-12",
+    "loc": "middletown, Rhode Island, United States of America",
+    "posted_first": "2026-10-15",
+    "posted_raw": "2026-10-15T00:00:00.000+0000",
     "title": "System Administrator Intern (Summer 2027)"
    },
    "01879684": {
@@ -48138,9 +48155,10 @@
      "/job/US-FL-ST-PETERSBURG-381BD--7401-22nd-Ave-N--BLDG-D/Systems-Engineering-Co-op_01884435"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-11",
-    "loc": "US-FL-ST PETERSBURG-381BD ~ 7401 22nd Ave N ~ BLDG D",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-12",
+    "loc": "st petersburg, Florida, United States of America",
+    "posted_first": "2026-10-27",
+    "posted_raw": "2026-10-27T00:00:00.000+0000",
     "title": "Systems Engineering Co-op"
    },
    "01884834": {
@@ -48385,9 +48403,10 @@
      "/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Systems-Engineer-Intern--Summer-2027-----Tac-Comm---Onsite_01886283"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-11",
-    "loc": "US-IA-CEDAR RAPIDS-137 ~ 855 35Th St NE ~ BLDG 137",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-12",
+    "loc": "cedar rapids, Iowa, United States of America",
+    "posted_first": "2026-10-30",
+    "posted_raw": "2026-10-30T00:00:00.000+0000",
     "title": "Systems Engineer Intern (Summer 2027) - Tac Comm - Onsite"
    },
    "01886311": {
@@ -59934,7 +59953,7 @@
     "last_seen": "2026-12-12",
     "loc": "Davidson, North Carolina",
     "posted_first": "2026-08-31",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Technical Sales Intern - Equipment"
    },
    "JR-15135": {
@@ -60859,7 +60878,7 @@
     "last_seen": "2026-12-12",
     "loc": "Noblesville, Indiana",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Engineering Coop"
    },
    "JR-21418": {
@@ -60869,7 +60888,7 @@
     "first_seen": "2026-12-10 19:50 UTC",
     "last_seen": "2026-12-12",
     "loc": "Vidalia, Georgia",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Intern - Operations"
    },
    "JR-21419": {
@@ -60879,7 +60898,7 @@
     "first_seen": "2026-12-10 19:50 UTC",
     "last_seen": "2026-12-12",
     "loc": "Vidalia, Georgia",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Operational Excellence Intern"
    },
    "JR-21442": {
@@ -60890,7 +60909,7 @@
     "last_seen": "2026-12-12",
     "loc": "Pueblo, Colorado",
     "posted_first": "2026-12-10",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Quality Engineering Co-op Intern"
    },
    "JR-644": {
@@ -60952,7 +60971,7 @@
     "first_seen": "2026-12-10 22:37 UTC",
     "last_seen": "2026-12-12",
     "loc": "Columbia, South Carolina",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Product Support Co-op"
    },
    "JR-8684": {
@@ -64443,7 +64462,7 @@
     "first_seen": "2026-12-09 20:15 UTC",
     "last_seen": "2026-12-12",
     "loc": "Lincolnshire, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "2027 Summer Internship (US) - Channel Communications"
    },
    "JR103617": {
@@ -64463,7 +64482,7 @@
     "first_seen": "2026-12-10 22:11 UTC",
     "last_seen": "2026-12-12",
     "loc": "Lincolnshire, Illinois",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Summer Internship (US) - Solutions Marketing, LATAM"
    },
    "JR103619": {
@@ -64523,7 +64542,7 @@
     "first_seen": "2026-12-10 16:57 UTC",
     "last_seen": "2026-12-12",
     "loc": "Holtsville, New York",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture"
    },
    "JR103651": {
@@ -64533,7 +64552,7 @@
     "first_seen": "2026-12-11 22:19 UTC",
     "last_seen": "2026-12-12",
     "loc": "Lincolnshire, Illinois",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Internship (US) - Software Engineer"
    },
    "JR103655": {
