@@ -98,9 +98,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796456609.4635315,
-  "last_ok": 1797055328,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797057519,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1048,
@@ -4007,9 +4007,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687161,
-  "last_ok": 1797055328,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797057519,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [

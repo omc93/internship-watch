@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 357 of 536 companies (3 more waiting out a rate limit)
+Working: 359 of 536 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -595,7 +595,7 @@ Working: 357 of 536 companies (3 more waiting out a rate limit)
 | Dyson | ✅ ok | workday | 0 | config |
 | NVIDIA | ✅ ok | workday | 2 | config |
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
-| Abbott | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 2 | config |
@@ -604,7 +604,7 @@ Working: 357 of 536 companies (3 more waiting out a rate limit)
 | Illumina | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 1 | config |
 | HP | ✅ ok | workday | 1 | config |
-| Sonos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sonos | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ✅ ok | workday | 0 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
