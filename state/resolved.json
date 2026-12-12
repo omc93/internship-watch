@@ -1307,9 +1307,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686792,
-  "last_ok": 1797038071,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797039851,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1054,
@@ -1364,9 +1364,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795855713.546869,
-  "last_ok": 1797038071,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797039851,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1040,
@@ -2655,9 +2655,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9687283,
-  "last_ok": 1797038071,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797039851,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1054,
@@ -2899,9 +2899,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796461204.9686527,
-  "last_ok": 1797038071,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797039851,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1054,
