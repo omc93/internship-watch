@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319294,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797087844,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283825,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797087844,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8289523,
-  "last_ok": 1797083485,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797087844,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1364,9 +1364,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578604,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797087844,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1062,
@@ -1710,9 +1710,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.264915,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797087844,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -2383,9 +2383,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290653,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797087844,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2988,9 +2988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283768,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797087844,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1076,
@@ -3195,13 +3195,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1797077206.0797632,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1797087844.7122838,
+  "last_ok": 1797087844,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -4101,9 +4101,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574083,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797087844,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -4531,9 +4531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8294466,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797087844,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
