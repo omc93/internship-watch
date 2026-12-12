@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 358 of 536 companies (3 more waiting out a rate limit)
+Working: 361 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -560,7 +560,7 @@ Working: 358 of 536 companies (3 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Caterpillar | ✅ ok | workday | 1 | config |
-| Daimler Truck | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Daimler Truck | ✅ ok | workday | 0 | cache |
 | General Motors | ✅ ok | workday | 0 | config |
 | Nissan | ✅ ok | workday | 0 | config |
 | BorgWarner | ✅ ok | workday | 1 | config |
@@ -596,7 +596,7 @@ Working: 358 of 536 companies (3 more waiting out a rate limit)
 | Dow | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 2 | cache |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 0 | found on careers page |
 | Generac | ✅ ok | workday | 2 | config |
 | Bloom Energy | ✅ ok | workday | 6 | config |
@@ -628,7 +628,7 @@ Working: 358 of 536 companies (3 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 

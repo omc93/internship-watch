@@ -1189,9 +1189,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573585,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115880,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -2394,9 +2394,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574362,
-  "last_ok": 1797112905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115880,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -2655,9 +2655,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573509,
-  "last_ok": 1797113044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797115880,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1089,
