@@ -3738,9 +3738,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283849,
-  "last_ok": 1797083485,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797088045,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4626,9 +4626,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797083395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797088045,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
