@@ -1622,11 +1622,11 @@
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://tel.wd3.myworkdayjobs.com/TET_Career ValueError; workday:https://tel.wd3.myworkdayjobs.com/TES_Career ValueError; workday:https://tel.wd3.myworkdayjobs.com/TEE_Careers ValueError; work"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -1640,11 +1640,11 @@
  [
   "Industrial equipment & manufacturing",
   "Samsung (US)",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
  ],
  [
   "Aerospace, space & defense",
@@ -1698,7 +1698,7 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site ValueError; workday:https://snc.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site ValueError"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site ValueError; workday:https://snc.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site WorkdayBlocked"
  ],
  [
   "Aerospace, space & defense",
@@ -1712,11 +1712,11 @@
  [
   "Aerospace, space & defense",
   "Leidos",
-  "error",
-  "",
+  "ok",
+  "workday",
+  40,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1725,25 +1725,25 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://maxar.wd1.myworkdayjobs.com/Vantor WorkdayBlocked"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://maxar.wd1.myworkdayjobs.com/Vantor ValueError"
  ],
  [
   "Aerospace, space & defense",
   "Draper",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://draper.wd5.myworkdayjobs.com/Draper_Careers ValueError"
+  "ok",
+  "workday",
+  20,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Carpenter Technology",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cartech.wd5.myworkdayjobs.com/CTCExternal ValueError"
+  "ok",
+  "workday",
+  20,
+  2,
+  "found on careers page"
  ],
  [
   "Aerospace, space & defense",
@@ -1752,34 +1752,34 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cubic.wd1.myworkdayjobs.com/cubic_USA_careers ValueError; workday:https://cubic.wd1.myworkdayjobs.com/cubic_global_careers ValueError"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cubic.wd1.myworkdayjobs.com/cubic_USA_careers WorkdayBlocked; workday:https://cubic.wd1.myworkdayjobs.com/cubic_global_careers WorkdayBlocked"
  ],
  [
   "Robotics & autonomous vehicles",
   "Boston Dynamics",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics ValueError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
   "Stryker",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers ValueError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
   "Medtronic",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: URLError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -1802,19 +1802,10 @@
  [
   "Robotics & autonomous vehicles",
   "Johnson & Johnson",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://jj.wd5.myworkdayjobs.com/JJ ValueError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Baxter",
   "ok",
-  "radancy",
-  60,
-  4,
+  "workday",
+  160,
+  0,
   "found on careers page"
  ],
  [
@@ -1829,29 +1820,29 @@
  [
   "Robotics & autonomous vehicles",
   "Silicon Labs",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
   "Sonos",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
   "YETI",
-  "error",
-  "",
+  "ok",
+  "workday",
+  40,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -1874,20 +1865,20 @@
  [
   "Robotics & autonomous vehicles",
   "Specialized",
-  "error",
-  "",
+  "ok",
+  "workday",
+  20,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site ValueError"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Logitech",
-  "error",
-  "",
+  "ok",
+  "workday",
+  40,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://logitech.wd5.myworkdayjobs.com/Logitech ValueError"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -1901,47 +1892,47 @@
  [
   "Automotive, trucks & heavy equipment",
   "Caterpillar",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
+  "ok",
+  "workday",
+  120,
+  1,
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Daimler Truck",
-  "error",
-  "",
+  "ok",
+  "workday",
+  40,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://dtna.wd5.myworkdayjobs.com/DTNA_external ValueError"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "General Motors",
-  "error",
-  "",
+  "ok",
+  "workday",
+  60,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Nissan",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Aptiv",
   "error",
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Aptiv",
+  "ok",
+  "workday",
+  20,
+  0,
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -1955,11 +1946,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Allison Transmission",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://allisontransmission.wd1.myworkdayjobs.com/ATI-External ValueError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -1968,16 +1959,16 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers ValueError"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Bridgestone Americas",
-  "error",
-  "",
+  "ok",
+  "workday",
+  60,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://bridgestone.wd5.myworkdayjobs.com/external ValueError"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -1991,11 +1982,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Gentex",
-  "error",
-  "",
+  "ok",
+  "workday",
+  40,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://gentex.wd5.myworkdayjobs.com/Gentex ValueError"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -2013,16 +2004,16 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | careers page: HTTPError"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Stoneridge",
-  "error",
-  "",
+  "ok",
+  "workday",
+  8,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://stoneridge.wd5.myworkdayjobs.com/Careers WorkdayBlocked"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -2031,25 +2022,25 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://adient.wd3.myworkdayjobs.com/External ValueError"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://adient.wd3.myworkdayjobs.com/External WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Vermeer",
-  "error",
-  "",
+  "ok",
+  "workday",
+  20,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://vermeer.wd5.myworkdayjobs.com/externalcareersite ValueError"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
   "Allegion",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://allegion.wd5.myworkdayjobs.com/careers ValueError"
+  "ok",
+  "workday",
+  40,
+  1,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -2058,52 +2049,52 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://flowserve.wd1.myworkdayjobs.com/applied URLError"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://flowserve.wd1.myworkdayjobs.com/applied WorkdayBlocked"
  ],
  [
   "Industrial equipment & manufacturing",
   "GE Vernova",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite ValueError"
+  "ok",
+  "workday",
+  160,
+  5,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "Jabil",
-  "error",
-  "",
+  "ok",
+  "workday",
+  80,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://jabil.wd5.myworkdayjobs.com/Jabil_Careers ValueError"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
   "Stanley Black & Decker",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: TimeoutError"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Xylem",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://xylem.wd5.myworkdayjobs.com/xylem-careers ValueError"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Shell USA",
   "blocked",
   "workday",
   0,
   0,
   "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Xylem",
+  "ok",
+  "workday",
+  40,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Shell USA",
+  "error",
+  "",
+  0,
+  0,
+  "workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -2117,29 +2108,29 @@
  [
   "Industrial equipment & manufacturing",
   "X-energy",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://xenergy.wd5.myworkdayjobs.com/X-energyUS ValueError"
+  "ok",
+  "workday",
+  40,
+  2,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
   "GE Appliances",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://haier.wd3.myworkdayjobs.com/GE_Appliances ValueError; workday:https://haier.wd3.myworkdayjobs.com/GEAppliances_Hourly_Production ValueError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
   "3M",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -2171,20 +2162,20 @@
  [
   "Industrial equipment & manufacturing",
   "Johnson Controls",
-  "error",
-  "",
+  "ok",
+  "workday",
+  160,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | no job system found on careers page"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "Generac",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
+  "ok",
+  "workday",
+  60,
+  2,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -2202,34 +2193,34 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
+  "workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | careers page: HTTPError"
  ],
  [
   "Industrial equipment & manufacturing",
   "Plug Power",
-  "error",
-  "",
+  "ok",
+  "workday",
+  40,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://plugpower.wd5.myworkdayjobs.com/Plug_Power_Inc ValueError"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
   "Vistra",
-  "error",
-  "",
+  "ok",
+  "workday",
+  40,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://vst.wd5.myworkdayjobs.com/vistra_careers ValueError"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
   "Hexcel",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://hexcel.wd5.myworkdayjobs.com/HexcelCareers WorkdayBlocked; workday:https://hexcel.wd5.myworkdayjobs.com/EarlyHexcelCareers WorkdayBlocked"
+  "ok",
+  "workday",
+  40,
+  1,
+  "cache"
  ],
  [
   "Semiconductor equipment",
@@ -2238,16 +2229,16 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | no job system found on careers page"
  ],
  [
   "Semiconductor equipment",
   "KLA",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Aerospace, space & defense",
@@ -2256,61 +2247,34 @@
   "",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site WorkdayBlocked"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Edwards Lifesciences",
-  "error",
-  "",
+  "ok",
+  "workday",
+  40,
   0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
+  "config"
  ],
  [
   "Aerospace, space & defense",
-  "GE Aerospace",
+  "RTX (Collins, Pratt & Whitney, Raytheon)",
   "ok",
-  "phenom",
-  588,
-  8,
-  "found on careers page"
+  "workday",
+  100,
+  0,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
-  "Abbott",
+  "BD",
   "ok",
-  "phenom",
-  601,
+  "radancy",
+  60,
   0,
   "found on careers page"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Thermo Fisher",
-  "ok",
-  "phenom",
-  599,
-  0,
-  "found on careers page"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "HP",
-  "ok",
-  "greenhouse",
-  26,
-  0,
-  "guessed from company name - verify"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Brunswick",
-  "ok",
-  "ashby",
-  7,
-  0,
-  "guessed from company name - verify"
  ],
  [
   "Aerospace, space & defense",
@@ -2344,7 +2308,7 @@
   "BAE Systems",
   "ok",
   "phenom",
-  837,
+  812,
   13,
   "config"
  ],
@@ -2542,7 +2506,7 @@
   "United Launch Alliance",
   "ok",
   "successfactors",
-  115,
+  169,
   1,
   "config"
  ],
@@ -3064,7 +3028,7 @@
   "ATI",
   "ok",
   "phenom",
-  216,
+  212,
   24,
   "cache"
  ],
@@ -3100,7 +3064,7 @@
   "ABB",
   "ok",
   "phenom",
-  601,
+  600,
   10,
   "config"
  ],
@@ -3181,7 +3145,7 @@
   "Teradyne",
   "ok",
   "successfactors",
-  226,
+  244,
   6,
   "config"
  ],
@@ -3253,7 +3217,7 @@
   "Boston Scientific",
   "ok",
   "successfactors",
-  235,
+  250,
   6,
   "cache"
  ],
@@ -3262,7 +3226,7 @@
   "Zimmer Biomet",
   "ok",
   "phenom",
-  380,
+  387,
   4,
   "cache"
  ],
@@ -3658,7 +3622,7 @@
   "AGCO",
   "ok",
   "successfactors",
-  85,
+  87,
   4,
   "config"
  ],
@@ -3703,7 +3667,7 @@
   "Honda",
   "ok",
   "phenom",
-  306,
+  301,
   0,
   "cache"
  ],
@@ -3739,7 +3703,7 @@
   "Oshkosh",
   "ok",
   "phenom",
-  508,
+  501,
   25,
   "cache"
  ],
@@ -3766,7 +3730,7 @@
   "Toyota",
   "ok",
   "phenom",
-  104,
+  105,
   0,
   "cache"
  ],
@@ -4108,7 +4072,7 @@
   "Gates",
   "ok",
   "successfactors",
-  60,
+  61,
   0,
   "cache"
  ],
@@ -4217,7 +4181,7 @@
   "ok",
   "successfactors",
   250,
-  14,
+  8,
   "config"
  ],
  [
@@ -4252,7 +4216,7 @@
   "Corning",
   "ok",
   "successfactors",
-  188,
+  250,
   7,
   "config"
  ],
@@ -4270,7 +4234,7 @@
   "Emerson / National Instruments",
   "ok",
   "oracle",
-  326,
+  318,
   6,
   "cache"
  ],
@@ -4315,7 +4279,7 @@
   "Hubbell",
   "ok",
   "successfactors",
-  183,
+  185,
   18,
   "config"
  ],
@@ -4406,7 +4370,7 @@
   "ok",
   "successfactors",
   15,
-  0,
+  1,
   "cache"
  ],
  [
@@ -4513,7 +4477,7 @@
   "Pentair",
   "ok",
   "phenom",
-  127,
+  131,
   1,
   "cache"
  ],
@@ -4558,7 +4522,7 @@
   "Westinghouse",
   "ok",
   "successfactors",
-  212,
+  250,
   11,
   "cache"
  ],
@@ -4567,7 +4531,7 @@
   "BWX Technologies",
   "ok",
   "successfactors",
-  125,
+  130,
   11,
   "cache"
  ],
@@ -4621,7 +4585,7 @@
   "Bechtel",
   "ok",
   "phenom",
-  605,
+  603,
   0,
   "cache"
  ],
@@ -4648,7 +4612,7 @@
   "NextEra Energy",
   "ok",
   "successfactors",
-  146,
+  154,
   19,
   "cache"
  ],
@@ -4657,7 +4621,7 @@
   "NASA JPL",
   "ok",
   "phenom",
-  142,
+  139,
   1,
   "cache"
  ],
@@ -4675,8 +4639,8 @@
   "MIT Lincoln Laboratory",
   "ok",
   "successfactors",
-  232,
-  27,
+  250,
+  28,
   "cache"
  ],
  [
@@ -4704,7 +4668,7 @@
   "radancy",
   60,
   0,
-  "found on careers page"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -4717,12 +4681,12 @@
  ],
  [
   "Aerospace, space & defense",
-  "RTX (Collins, Pratt & Whitney, Raytheon)",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
+  "GE Aerospace",
+  "ok",
+  "workday",
+  80,
+  2,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -4737,10 +4701,10 @@
   "Aerospace, space & defense",
   "KBR",
   "ok",
-  "phenom",
-  622,
-  4,
-  "found on careers page"
+  "workday",
+  60,
+  0,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4753,21 +4717,48 @@
  ],
  [
   "Robotics & autonomous vehicles",
-  "BD",
-  "blocked",
+  "Abbott",
+  "ok",
   "workday",
+  120,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Baxter",
+  "ok",
+  "radancy",
+  60,
+  4,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "GE HealthCare",
   "ok",
-  "phenom",
-  598,
+  "workday",
+  140,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Thermo Fisher",
+  "ok",
+  "workday",
+  160,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "HP",
+  "ok",
+  "workday",
+  60,
   1,
-  "found on careers page"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4775,6 +4766,15 @@
   "ok",
   "workday",
   40,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Brunswick",
+  "ok",
+  "ashby",
+  7,
   0,
   "cache"
  ],
@@ -4800,10 +4800,10 @@
   "Industrial equipment & manufacturing",
   "Carrier",
   "ok",
-  "radancy",
-  40,
+  "workday",
+  100,
   2,
-  "found on careers page"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4812,7 +4812,7 @@
   "workday",
   80,
   0,
-  "found on careers page"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
