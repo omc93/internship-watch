@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 309 of 536 companies (53 more waiting out a rate limit)
+Working: 310 of 536 companies (52 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -272,7 +272,7 @@ Working: 309 of 536 companies (53 more waiting out a rate limit)
 | Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 24 | cache |
-| RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Shield AI | ✅ ok | greenhouse | 0 | cache |
 | Sierra Nevada Corporation | ✅ ok | workday | 2 | cache |
 | Sierra Space | ✅ ok | workday | 1 | config |
