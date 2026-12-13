@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283892,
-  "last_ok": 1797134286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797136807,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1085,
@@ -682,9 +682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317533,
-  "last_ok": 1797134286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797136807,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -1364,9 +1364,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578604,
-  "last_ok": 1797134286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797136807,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1085,
@@ -2586,9 +2586,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.557298,
-  "last_ok": 1797134286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797136807,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1106,
@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797133657,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797136807,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1099,
@@ -3195,13 +3195,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1797134286.7378566,
-  "last_ok": 1797134286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1797136807.8197536,
+  "last_ok": 1797136807,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -3422,9 +3422,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574467,
-  "last_ok": 1797134286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797136807,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -4420,9 +4420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2610366,
-  "last_ok": 1797134451,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797136807,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4531,9 +4531,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8294466,
-  "last_ok": 1797134286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797136807,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
