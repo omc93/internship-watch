@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 351 of 536 companies (9 more waiting out a rate limit)
+Working: 354 of 536 companies (6 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -358,7 +358,7 @@ Working: 351 of 536 companies (9 more waiting out a rate limit)
 | Illumina | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 | Cognex | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
@@ -548,7 +548,7 @@ Working: 351 of 536 companies (9 more waiting out a rate limit)
 | John Deere | ✅ ok | successfactors | 3 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
 | Lucid Motors | ✅ ok | greenhouse | 8 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 27 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 30 | config |
 | Rivian | ✅ ok | jibe | 15 | config |
@@ -674,7 +674,7 @@ Working: 351 of 536 companies (9 more waiting out a rate limit)
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
 | Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| AeroVironment | ✅ ok | workday | 1 | cache |
 | Boeing | ✅ ok | workday | 0 | config |
 | Northrop Grumman | ✅ ok | workday | 0 | config |
 | Sierra Space | ✅ ok | workday | 13 | config |
