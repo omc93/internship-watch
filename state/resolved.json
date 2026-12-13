@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283825,
-  "last_ok": 1797172145,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797174415,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -2248,9 +2248,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831404,
-  "last_ok": 1797172145,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797174415,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -3552,9 +3552,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.263402,
-  "last_ok": 1797172145,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797174415,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1124,
@@ -3703,9 +3703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797170317,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797174415,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1103,
