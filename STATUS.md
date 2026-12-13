@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 348 of 536 companies (12 more waiting out a rate limit)
+Working: 352 of 536 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -250,7 +250,7 @@ Working: 348 of 536 companies (12 more waiting out a rate limit)
 | Baker Hughes | ✅ ok | phenom | 11 | cache |
 | Xylem | ✅ ok | workday | 0 | cache |
 | Carrier | ✅ ok | workday | 2 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Hexcel | ✅ ok | workday | 1 | cache |
 
 ## Automotive, trucks & heavy equipment
@@ -266,7 +266,7 @@ Working: 348 of 536 companies (12 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 1 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 26 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
@@ -429,7 +429,7 @@ Working: 348 of 536 companies (12 more waiting out a rate limit)
 | Illumina | ✅ ok | workday | 0 | config |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
 | AMD | ✅ ok | jibe | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 1 | config |
 | HP | ✅ ok | workday | 1 | config |
 | Sonos | ✅ ok | workday | 0 | config |
@@ -571,7 +571,7 @@ Working: 348 of 536 companies (12 more waiting out a rate limit)
 | TechnipFMC | ✅ ok | successfactors | 5 | config |
 | ExxonMobil | ✅ ok | successfactors | 3 | config |
 | Chevron | ✅ ok | radancy | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Phillips 66 | ✅ ok | successfactors | 1 | cache |
 | Halliburton | ✅ ok | radancy | 0 | cache |
