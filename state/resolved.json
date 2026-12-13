@@ -532,9 +532,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8322046,
-  "last_ok": 1797195836,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797197559,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290467,
-  "last_ok": 1797195836,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797197559,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1138,
@@ -1882,9 +1882,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300772,
-  "last_ok": 1797195836,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797197559,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
