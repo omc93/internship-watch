@@ -1139,9 +1139,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283942,
-  "last_ok": 1797201834,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797203811,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -2586,9 +2586,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.557298,
-  "last_ok": 1797201834,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797203811,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1138,
@@ -2988,9 +2988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283768,
-  "last_ok": 1797201834,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797203811,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1131,
@@ -4687,9 +4687,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573945,
-  "last_ok": 1797201834,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797203811,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -4923,9 +4923,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828401,
-  "last_ok": 1797201834,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797203811,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1131,
