@@ -1094,9 +1094,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311887,
-  "last_ok": 1797172145,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797174272,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 1124,
@@ -4626,9 +4626,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797172288,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797174272,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
