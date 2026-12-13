@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8289523,
-  "last_ok": 1797174186,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797176427,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1307,9 +1307,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573037,
-  "last_ok": 1797174186,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797176427,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1118,
@@ -1699,9 +1699,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574226,
-  "last_ok": 1797174186,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797176427,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -2383,9 +2383,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290653,
-  "last_ok": 1797174186,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797176427,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2836,9 +2836,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797172145,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797176427,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4309,9 +4309,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8301442,
-  "last_ok": 1797174186,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797176427,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4626,9 +4626,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797174272,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797176427,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
