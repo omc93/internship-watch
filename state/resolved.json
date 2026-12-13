@@ -732,9 +732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621865,
-  "last_ok": 1797119537,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797121959,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1092,
@@ -1364,9 +1364,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578604,
-  "last_ok": 1797119537,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797121959,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1078,
@@ -1677,9 +1677,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.82945,
-  "last_ok": 1797115355,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797121959,
+  "note": "cache",
+  "status": "ok"
  },
  "GE Aerospace": {
   "ats": [
@@ -2836,9 +2836,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797119537,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797121959,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3703,9 +3703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797119537,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797121959,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1078,
@@ -3862,9 +3862,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311856,
-  "last_ok": 1797119537,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797121959,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
