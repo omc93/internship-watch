@@ -1826,9 +1826,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573816,
-  "last_ok": 1797161987,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797164019,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2836,9 +2836,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797161987,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797164019,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4459,9 +4459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283796,
-  "last_ok": 1797161987,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797164019,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
