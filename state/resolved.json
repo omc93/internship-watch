@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283825,
-  "last_ok": 1797127720,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797129968,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -1581,9 +1581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8304696,
-  "last_ok": 1797127720,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797129968,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 1096,
@@ -2899,9 +2899,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283966,
-  "last_ok": 1797127720,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797129968,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1096,
