@@ -221,9 +221,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797069825.571723,
-  "last_ok": 1797199649,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797202106,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Lab126": {
   "ats": [
@@ -2802,9 +2802,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572515,
-  "last_ok": 1797199649,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797202106,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1140,
@@ -4195,9 +4195,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572482,
-  "last_ok": 1797199649,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797202106,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1137,
