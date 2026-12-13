@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290467,
-  "last_ok": 1797191709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797192987,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1136,
@@ -1167,9 +1167,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283687,
-  "last_ok": 1797191709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797192987,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1335,9 +1335,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290617,
-  "last_ok": 1797191709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797192987,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1112,
@@ -1865,9 +1865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.829059,
-  "last_ok": 1797191709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797192987,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1126,
@@ -3099,9 +3099,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828371,
-  "last_ok": 1797191709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797192987,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3276,9 +3276,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796449359.6765459,
-  "last_ok": 1797191709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797192987,
+  "note": "cache",
+  "status": "ok"
  },
  "Pacific Fusion": {
   "ats": [
@@ -4195,9 +4195,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572482,
-  "last_ok": 1797191709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797192987,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1133,
@@ -4420,9 +4420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2610366,
-  "last_ok": 1797191709,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797192987,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
