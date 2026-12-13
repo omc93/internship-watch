@@ -1061,9 +1061,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8295605,
-  "last_ok": 1797153061,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797155537,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1094,9 +1094,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311887,
-  "last_ok": 1797153061,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797155537,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 1115,
@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290467,
-  "last_ok": 1797153061,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797155537,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1118,
@@ -1677,9 +1677,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.82945,
-  "last_ok": 1797153061,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797155537,
+  "note": "cache",
+  "status": "ok"
  },
  "GE Aerospace": {
   "ats": [
@@ -4195,9 +4195,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572482,
-  "last_ok": 1797153061,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797155537,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1115,
