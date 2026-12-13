@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 360 of 536 companies (1 more waiting out a rate limit)
+Working: 361 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -491,7 +491,7 @@ Working: 360 of 536 companies (1 more waiting out a rate limit)
 | American Axle | ✅ ok | radancy | 2 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Navistar (International) | ✅ ok | jibe | 10 | cache |
 | Redwood Materials | ✅ ok | greenhouse | 1 | cache |
 | QuantumScape | ✅ ok | successfactors | 0 | cache |
