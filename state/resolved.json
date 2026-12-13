@@ -2198,9 +2198,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8293464,
-  "last_ok": 1797153061,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797155521,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -4309,9 +4309,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8301442,
-  "last_ok": 1797153061,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797155521,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
