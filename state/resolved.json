@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797185789,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1581,9 +1581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8304696,
-  "last_ok": 1797185563,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 1123,
@@ -1865,9 +1865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.829059,
-  "last_ok": 1797185563,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1123,
@@ -2310,9 +2310,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574052,
-  "last_ok": 1797185563,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1123,
@@ -2427,9 +2427,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.257857,
-  "last_ok": 1797185563,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 1133,
@@ -2899,9 +2899,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283966,
-  "last_ok": 1797185563,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1123,
@@ -2988,9 +2988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283768,
-  "last_ok": 1797185563,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1123,
@@ -4101,9 +4101,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574083,
-  "last_ok": 1797185563,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -4195,9 +4195,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572482,
-  "last_ok": 1797185646,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1130,
@@ -4687,9 +4687,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573945,
-  "last_ok": 1797185563,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797187184,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
