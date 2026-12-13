@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573967,
-  "last_ok": 1797176290,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797179001,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -1826,9 +1826,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573816,
-  "last_ok": 1797176290,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797179001,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2416,9 +2416,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2634218,
-  "last_ok": 1797176290,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797179001,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -3099,9 +3099,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828371,
-  "last_ok": 1797176290,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797179001,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3422,9 +3422,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574467,
-  "last_ok": 1797176290,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797179001,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
