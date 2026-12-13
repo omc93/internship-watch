@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319294,
-  "last_ok": 1797192941,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797195987,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -704,9 +704,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283913,
-  "last_ok": 1797192128,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797195987,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8289523,
-  "last_ok": 1797194066,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797195987,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -2586,9 +2586,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.557298,
-  "last_ok": 1797194066,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797195987,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1134,
@@ -2655,9 +2655,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573509,
-  "last_ok": 1797194066,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797195987,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1127,
@@ -3422,9 +3422,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574467,
-  "last_ok": 1797192128,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797195987,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -4420,9 +4420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2610366,
-  "last_ok": 1797192987,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797195987,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4687,9 +4687,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573945,
-  "last_ok": 1797194066,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797195987,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -4962,9 +4962,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.55734,
-  "last_ok": 1797194066,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797195987,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1127,
