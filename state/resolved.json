@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797273657,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797277990,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1815,9 +1815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573614,
-  "last_ok": 1797273657,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797277990,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797273708,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797277990,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1166,
