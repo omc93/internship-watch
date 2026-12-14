@@ -2422,6 +2422,16 @@
     "loc": "Albuquerque, NM",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Mechanical Engineering Intern"
+   },
+   "9606": {
+    "aliases": [
+     "/job/Simi-Valley-CA/Finance-Intern_9606"
+    ],
+    "first_seen": "2026-12-14 20:45 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Simi Valley, CA",
+    "posted_raw": "Posted Today",
+    "title": "Finance Intern"
    }
   },
   "seeded": true
@@ -48599,9 +48609,9 @@
      "/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451"
     ],
     "first_seen": "2026-12-02 16:25 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "loc": "US-CO-AURORA-S77 ~ 16470 E Hughes Dr ~ BLDG S77",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Part-Time Software Engineer Co-op(Remote)"
    },
    "01883452": {
@@ -48609,8 +48619,9 @@
      "/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Part-time-Software-Engineer-Co-op--Remote-_01883452"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-11-12",
-    "posted_raw": "Posted 16 Days Ago",
+    "last_seen": "2026-12-14",
+    "loc": "US-CO-AURORA-S75 ~ 16800 E Centretech Pkwy ~ BLDG S75",
+    "posted_raw": "Posted Today",
     "title": "Part time Software Engineer Co-op (Remote)"
    },
    "01883598": {
