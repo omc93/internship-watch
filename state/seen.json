@@ -8537,6 +8537,16 @@
     "posted_raw": "Posted 6 Days Ago",
     "title": "Co-op Mechanical Engineering R&D"
    },
+   "JR-213561": {
+    "aliases": [
+     "/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2"
+    ],
+    "first_seen": "2026-12-14 19:51 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Batesville, Indiana",
+    "posted_raw": "Posted Today",
+    "title": "UI/UX Industrial Design Co-op"
+   },
    "JR-213630": {
     "aliases": [
      "/job/Skaneateles-NY/Co-op-Connected-monitoring-2-of-2--J-Lane_JR-213630-1"
@@ -13601,7 +13611,7 @@
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-14",
     "loc": "Fond du Lac, WI",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Mercury Marine: Software Controls Engineering Intern"
    },
    "JR-051444": {
@@ -27379,12 +27389,13 @@
    },
    "3168144": {
     "aliases": [
-     "/job/Corvallis-Oregon-United-States-of-America/Imaging-and-Print-Business-Internship_3168144"
+     "/job/Corvallis-Oregon-United-States-of-America/Imaging-and-Print-Business-Internship_3168144",
+     "/job/Corvallis-Oregon-United-States/Imaging-and-Print-Business-Internship_3168144"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
     "last_seen": "2026-12-14",
-    "loc": "Corvallis, Oregon, United States of America",
-    "posted_raw": "Posted 30+ Days Ago",
+    "loc": "Corvallis, Oregon, United States",
+    "posted_raw": "Posted Today",
     "title": "Imaging and Print Business Internship"
    },
    "3169060": {
@@ -37786,7 +37797,7 @@
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-12-14",
     "loc": "Boise, ID - Main Site",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Intern - Compute System Compatibility Engineer"
    },
    "JR113803": {
@@ -52040,6 +52051,16 @@
     "loc": "6555 Excellence Way, Plano, TX, USA",
     "posted_raw": "Posted 20 Days Ago",
     "title": "Data Engineer Intern"
+   },
+   "R122864": {
+    "aliases": [
+     "/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864"
+    ],
+    "first_seen": "2026-12-14 19:51 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "6625 Excellence Way, Plano, TX, USA",
+    "posted_raw": "Posted Today",
+    "title": "Mobile Networks Marketing & Strategy Intern"
    }
   },
   "seeded": true
