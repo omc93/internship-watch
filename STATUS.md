@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 284 of 536 companies (78 more waiting out a rate limit)
+Working: 289 of 536 companies (73 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -254,7 +254,7 @@ Working: 284 of 536 companies (78 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Stanley Black & Decker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stanley Black & Decker | ✅ ok | workday | 1 | config |
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Hexcel | ✅ ok | workday | 1 | cache |
 
@@ -262,7 +262,7 @@ Working: 284 of 536 companies (78 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Entegris | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Entegris | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
@@ -584,10 +584,10 @@ Working: 284 of 536 companies (78 more waiting out a rate limit)
 |---|---|---|---|---|
 | AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Blue Origin | ✅ ok | workday | 0 | config |
-| Boeing | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Firefly Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Boeing | ✅ ok | workday | 0 | config |
+| Firefly Aerospace | ✅ ok | workday | 1 | config |
 | GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 4 | cache |
 | Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
