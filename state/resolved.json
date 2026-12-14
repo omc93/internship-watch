@@ -1537,9 +1537,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1797254143,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797256359,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -4626,9 +4626,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797254143,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797256359,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
