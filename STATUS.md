@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 351 of 536 companies (10 more waiting out a rate limit)
+Working: 355 of 536 companies (6 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -226,7 +226,7 @@ Working: 351 of 536 companies (10 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Gillig | ❌ error |  |  | greenhouse failed (HTTPError: HTTP Error 404: Not Found) / greenhouse:gillig HTTPError |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
@@ -480,7 +480,7 @@ Working: 351 of 536 companies (10 more waiting out a rate limit)
 | American Axle | ✅ ok | radancy | 2 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Navistar (International) | ✅ ok | jibe | 10 | cache |
 | Redwood Materials | ✅ ok | greenhouse | 1 | cache |
 | QuantumScape | ✅ ok | successfactors | 0 | cache |
@@ -514,7 +514,7 @@ Working: 351 of 536 companies (10 more waiting out a rate limit)
 | Faraday Future | ✅ ok | greenhouse | 0 | cache |
 | Marelli | ✅ ok | successfactors | 0 | cache |
 | Gentherm | ✅ ok | successfactors | 5 | cache |
-| Stoneridge | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stoneridge | ✅ ok | workday | 0 | cache |
 | Factorial Energy | ✅ ok | greenhouse | 0 | cache |
 | Amprius | ✅ ok | workable | 0 | cache |
 | Multimatic | ✅ ok | workday | 0 | cache |
@@ -599,7 +599,7 @@ Working: 351 of 536 companies (10 more waiting out a rate limit)
 | Oncor | ✅ ok | ukg | 2 | config |
 | CenterPoint Energy | ✅ ok | successfactors | 0 | cache |
 | NextEra Energy | ✅ ok | successfactors | 19 | cache |
-| Hexcel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Hexcel | ✅ ok | workday | 1 | cache |
 | NASA JPL | ✅ ok | phenom | 1 | cache |
 | Johns Hopkins APL | ✅ ok | jibe | 26 | cache |
 | MIT Lincoln Laboratory | ✅ ok | successfactors | 28 | cache |
