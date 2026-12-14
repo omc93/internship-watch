@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283892,
-  "last_ok": 1797229405,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797231551,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1130,
@@ -4309,9 +4309,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8301442,
-  "last_ok": 1797229406,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797231551,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
