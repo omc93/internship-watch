@@ -8458,7 +8458,7 @@
     "last_seen": "2026-12-14",
     "loc": "Batesville, Indiana",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Research and Development Co-op"
    },
    "JR-213219": {
@@ -28216,7 +28216,7 @@
     "last_seen": "2026-12-14",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-14",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -36905,9 +36905,9 @@
      "/job/Heerlen-Limburg-Netherlands/Intern-Business-Support-Benelux_R70695-1"
     ],
     "first_seen": "2026-12-08 15:27 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "2 Locations",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Business Support Intern Benelux"
    },
    "R71339": {
@@ -36915,9 +36915,9 @@
      "/job/Eindhoven-Noord-Brabant-Netherlands/NextGen-Academy-Intern--Sales_R71339-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "2 Locations",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "NextGen Academy Intern: Field Support"
    },
    "R76021": {
@@ -36943,9 +36943,9 @@
      "/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "2 Locations",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "Clinical Technologist Intern - Cardiovascular"
    },
    "R78501": {
@@ -36953,9 +36953,9 @@
      "/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "50 Locations",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Associate Clinical Experience (ACE) Intern – Summer 2027"
    },
    "R78587": {
@@ -36963,7 +36963,7 @@
      "/job/Minneapolis-Minnesota-United-States-of-America/MBA-Internship---Summer-2027_R78587-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "Minneapolis, Minnesota, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "MBA Internship - Summer 2027"
@@ -36983,7 +36983,7 @@
      "/job/Minneapolis-Minnesota-United-States-of-America/Summer-2027-Corporate-Development-Intern--MBA-_R79679-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "Minneapolis, Minnesota, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Corporate Development Intern (MBA)"
@@ -38803,7 +38803,7 @@
     "last_seen": "2026-12-14",
     "loc": "Salt Lake City, UT",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern, Facilities Engineering"
    },
    "R-26-21797": {
@@ -38824,7 +38824,7 @@
     "last_seen": "2026-12-14",
     "loc": "Blacksburg, VA",
     "posted_first": "2026-12-10",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Intern, Design Engineering"
    },
    "R-26-21965": {
@@ -38835,7 +38835,7 @@
     "last_seen": "2026-12-14",
     "loc": "Buffalo, NY",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern, Manufacturing/Industrial Engineering"
    },
    "R-26-21971": {
@@ -56896,6 +56896,16 @@
    },
    "1458234500": {
     "first_seen": "2026-12-14 08:43 UTC",
+    "last_seen": "2026-12-14",
+    "title": "Production Intern"
+   },
+   "1458238200": {
+    "first_seen": "2026-12-14 09:15 UTC",
+    "last_seen": "2026-12-14",
+    "title": "Production Intern"
+   },
+   "1458238600": {
+    "first_seen": "2026-12-14 09:15 UTC",
     "last_seen": "2026-12-14",
     "title": "Production Intern"
    }
