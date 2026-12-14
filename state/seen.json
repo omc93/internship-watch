@@ -6913,7 +6913,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -6951,7 +6951,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -6961,10 +6961,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -6972,10 +6972,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -6983,10 +6983,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -8630,6 +8630,26 @@
     "posted_raw": "Posted Today",
     "title": "Intern, R&D Software"
    },
+   "JR-214592": {
+    "aliases": [
+     "/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1"
+    ],
+    "first_seen": "2026-12-14 15:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Raleigh, North Carolina",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Software Systems Engineer"
+   },
+   "JR-214598": {
+    "aliases": [
+     "/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1"
+    ],
+    "first_seen": "2026-12-14 15:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Deerfield, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Commercial Analytics"
+   },
    "JR-214618": {
     "aliases": [
      "/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1"
@@ -8639,6 +8659,16 @@
     "loc": "Round Lake, Illinois",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Intern - Data Science"
+   },
+   "JR-214774": {
+    "aliases": [
+     "/job/Deerfield-Illinois/Marketing-Summer-Internship---US-Advanced-Surgery_JR-214774-1"
+    ],
+    "first_seen": "2026-12-14 15:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Deerfield, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Marketing Summer Internship - US Advanced Surgery"
    },
    "JR-214804": {
     "aliases": [
@@ -19826,6 +19856,14 @@
     "redated_seen": "2026-12-11",
     "title": "Environmental, Health, and Safety Intern"
    },
+   "26013589": {
+    "first_seen": "2026-12-14 15:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Round Rock, TX, United States",
+    "posted_first": "2026-12-14",
+    "posted_raw": "2026-12-14",
+    "title": "Human Resources Intern"
+   },
    "26013632": {
     "first_seen": "2026-11-17 13:58 UTC",
     "last_seen": "2026-11-27",
@@ -26624,7 +26662,7 @@
     "last_seen": "2026-12-14",
     "loc": "Methuen, MA",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Electrical Engineering Co-op"
    },
    "JR108269": {
@@ -26635,7 +26673,7 @@
     "last_seen": "2026-12-14",
     "loc": "Methuen, MA",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Mechanical Engineering Co-op"
    }
   },
@@ -35690,9 +35728,9 @@
      "/job/Hong-Kong/Marketing-Intern_148850"
     ],
     "first_seen": "2026-11-25 08:14 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "loc": "Hong Kong",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Marketing Intern"
    }
   },
@@ -42710,6 +42748,16 @@
     "last_seen": "2026-11-19",
     "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Mechanical Engineer Intern - Ocean Springs MS"
+   },
+   "R10255116": {
+    "aliases": [
+     "/job/United-States-California-McClellan/XMLNAME-2027-Electrical-Engineer-Intern--McClellan-CA_R10255116"
+    ],
+    "first_seen": "2026-12-14 15:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "United States-California-McClellan",
+    "posted_raw": "Posted Today",
+    "title": "2027 Electrical Engineer Intern -McClellan CA"
    },
    "R10255633": {
     "aliases": [
@@ -52217,6 +52265,26 @@
     "first_seen": "2026-12-11 05:52 UTC",
     "last_seen": "2026-12-14",
     "title": "Accounting Intern"
+   },
+   "1465970733": {
+    "first_seen": "2026-12-14 15:40 UTC",
+    "last_seen": "2026-12-14",
+    "title": "Intern for Training Management"
+   },
+   "1465970833": {
+    "first_seen": "2026-12-14 15:40 UTC",
+    "last_seen": "2026-12-14",
+    "title": "Trainees, Interns, et al._Intern"
+   },
+   "1465975633": {
+    "first_seen": "2026-12-14 15:40 UTC",
+    "last_seen": "2026-12-14",
+    "title": "Intern for E-learning & Asset Creation"
+   },
+   "1465975733": {
+    "first_seen": "2026-12-14 15:40 UTC",
+    "last_seen": "2026-12-14",
+    "title": "Trainees, Interns, et al._Intern"
    }
   },
   "seeded": true
@@ -64448,7 +64516,7 @@
    },
    "1438271633": {
     "first_seen": "2026-11-16 10:40 UTC",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-14",
     "title": "Customer Engineering Intern"
    },
    "1441174633": {
