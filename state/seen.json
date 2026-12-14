@@ -8620,6 +8620,16 @@
     "posted_raw": "Posted 4 Days Ago",
     "title": "Intern - Product Development Engineering"
    },
+   "JR-214588": {
+    "aliases": [
+     "/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1"
+    ],
+    "first_seen": "2026-12-14 15:05 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Raleigh, North Carolina",
+    "posted_raw": "Posted Today",
+    "title": "Intern, R&D Software"
+   },
    "JR-214618": {
     "aliases": [
      "/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1"
@@ -21329,7 +21339,7 @@
     "last_seen": "2026-12-14",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Internship - Test - Summer 2027"
    },
    "JR100485": {
@@ -32553,11 +32563,11 @@
    },
    "60909": {
     "first_seen": "2026-11-18 21:18 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-14",
     "loc": "Laurel, Maryland, United States",
     "posted_first": "2026-11-18",
-    "posted_raw": "2026-12-02T17:42:00+0000",
-    "redated_seen": "2026-12-02",
+    "posted_raw": "2026-12-14T14:26:00+0000",
+    "redated_seen": "2026-12-14",
     "title": "2027 Internship - Vehicle Design and Technologies Intern"
    },
    "60915": {
@@ -32681,6 +32691,14 @@
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T13:59:00+0000",
     "title": "2027 Internship - Quantum Computing Research Intern"
+   },
+   "61572": {
+    "first_seen": "2026-12-14 15:05 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Laurel, Maryland, United States",
+    "posted_first": "2026-12-14",
+    "posted_raw": "2026-12-14T14:48:00+0000",
+    "title": "2027 Internship - Electronic Warfare Intern"
    }
   },
   "seeded": true
@@ -43816,6 +43834,16 @@
     "loc": "United States-Florida-Melbourne",
     "posted_raw": "Posted 2 Days Ago",
     "title": "2027 Intern Software Engineer"
+   },
+   "R10264008": {
+    "aliases": [
+     "/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008"
+    ],
+    "first_seen": "2026-12-14 15:05 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "United States-Maryland-Linthicum",
+    "posted_raw": "Posted Today",
+    "title": "2027 Software Engineer Intern - Baltimore MD"
    }
   },
   "seeded": true
@@ -49086,9 +49114,9 @@
      "/job/US-MA-MARLBOROUGH-MA3--1001-Boston-Post-Rd--BLDG-3/Manufacturing-Engineering-Intern--Summer-2027-_01888337"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-14",
     "loc": "US-MA-MARLBOROUGH-MA3 ~ 1001 Boston Post Rd ~ BLDG 3",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Manufacturing Engineering Intern (Summer 2027)"
    },
    "01888445": {
@@ -63787,6 +63815,12 @@
     "first_seen": "2026-12-10 20:24 UTC",
     "last_seen": "2026-12-14",
     "title": "Summer Intern - I&C Field Services"
+   },
+   "1458302100": {
+    "first_seen": "2026-12-14 15:05 UTC",
+    "last_seen": "2026-12-14",
+    "posted_first": "2026-12-14",
+    "title": "Fluid Systems Intern"
    }
   },
   "seeded": true
