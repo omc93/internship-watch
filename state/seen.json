@@ -28310,7 +28310,7 @@
     "last_seen": "2026-12-14",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-14",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -34611,7 +34611,7 @@
    },
    "https://careers.l3harris.com/en/job/colorado-springs/intern-d-project-engineer/4832/99409231792": {
     "first_seen": "2026-11-25 08:14 UTC",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "posted_first": "2026-11-25",
     "title": "Intern D, Project Engineer"
    },
@@ -34640,7 +34640,7 @@
    },
    "https://careers.l3harris.com/en/job/huntsville/structural-engineer-internship/4832/104453075824": {
     "first_seen": "2026-12-11 02:37 UTC",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-14",
     "posted_first": "2026-12-11",
     "title": "Structural Engineer Internship"
    },
@@ -45459,6 +45459,12 @@
     "first_seen": "2026-11-18 02:54 UTC",
     "last_seen": "2026-12-14",
     "title": "Summer 2027 - Marketing Communications Intern"
+   },
+   "1449527033": {
+    "first_seen": "2026-12-14 17:57 UTC",
+    "last_seen": "2026-12-14",
+    "posted_first": "2026-10-20",
+    "title": "Summer 2027 - Advanced Manufacturing Engineer Intern"
    },
    "1449527533": {
     "first_seen": "2026-11-18 02:54 UTC",
@@ -63248,7 +63254,8 @@
    "1380699055": {
     "first_seen": "2026-12-11 19:23 UTC",
     "last_seen": "2026-12-14",
-    "title": "Intern: Business Strategy"
+    "title": "Intern: Business Strategy (Spring 2027)",
+    "updated_seen": "2026-12-14"
    },
    "1380968155": {
     "first_seen": "2026-12-14 17:30 UTC",
