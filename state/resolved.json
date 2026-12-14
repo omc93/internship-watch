@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290467,
-  "last_ok": 1797267293,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797269557,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1172,

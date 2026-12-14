@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 359 of 536 companies (4 more waiting out a rate limit)
+Working: 360 of 536 companies (3 more waiting out a rate limit)
 
-
-## New this run
-
-- **Entegris**: [R&D Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Franklin-MA/R-D-Co-Op_REQ-14446) Franklin, MA
 
 ## Aerospace, space & defense
 
@@ -507,7 +503,7 @@ Working: 359 of 536 companies (4 more waiting out a rate limit)
 | Vantor | ✅ ok | workday | 0 | cache |
 | Draper | ✅ ok | workday | 5 | config |
 | Carpenter Technology | ✅ ok | workday | 2 | cache |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
