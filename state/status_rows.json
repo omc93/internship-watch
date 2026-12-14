@@ -4286,11 +4286,11 @@
  [
   "Aerospace, space & defense",
   "Moog",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  4,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -4637,11 +4637,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Vermeer",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
