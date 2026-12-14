@@ -934,7 +934,7 @@
    },
    "1443019200": {
     "first_seen": "2026-11-21 09:19 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "title": "Engineering Intern - Eighty Four, PA"
    },
    "1443019500": {
@@ -31816,6 +31816,26 @@
     "loc": "Penang",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Intern (L&D)"
+   },
+   "J2475142": {
+    "aliases": [
+     "/job/Penang/Intern---IL_J2475142"
+    ],
+    "first_seen": "2026-12-14 06:54 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Penang",
+    "posted_raw": "Posted Today",
+    "title": "Intern - IL"
+   },
+   "J2475210": {
+    "aliases": [
+     "/job/Penang/Intern---IL_J2475210"
+    ],
+    "first_seen": "2026-12-14 06:54 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Penang",
+    "posted_raw": "Posted Today",
+    "title": "Intern - IL"
    }
   },
   "seeded": true
@@ -56802,6 +56822,11 @@
     "last_seen": "2026-12-14",
     "posted_first": "2026-12-11",
     "title": "Intern Manufacturing Engineering"
+   },
+   "1458222100": {
+    "first_seen": "2026-12-14 06:54 UTC",
+    "last_seen": "2026-12-14",
+    "title": "Technical Services Admin Intern - Tamheer"
    }
   },
   "seeded": true
