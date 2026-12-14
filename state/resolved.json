@@ -732,9 +732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621865,
-  "last_ok": 1797231283,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797233083,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1145,
@@ -1139,9 +1139,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283942,
-  "last_ok": 1797231283,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797233083,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1167,9 +1167,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283687,
-  "last_ok": 1797231283,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797233083,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -2586,9 +2586,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.557298,
-  "last_ok": 1797231283,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797233083,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1152,
@@ -4637,9 +4637,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8284929,
-  "last_ok": 1797231283,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797233083,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -4912,9 +4912,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1797231283,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797233083,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
