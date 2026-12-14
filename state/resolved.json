@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8289523,
-  "last_ok": 1797241915,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797244299,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -3738,9 +3738,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283849,
-  "last_ok": 1797241916,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797244299,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
