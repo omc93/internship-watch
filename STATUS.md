@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 267 of 536 companies (95 more waiting out a rate limit)
+Working: 270 of 536 companies (92 more waiting out a rate limit)
 
-
-## New this run
-
-- **L3Harris**: [Intern, Tool Design Engineer](https://careers.l3harris.com/en/job/huntsville/intern-tool-design-engineer/4832/104598254400) Huntsville, AL
 
 ## Aerospace, space & defense
 
@@ -250,8 +246,8 @@ Working: 267 of 536 companies (95 more waiting out a rate limit)
 | Castelion | ✅ ok | html | 9 | config |
 | CesiumAstro | ✅ ok | lever | 14 | cache |
 | Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Firefly Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ✅ ok | workday | 0 | cache |
+| Firefly Aerospace | ✅ ok | workday | 1 | config |
 | GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
 | Hermeus | ✅ ok | lever | 14 | cache |
@@ -260,7 +256,7 @@ Working: 267 of 536 companies (95 more waiting out a rate limit)
 | Impulse Space | ✅ ok | ashby | 1 | cache |
 | L3Harris | ✅ ok | radancy | 1 | config |
 | Loft Orbital | ✅ ok | lever | 0 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 0 | cache |
 | Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 23 | cache |
