@@ -703,6 +703,14 @@
     "posted_raw": "2026-11-12T00:00:00.000+0000",
     "title": "Lean Challenge Intern Richmond, VA - Summer 2027"
    },
+   "JR00052686": {
+    "first_seen": "2026-12-14 18:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Jonesboro, Arkansas, United States of America",
+    "posted_first": "2026-12-14",
+    "posted_raw": "2026-12-14T00:00:00.000+0000",
+    "title": "Manufacturing Engineering Intern"
+   },
    "JR00054027": {
     "first_seen": "2026-12-02 22:10 UTC",
     "last_seen": "2026-12-11",
@@ -9323,9 +9331,9 @@
      "/job/Jung-gu-Seoul/LTSA-Operation-Support-Intern_JR-23228"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-14",
     "loc": "Jung-gu, Seoul",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "LTSA Operation Support Intern"
    },
    "JR-23230": {
@@ -20381,6 +20389,16 @@
     "posted_raw": "Posted 8 Days Ago",
     "title": "Cyber Threat Analyst Co-Op - Spring 2027"
    },
+   "REQ-14509": {
+    "aliases": [
+     "/job/Decatur-TX/AI-Continuous-Improvement-Co-Op_REQ-14509"
+    ],
+    "first_seen": "2026-12-14 18:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Decatur, TX",
+    "posted_raw": "Posted Today",
+    "title": "AI Continuous Improvement Co-Op"
+   },
    "REQ-14675": {
     "aliases": [
      "/job/Round-Rock-TX/Mechanical-Engineer-Co-Op_REQ-14675"
@@ -23498,6 +23516,16 @@
     "loc": "Buc",
     "posted_raw": "Posted 2 Days Ago",
     "title": "CVIS Finance Intern – Commercial, Product & Strategic Initiatives / Stage en Finance CVIS – Finance commerciale, Finance produit et Projets stratégiques (H/F)"
+   },
+   "R4051010": {
+    "aliases": [
+     "/job/DC02-01-Washington-DC-1100-New-York-Ave-NW/Government-Affairs---Policy-Intern_R4051010-1"
+    ],
+    "first_seen": "2026-12-14 18:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "DC02-01-Washington DC-1100 New York Ave NW",
+    "posted_raw": "Posted Today",
+    "title": "Government Affairs & Policy Intern"
    }
   },
   "seeded": true
@@ -38821,9 +38849,9 @@
      "/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-21567"
     ],
     "first_seen": "2026-11-20 22:19 UTC",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "loc": "Buffalo, NY",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Intern, Electrical Engineering"
    },
    "R-26-21581": {
@@ -46515,6 +46543,14 @@
     "posted_first": "2026-12-08",
     "posted_raw": "2026-12-08T17:19:00+0000",
     "title": "Product Management Intern- Device Solutions"
+   },
+   "56136": {
+    "first_seen": "2026-12-14 18:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Newark, New Jersey, United States",
+    "posted_first": "2026-12-14",
+    "posted_raw": "2026-12-14T17:56:00+0000",
+    "title": "Legal Technology & AI Intern"
    }
   },
   "seeded": true
@@ -54533,6 +54569,14 @@
     "redated_seen": "2026-12-14",
     "title": "Hardware Test and Reliability Intern - Summer 2027"
    },
+   "39c4238e-4f2d-4c38-8fae-0dde7a014561": {
+    "first_seen": "2026-12-14 18:40 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "FI Tampere",
+    "posted_first": "2026-12-14",
+    "posted_raw": "2026-12-14T18:13:55.064+00:00",
+    "title": "Computational Photography Intern"
+   },
    "3eb06d6e-b6f0-4814-a80a-f1c43075873b": {
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-14",
@@ -57347,6 +57391,12 @@
     "last_seen": "2026-12-14",
     "posted_first": "2026-12-11",
     "title": "Digital Design Engineering Intern, Summer 2027, (Teradyne, North Reading, MA)"
+   },
+   "1458418300": {
+    "first_seen": "2026-12-14 18:40 UTC",
+    "last_seen": "2026-12-14",
+    "posted_first": "2026-12-14",
+    "title": "Hardware Engineering Intern, (Teradyne, North Reading, MA))"
    }
   },
   "seeded": true
