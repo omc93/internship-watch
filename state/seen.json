@@ -35826,6 +35826,16 @@
     "loc": "Remote, US",
     "posted_raw": "Posted Today",
     "title": "Technician Intern"
+   },
+   "R-00199155": {
+    "aliases": [
+     "/job/Camp-Springs-MD/Cybersecurity-Intern_R-00199155-1"
+    ],
+    "first_seen": "2026-12-14 21:07 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "Camp Springs, MD",
+    "posted_raw": "Posted Today",
+    "title": "Cybersecurity Intern"
    }
   },
   "seeded": true
@@ -44112,6 +44122,17 @@
     "loc": "United States-Maryland-Linthicum",
     "posted_raw": "Posted Today",
     "title": "2027 Software Engineer Intern - Baltimore MD"
+   },
+   "R10264104": {
+    "aliases": [
+     "/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104"
+    ],
+    "first_seen": "2026-12-14 21:07 UTC",
+    "last_seen": "2026-12-14",
+    "loc": "United States-Arizona-Gilbert",
+    "posted_first": "2026-12-14",
+    "posted_raw": "Posted Today",
+    "title": "2027 Guidance Navigation Control Engineer Intern - Gilbert AZ"
    }
   },
   "seeded": true
