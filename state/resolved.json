@@ -1335,9 +1335,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290617,
-  "last_ok": 1797271032,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797273708,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1150,
@@ -2394,9 +2394,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574362,
-  "last_ok": 1797271746,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797273708,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797269415,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797273708,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1164,
@@ -3703,9 +3703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797271746,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797273708,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1150,
@@ -4007,9 +4007,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573368,
-  "last_ok": 1797271746,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797273708,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
