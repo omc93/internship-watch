@@ -1,13 +1,7 @@
 # Internship watch status
 
-Working: 269 of 536 companies (94 more waiting out a rate limit)
+Working: 270 of 536 companies (93 more waiting out a rate limit)
 
-
-## New this run
-
-- **Figure**: [Systems Integration Engineer Intern](https://job-boards.greenhouse.io/figureai/jobs/4736285006) San Jose, CA
-- **PACCAR / Peterbilt / Kenworth**: [Summer 2027 - Advanced Manufacturing Engineer Intern 1](https://jobs.paccar.com/job/Kirkland-Summer-2027-Advanced-Manufacturing-Engineer-Intern-1-WA-98033/1466059433/) Kirkland, WA
-- **AMETEK**: [Mechanical Engineering Intern](https://jobs.ametek.com/job/Franklin-Mechanical-Engineering-Intern-MA-02038/1458446800/) Franklin, MA
 
 ## Aerospace, space & defense
 
@@ -513,7 +507,7 @@ Working: 269 of 536 companies (94 more waiting out a rate limit)
 | Celestica | ✅ ok | successfactors | 5 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 8 | cache |
 | Corning | ✅ ok | successfactors | 8 | config |
-| Eaton | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Eaton | ✅ ok | eightfold | 24 | config |
 | Emerson / National Instruments | ✅ ok | oracle | 5 | cache |
 | Fictiv | ✅ ok | greenhouse | 0 | config |
 | Flex | ✅ ok | greenhouse | 0 | cache |
