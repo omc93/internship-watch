@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 359 of 536 companies (1 more waiting out a rate limit)
+Working: 360 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -614,7 +614,7 @@ Working: 359 of 536 companies (1 more waiting out a rate limit)
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
 | Valeo | ✅ ok | workday | 1 | cache |
-| Cooper Standard | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cooper Standard | ✅ ok | workday | 2 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Adient | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 1 | cache |
