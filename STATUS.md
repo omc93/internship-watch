@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 343 of 536 companies (9 more waiting out a rate limit)
+Working: 348 of 536 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -247,8 +247,8 @@ Working: 343 of 536 companies (9 more waiting out a rate limit)
 |---|---|---|---|---|
 | GE Vernova | ✅ ok | workday | 0 | config |
 | Stanley Black & Decker | ✅ ok | workday | 1 | config |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | Otis | ✅ ok | workday | 0 | found on careers page |
 | Generac | ✅ ok | workday | 0 | config |
 | Toro | ✅ ok | workday | 1 | cache |
@@ -257,7 +257,7 @@ Working: 343 of 536 companies (9 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 
@@ -269,7 +269,7 @@ Working: 343 of 536 companies (9 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 23 | config |
 | Astranis | ✅ ok | greenhouse | 25 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
@@ -646,7 +646,7 @@ Working: 343 of 536 companies (9 more waiting out a rate limit)
 | Allegion | ✅ ok | workday | 0 | cache |
 | Flowserve | ✅ ok | workday | 0 | cache |
 | Jabil | ✅ ok | workday | 0 | cache |
-| Xylem | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Xylem | ✅ ok | workday | 0 | cache |
 | ConocoPhillips | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | X-energy | ✅ ok | workday | 3 | cache |
 | Trane Technologies | ✅ ok | workday | 2 | config |
