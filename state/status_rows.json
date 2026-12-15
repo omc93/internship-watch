@@ -4286,11 +4286,11 @@
  [
   "Robotics & autonomous vehicles",
   "HP",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  79,
+  2,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",

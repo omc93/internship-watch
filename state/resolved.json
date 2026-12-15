@@ -1950,9 +1950,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2620919,
-  "last_ok": 1797337127,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797339929,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1202,
