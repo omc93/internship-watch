@@ -1514,9 +1514,9 @@
      "/job/Ireland--Cootehill--Dromore-West/Internship---Engineering_31155780"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "2 Locations",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Internship - Engineering"
    },
    "31155782": {
@@ -1544,7 +1544,7 @@
      "/job/Portugal---Remote/Internship_31157132"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Portugal - Remote",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Internship"
@@ -1554,7 +1554,7 @@
      "/job/United-States---Illinois---Waukegan/XMLNAME-2027-IT-Intern_31159432"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "United States - Illinois - Waukegan",
     "posted_first": "2026-10-09",
     "posted_raw": "Posted 30+ Days Ago",
@@ -1604,7 +1604,7 @@
      "/job/United-States---Illinois---Abbott-Park/XMLNAME-2027-Abbott-MBA-Internship_31160732"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "3 Locations",
     "posted_first": "2026-10-05",
     "posted_raw": "Posted 30+ Days Ago",
@@ -1657,10 +1657,10 @@
      "/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-IT-Cancer-Diagnostics-Intern_31162235"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "United States > Madison : 1 Exact Lane",
     "posted_first": "2026-11-19",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "2027 IT Cancer Diagnostics Intern"
    },
    "31162236": {
@@ -1718,10 +1718,10 @@
      "/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-General-Business-Cancer-Diagnostics-Internship_31163482"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "United States > Madison : 1 Exact Lane",
     "posted_first": "2026-12-09",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "2027 General Business Cancer Diagnostics Internship"
    },
    "31164972": {
@@ -1738,9 +1738,9 @@
      "/job/United-Kingdom---Remote/Strategic-Solutions-and-Marketing-Internship--CRM-_31169172"
     ],
     "first_seen": "2026-12-04 12:05 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "United Kingdom - Remote",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Strategic Solutions and Marketing Internship (CRM)"
    },
    "31169173": {
@@ -1748,9 +1748,9 @@
      "/job/United-Kingdom---Remote/Strategic-Solutions-and-Marketing-Internship--Neuromodulation-_31169173"
     ],
     "first_seen": "2026-12-04 12:05 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "United Kingdom - Remote",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Strategic Solutions and Marketing Internship (Neuromodulation)"
    }
   },
@@ -13408,6 +13408,11 @@
     "last_seen": "2026-12-15",
     "posted_first": "2026-12-11",
     "title": "Product Performance Engineering Intern/Co-op"
+   },
+   "1458692100": {
+    "first_seen": "2026-12-15 13:29 UTC",
+    "last_seen": "2026-12-15",
+    "title": "Marketing Intern- Neuromodulation"
    }
   },
   "seeded": true
@@ -17998,9 +18003,9 @@
      "/job/Gastonia-NC-US/Corporate-Safety-Intern_DT-20391"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Gastonia, NC US",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Corporate Safety Intern"
    },
    "DT-20434": {
@@ -25134,7 +25139,7 @@
      "/job/North-Billerica-MA---USA/Mechanical-Design-Engineering-Intern_JR14679"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "North Billerica, MA - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechanical Design Engineering Intern"
@@ -25144,7 +25149,7 @@
      "/job/Santa-Monica-CA----USA/Lab-Technician-Intern_JR14695"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Santa Monica, CA - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Lab Technician Intern"
@@ -25163,7 +25168,7 @@
      "/job/Waukesha-WI---USA/XMLNAME-2027-Summer-Intern-Digital-Manufacturing-Engineering_JR16255"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Waukesha, WI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern Digital Manufacturing Engineering"
@@ -25192,7 +25197,7 @@
      "/job/Waukesha-WI---USA/Operations-Intern---Quality_JR17128"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Waukesha, WI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Operations Intern - Quality"
@@ -25231,9 +25236,9 @@
      "/job/Waukesha-WI---USA/Operations-Strategy---Transformation-Intern_JR17275"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Waukesha, WI - USA",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Operations Strategy & Transformation Intern"
    },
    "JR17287": {
@@ -25261,9 +25266,9 @@
      "/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511"
     ],
     "first_seen": "2026-11-25 20:45 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Waukesha, WI - USA",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Intern AI Engineering"
    },
    "JR18055": {
@@ -25271,7 +25276,7 @@
      "/job/Whitewater-WI---USA/EHS-Intern_JR18055"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Whitewater, WI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "EHS Intern"
@@ -25281,7 +25286,7 @@
      "/job/Waukesha-WI---USA/Intern-Human-Resources-Shared-Services_JR18062-1"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Waukesha, WI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern Human Resources Shared Services"
@@ -59469,9 +59474,9 @@
      "/job/Munich-Germany/Internship-Opportunity---Clinical-Operations---Karlsruhe-or-Munich_R-01334328"
     ],
     "first_seen": "2026-11-18 10:34 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "2 Locations",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 27 Days Ago",
     "title": "Calling Pharmacy Students: Your First Step into Clinical Research - Internship Opportunity"
    },
    "R-01361452": {
@@ -59509,9 +59514,9 @@
      "/job/Hillsboro-Oregon-USA/Sr-Co-op--Research---Development_R-01366577-1"
     ],
     "first_seen": "2026-12-09 22:06 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Hillsboro, Oregon, USA",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Sr. Co-op, Research & Development"
    },
    "R-01366580": {
@@ -59519,7 +59524,7 @@
      "/job/Greenville-North-Carolina-USA/Engineering-Co-Op_R-01366580-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Greenville, North Carolina, USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Co-Op"
@@ -59559,7 +59564,7 @@
      "/job/Rochester-New-York-USA/Mechanical-Engineering-Co-op_R-01366623"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Rochester, New York, USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechanical Engineering Co-op"
@@ -59569,7 +59574,7 @@
      "/job/Rochester-New-York-USA/Packaging-Engineering-Co-op_R-01366624"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Rochester, New York, USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Packaging Engineering Co-op"
@@ -59579,7 +59584,7 @@
      "/job/Rochester-New-York-USA/Industrial-Engineering-Co-op_R-01366625"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Rochester, New York, USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Industrial Engineering Co-op"
@@ -59589,7 +59594,7 @@
      "/job/Marietta-Ohio-USA/Manufacturing-Engineering-Co-op_R-01366628"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Marietta, Ohio, USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineering Co-op"
@@ -59599,7 +59604,7 @@
      "/job/Marietta-Ohio-USA/Quality-Co-op_R-01366629"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Marietta, Ohio, USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Quality Co-op"
@@ -59609,7 +59614,7 @@
      "/job/Marietta-Ohio-USA/Supply-Chain-Co-op_R-01366630"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Marietta, Ohio, USA",
     "posted_first": "2026-09-16",
     "posted_raw": "Posted 30+ Days Ago",
@@ -59639,7 +59644,7 @@
      "/job/Rochester-New-York-USA/Development-Engineering-Co-Op_R-01368185"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Rochester, New York, USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Development Engineering Co-Op"
@@ -59668,7 +59673,7 @@
      "/job/Sofia-Bulgaria/Intern--Commercial-Finance_R-01373954"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Sofia, Bulgaria",
     "posted_first": "2026-11-04",
     "posted_raw": "Posted 30+ Days Ago",
@@ -59679,9 +59684,9 @@
      "/job/Sofia-Bulgaria/Finance-Intern---part-full-time--12-months-fixed-term----FP-A-Department_R-01373958"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-15",
     "loc": "Sofia, Bulgaria",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Finance Intern - Part Time Opportunity (12 months fixed term) - FP&A Department",
     "updated_seen": "2026-11-18"
    }
