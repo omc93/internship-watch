@@ -2448,6 +2448,16 @@
     "loc": "Simi Valley, CA",
     "posted_raw": "Posted Yesterday",
     "title": "Finance Intern"
+   },
+   "9633": {
+    "aliases": [
+     "/job/Moorpark-CA/Electrical-Engineering-Intern_9633"
+    ],
+    "first_seen": "2026-12-15 22:42 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Moorpark, CA",
+    "posted_raw": "Posted Today",
+    "title": "Electrical Engineering Intern"
    }
   },
   "seeded": true
@@ -4481,11 +4491,11 @@
    "5255827007": {
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-15",
-    "loc": "Ashville, Ohio, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States; Waltham, Massachusetts, United States",
+    "loc": "Ashville, Ohio, United States; Atlanta, Georgia, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States; Waltham, Massachusetts, United States",
     "posted_first": "2026-10-02",
     "posted_raw": "2026-10-02T15:13:40-04:00",
     "title": "2027 Supply Chain Intern",
-    "updated_raw": "2026-12-11T17:32:28-05:00"
+    "updated_raw": "2026-12-15T17:18:44-05:00"
    },
    "5257571007": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -13596,6 +13606,14 @@
    "brightmachines"
   ],
   "ids": {
+   "0e8e9262-0597-4068-ac9d-42d06664fff9": {
+    "first_seen": "2026-12-15 22:42 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Burlingame, California",
+    "posted_first": "2026-12-15",
+    "posted_raw": "1797373979440",
+    "title": "Robotics Engineering Intern"
+   },
    "2b3e6083-1051-4c4f-a10c-f1e765b4758e": {
     "first_seen": "2026-11-10 16:34 UTC",
     "last_seen": "2026-11-18",
