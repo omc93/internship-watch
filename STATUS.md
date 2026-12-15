@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 359 of 536 companies (4 more waiting out a rate limit)
+Working: 361 of 536 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -546,7 +546,7 @@ Working: 359 of 536 companies (4 more waiting out a rate limit)
 | Leidos | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
-| Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Draper | ✅ ok | workday | 2 | config |
 | Carpenter Technology | ✅ ok | workday | 8 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 
@@ -586,7 +586,7 @@ Working: 359 of 536 companies (4 more waiting out a rate limit)
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | General Motors | ✅ ok | workday | 0 | config |
 | Nissan | ✅ ok | workday | 0 | config |
-| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BorgWarner | ✅ ok | workday | 4 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Allison Transmission | ✅ ok | workday | 1 | cache |
