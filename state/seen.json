@@ -21815,7 +21815,7 @@
     "last_seen": "2026-12-15",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Internship - Structures Manufacturing (Composites) - Summer 2027"
    },
    "JR100500": {
@@ -24408,8 +24408,9 @@
      "/job/Markham/GE-Vernova-Nuclear-EHS-Intern---12-month-co-op_R5055380-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-11-12",
-    "posted_raw": "Posted 29 Days Ago",
+    "last_seen": "2026-12-15",
+    "loc": "Markham",
+    "posted_raw": "Posted Today",
     "title": "GE Vernova Nuclear EHS Intern - 12 month co-op"
    },
    "R5055553": {
@@ -43238,9 +43239,9 @@
      "/job/United-States-Utah-Roy/XMLNAME-2027-Cyber-Systems-Engineer-Intern---Roy-UT_R10249471"
     ],
     "first_seen": "2026-11-23 16:56 UTC",
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-15",
     "loc": "United States-Utah-Roy",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "2027 Cyber Systems Engineer Intern - Roy UT"
    },
    "R10251088": {
@@ -51573,7 +51574,8 @@
     "last_seen": "2026-12-15",
     "loc": "Palo Alto, California, United States",
     "posted_first": "2026-11-20",
-    "posted_raw": "2026-11-20T17:40:00+0000",
+    "posted_raw": "2026-12-15T15:26:00+0000",
+    "redated_seen": "2026-12-15",
     "title": "Software Engineering Intern - AI Platform, Autonomy (Summer 2027)"
    },
    "38593": {
@@ -53571,6 +53573,14 @@
     "posted_first": "2026-12-03",
     "posted_raw": "December 3, 2026",
     "title": "Facilities and Workplace Improvement Intern"
+   },
+   "157596": {
+    "first_seen": "2026-12-15 15:47 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Alpharetta, Georgia, United States",
+    "posted_first": "2026-12-15",
+    "posted_raw": "December 15, 2026",
+    "title": "Systems Specialist Intern"
    }
   },
   "seeded": true
@@ -64666,6 +64676,11 @@
     "last_seen": "2026-12-15",
     "posted_first": "2026-12-14",
     "title": "Fluid Systems Intern"
+   },
+   "1458754000": {
+    "first_seen": "2026-12-15 15:47 UTC",
+    "last_seen": "2026-12-15",
+    "title": "Summer Intern - Human Resources"
    }
   },
   "seeded": true
