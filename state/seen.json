@@ -294,11 +294,11 @@
    },
    "JR00027244": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Fort Smith, Arkansas, United States of America",
     "posted_first": "2026-11-04",
     "posted_raw": "2026-12-01T00:00:00.000+0000",
-    "redated_seen": "2026-12-14",
+    "redated_seen": "2026-12-15",
     "title": "Global Customer Support Intern- Summer 2027"
    },
    "JR00038667": {
@@ -495,7 +495,7 @@
    },
    "JR00048203": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Albuquerque, New Mexico, United States of America",
     "posted_first": "2026-11-30",
     "posted_raw": "2026-11-30T00:00:00.000+0000",
@@ -722,7 +722,7 @@
    },
    "JR00052828": {
     "first_seen": "2026-12-14 21:37 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Phoenix, Arizona, United States of America",
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T00:00:00.000+0000",
@@ -738,7 +738,7 @@
    },
    "JR00054095": {
     "first_seen": "2026-12-06 21:33 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Fort Smith, Arkansas, United States of America",
     "posted_first": "2026-12-06",
     "posted_raw": "2026-12-06T00:00:00.000+0000",
@@ -28152,7 +28152,8 @@
     "loc": "Atlanta, GA",
     "posted_first": "2026-09-01",
     "posted_raw": "1788280438435",
-    "title": "Supply Chain Intern - Spring/Summer 2027"
+    "title": "Supply Chain Intern - Summer 2027",
+    "updated_seen": "2026-12-15"
    },
    "1bc5c858-1b04-4093-80a0-2ba3491afc60": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -28219,7 +28220,8 @@
     "loc": "Los Angeles, CA",
     "posted_first": "2026-09-02",
     "posted_raw": "1788361185814",
-    "title": "Manufacturing Engineering Intern - Spring/Summer/Fall 2027"
+    "title": "Manufacturing Engineering Intern - Summer/Fall 2027",
+    "updated_seen": "2026-12-15"
    },
    "60b5d40a-1065-4bd2-8c72-6b2fb69d4761": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -28284,7 +28286,8 @@
     "loc": "Los Angeles, CA",
     "posted_first": "2026-07-23",
     "posted_raw": "1784848898983",
-    "title": "Propulsion Engineering Intern - Spring/Fall 2027"
+    "title": "Propulsion Engineering Intern - Fall 2027",
+    "updated_seen": "2026-12-15"
    },
    "944918b0-17ca-46ec-9413-5acd7086addf": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -28292,7 +28295,8 @@
     "loc": "Atlanta, GA",
     "posted_first": "2026-09-08",
     "posted_raw": "1788879319649",
-    "title": "Flight Operations & Airworthiness Engineering Intern - Spring/Summer/Fall 2027"
+    "title": "Flight Operations & Airworthiness Engineering Intern - Summer/Fall 2027",
+    "updated_seen": "2026-12-15"
    },
    "b7babdb5-64ee-49ad-a193-918d6a31c462": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -28486,8 +28490,8 @@
     "last_seen": "2026-12-15",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
-    "redated_seen": "2026-12-14",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "redated_seen": "2026-12-15",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
    "12666": {
@@ -30173,7 +30177,7 @@
    },
    "JR11020": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Sacramento, California, United States of America",
     "posted_first": "2026-11-05",
     "posted_raw": "2026-11-05T00:00:00.000+0000",
@@ -47036,12 +47040,12 @@
   "ids": {
    "8448489": {
     "first_seen": "2026-12-11 01:38 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-15",
     "loc": "San Francisco, CA",
     "posted_first": "2026-12-10",
     "posted_raw": "2026-12-10T20:14:30-05:00",
     "title": "Intern, Software Engineer - Enterprise AI",
-    "updated_raw": "2026-12-10T20:14:30-05:00"
+    "updated_raw": "2026-12-14T20:06:14-05:00"
    },
    "8458225": {
     "first_seen": "2026-12-11 20:57 UTC",
@@ -53511,6 +53515,11 @@
    "https://careers.sharkninja.com"
   ],
   "ids": {
+   "https://careers.sharkninja.com/job/irvine/social-shark-social-studio-co-op-spring-2027-january-to-june-2027/47204/104482705488": {
+    "first_seen": "2026-12-15 01:37 UTC",
+    "last_seen": "2026-12-15",
+    "title": "Social /Shark Social Studio Co-op Spring 2027 (January to June 2027)"
+   },
    "https://careers.sharkninja.com/job/london/electronical-engineer-intern/47204/103375091904": {
     "first_seen": "2026-11-16 12:26 UTC",
     "last_seen": "2026-12-10",
