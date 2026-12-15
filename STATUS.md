@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 351 of 536 companies (12 more waiting out a rate limit)
+Working: 352 of 536 companies (11 more waiting out a rate limit)
 
-
-## New this run
-
-- **Fox Factory**: [Intern - Product Development Engineer](https://foxfactory.wd1.myworkdayjobs.com/FOX/job/US-MI-Coldwater/Intern---Product-Development-Engineer_JR113062) US, MI, Coldwater
 
 ## Aerospace, space & defense
 
@@ -626,7 +622,7 @@ Working: 351 of 536 companies (12 more waiting out a rate limit)
 | Dow | ✅ ok | workday | 3 | config |
 | Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson Controls | ✅ ok | workday | 0 | config |
 | Toro | ✅ ok | workday | 1 | cache |
 | Graco | ✅ ok | workday | 3 | cache |
 | Plug Power | ✅ ok | workday | 0 | cache |
