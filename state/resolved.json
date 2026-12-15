@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797316241,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573668,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283825,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -815,9 +815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573766,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1364,9 +1364,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578604,
-  "last_ok": 1797318267,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1172,
@@ -1950,9 +1950,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2620919,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1193,
@@ -2310,9 +2310,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574052,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1186,
@@ -2988,9 +2988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283768,
-  "last_ok": 1797318470,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1186,
@@ -3195,13 +3195,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1797309945.7409618,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1797320190.7680097,
+  "last_ok": 1797320190,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -3422,9 +3422,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574467,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -4046,9 +4046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573483,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4626,9 +4626,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797318470,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -4687,9 +4687,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573945,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -4744,9 +4744,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574489,
-  "last_ok": 1797318221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797320190,
+  "note": "cache",
+  "status": "ok"
  },
  "Volkswagen": {
   "fails": 1196,
