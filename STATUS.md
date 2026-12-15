@@ -3,11 +3,6 @@
 Working: 358 of 536 companies (5 more waiting out a rate limit)
 
 
-## New this run
-
-- **BorgWarner**: [Engineering Intern - Powdered Metal Manfacturing](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874) Livonia - Michigan - USA
-- **Corning**: [Measurement Engineering Intern - Summer 2027](https://corningjobs.corning.com/job/Hickory-Measurement-Engineering-Intern-Summer-2027-NC-28601/1458870100/) Hickory, NC
-
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
