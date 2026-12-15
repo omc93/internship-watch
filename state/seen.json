@@ -1772,7 +1772,7 @@
      "/job/Plymouth-MI/Purchasing-Intern_R-28958"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Purchasing Intern"
@@ -1782,7 +1782,7 @@
      "/job/Plymouth-MI/IT-Intern_R-29354"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Intern"
@@ -1802,7 +1802,7 @@
      "/job/Plymouth-MI/Supply-Chain-Intern_R-29400-1"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Supply Chain Intern"
@@ -1815,7 +1815,7 @@
     "last_seen": "2026-12-15",
     "loc": "Plymouth, MI",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Engineering Intern"
    },
    "R-29447": {
@@ -1823,7 +1823,7 @@
      "/job/Plymouth-MI/Trim-Engineering-Intern_R-29447"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Trim Engineering Intern"
@@ -1833,7 +1833,7 @@
      "/job/Plymouth-MI/IT-Intern_R-29529"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "IT Intern"
@@ -1843,7 +1843,7 @@
      "/job/Plymouth-MI/Lean-Manufacturing-Intern_R-29531"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Lean Manufacturing Intern"
@@ -1853,7 +1853,7 @@
      "/job/Plymouth-MI/Manufacturing-Intern_R-29532"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Plymouth, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Intern"
@@ -23068,6 +23068,14 @@
     "posted_first": "2026-12-09",
     "posted_raw": "2026-12-09",
     "title": "Verification and Validation Intern"
+   },
+   "11496": {
+    "first_seen": "2026-12-15 17:24 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Everett, WA, United States",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-15",
+    "title": "Industrial Design Intern"
    }
   },
   "seeded": true
@@ -52238,7 +52246,7 @@
     "posted_first": "2026-10-19",
     "posted_raw": "2026-10-19T19:51:29-04:00",
     "title": "Ground Systems Engineering Intern Summer 2027",
-    "updated_raw": "2026-12-14T17:43:32-05:00"
+    "updated_raw": "2026-12-15T12:02:59-05:00"
    },
    "8007204003": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -52274,7 +52282,7 @@
     "posted_first": "2026-11-02",
     "posted_raw": "2026-11-02T18:37:42-05:00",
     "title": "Ground Systems Engineering Intern Summer 2027",
-    "updated_raw": "2026-12-14T17:43:32-05:00"
+    "updated_raw": "2026-12-15T12:17:18-05:00"
    },
    "8042094003": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -52283,7 +52291,7 @@
     "posted_first": "2026-11-02",
     "posted_raw": "2026-11-02T18:30:38-05:00",
     "title": "Ground Systems Engineering Intern Spring 2027",
-    "updated_raw": "2026-12-14T17:43:32-05:00"
+    "updated_raw": "2026-12-15T12:03:00-05:00"
    },
    "8208976003": {
     "first_seen": "2026-11-20 00:09 UTC",
