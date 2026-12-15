@@ -793,9 +793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797069825.5687542,
-  "last_ok": 1797367188,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797368826,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -848,9 +848,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621565,
-  "last_ok": 1797367188,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797368826,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -2248,9 +2248,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831404,
-  "last_ok": 1797367188,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797368826,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
