@@ -815,9 +815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573766,
-  "last_ok": 1797349641,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797351972,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1364,9 +1364,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578604,
-  "last_ok": 1797349641,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797351972,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1187,
@@ -1699,9 +1699,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574226,
-  "last_ok": 1797349641,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797351972,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1710,9 +1710,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.264915,
-  "last_ok": 1797349790,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797351972,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -2586,9 +2586,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.557298,
-  "last_ok": 1797349641,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797351972,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1208,
@@ -2655,9 +2655,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573509,
-  "last_ok": 1797349641,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797351972,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1201,
@@ -2836,9 +2836,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797347817,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797351972,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3907,9 +3907,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828399,
-  "last_ok": 1797349641,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797351972,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
