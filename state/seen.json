@@ -16356,6 +16356,11 @@
     "first_seen": "2026-12-10 18:38 UTC",
     "last_seen": "2026-12-15",
     "title": "Student Intern, Engineering Project Management (Technology Accelerators)"
+   },
+   "1466392033": {
+    "first_seen": "2026-12-15 14:37 UTC",
+    "last_seen": "2026-12-15",
+    "title": "Student Intern, Supply Line Management"
    }
   },
   "seeded": true
@@ -23627,6 +23632,17 @@
     "posted_raw": "Posted Yesterday",
     "title": "Operations Management Leadership Program - Internship"
    },
+   "R4046250": {
+    "aliases": [
+     "/job/Buc/Mammography-Systems-Engineer-Apprentice_R4046250-1"
+    ],
+    "first_seen": "2026-12-15 14:37 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Buc",
+    "posted_first": "2026-12-15",
+    "posted_raw": "Posted Today",
+    "title": "Stage Ingénieur Systèmes en Mammographie / Mammography Systems Engineer Internship"
+   },
    "R4046817": {
     "first_seen": "2026-11-11 04:51 UTC",
     "last_seen": "2026-11-13",
@@ -28612,7 +28628,7 @@
     "last_seen": "2026-12-15",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-15",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -37514,6 +37530,16 @@
     "loc": "Minneapolis, Minnesota, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 Corporate Development Intern (MBA)"
+   },
+   "R83901": {
+    "aliases": [
+     "/job/Boston-Massachusetts-United-States-of-America/Surgical-Sales-Internship---Summer-2027_R83901-1"
+    ],
+    "first_seen": "2026-12-15 14:37 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "8 Locations",
+    "posted_raw": "Posted Today",
+    "title": "Surgical Sales Internship - Summer 2027"
    }
   },
   "seeded": true
@@ -47657,8 +47683,9 @@
      "/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/System-Engineering-Co-op--Remote-_01868902"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-11",
-    "posted_raw": "Posted 5 Days Ago",
+    "last_seen": "2026-12-15",
+    "loc": "US-CO-AURORA-S75 ~ 16800 E Centretech Pkwy ~ BLDG S75",
+    "posted_raw": "Posted Today",
     "title": "System Engineering Co-op (Remote)"
    },
    "01868917": {
