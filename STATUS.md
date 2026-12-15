@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 355 of 536 companies (8 more waiting out a rate limit)
+Working: 359 of 536 companies (4 more waiting out a rate limit)
 
-
-## New this run
-
-- **Baxter**: [Intern - Advanced Surgery In-Market Innovations R&D](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Advanced-Surgery-In-Market-Innovations-R-D_JR-215205-1) Deerfield, Illinois
-- **Micron**: [Intern - HIG PSE Component Validation](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814) Boise, ID - Main Site
 
 ## Aerospace, space & defense
 
@@ -239,7 +234,7 @@ Working: 355 of 536 companies (8 more waiting out a rate limit)
 |---|---|---|---|---|
 | Medtronic | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 2 | config |
-| Thermo Fisher | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
@@ -262,7 +257,7 @@ Working: 355 of 536 companies (8 more waiting out a rate limit)
 | Allison Transmission | ✅ ok | workday | 1 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
@@ -279,7 +274,7 @@ Working: 355 of 536 companies (8 more waiting out a rate limit)
 |---|---|---|---|---|
 | Allegion | ✅ ok | workday | 0 | cache |
 | Flowserve | ✅ ok | workday | 0 | cache |
-| GE Vernova | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Vernova | ✅ ok | workday | 0 | config |
 | Jabil | ✅ ok | workday | 0 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 1 | config |
 | Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -331,7 +326,7 @@ Working: 355 of 536 companies (8 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Xylem | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Xylem | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
