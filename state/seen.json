@@ -22927,7 +22927,7 @@
     "posted_first": "2026-11-20",
     "posted_raw": "2026-11-20T11:00:37-05:00",
     "title": "Marketing Events Logistics Intern (Summer 2027)",
-    "updated_raw": "2026-12-09T09:01:09-05:00",
+    "updated_raw": "2026-12-15T14:49:05-05:00",
     "updated_seen": "2026-12-09"
    },
    "8400855": {
@@ -45815,6 +45815,14 @@
     "posted_raw": "2026-11-04T00:00:00.000+0000",
     "title": "Engineer Intern - Controls (Summer 2027)"
    },
+   "R52016": {
+    "first_seen": "2026-12-15 20:21 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Oshkosh, Wisconsin, United States of America",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-15T00:00:00.000+0000",
+    "title": "Mechanical Engineer Intern"
+   },
    "R52031": {
     "first_seen": "2026-11-16 16:59 UTC",
     "last_seen": "2026-11-18",
@@ -64135,6 +64143,12 @@
     "last_seen": "2026-12-15",
     "posted_first": "2026-12-14",
     "title": "Intern: Facilities Projects (Spring 2027)"
+   },
+   "1381139655": {
+    "first_seen": "2026-12-15 20:21 UTC",
+    "last_seen": "2026-12-15",
+    "posted_first": "2026-12-15",
+    "title": "Intern: Facilities (Spring 2027)"
    }
   },
   "seeded": true
