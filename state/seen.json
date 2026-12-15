@@ -3057,6 +3057,16 @@
     "title": "Internship Student - Illustrator",
     "updated_seen": "2026-12-04"
    },
+   "JR10458337": {
+    "aliases": [
+     "/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337"
+    ],
+    "first_seen": "2026-12-15 00:58 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Wichita, KS",
+    "posted_raw": "Posted Today",
+    "title": "Long-term Internship - Engineering Applications Developer"
+   },
    "JR10458415": {
     "aliases": [
      "/job/Mobile-Area-AL/Long-term-Internship---Cabin-Engineering_JR10458415"
@@ -3275,6 +3285,16 @@
     "loc": "Tianjin Area",
     "posted_raw": "Posted Today",
     "title": "ACOLFE Intern"
+   },
+   "JR10465316": {
+    "aliases": [
+     "/job/Grand-Prairie-TX/Long-term-Internship---Human-Resources_JR10465316"
+    ],
+    "first_seen": "2026-12-15 00:58 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Grand Prairie, TX",
+    "posted_raw": "Posted Today",
+    "title": "Long-term Internship - Human Resources"
    }
   },
   "seeded": true
@@ -6769,11 +6789,11 @@
    },
    "131676BR": {
     "first_seen": "2026-11-17 22:26 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Nashua, New Hampshire, United States",
     "posted_first": "2026-11-10",
     "posted_raw": "2026-12-02T13:05:50.228+0000",
-    "redated_seen": "2026-12-14",
+    "redated_seen": "2026-12-15",
     "title": "Supply Chain Intern II, Summer 2027"
    },
    "131749BR": {
@@ -6873,7 +6893,7 @@
    },
    "132187BR": {
     "first_seen": "2026-12-09 05:24 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Fort Wayne, Indiana, United States",
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02T13:05:50.435+0000",
@@ -6968,7 +6988,7 @@
    },
    "133414BR": {
     "first_seen": "2026-12-09 09:30 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Nashua, New Hampshire, United States",
     "posted_first": "2026-12-03",
     "posted_raw": "2026-12-03T16:07:36.788+0000",
@@ -16182,7 +16202,7 @@
    },
    "1456196333": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "title": "Student Intern, Human Resources"
    },
    "1456225233": {
@@ -54827,6 +54847,14 @@
     "posted_raw": "2026-12-14T19:01:34.606+00:00",
     "title": "Wireless Software Engineer Intern - Summer 2027"
    },
+   "273efaaf-3425-460b-b5ec-8b8739d9a06a": {
+    "first_seen": "2026-12-15 00:58 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "FI Tampere",
+    "posted_first": "2026-12-14",
+    "posted_raw": "2026-12-15T00:31:58.911+00:00",
+    "title": "Image Quality Intern"
+   },
    "33f1f123-8cec-4e6a-b125-e8831603a62a": {
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-15",
@@ -54940,6 +54968,14 @@
     "posted_first": "2026-11-10",
     "posted_raw": "2026-11-10T21:44:18.297+00:00",
     "title": "Middleware Software Engineer Intern - Summer 2027"
+   },
+   "d0434556-f668-45f5-a20f-8cebc9565a52": {
+    "first_seen": "2026-12-15 00:58 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "San Mateo, California, United States",
+    "posted_first": "2026-12-14",
+    "posted_raw": "2026-12-15T00:32:28.388+00:00",
+    "title": "Camera Systems Engineering Intern - Summer 2027"
    },
    "d39c46ce-a4e9-45d2-99bf-17e3b7dac34b": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -62631,7 +62667,7 @@
      "/job/Reno-NV/Process-Engineering-Intern_REQ2026083077"
     ],
     "first_seen": "2026-12-09 23:14 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Reno, NV",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Process Engineering Intern"
