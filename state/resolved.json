@@ -1581,9 +1581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8304696,
-  "last_ok": 1797347817,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797349790,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 1200,
@@ -1710,9 +1710,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.264915,
-  "last_ok": 1797347817,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797349790,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -2310,9 +2310,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574052,
-  "last_ok": 1797347817,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797349790,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1200,
