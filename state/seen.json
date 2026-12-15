@@ -28812,7 +28812,7 @@
     "last_seen": "2026-12-15",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-15",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -33129,7 +33129,8 @@
     "loc": "Laurel, Maryland, United States",
     "posted_first": "2026-11-03",
     "posted_raw": "2026-11-03T16:36:00+0000",
-    "title": "2027 Internship - Maritime Electrical Engineering Intern"
+    "title": "2027 Internship - Maritime Electrical Engineering",
+    "updated_seen": "2026-12-15"
    },
    "60779": {
     "first_seen": "2026-11-11 04:32 UTC",
@@ -33176,7 +33177,8 @@
     "loc": "Laurel, Maryland, United States",
     "posted_first": "2026-11-24",
     "posted_raw": "2026-11-24T20:28:00+0000",
-    "title": "2027 Internship - Chemical Sciences Research Intern"
+    "title": "2027 Internship - Chemical Sciences Research",
+    "updated_seen": "2026-12-15"
    },
    "60909": {
     "first_seen": "2026-11-18 21:18 UTC",
@@ -33185,7 +33187,8 @@
     "posted_first": "2026-11-18",
     "posted_raw": "2026-12-14T14:26:00+0000",
     "redated_seen": "2026-12-15",
-    "title": "2027 Internship - Vehicle Design and Technologies Intern"
+    "title": "2027 Internship - Vehicle Design and Technologies",
+    "updated_seen": "2026-12-15"
    },
    "60915": {
     "first_seen": "2026-11-12 17:38 UTC",
@@ -33226,7 +33229,8 @@
     "loc": "Laurel, Maryland, United States",
     "posted_first": "2026-11-24",
     "posted_raw": "2026-11-24T20:29:00+0000",
-    "title": "2027 Internship - Biological Sciences Intern"
+    "title": "2027 Internship - Biological Sciences",
+    "updated_seen": "2026-12-15"
    },
    "61013": {
     "first_seen": "2026-11-24 20:43 UTC",
@@ -33308,7 +33312,8 @@
     "loc": "Laurel, Maryland, United States",
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T13:59:00+0000",
-    "title": "2027 Internship - Quantum Computing Research Intern"
+    "title": "2027 Internship - Quantum Computing Research",
+    "updated_seen": "2026-12-15"
    },
    "61572": {
     "first_seen": "2026-12-14 15:05 UTC",
@@ -33316,7 +33321,8 @@
     "loc": "Laurel, Maryland, United States",
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T14:48:00+0000",
-    "title": "2027 Internship - Electronic Warfare Intern"
+    "title": "2027 Internship - Electronic Warfare",
+    "updated_seen": "2026-12-15"
    }
   },
   "seeded": true
