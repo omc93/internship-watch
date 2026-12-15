@@ -8052,6 +8052,12 @@
     "last_seen": "2026-12-15",
     "title": "Intern -- Environmental Safety (Year round)"
    },
+   "1431238200": {
+    "first_seen": "2026-12-15 14:04 UTC",
+    "last_seen": "2026-12-15",
+    "posted_first": "2026-10-16",
+    "title": "Mechanical Engineering Intern"
+   },
    "1431400700": {
     "first_seen": "2026-12-14 13:51 UTC",
     "last_seen": "2026-12-15",
@@ -9793,7 +9799,7 @@
     "last_seen": "2026-12-15",
     "loc": "San Jose, California",
     "posted_first": "2026-12-04",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Structural Analysis (FEA) Intern, Modeling"
    },
    "JR-25464": {
@@ -24470,8 +24476,9 @@
     "first_seen": "2026-11-10 16:13 UTC",
     "last_seen": "2026-12-15",
     "loc": "Bangor",
-    "posted_raw": "Posted 30+ Days Ago",
-    "title": "GE Vernova Gas Power Supply Chain & Manufacturing Internship/Co-op – SPRING/SUMMER 2027 (Bangor, Maine)-6"
+    "posted_raw": "Posted Today",
+    "title": "GE Vernova Gas Power Supply Chain & Manufacturing Internship/Co-op – Summer 2027 (Bangor, Maine)",
+    "updated_seen": "2026-12-15"
    },
    "R5056404": {
     "aliases": [
@@ -65070,12 +65077,13 @@
    },
    "R101488": {
     "aliases": [
+     "/job/Gaithersburg-MD/Project-Controls-and-Project-Management-Intern_R101488-1",
      "/job/Rockville-MD/Project-Controls-and-Project-Management-Intern_R101488-1"
     ],
     "first_seen": "2026-12-04 14:31 UTC",
     "last_seen": "2026-12-15",
-    "loc": "Rockville, MD",
-    "posted_raw": "Posted 11 Days Ago",
+    "loc": "Gaithersburg, MD",
+    "posted_raw": "Posted Today",
     "title": "Project Controls and Project Management Intern"
    },
    "R101489": {
