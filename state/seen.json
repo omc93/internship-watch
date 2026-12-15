@@ -13226,6 +13226,12 @@
     "last_seen": "2026-12-15",
     "title": "Packaging Engineering Co-op - Fall 2027"
    },
+   "1431804700": {
+    "first_seen": "2026-12-15 21:06 UTC",
+    "last_seen": "2026-12-15",
+    "posted_first": "2026-09-20",
+    "title": "Supplier Engineering Internship"
+   },
    "1432263500": {
     "first_seen": "2026-12-08 16:32 UTC",
     "last_seen": "2026-12-09",
@@ -25372,6 +25378,17 @@
     "loc": "Waukesha, WI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern-Engine Development"
+   },
+   "JR16473": {
+    "aliases": [
+     "/job/Waukesha-WI---USA/Intern-Engineering_JR16473"
+    ],
+    "first_seen": "2026-12-15 21:06 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Waukesha, WI - USA",
+    "posted_first": "2026-12-15",
+    "posted_raw": "Posted Today",
+    "title": "Intern Engineering"
    },
    "JR17048": {
     "aliases": [
@@ -38987,6 +39004,16 @@
     "posted_raw": "Posted 6 Days Ago",
     "title": "Intern - Government & Public Affairs (Global Policy)"
    },
+   "JR120137": {
+    "aliases": [
+     "/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137"
+    ],
+    "first_seen": "2026-12-15 21:06 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "Boise, ID - Main Site",
+    "posted_raw": "Posted Today",
+    "title": "Intern - TSE, DRAM"
+   },
    "JR120379": {
     "aliases": [
      "/job/San-Jose-CA/Intern---Design-Engineer_JR120379"
@@ -46763,6 +46790,12 @@
     "last_seen": "2026-12-14",
     "posted_first": "2026-12-14",
     "title": "Summer 2027 - Advanced Manufacturing Engineer Intern 1"
+   },
+   "1466532833": {
+    "first_seen": "2026-12-15 21:06 UTC",
+    "last_seen": "2026-12-15",
+    "posted_first": "2026-12-15",
+    "title": "Summer 2027 - Electrical Design Engineer Intern Electrical Architecture"
    }
   },
   "seeded": true
@@ -50365,6 +50398,17 @@
     "posted_first": "2026-11-24",
     "posted_raw": "Posted Today",
     "title": "FPGA Electrical Engineer Intern (Summer 2027)"
+   },
+   "01890554": {
+    "aliases": [
+     "/job/US-CT-EAST-HARTFORD-G--400-Main-St--BLDG-G/Electrical-Engineering-Intern--Summer-2027--Onsite-_01890554"
+    ],
+    "first_seen": "2026-12-15 21:06 UTC",
+    "last_seen": "2026-12-15",
+    "loc": "US-CT-EAST HARTFORD-G ~ 400 Main St ~ BLDG G",
+    "posted_first": "2026-12-15",
+    "posted_raw": "Posted Today",
+    "title": "Electrical Engineering Intern (Summer 2027)(Onsite)"
    },
    "01890571": {
     "aliases": [
@@ -65552,9 +65596,9 @@
      "/job/Austin-Texas/Technology-Business-Analyst-Intern_JR102563"
     ],
     "first_seen": "2026-12-07 15:21 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "loc": "Austin, Texas",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Technology Business Analyst Intern"
    }
   },
