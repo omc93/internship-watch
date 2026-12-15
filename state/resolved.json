@@ -955,9 +955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573554,
-  "last_ok": 1797358148,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797360668,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1865,9 +1865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.829059,
-  "last_ok": 1797358148,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797360668,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1205,
@@ -2586,9 +2586,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.557298,
-  "last_ok": 1797358148,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797360668,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1212,
@@ -4951,9 +4951,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574107,
-  "last_ok": 1797358148,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797360668,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
