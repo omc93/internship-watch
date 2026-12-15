@@ -1541,20 +1541,20 @@
  [
   "Aerospace, space & defense",
   "JetZero",
-  "blocked",
-  "greenhouse",
+  "error",
+  "",
   0,
   0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "greenhouse failed (HTTPError: HTTP Error 404: Not Found) | careers page: HTTPError"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Gillig",
-  "blocked",
-  "greenhouse",
+  "error",
+  "",
   0,
   0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "greenhouse failed (HTTPError: HTTP Error 404: Not Found) | greenhouse:gillig HTTPError"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -1568,11 +1568,11 @@
  [
   "Aerospace, space & defense",
   "AeroVironment",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1586,20 +1586,20 @@
  [
   "Aerospace, space & defense",
   "Anduril",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  2621,
+  23,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Astranis",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  159,
+  25,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1613,11 +1613,11 @@
  [
   "Aerospace, space & defense",
   "Axiom Space",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1640,11 +1640,11 @@
  [
   "Aerospace, space & defense",
   "Blue Origin",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -1685,20 +1685,20 @@
  [
   "Aerospace, space & defense",
   "Crane Aerospace & Electronics",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  6,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Curtiss-Wright",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1712,11 +1712,11 @@
  [
   "Aerospace, space & defense",
   "GE Aerospace",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -1784,65 +1784,65 @@
  [
   "Aerospace, space & defense",
   "Moog",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  80,
+  4,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Northrop Grumman",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  80,
+  2,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Relativity Space",
-  "blocked",
+  "ok",
   "greenhouse",
+  386,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Rocket Lab",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  568,
+  22,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "RTX (Collins, Pratt & Whitney, Raytheon)",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  1,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Shield AI",
-  "blocked",
+  "ok",
   "greenhouse",
+  15,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Sierra Nevada Corporation",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  2,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1856,29 +1856,29 @@
  [
   "Aerospace, space & defense",
   "SpaceX",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  3502,
+  8,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Stoke Space",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  68,
+  1,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Stratolaunch",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  84,
+  3,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1901,11 +1901,11 @@
  [
   "Aerospace, space & defense",
   "True Anomaly",
-  "blocked",
+  "ok",
   "greenhouse",
+  201,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -1919,56 +1919,56 @@
  [
   "Aerospace, space & defense",
   "Vast Space",
-  "blocked",
+  "ok",
   "greenhouse",
+  201,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Wisk Aero",
-  "blocked",
+  "ok",
   "workday",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Woodward",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Zipline",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  279,
+  3,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "BETA Technologies",
-  "blocked",
+  "ok",
   "greenhouse",
+  124,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Varda Space",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  118,
+  9,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1982,11 +1982,11 @@
  [
   "Aerospace, space & defense",
   "K2 Space",
-  "blocked",
+  "ok",
   "greenhouse",
+  248,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2000,11 +2000,11 @@
  [
   "Aerospace, space & defense",
   "Ursa Major",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  130,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2279,11 +2279,11 @@
  [
   "Aerospace, space & defense",
   "KBR",
-  "blocked",
+  "ok",
   "workday",
+  80,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2315,11 +2315,11 @@
  [
   "Aerospace, space & defense",
   "Vantor",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2333,11 +2333,11 @@
  [
   "Aerospace, space & defense",
   "Draper",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  2,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2477,11 +2477,11 @@
  [
   "Aerospace, space & defense",
   "Astronics",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  84,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2558,11 +2558,11 @@
  [
   "Robotics & autonomous vehicles",
   "Agility Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
+  59,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2576,29 +2576,29 @@
  [
   "Robotics & autonomous vehicles",
   "Apptronik",
-  "blocked",
+  "ok",
   "greenhouse",
+  78,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Boston Dynamics",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  89,
+  8,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Figure",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  113,
+  4,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2612,11 +2612,11 @@
  [
   "Robotics & autonomous vehicles",
   "Nuro",
-  "blocked",
+  "ok",
   "greenhouse",
+  92,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2648,20 +2648,20 @@
  [
   "Robotics & autonomous vehicles",
   "Path Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  69,
+  1,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Locus Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
+  9,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2693,29 +2693,29 @@
  [
   "Robotics & autonomous vehicles",
   "Neuralink",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  81,
+  8,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Stryker",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Medtronic",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2738,20 +2738,20 @@
  [
   "Robotics & autonomous vehicles",
   "Globus Medical",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  2,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "PROCEPT BioRobotics",
-  "blocked",
+  "ok",
   "workday",
+  39,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2765,11 +2765,11 @@
  [
   "Robotics & autonomous vehicles",
   "Formic",
-  "blocked",
+  "ok",
   "greenhouse",
+  73,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2846,20 +2846,20 @@
  [
   "Robotics & autonomous vehicles",
   "NVIDIA",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Diligent Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
+  2,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2882,11 +2882,11 @@
  [
   "Robotics & autonomous vehicles",
   "Outrider",
-  "blocked",
+  "ok",
   "greenhouse",
+  16,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2954,11 +2954,11 @@
  [
   "Robotics & autonomous vehicles",
   "Johnson & Johnson",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2972,29 +2972,29 @@
  [
   "Robotics & autonomous vehicles",
   "BD",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Baxter",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Thermo Fisher",
-  "blocked",
+  "ok",
   "workday",
+  158,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3026,47 +3026,47 @@
  [
   "Robotics & autonomous vehicles",
   "Silicon Labs",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  1,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Cirrus Logic",
-  "blocked",
+  "ok",
   "greenhouse",
+  8,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "HP",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Sonos",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Peloton",
-  "blocked",
+  "ok",
   "greenhouse",
+  50,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3080,11 +3080,11 @@
  [
   "Robotics & autonomous vehicles",
   "Oura",
-  "blocked",
+  "ok",
   "greenhouse",
+  100,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3098,38 +3098,38 @@
  [
   "Robotics & autonomous vehicles",
   "YETI",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Trek Bicycle",
-  "blocked",
+  "ok",
   "workday",
+  101,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Fox Factory",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Specialized",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3143,20 +3143,20 @@
  [
   "Robotics & autonomous vehicles",
   "RAI Institute",
-  "blocked",
-  "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "ok",
+  "lever",
+  25,
+  2,
+  "found on careers page"
  ],
  [
   "Robotics & autonomous vehicles",
   "Blue River Technology",
-  "blocked",
+  "ok",
   "greenhouse",
+  10,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3215,20 +3215,20 @@
  [
   "Robotics & autonomous vehicles",
   "Viam",
-  "blocked",
+  "ok",
   "greenhouse",
+  9,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Nimble Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
+  31,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3260,11 +3260,11 @@
  [
   "Robotics & autonomous vehicles",
   "Pronto",
-  "blocked",
+  "ok",
   "greenhouse",
+  37,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3278,11 +3278,11 @@
  [
   "Robotics & autonomous vehicles",
   "Zebra Technologies",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3395,11 +3395,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Lucid Motors",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  595,
+  8,
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3467,20 +3467,20 @@
  [
   "Automotive, trucks & heavy equipment",
   "Kodiak Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
+  43,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Scout Motors",
-  "blocked",
+  "ok",
   "greenhouse",
+  182,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3494,11 +3494,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Divergent",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  151,
+  2,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3521,74 +3521,74 @@
  [
   "Automotive, trucks & heavy equipment",
   "Motional",
-  "blocked",
+  "ok",
   "greenhouse",
+  66,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "May Mobility",
-  "blocked",
+  "ok",
   "greenhouse",
+  35,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Torc Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
+  36,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Stack AV",
-  "blocked",
+  "ok",
   "greenhouse",
+  12,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Harbinger Motors",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  78,
+  3,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "BorgWarner",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  2,
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Aptiv",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Magna",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3611,11 +3611,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Allison Transmission",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  1,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3638,11 +3638,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Goodyear",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3656,11 +3656,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Redwood Materials",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  99,
+  1,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3683,11 +3683,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Terex",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3710,11 +3710,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Hyliion",
-  "blocked",
+  "ok",
   "greenhouse",
+  19,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3737,38 +3737,38 @@
  [
   "Automotive, trucks & heavy equipment",
   "Sila Nanotechnologies",
-  "blocked",
+  "ok",
   "greenhouse",
+  41,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Solid Power",
-  "blocked",
+  "ok",
   "greenhouse",
+  7,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Group14",
-  "blocked",
+  "ok",
   "greenhouse",
+  7,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "ChargePoint",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  40,
+  1,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3782,11 +3782,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Brunswick",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3872,11 +3872,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Cooper Standard",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  2,
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3917,11 +3917,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Faraday Future",
-  "blocked",
+  "ok",
   "greenhouse",
+  68,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3944,11 +3944,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Stoneridge",
-  "blocked",
+  "ok",
   "workday",
+  9,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3962,11 +3962,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Factorial Energy",
-  "blocked",
+  "ok",
   "greenhouse",
+  9,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3980,20 +3980,20 @@
  [
   "Automotive, trucks & heavy equipment",
   "Multimatic",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  98,
+  2,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Vermeer",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  1,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4007,11 +4007,11 @@
  [
   "Industrial equipment & manufacturing",
   "Allegion",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4079,20 +4079,20 @@
  [
   "Industrial equipment & manufacturing",
   "Fictiv",
-  "blocked",
+  "ok",
   "greenhouse",
+  98,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "Flex",
-  "blocked",
+  "ok",
   "greenhouse",
+  42,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4106,11 +4106,11 @@
  [
   "Industrial equipment & manufacturing",
   "Formlabs",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  280,
+  11,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4124,11 +4124,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Vernova",
-  "blocked",
+  "ok",
   "workday",
+  160,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4142,11 +4142,11 @@
  [
   "Industrial equipment & manufacturing",
   "Infinitum",
-  "blocked",
+  "ok",
   "greenhouse",
+  14,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4160,11 +4160,11 @@
  [
   "Industrial equipment & manufacturing",
   "Jabil",
-  "blocked",
+  "ok",
   "workday",
+  140,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4178,11 +4178,11 @@
  [
   "Industrial equipment & manufacturing",
   "Re:Build Manufacturing",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  132,
+  2,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4250,20 +4250,20 @@
  [
   "Industrial equipment & manufacturing",
   "Shell USA",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "ConocoPhillips",
-  "blocked",
+  "ok",
   "workday",
+  21,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4322,11 +4322,11 @@
  [
   "Industrial equipment & manufacturing",
   "X-energy",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  3,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4349,20 +4349,20 @@
  [
   "Industrial equipment & manufacturing",
   "Trane Technologies",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  80,
+  2,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "Carrier",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4376,38 +4376,38 @@
  [
   "Industrial equipment & manufacturing",
   "3M",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "Dow",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  3,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "Samsung (US)",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "Intel",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4421,11 +4421,11 @@
  [
   "Industrial equipment & manufacturing",
   "Johnson Controls",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  60,
+  1,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4475,20 +4475,20 @@
  [
   "Industrial equipment & manufacturing",
   "Toro",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  1,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
   "Graco",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  3,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4520,11 +4520,11 @@
  [
   "Industrial equipment & manufacturing",
   "Plug Power",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4664,11 +4664,11 @@
  [
   "Industrial equipment & manufacturing",
   "Hexcel",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4709,20 +4709,20 @@
  [
   "Semiconductor equipment",
   "Entegris",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  520,
+  30,
+  "config"
  ],
  [
   "Semiconductor equipment",
   "KLA",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  2,
+  "config"
  ],
  [
   "Semiconductor equipment",
@@ -4736,29 +4736,29 @@
  [
   "Aerospace, space & defense",
   "Sierra Space",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  8,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Leidos",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Edwards Lifesciences",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4772,55 +4772,55 @@
  [
   "Robotics & autonomous vehicles",
   "Logitech",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Bridgestone Americas",
-  "blocked",
+  "ok",
   "workday",
+  120,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Michelin North America",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "GE Appliances",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Rolls-Royce",
-  "blocked",
+  "ok",
   "workday",
+  80,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ]
 ]
