@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283868,
-  "last_ok": 1797314008,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797316292,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1170,
@@ -1688,9 +1688,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578642,
-  "last_ok": 1797314008,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797316292,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -2899,9 +2899,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283966,
-  "last_ok": 1797314008,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797316292,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1184,
@@ -4420,9 +4420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2610366,
-  "last_ok": 1797314008,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797316292,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
