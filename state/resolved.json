@@ -1335,9 +1335,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290617,
-  "last_ok": 1797418166,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797419456,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1219,
@@ -3276,9 +3276,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796449359.6765459,
-  "last_ok": 1797418166,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797419456,
+  "note": "cache",
+  "status": "ok"
  },
  "Pacific Fusion": {
   "ats": [
@@ -3552,9 +3552,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.263402,
-  "last_ok": 1797418166,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797419456,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1240,
@@ -3703,9 +3703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797418166,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797419456,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1219,
