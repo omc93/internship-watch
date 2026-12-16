@@ -17,9 +17,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574255,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797381503,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573668,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -1699,9 +1699,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574226,
-  "last_ok": 1797381802,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1815,9 +1815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573614,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -1826,9 +1826,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573816,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2310,9 +2310,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574052,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1217,
@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797381503,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1217,
@@ -3862,9 +3862,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311856,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -3929,9 +3929,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573335,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "config",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 1224,
@@ -4626,9 +4626,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -4687,9 +4687,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573945,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -4951,9 +4951,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574107,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
@@ -4962,9 +4962,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.55734,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385721,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1217,
