@@ -4043,11 +4043,11 @@
  [
   "Industrial equipment & manufacturing",
   "Eaton",
-  "blocked",
+  "ok",
   "eightfold",
-  0,
-  0,
-  "eightfold is rate-limiting this run; will retry from a fresh machine"
+  154,
+  25,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
