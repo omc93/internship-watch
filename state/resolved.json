@@ -955,9 +955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573554,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385855,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -4940,9 +4940,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574203,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797385855,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
