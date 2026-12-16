@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319294,
-  "last_ok": 1797385562,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -921,9 +921,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8289523,
-  "last_ok": 1797385562,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1296,9 +1296,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831401,
-  "last_ok": 1797385561,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "config",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
@@ -1335,9 +1335,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290617,
-  "last_ok": 1797385561,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1204,
@@ -1882,9 +1882,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300772,
-  "last_ok": 1797385561,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2073,9 +2073,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574515,
-  "last_ok": 1797385561,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 1204,
@@ -2416,9 +2416,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2634218,
-  "last_ok": 1797385561,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2836,9 +2836,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797385561,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3929,9 +3929,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573335,
-  "last_ok": 1797385721,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "config",
+  "status": "ok"
  },
  "Skild AI": {
   "fails": 1225,
@@ -4481,9 +4481,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317568,
-  "last_ok": 1797385561,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "cache",
+  "status": "ok"
  },
  "Toyota": {
   "ats": [
@@ -4923,9 +4923,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828401,
-  "last_ok": 1797385561,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797387967,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1218,
