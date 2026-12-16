@@ -7099,7 +7099,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -7137,7 +7137,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -7147,10 +7147,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -7158,10 +7158,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -7169,10 +7169,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -23773,7 +23773,7 @@
     "last_seen": "2026-12-16",
     "loc": "Subang",
     "posted_first": "2026-12-14",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Internship - Facilities Management"
    },
    "R5044534": {
@@ -26619,9 +26619,9 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Magnetic-Materials_JR-202621629"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "2027 Summer Intern - Research and Development - Magnetic Materials"
    },
    "JR-202621636": {
@@ -34156,6 +34156,17 @@
     "posted_first": "2026-12-14",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Compressor Design Engineer Intern"
+   },
+   "WD30287910": {
+    "aliases": [
+     "/job/Marinette-Wisconsin-United-States-of-America/Mechanical-Engineering-Intern_WD30287910"
+    ],
+    "first_seen": "2026-12-16 15:28 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Marinette-Wisconsin-United States of America",
+    "posted_first": "2026-12-16",
+    "posted_raw": "Posted Today",
+    "title": "Mechanical Engineering Intern"
    }
   },
   "seeded": true
@@ -34516,6 +34527,16 @@
     "loc": "Milpitas, CA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Product Development Engineer Intern"
+   },
+   "2641821": {
+    "aliases": [
+     "/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821"
+    ],
+    "first_seen": "2026-12-16 15:28 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Ann Arbor, MI",
+    "posted_raw": "Posted Today",
+    "title": "Software Engineering Intern"
    },
    "2641844": {
     "aliases": [
@@ -39230,6 +39251,17 @@
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 14 Days Ago",
     "title": "Intern - Mask Technology"
+   },
+   "JR119358": {
+    "aliases": [
+     "/job/Boise-ID---Main-Site/Intern-TSE-KEG-Engineer_JR119358"
+    ],
+    "first_seen": "2026-12-16 15:28 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Boise, ID - Main Site",
+    "posted_first": "2026-12-16",
+    "posted_raw": "Posted Today",
+    "title": "Intern - TSE KEG Engineer"
    },
    "JR119553": {
     "aliases": [
