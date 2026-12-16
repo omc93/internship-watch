@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797434916,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797443084,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -182,9 +182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283892,
-  "last_ok": 1797441175,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797443084,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1230,
@@ -3703,9 +3703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797441175,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797443084,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1230,
