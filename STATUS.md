@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 271 of 536 companies (92 more waiting out a rate limit)
+Working: 273 of 536 companies (90 more waiting out a rate limit)
 
-
-## New this run
-
-- **Figure**: [Test Automation Intern [Summer 2027]](https://job-boards.greenhouse.io/figureai/jobs/4736958006) San Jose, CA
 
 ## Aerospace, space & defense
 
@@ -311,7 +307,7 @@ Working: 271 of 536 companies (92 more waiting out a rate limit)
 | Elroy Air | ✅ ok | lever | 0 | cache |
 | Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 3 | cache |
-| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Leidos | ✅ ok | workday | 0 | config |
 | KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
@@ -605,7 +601,7 @@ Working: 271 of 536 companies (92 more waiting out a rate limit)
 | Applied Materials | ✅ ok | radancy | 0 | config |
 | Entegris | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | KLA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Lam Research | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Lam Research | ✅ ok | eightfold | 5 | config |
 
 ## Aerospace, space & defense
 

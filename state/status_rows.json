@@ -2297,11 +2297,11 @@
  [
   "Aerospace, space & defense",
   "Leidos",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -4763,11 +4763,11 @@
  [
   "Semiconductor equipment",
   "Lam Research",
-  "blocked",
+  "ok",
   "eightfold",
-  0,
-  0,
-  "eightfold is rate-limiting this run; will retry from a fresh machine"
+  34,
+  5,
+  "config"
  ],
  [
   "Aerospace, space & defense",
