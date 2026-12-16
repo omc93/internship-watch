@@ -2586,9 +2586,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.557298,
-  "last_ok": 1797442916,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797445662,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1252,

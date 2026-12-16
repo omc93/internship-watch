@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 357 of 536 companies (6 more waiting out a rate limit)
+Working: 358 of 536 companies (5 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -306,7 +306,7 @@ Working: 357 of 536 companies (6 more waiting out a rate limit)
 | Elroy Air | ✅ ok | lever | 0 | cache |
 | Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 3 | cache |
-| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Leidos | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
