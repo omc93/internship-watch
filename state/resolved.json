@@ -126,9 +126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283868,
-  "last_ok": 1797405275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797407667,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1213,
@@ -3738,9 +3738,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283849,
-  "last_ok": 1797404625,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797407667,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
