@@ -4809,7 +4809,7 @@
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T18:35:54-05:00",
     "title": "2027 Operational Support Specialist Intern",
-    "updated_raw": "2026-12-14T18:35:54-05:00"
+    "updated_raw": "2026-12-16T18:19:53-05:00"
    },
    "5296461007": {
     "first_seen": "2026-12-16 19:36 UTC",
@@ -21903,6 +21903,24 @@
     "title": "Systems Integration Engineer Intern [Winter 2027]",
     "updated_raw": "2026-12-14T18:41:16-05:00",
     "updated_seen": "2026-12-14"
+   },
+   "4736955006": {
+    "first_seen": "2026-12-16 23:29 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "San Jose, CA",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T18:01:48-05:00",
+    "title": "Developer Productivity Intern [Summer 2027]",
+    "updated_raw": "2026-12-16T18:01:48-05:00"
+   },
+   "4736958006": {
+    "first_seen": "2026-12-16 23:29 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "San Jose, CA",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T18:22:03-05:00",
+    "title": "Test Automation Intern [Summer 2027]",
+    "updated_raw": "2026-12-16T18:22:03-05:00"
    }
   },
   "seeded": true
@@ -48083,6 +48101,14 @@
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T17:56:00+0000",
     "title": "Legal Technology & AI Intern"
+   },
+   "56831": {
+    "first_seen": "2026-12-16 23:29 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Newark, New Jersey, United States",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T23:23:00+0000",
+    "title": "Data Analytics, Cloud Applications, and AI Intern"
    }
   },
   "seeded": true
