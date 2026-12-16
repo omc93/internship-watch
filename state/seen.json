@@ -25239,9 +25239,9 @@
      "/job/Clearwater/GE-Vernova-Manufacturing-Engineer-Intern---Summer-2027_R5059246-2"
     ],
     "first_seen": "2026-11-18 14:58 UTC",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-12-16",
     "loc": "Clearwater",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "GE Vernova Manufacturing Engineer Intern - Summer 2027"
    },
    "R5059449": {
@@ -25537,6 +25537,17 @@
     "posted_raw": "Posted Yesterday",
     "title": "Product Management Leadership Program - Summer Internship"
    },
+   "R5061946": {
+    "aliases": [
+     "/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Co-op---Spring-2027_R5061946-2"
+    ],
+    "first_seen": "2026-12-16 22:00 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Richmond USA",
+    "posted_first": "2026-12-16",
+    "posted_raw": "Posted Today",
+    "title": "GE Vernova Steam Service Engineering Co-op - Spring 2027"
+   },
    "R5062114": {
     "aliases": [
      "/job/Wilmington-NC-USA/GE-Vernova-Finance-Intern---Summer-2027_R5062114-2"
@@ -25822,8 +25833,9 @@
     "last_seen": "2026-12-16",
     "loc": "Trenton, SC - USA",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 5 Days Ago",
-    "title": "Operations Engineering Intern"
+    "posted_raw": "Posted Today",
+    "title": "Summer 2027 - Operations Engineering Intern",
+    "updated_seen": "2026-12-16"
    },
    "JR19047": {
     "aliases": [
