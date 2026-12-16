@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 345 of 536 companies (17 more waiting out a rate limit)
+Working: 346 of 536 companies (16 more waiting out a rate limit)
 
-
-## New this run
-
-- **Quantum Space**: [Mechanical Engineering Intern (Spring 2027)](https://job-boards.greenhouse.io/quantumspacellc/jobs/4551277009) Tulsa, OK
-- **Jabil**: [Automation Engineer (MDC) Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651) Clinton, MA
 
 ## Aerospace, space & defense
 
@@ -644,7 +639,7 @@ Working: 345 of 536 companies (17 more waiting out a rate limit)
 |---|---|---|---|---|
 | Eaton | ✅ ok | eightfold | 25 | config |
 | Flowserve | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | Carrier | ✅ ok | workday | 6 | config |
 
 ## Robotics & autonomous vehicles
