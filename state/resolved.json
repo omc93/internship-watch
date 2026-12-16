@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573668,
-  "last_ok": 1797436847,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797441779,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797436847,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797441779,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1243,
@@ -4626,9 +4626,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797436847,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797441779,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -4962,9 +4962,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.55734,
-  "last_ok": 1797436847,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797441779,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1243,
