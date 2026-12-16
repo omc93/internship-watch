@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 361 of 536 companies (2 more waiting out a rate limit)
+Working: 363 of 536 companies
 
 
 ## Aerospace, space & defense
@@ -394,7 +394,7 @@ Working: 361 of 536 companies (2 more waiting out a rate limit)
 | Illumina | ✅ ok | workday | 0 | config |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
 | AMD | ✅ ok | jibe | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 1 | config |
 | Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
 | HP | ✅ ok | workday | 0 | config |
@@ -560,7 +560,7 @@ Working: 361 of 536 companies (2 more waiting out a rate limit)
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 2 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 2 | cache |
 | Johnson Controls | ✅ ok | workday | 2 | config |
