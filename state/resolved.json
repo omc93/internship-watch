@@ -3896,9 +3896,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828374,
-  "last_ok": 1797413496,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797416260,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -3907,9 +3907,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828399,
-  "last_ok": 1797413496,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797416260,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
