@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573967,
-  "last_ok": 1797395084,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -766,9 +766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283825,
-  "last_ok": 1797394330,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -932,9 +932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2664974,
-  "last_ok": 1797394330,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1710,9 +1710,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.264915,
-  "last_ok": 1797394330,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -2198,9 +2198,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8293464,
-  "last_ok": 1797394330,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2394,9 +2394,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574362,
-  "last_ok": 1797394330,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797395084,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1222,
@@ -4173,9 +4173,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573893,
-  "last_ok": 1797394330,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
@@ -4195,9 +4195,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572482,
-  "last_ok": 1797395084,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1229,
@@ -4420,9 +4420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2610366,
-  "last_ok": 1797395084,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4951,9 +4951,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574107,
-  "last_ok": 1797394330,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797396831,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
