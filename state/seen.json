@@ -4778,6 +4778,15 @@
     "title": "2027 Operational Support Specialist Intern",
     "updated_raw": "2026-12-14T18:35:54-05:00"
    },
+   "5296461007": {
+    "first_seen": "2026-12-16 19:36 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Bellevue, Washington, United States; Costa Mesa, California, United States",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T14:02:57-05:00",
+    "title": "2027 Product Sourcing Engineer Intern",
+    "updated_raw": "2026-12-16T14:02:57-05:00"
+   },
    "5296825007": {
     "first_seen": "2026-11-17 00:11 UTC",
     "last_seen": "2026-12-16",
@@ -4913,7 +4922,8 @@
     "loc": "Los Angeles",
     "posted_first": "2026-09-09",
     "posted_raw": "2026-09-09T23:47:11.657+00:00",
-    "title": "Avionics Test Engineering Internship (Spring 2027)"
+    "title": "Avionics Test Engineering Internship (Summer 2027)",
+    "updated_seen": "2026-12-16"
    },
    "be3c0535-d2e8-4129-855d-c79b23c0c68e": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -16874,7 +16884,8 @@
     "loc": "Santa Clara",
     "posted_first": "2026-12-15",
     "posted_raw": "2026-12-16T00:32:08.983+00:00",
-    "title": "SWE Intern, Autonomy"
+    "title": "SWE Intern, Autonomy - Rising Freshmen, Sophomores & Juniors",
+    "updated_seen": "2026-12-16"
    },
    "bf3aded4-d792-4ad1-b3c8-af21f642a494": {
     "first_seen": "2026-12-16 00:36 UTC",
@@ -26425,7 +26436,7 @@
      "/job/Warren-Michigan-United-States-of-America/Fall-2026-PhD-Battery---Sustainability-Intern---Physics-Based-Battery-Modeling_JR-202618047"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Fall 2026 PhD Battery & Sustainability Intern - Physics-Based Battery Modeling"
@@ -26445,9 +26456,9 @@
      "/job/Detroit-Michigan-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Buffalo, New York, United States of America",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "2027 Co-Op – Manufacturing Controls Engineer"
    },
    "JR-202619201": {
@@ -26465,10 +26476,10 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Environmental-Engineer_JR-202619204"
     ],
     "first_seen": "2026-12-08 21:56 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
     "posted_first": "2026-12-08",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "2027 Summer Intern - Environmental Engineer"
    },
    "JR-202619286": {
@@ -26497,9 +26508,9 @@
      "/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-op---Mechanical-Engineer_JR-202619290"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "2027 Co-op – Mechanical Engineer"
    },
    "JR-202619309": {
@@ -26508,9 +26519,9 @@
      "/job/Rochester-New-York-United-States-of-America/XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Rochester, New York, United States of America",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "2027 Co-Op Student – Manufacturing Quality Engineer"
    },
    "JR-202619314": {
@@ -26518,7 +26529,7 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Creative-Design--Interior-Exterior-_JR-202619314"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - Creative Design (Interior/Exterior)"
@@ -26538,9 +26549,9 @@
      "/job/Flint-Michigan-United-States-of-America/XMLNAME-2027-Co-op---Manufacturing-Industrial-Engineering_JR-202619464"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "2027 Co-op – Manufacturing Industrial Engineering"
    },
    "JR-202619467": {
@@ -26558,9 +26569,9 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Field-Sales-Operations-Internship---District-Manager--Parts---Service_JR-202619666"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "5 Locations",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "2027 Summer Intern - Field Sales Operations Internship – District Manager, Parts & Service"
    },
    "JR-202619684": {
@@ -26578,9 +26589,9 @@
      "/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Business-Operations---Cost-Optimization--Cadillac-Racing-Program-Management_JR-202619989"
     ],
     "first_seen": "2026-11-24 19:24 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Milford, Michigan, United States of America",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "2027 Summer Intern – Business Operations & Cost Optimization, Cadillac Racing Program Management"
    },
    "JR-202620513": {
@@ -26598,7 +26609,7 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Product-Management--MBA-_JR-202620538"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - Digital Product: Product Management (MBA)"
@@ -26608,7 +26619,7 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "5 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - Digital Product: Software Engineering"
@@ -26628,7 +26639,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - AI/ML Engineer, Autonomous Vehicle: Simulation"
@@ -26638,7 +26649,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern – AI/ML Engineer, Autonomous Vehicles: Simulation (PhD)"
@@ -26697,9 +26708,9 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Computational-Materials-Science--Continuum-Scales-and-Materials-Discovery_JR-202621642"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "2027 Summer Intern - Research and Development - Computational Materials Science: Continuum Scales and Materials Discovery"
    },
    "JR-202621645": {
@@ -26717,7 +26728,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (PhD)"
@@ -26727,7 +26738,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)"
@@ -26804,9 +26815,9 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Driving-Simulation--Automated-Driving-Enabled-Vehicles_JR-202621733"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled Vehicles"
    },
    "JR-202621736": {
@@ -26814,9 +26825,9 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---System-Safety_JR-202621736"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "2027 Summer Intern - Research and Development - System Safety"
    },
    "JR-202621738": {
@@ -26894,9 +26905,9 @@
      "/job/Detroit-Michigan-United-States-of-America/XMLNAME-2027-Summer-Finance-Treasury-MBA-Intern_JR-202621977"
     ],
     "first_seen": "2026-11-16 21:40 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Detroit, Michigan, United States of America",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "2027 Summer Treasury and Corporate Development MBA Intern",
     "updated_seen": "2026-12-03"
    },
@@ -26955,7 +26966,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, Data Scaling, Embodied AI"
@@ -26965,7 +26976,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, Onboard Autonomy, Embodied AI (PhD)"
@@ -26975,7 +26986,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, SEAM, Embodied AI (PhD)"
@@ -26985,7 +26996,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, AI Research, Embodied AI (PhD)"
@@ -27025,7 +27036,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer---Capacity---Performance-Engineering--Autonomous-Vehicles_JR-202622406"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Intern - AI/ML Engineer - Capacity & Performance Engineering, Autonomous Vehicles"
@@ -27035,7 +27046,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Intern - AI/ML Engineer, Autonomous Vehicle ML Infrastructure"
@@ -27045,7 +27056,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Intern - Product Management, Vehicle Autonomy (MS or MBA)"
@@ -27055,7 +27066,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, AI Research, Embodied AI (Masters)"
@@ -27065,7 +27076,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI--Masters-_JR-202622537"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, SEAM, Embodied AI (Masters)"
@@ -27085,7 +27096,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, Data Scaling, Embodied AI (Masters)"
@@ -27095,7 +27106,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI--Masters-_JR-202622543"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern, Onboard Autonomy, Embodied AI (Masters)"
@@ -27135,7 +27146,7 @@
      "/job/Pontiac-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Power-Electronics---Energy-Conversion-Systems_JR-202623048"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern – Research and Development - Power Electronics & Energy Conversion Systems"
@@ -27145,7 +27156,7 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---EPSR-Lab_JR-202623300"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - Research and Development - EPSR Lab"
@@ -27155,7 +27166,7 @@
      "/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Sunnyvale, California, United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Summer Intern - AI/ML Engineer - Autonomous Vehicles"
@@ -27165,9 +27176,9 @@
      "/job/Lockport-New-York-United-States-of-America/XMLNAME-2027-Manufacturing-Intern---University-of-Buffalo_JR-202623880-1"
     ],
     "first_seen": "2026-11-16 21:40 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Lockport, New York, United States of America",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 30 Days Ago",
     "title": "2027 Manufacturing Intern - University of Buffalo"
    },
    "JR-202624034": {
@@ -27204,10 +27215,10 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575"
     ],
     "first_seen": "2026-12-09 14:16 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
     "posted_first": "2026-12-09",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research"
    },
    "JR-202624606": {
@@ -27215,9 +27226,9 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Cybersecurity-Education---Awareness-Program-Intern_JR-202624606"
     ],
     "first_seen": "2026-11-20 18:23 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "2027 Summer Intern - Cybersecurity Education & Awareness Program Intern"
    },
    "JR-202624624": {
@@ -27236,9 +27247,9 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Sales-Operations-and-Retail-Innovation_JR-202624785"
     ],
     "first_seen": "2026-12-03 19:34 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "2027 Summer Intern - Sales Operations and Retail Innovation"
    },
    "JR-202625048": {
@@ -27246,9 +27257,9 @@
      "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048"
     ],
     "first_seen": "2026-12-04 16:47 UTC",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-16",
     "loc": "Warren, Michigan, United States of America",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "2027 Summer Intern - AI Acceleration Engineering"
    }
   },
@@ -37632,7 +37643,8 @@
     "last_seen": "2026-12-16",
     "loc": "Chatsworth, CA",
     "posted_first": "2026-09-17",
-    "posted_raw": "2026-09-17T20:54:36.587+00:00",
+    "posted_raw": "2026-12-16T18:50:31.359+00:00",
+    "redated_seen": "2026-12-16",
     "title": "Robotic Process Engineer, Intern"
    }
   },
@@ -60456,6 +60468,14 @@
     "posted_first": "2026-12-09",
     "posted_raw": "12/09/2026",
     "title": "Heat Treater Specialist Machinist Intern - DSC (3rd Shift)"
+   },
+   "346793": {
+    "first_seen": "2026-12-16 19:36 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "US-Indiana-Avilla",
+    "posted_first": "2026-12-16",
+    "posted_raw": "12/16/2026",
+    "title": "Manufacturing Co-Op"
    }
   },
   "seeded": true
@@ -64513,6 +64533,14 @@
     "posted_raw": "2026-12-14T16:49:00+0000",
     "title": "Cybersecurity Software Engineer Intern"
    },
+   "14669": {
+    "first_seen": "2026-12-16 19:36 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Duluth, Georgia, United States",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T19:16:00+0000",
+    "title": "Mechanical Engineer Intern"
+   },
    "6691": {
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-12-16",
@@ -66171,6 +66199,17 @@
     "loc": "Gaithersburg, MD",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Growth & Strategy Intern"
+   },
+   "R101525": {
+    "aliases": [
+     "/job/Oak-Ridge-TN/Quality-Engineer-Intern_R101525-1"
+    ],
+    "first_seen": "2026-12-16 19:36 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Oak Ridge, TN",
+    "posted_first": "2026-12-16",
+    "posted_raw": "Posted Today",
+    "title": "Quality Engineer Intern"
    }
   },
   "seeded": true
