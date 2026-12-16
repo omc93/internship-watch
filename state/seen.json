@@ -16534,7 +16534,14 @@
    "https://careers.centerpointenergy.com",
    "v2"
   ],
-  "ids": {},
+  "ids": {
+   "1428292900": {
+    "first_seen": "2026-12-16 17:41 UTC",
+    "last_seen": "2026-12-16",
+    "posted_first": "2026-09-09",
+    "title": "Electrical Engineering Spring Co-op 2027- Cypress, TX"
+   }
+  },
   "seeded": true
  },
  "CesiumAstro": {
@@ -20569,7 +20576,7 @@
     "first_seen": "2026-12-10 20:24 UTC",
     "last_seen": "2026-12-16",
     "loc": "Round Rock, TX",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "IT Digital Ops & Supply Chain Data Co-Op"
    },
    "REQ-14415": {
