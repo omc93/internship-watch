@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 335 of 536 companies (25 more waiting out a rate limit)
+Working: 339 of 536 companies (21 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -244,7 +244,7 @@ Working: 335 of 536 companies (25 more waiting out a rate limit)
 | Castelion | ✅ ok | html | 10 | config |
 | CesiumAstro | ✅ ok | lever | 14 | cache |
 | Crane Aerospace & Electronics | ✅ ok | workday | 7 | cache |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Firefly Aerospace | ✅ ok | workday | 1 | config |
 | GE Aerospace | ✅ ok | workday | 4 | config |
 | Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
@@ -254,7 +254,7 @@ Working: 335 of 536 companies (25 more waiting out a rate limit)
 | Impulse Space | ✅ ok | ashby | 1 | cache |
 | L3Harris | ✅ ok | radancy | 0 | config |
 | Loft Orbital | ✅ ok | lever | 0 | config |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Northrop Grumman | ✅ ok | workday | 0 | config |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 20 | cache |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
@@ -408,7 +408,7 @@ Working: 335 of 536 companies (25 more waiting out a rate limit)
 | Whoop | ✅ ok | ashby | 0 | cache |
 | YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
-| Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Specialized | ✅ ok | workday | 0 | cache |
 | Logitech | ✅ ok | workday | 0 | cache |
 | Toyota Research Institute | ✅ ok | lever | 22 | config |
 | RAI Institute | ✅ ok | lever | 0 | cache |
@@ -517,7 +517,7 @@ Working: 335 of 536 companies (25 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Allegion | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Allegion | ✅ ok | workday | 0 | cache |
 | AMETEK | ✅ ok | successfactors | 10 | config |
 | Celestica | ✅ ok | successfactors | 4 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 8 | cache |
