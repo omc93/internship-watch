@@ -1,13 +1,7 @@
 # Internship watch status
 
-Working: 355 of 536 companies (7 more waiting out a rate limit)
+Working: 358 of 536 companies (4 more waiting out a rate limit)
 
-
-## New this run
-
-- **Teradyne**: [Hardware Verification Engineering Intern (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineering-Intern-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459375400/) North Reading, MA
-- **AMETEK**: [Manufacturing Intern](https://jobs.ametek.com/job/Edgewood-Manufacturing-Intern-NY-11717/1459389000/) Edgewood, NY
-- **Jabil**: [Engineering Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Claremont-NH/Engineering-Intern_J2472167) Claremont, NH
 
 ## Aerospace, space & defense
 
@@ -244,7 +238,7 @@ Working: 355 of 536 companies (7 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 1 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 22 | config |
 | Astranis | ✅ ok | greenhouse | 25 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
@@ -454,7 +448,7 @@ Working: 355 of 536 companies (7 more waiting out a rate limit)
 | John Deere | ✅ ok | successfactors | 1 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
 | Lucid Motors | ✅ ok | greenhouse | 8 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 30 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 31 | config |
 | Rivian | ✅ ok | jibe | 15 | config |
@@ -549,7 +543,7 @@ Working: 355 of 536 companies (7 more waiting out a rate limit)
 | Xylem | ✅ ok | workday | 0 | cache |
 | ExxonMobil | ✅ ok | successfactors | 3 | config |
 | Chevron | ✅ ok | radancy | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Phillips 66 | ✅ ok | successfactors | 2 | cache |
 | Halliburton | ✅ ok | radancy | 0 | cache |
