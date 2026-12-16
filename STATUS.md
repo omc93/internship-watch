@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 354 of 536 companies (9 more waiting out a rate limit)
+Working: 355 of 536 companies (8 more waiting out a rate limit)
 
-
-## New this run
-
-- **GE Aerospace**: [GE Aerospace Research - Mechanical Components and Systems Internship, 2027](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---Mechanical-Components-and-Systems-Internship--2027_R5044741-2) Niskayuna
 
 ## Aerospace, space & defense
 
@@ -236,7 +232,7 @@ Working: 354 of 536 companies (9 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
