@@ -29007,7 +29007,7 @@
     "last_seen": "2026-12-16",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-16",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -58693,6 +58693,12 @@
     "last_seen": "2026-12-16",
     "posted_first": "2026-12-16",
     "title": "Signal/Power Integrity Intern, Summer 2027, (Teradyne, San Jose, CA)"
+   },
+   "1459141800": {
+    "first_seen": "2026-12-16 15:16 UTC",
+    "last_seen": "2026-12-16",
+    "posted_first": "2026-12-16",
+    "title": "Mechanical Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)"
    }
   },
   "seeded": true
