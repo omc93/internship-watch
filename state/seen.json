@@ -12048,7 +12048,7 @@
     "first_seen": "2026-11-10 18:53 UTC",
     "last_seen": "2026-12-16",
     "loc": "Auburn Hills - Michigan - USA",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "HR Intern"
    },
    "R2026-3970": {
@@ -26512,7 +26512,7 @@
     "first_seen": "2026-12-12 18:38 UTC",
     "last_seen": "2026-12-16",
     "loc": "3 Locations",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "2027 Summer Intern - Warehouse Operations Intern"
    },
    "JR-202619989": {
@@ -26700,7 +26700,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-16",
     "loc": "3 Locations",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "2027 Summer Intern – Software Engineer, AV/AI Platform"
    },
    "JR-202621697": {
@@ -30789,6 +30789,14 @@
     "posted_first": "2026-12-11",
     "posted_raw": "2026-12-11T00:00:00.000+0000",
     "title": "Engineering Intern"
+   },
+   "JR11718": {
+    "first_seen": "2026-12-16 14:52 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Troy, Ohio, United States of America",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T00:00:00.000+0000",
+    "title": "Accounting Intern - Summer of 2027"
    },
    "JR9516": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -53809,7 +53817,8 @@
     "loc": "Cedar Rapids, Iowa, United States",
     "posted_first": "2026-10-07",
     "posted_raw": "October 7, 2026",
-    "title": "Summer 2027 Electronics Hardware Engineer Co-Op"
+    "title": "Electronics Hardware Engineer Co-Op",
+    "updated_seen": "2026-12-16"
    },
    "136382": {
     "first_seen": "2026-12-03 21:08 UTC",
@@ -58678,6 +58687,12 @@
     "first_seen": "2026-12-15 19:46 UTC",
     "last_seen": "2026-12-16",
     "title": "Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)"
+   },
+   "1459124100": {
+    "first_seen": "2026-12-16 14:52 UTC",
+    "last_seen": "2026-12-16",
+    "posted_first": "2026-12-16",
+    "title": "Signal/Power Integrity Intern, Summer 2027, (Teradyne, San Jose, CA)"
    }
   },
   "seeded": true
