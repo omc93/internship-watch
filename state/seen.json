@@ -4725,6 +4725,15 @@
     "title": "2027 Machine Learning Engineer Intern",
     "updated_raw": "2026-12-11T17:32:28-05:00"
    },
+   "5275839007": {
+    "first_seen": "2026-12-16 21:52 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Washington, District of Columbia, United States",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T16:16:08-05:00",
+    "title": "2027 Software Engineer Intern - Connected Warfare",
+    "updated_raw": "2026-12-16T16:16:08-05:00"
+   },
    "5275848007": {
     "first_seen": "2026-11-30 18:20 UTC",
     "last_seen": "2026-12-16",
@@ -13550,6 +13559,11 @@
     "first_seen": "2026-12-16 11:10 UTC",
     "last_seen": "2026-12-16",
     "title": "Talent Community: Customer Excellence Intern"
+   },
+   "1459357700": {
+    "first_seen": "2026-12-16 21:52 UTC",
+    "last_seen": "2026-12-16",
+    "title": "Urology Biostatistics Intern"
    }
   },
   "seeded": true
@@ -27345,6 +27359,16 @@
     "loc": "Holland 16th St",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Business Systems Summer Intern 2027"
+   },
+   "REQ026814": {
+    "aliases": [
+     "/job/Holland-16th-St/Summer-2027-Legal-Intern_REQ026814"
+    ],
+    "first_seen": "2026-12-16 21:52 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Holland 16th St",
+    "posted_raw": "Posted Today",
+    "title": "Summer 2027 Legal Intern"
    }
   },
   "seeded": true
@@ -32785,6 +32809,16 @@
     "loc": "Penang",
     "posted_raw": "Posted 22 Days Ago",
     "title": "IT Intern - Computer Science/Software"
+   },
+   "J2473438": {
+    "aliases": [
+     "/job/St-PetersburgTampa-FL/IT-Business-Engagement-Intern_J2473438"
+    ],
+    "first_seen": "2026-12-16 21:52 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "St. Petersburg/Tampa, FL",
+    "posted_raw": "Posted Today",
+    "title": "IT Business Engagement Intern"
    },
    "J2473440": {
     "aliases": [
@@ -38940,8 +38974,9 @@
      "/job/Boise-ID---ID1/Physical-Failure-Analysis-Technician---6-Month-Intern-2027_JR114535"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-11-20",
-    "posted_raw": "Posted 8 Days Ago",
+    "last_seen": "2026-12-16",
+    "loc": "Boise, ID - ID1",
+    "posted_raw": "Posted Today",
     "title": "Physical Failure Analysis Technician - 6 Month Intern 2027"
    },
    "JR114537": {
@@ -48225,6 +48260,15 @@
     "title": "Intern, Finance & Accounting",
     "updated_raw": "2026-12-11T14:48:57-05:00"
    },
+   "8458370": {
+    "first_seen": "2026-12-16 21:52 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T16:08:32-05:00",
+    "title": "Intern, Communications",
+    "updated_raw": "2026-12-16T16:08:32-05:00"
+   },
    "8458747": {
     "first_seen": "2026-12-10 20:47 UTC",
     "last_seen": "2026-12-16",
@@ -54540,6 +54584,14 @@
     "posted_first": "2026-12-01",
     "posted_raw": "December 1, 2026",
     "title": "Sales Operations Program Specialist Intern"
+   },
+   "149665": {
+    "first_seen": "2026-12-16 21:52 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Lake Forest, California, United States",
+    "posted_first": "2026-12-16",
+    "posted_raw": "December 16, 2026",
+    "title": "Software Engineer Intern"
    },
    "152849": {
     "first_seen": "2026-12-03 18:25 UTC",
@@ -61378,6 +61430,14 @@
     "posted_first": "2026-11-03",
     "posted_raw": "1793719746402",
     "title": "Accelerated Science Intern, Bridging Atomistic Modeling to Real Electrochemical Systems"
+   },
+   "4a6abfed-56c9-49ea-9e06-27b0bdddd0ab": {
+    "first_seen": "2026-12-16 21:52 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Cambridge, MA",
+    "posted_first": "2026-12-16",
+    "posted_raw": "1797457128718",
+    "title": "Robotics Intern, Interactive Robot Policy Learning"
    },
    "4cac9569-cc90-4dcd-96b8-d9777c35c943": {
     "first_seen": "2026-11-19 00:06 UTC",
