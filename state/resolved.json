@@ -210,9 +210,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573967,
-  "last_ok": 1797377223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797379509,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -932,9 +932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2664974,
-  "last_ok": 1797377223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797379509,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1710,9 +1710,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.264915,
-  "last_ok": 1797377223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797379509,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1865,9 +1865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.829059,
-  "last_ok": 1797377223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797379509,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1214,
@@ -2383,9 +2383,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290653,
-  "last_ok": 1797377223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797379509,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -4173,9 +4173,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573893,
-  "last_ok": 1797377223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797379509,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
@@ -4420,9 +4420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2610366,
-  "last_ok": 1797377223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797379509,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4940,9 +4940,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574203,
-  "last_ok": 1797377223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797379509,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
