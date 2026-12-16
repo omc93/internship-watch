@@ -1296,9 +1296,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831401,
-  "last_ok": 1797420070,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797422117,
+  "note": "config",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
