@@ -510,9 +510,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319294,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797382908,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -732,9 +732,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621865,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797382908,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1216,
@@ -793,9 +793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797069825.5687542,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797382908,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1139,9 +1139,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283942,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797382908,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1150,9 +1150,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290467,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797382908,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1226,
@@ -3552,9 +3552,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.263402,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797382908,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1223,
@@ -3896,9 +3896,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828374,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797382908,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -4637,9 +4637,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8284929,
-  "last_ok": 1797381409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797382908,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
