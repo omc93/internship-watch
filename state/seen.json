@@ -722,7 +722,7 @@
    },
    "JR00052828": {
     "first_seen": "2026-12-14 21:37 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Phoenix, Arizona, United States of America",
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T00:00:00.000+0000",
@@ -6903,7 +6903,7 @@
    },
    "131945BR": {
     "first_seen": "2026-12-09 09:30 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Nashua, New Hampshire, United States",
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02T13:05:50.435+0000",
@@ -7041,6 +7041,14 @@
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02T13:05:50.435+0000",
     "title": "Programmer Analyst Intern - Summer 2027"
+   },
+   "132825BR": {
+    "first_seen": "2026-12-16 00:36 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Fort Wayne, Indiana, United States",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-02T13:05:50.434+0000",
+    "title": "Electrical Engineering Intern - Summer 2027"
    },
    "132843BR": {
     "first_seen": "2026-12-09 09:30 UTC",
@@ -15561,7 +15569,7 @@
      "/job/CAI26-ALC---Chicago-2400-Ogden-Avenue-Lisle-IL-60532-USA/Building-Automation-Systems-Engineer-Intern---Summer_30222065"
     ],
     "first_seen": "2026-12-11 19:27 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "CAI26: ALC - Chicago, 2400 Ogden Avenue, Lisle, IL, 60532 USA",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Building Automation Systems Engineer Intern - Summer"
@@ -15591,7 +15599,7 @@
      "/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Mechanical-Engineering---Co-op_30223795"
     ],
     "first_seen": "2026-12-10 21:33 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "CAV20: ALC - Virginia, 4948 Dominion Boulevard, Glen Allen, VA, 23060 USA",
     "posted_first": "2026-12-10",
     "posted_raw": "Posted 4 Days Ago",
@@ -16131,7 +16139,7 @@
      "/job/Santiago-Region-Metropolitana-de-Santiago/Prctica-Profesional---Human-Resources-Intern---Inicio-Enero-2027_R0000406065"
     ],
     "first_seen": "2026-11-18 14:07 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Santiago, Region Metropolitana de Santiago",
     "posted_raw": "Posted Yesterday",
     "title": "Práctica Profesional - Human Resources Intern | Inicio Enero 2027"
@@ -16757,6 +16765,22 @@
    "cobot"
   ],
   "ids": {
+   "55e5c261-148e-4447-b1e9-b0cdb4f3df9a": {
+    "first_seen": "2026-12-16 00:36 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-16T00:04:55.291+00:00",
+    "title": "Mechanical Engineer Intern, Design & Validation"
+   },
+   "bf3aded4-d792-4ad1-b3c8-af21f642a494": {
+    "first_seen": "2026-12-16 00:36 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-15T23:55:28.848+00:00",
+    "title": "Mechanical Engineer Intern — Rising Senior"
+   },
    "e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a": {
     "first_seen": "2026-12-15 22:14 UTC",
     "last_seen": "2026-12-16",
@@ -16764,6 +16788,14 @@
     "posted_first": "2026-12-15",
     "posted_raw": "2026-12-15T21:47:36.655+00:00",
     "title": "SWE Intern, Platform"
+   },
+   "f4dc3335-555e-4b6e-9b47-5340cd8bafe1": {
+    "first_seen": "2026-12-16 00:36 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-16T00:13:48.641+00:00",
+    "title": "Mechanical Engineering Intern – Rising Freshmen, Sophomores & Juniors"
    }
   },
   "seeded": true
@@ -19129,7 +19161,7 @@
      "/job/Cambridge-MA/Electro-Mechanical-Instrument-Co-op--Spring-2027-_JR002883-1"
     ],
     "first_seen": "2026-12-10 22:37 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Cambridge, MA",
     "posted_first": "2026-12-10",
     "posted_raw": "Posted 5 Days Ago",
@@ -19434,7 +19466,7 @@
      "/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"
     ],
     "first_seen": "2026-12-10 16:16 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Software Engineering Intern (Summer 2027)"
@@ -19444,7 +19476,7 @@
      "/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219"
     ],
     "first_seen": "2026-12-08 16:04 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Cambridge, MA",
     "posted_first": "2026-12-08",
     "posted_raw": "Posted 7 Days Ago",
@@ -23852,9 +23884,9 @@
      "/job/ITA01-01-Milan-Via-Privata-Galeno-36/WHXR-Modality-Sales-Support-Intern_R4047832-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "ITA01-01-Milan-Via Privata Galeno, 36",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "WHXR Modality Sales Support Intern"
    },
    "R4048064": {
@@ -23902,9 +23934,9 @@
      "/job/ITA01-01-Milan-Via-Privata-Galeno-36/Tender-and-Quote-Intern_R4048759-2"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "ITA01-01-Milan-Via Privata Galeno, 36",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Tender and Quote Intern"
    },
    "R4048808": {
@@ -23953,9 +23985,9 @@
      "/job/Buc/CVIS-Finance-Intern---Commercial--Product---Strategic-Initiatives---Stage-en-Finance-CVIS---Finance-commerciale--Finance-produit-et-Projets-stratgiques--H-F-_R4050411-1"
     ],
     "first_seen": "2026-12-11 16:56 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Buc",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "CVIS Finance Intern – Commercial, Product & Strategic Initiatives / Stage en Finance CVIS – Finance commerciale, Finance produit et Projets stratégiques (H/F)"
    },
    "R4051010": {
@@ -23963,7 +23995,7 @@
      "/job/DC02-01-Washington-DC-1100-New-York-Ave-NW/Government-Affairs---Policy-Intern_R4051010-1"
     ],
     "first_seen": "2026-12-14 18:40 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "DC02-01-Washington DC-1100 New York Ave NW",
     "posted_raw": "Posted Yesterday",
     "title": "Government Affairs & Policy Intern"
@@ -24009,9 +24041,9 @@
      "/job/Noida/Sales-Intern_R5034250-1"
     ],
     "first_seen": "2026-12-11 08:43 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Noida",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Sales Intern"
    },
    "R5048156": {
@@ -24076,9 +24108,9 @@
      "/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2"
     ],
     "first_seen": "2026-12-11 01:38 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027"
    },
    "R5049954": {
@@ -24086,10 +24118,10 @@
      "/job/Hyderabad/Power-Systems-Intern_R5049954-1"
     ],
     "first_seen": "2026-11-25 13:38 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
     "posted_first": "2026-11-25",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Power Systems Intern"
    },
    "R5049998": {
@@ -24097,7 +24129,7 @@
      "/job/Houston/GE-Vernova-Aeroderivative-Commercial-Internship---Fall-2026_R5049998-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Houston",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova Aeroderivative Commercial Internship - Fall 2026 and Spring 2027"
@@ -24116,7 +24148,7 @@
      "/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Bellevue",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova - Project Engineer Intern - Summer 2027"
@@ -24126,7 +24158,7 @@
      "/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050026-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Bellevue",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova - Project Engineer Intern - Summer 2027"
@@ -24156,10 +24188,10 @@
      "/job/Bellevue/GE-Vernova---Power-Systems-Intern---Summer-2027_R5050148-2"
     ],
     "first_seen": "2026-12-11 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Bellevue",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "GE Vernova - Power Systems Intern - Summer 2027"
    },
    "R5050201": {
@@ -24177,10 +24209,10 @@
      "/job/Wilmington-NC-USA/GE-Vernova-Hitachi---Nuclear-Licensing-Intern---Summer-2027_R5050202"
     ],
     "first_seen": "2026-12-11 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Wilmington NC USA",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "GE Vernova Hitachi - Nuclear Licensing Intern - Summer 2027"
    },
    "R5050244": {
@@ -24188,7 +24220,7 @@
      "/job/Bellevue/GE-Vernova---GridOS-Project-Engineer-Intern---Summer-2027_R5050244-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Bellevue",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova - GridOS Project Engineer Intern - Summer 2027"
@@ -24264,7 +24296,7 @@
      "/job/Carrara/Material-Specialist---Internship_R5050982-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Carrara",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Material Specialist - Internship"
@@ -24313,7 +24345,7 @@
      "/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Power-Systems--Electric-Machines---High-Voltage---Summer-2027_R5051974-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Niskayuna",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova Advanced Research Fellow Intern - Power Systems, Electric Machines & High Voltage - Summer 2027"
@@ -24341,9 +24373,9 @@
      "/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Internship---Summer-2027_R5052674-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Schenectady",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "GE Vernova - Schenectady Manufacturing Internship - Summer 2027"
    },
    "R5052729": {
@@ -24389,7 +24421,7 @@
      "/job/Niskayuna/GE-Vernova-Advanced-Research---Summer-2027-Research-Program-Internship--Master-s-Level-_R5053037-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Niskayuna",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova Advanced Research - Summer 2027 Research Program Internship (Master's Level)"
@@ -24503,7 +24535,7 @@
      "/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-3"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Bellevue",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova - AGI - Grid Foundational Models Intern - Summer 2027"
@@ -24522,7 +24554,7 @@
      "/job/Oakbrook-Terrace/GE-Vernova-GSI-Engineering-Intern---Summer-2027_R5054877"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Oakbrook Terrace",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova GSI Engineering Intern - Summer 2027"
@@ -24682,7 +24714,7 @@
      "/job/Schenectady/GE-Vernova-Wind-Services-Sourcing-Internship---Summer-2027_R5056404-2"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Schenectady",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova Wind Services Sourcing Internship - Summer 2027"
@@ -24712,10 +24744,10 @@
      "/job/Bellevue/GE-Vernova--Grid-Engineering-Internship---Summer-2026_R5056822-2"
     ],
     "first_seen": "2026-12-10 14:26 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Bellevue",
     "posted_first": "2026-12-10",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "GE Vernova- Grid Engineering Internship - Summer 2026"
    },
    "R5056838": {
@@ -24752,7 +24784,7 @@
      "/job/Software-Engineering-Intern_R5057006-2"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Software Engineering Intern"
    },
@@ -24770,7 +24802,7 @@
      "/job/Cairo/Substation-Automation-and-Protection-Intern_R5057289-2"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Cairo",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Substation Automation and Protection Intern"
@@ -24810,9 +24842,9 @@
      "/job/Findlay-Township/GE-Vernova-PCS-Sourcing---Procurement-Internship---Summer-2027_R5057614-2"
     ],
     "first_seen": "2026-11-19 21:21 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Findlay Township",
-    "posted_raw": "Posted 25 Days Ago",
+    "posted_raw": "Posted 26 Days Ago",
     "title": "GE Vernova PCS Sourcing & Procurement Internship - Summer 2027"
    },
    "R5057806": {
@@ -24820,9 +24852,9 @@
      "/job/Houston/GE-Vernova-Licensing-Team-Intern---Summer-2027_R5057806"
     ],
     "first_seen": "2026-12-09 14:16 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "GE Vernova Licensing Team Intern - Summer 2027"
    },
    "R5057916": {
@@ -24850,9 +24882,9 @@
      "/job/Remote/GE-Vernova-Technical-Field-Advisor-Intern---2027_R5058143-3"
     ],
     "first_seen": "2026-11-11 02:02 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Remote",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "GE Vernova Technical Field Advisor Intern - 2027"
    },
    "R5058298": {
@@ -24870,9 +24902,9 @@
      "/job/Padappai/Intern-1-Materials-Management-Engineer_R5058337-1"
     ],
     "first_seen": "2026-12-10 18:43 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Padappai",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Intern-1 Materials Management Engineer"
    },
    "R5058374": {
@@ -24890,9 +24922,9 @@
      "/job/Remote/Services-Internship---Engineering-1_R5058534-2"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Beirut",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Services Internship - Engineering-1"
    },
    "R5058537": {
@@ -24901,9 +24933,9 @@
      "/job/Remote/Services-Internship_R5058537-2"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Erbil",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Services Internship"
    },
    "R5058568": {
@@ -24911,7 +24943,7 @@
      "/job/Greenville/GE-Vernova-Materials-Management-Internship---Summer-2027_R5058568-2"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Greenville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "GE Vernova Materials Management Internship - Summer 2027"
@@ -24921,9 +24953,9 @@
      "/job/Zamudio/Intern-Consulting-Application-Engineer_R5058654-1"
     ],
     "first_seen": "2026-11-12 17:38 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Zamudio",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Intern Consulting Application Engineer"
    },
    "R5058677": {
@@ -25011,9 +25043,9 @@
      "/job/Kuala-Lumpur/Commissioning-Intern_R5059489-1"
     ],
     "first_seen": "2026-12-04 10:58 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Kuala Lumpur",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Commissioning Intern"
    },
    "R5059557": {
@@ -25031,10 +25063,10 @@
      "/job/Schenectady/GE-Vernova-Materials-Lean-Internship---Summer-2027_R5059628-1"
     ],
     "first_seen": "2026-12-07 20:09 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Schenectady",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "GE Vernova Materials Lean Internship – Summer 2027"
    },
    "R5059697": {
@@ -25042,10 +25074,10 @@
      "/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2"
     ],
     "first_seen": "2026-11-24 14:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Charleroi USA",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "GE Vernova Engineering Automation Internship - Summer 2027"
    },
    "R5059698": {
@@ -25053,10 +25085,10 @@
      "/job/Charleroi-USA/GE-Vernova-Robotics---Manufacturing-Automation-Internship---Summer-2027_R5059698-2"
     ],
     "first_seen": "2026-11-24 14:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Charleroi USA",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "GE Vernova Robotics & Manufacturing Automation Internship - Summer 2027"
    },
    "R5059700": {
@@ -25064,9 +25096,9 @@
      "/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-2"
     ],
     "first_seen": "2026-11-24 14:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Charleroi USA",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "GE Vernova MES Implementation & Manufacturing Data Internship - Summer 2027"
    },
    "R5059702": {
@@ -25074,10 +25106,10 @@
      "/job/Charleroi-USA/GE-Vernova-Manufacturing-Quality---Digital-Work-Instructions-Internship---Summer-2027_R5059702-2"
     ],
     "first_seen": "2026-11-24 14:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Charleroi USA",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "GE Vernova Manufacturing Quality & Digital Work Instructions Internship - Summer 2027"
    },
    "R5059703": {
@@ -25085,9 +25117,9 @@
      "/job/Charleroi-USA/GE-Vernova-Hermes-MES-Implementation-Internship---Summer-2027_R5059703-2"
     ],
     "first_seen": "2026-11-24 14:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Charleroi USA",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "GE Vernova Hermes_MES_Implementation Internship - Summer 2027"
    },
    "R5059709": {
@@ -25095,10 +25127,10 @@
      "/job/Charleroi-USA/GE-Vernova-Manufacturing-Systems---SAP-Integration-Internship---Summer-2027_R5059709-2"
     ],
     "first_seen": "2026-11-24 14:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Charleroi USA",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "GE Vernova Manufacturing Systems & SAP Integration Internship - Summer 2027"
    },
    "R5059839": {
@@ -25117,10 +25149,10 @@
      "/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-2"
     ],
     "first_seen": "2026-12-01 00:52 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Niskayuna",
     "posted_first": "2026-11-30",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "GE Vernova Advanced Research Fellow Intern - Materials Coating & Modeling - Summer 2027"
    },
    "R5059984": {
@@ -25128,10 +25160,10 @@
      "/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Power-Electronics---Summer-2027_R5059984-2"
     ],
     "first_seen": "2026-12-02 20:33 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Niskayuna",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "GE Vernova Advanced Research Fellow Intern - Power Electronics - Summer 2027"
    },
    "R5060062": {
@@ -25161,9 +25193,9 @@
      "/job/Remote/GE-Vernova-PCS-Sourcing---Procurement-Internship---Spring-2027_R5060591-2"
     ],
     "first_seen": "2026-12-01 18:34 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Remote",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "GE Vernova PCS Sourcing & Procurement Internship - Spring 2027"
    },
    "R5060866": {
@@ -25181,9 +25213,9 @@
      "/job/Budapest-HU-26/Digital-Technology-Development-Program-Intern_R5061039"
     ],
     "first_seen": "2026-12-11 11:06 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Digital Technology Development Program Intern"
    },
    "R5061100": {
@@ -25191,10 +25223,10 @@
      "/job/Findlay-Township/Power-Conversion-and-Storage-Engineering-Intern---Summer-2027-1_R5061100"
     ],
     "first_seen": "2026-12-07 14:48 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Findlay Township",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Power Conversion and Storage Engineering Intern - Summer 2027-1"
    },
    "R5061111": {
@@ -25202,10 +25234,10 @@
      "/job/Morelia/Manufacturing-Engineering-Intern_R5061111-2"
     ],
     "first_seen": "2026-12-09 21:05 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Morelia",
     "posted_first": "2026-12-09",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Manufacturing Engineering Intern"
    },
    "R5061206": {
@@ -25213,9 +25245,9 @@
      "/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2"
     ],
     "first_seen": "2026-12-09 21:24 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "2 Locations",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Decarbonization Analyst Intern – Scope 3 Category 11 & SBTi"
    },
    "R5061268": {
@@ -25223,9 +25255,9 @@
      "/job/Remote/Finance-Intern_R5061268-2"
     ],
     "first_seen": "2026-12-10 05:41 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Remote",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Finance Intern"
    },
    "R5061397": {
@@ -25233,9 +25265,9 @@
      "/job/Greenville/GE-Vernova-Gas-Power-Greenville-Manufacturing-Summer-2027-Internship_R5061397-2"
     ],
     "first_seen": "2026-12-09 23:14 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Greenville",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "GE Vernova Gas Power Greenville Manufacturing Summer 2027 Internship"
    },
    "R5061655": {
@@ -25243,10 +25275,10 @@
      "/job/Findlay-Township/Engineering-Intern---Power-Conversion-and-Storage-Summer-2027_R5061655-2"
     ],
     "first_seen": "2026-12-11 20:37 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Findlay Township",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Engineering Intern - Power Conversion and Storage Summer 2027"
    },
    "R5061806": {
@@ -25422,7 +25454,7 @@
      "/job/Waukesha-WI---USA/Intern-Engineering_JR16473"
     ],
     "first_seen": "2026-12-15 21:06 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Waukesha, WI - USA",
     "posted_first": "2026-12-15",
     "posted_raw": "Posted Today",
@@ -25452,7 +25484,7 @@
      "/job/Pewaukee-WI---USA/Consumer-Experience-Program-Coordinator-Intern_JR17204"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Pewaukee, WI - USA",
     "posted_raw": "Posted Yesterday",
     "title": "Consumer Experience Program Coordinator Intern"
@@ -25541,7 +25573,7 @@
      "/job/Waukesha-WI---USA/Intern-Sourcing_JR18479-1"
     ],
     "first_seen": "2026-12-14 16:23 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Waukesha, WI - USA",
     "posted_raw": "Posted Yesterday",
     "title": "Intern Sourcing"
@@ -25551,7 +25583,7 @@
      "/job/Trenton-SC---USA/Operations-Engineering-Intern_JR19046"
     ],
     "first_seen": "2026-12-11 18:14 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Trenton, SC - USA",
     "posted_first": "2026-12-11",
     "posted_raw": "Posted 4 Days Ago",
@@ -25562,7 +25594,7 @@
      "/job/Trenton-SC---USA/Operations-Engineering-Intern---Spring-2027_JR19047"
     ],
     "first_seen": "2026-12-11 19:46 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Trenton, SC - USA",
     "posted_raw": "Posted 4 Days Ago",
     "title": "Operations Engineering Intern - Spring 2027"
@@ -25572,7 +25604,7 @@
      "/job/Trenton-SC---USA/Operations-Intern_JR19048-1"
     ],
     "first_seen": "2026-12-11 18:14 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Trenton, SC - USA",
     "posted_raw": "Posted Yesterday",
     "title": "2027 Summer Operations Training & Development Intern",
@@ -30545,7 +30577,7 @@
    },
    "JR11020": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Sacramento, California, United States of America",
     "posted_first": "2026-11-05",
     "posted_raw": "2026-11-05T00:00:00.000+0000",
@@ -33770,7 +33802,7 @@
      "/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140"
     ],
     "first_seen": "2026-11-18 15:17 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "York-Pennsylvania-United States of America",
     "posted_raw": "Posted Today",
     "title": "Air Handling Product Management & Engineering Intern",
@@ -33873,7 +33905,7 @@
      "/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512"
     ],
     "first_seen": "2026-12-03 15:23 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "New Freedom-Pennsylvania-United States of America",
     "posted_first": "2026-12-03",
     "posted_raw": "Posted Yesterday",
@@ -33895,7 +33927,7 @@
      "/job/Columbia-South-Carolina-United-States-of-America/Controls-Tech-Intern_WD30286956"
     ],
     "first_seen": "2026-12-15 12:57 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Columbia-South Carolina-United States of America",
     "posted_first": "2026-12-15",
     "posted_raw": "Posted Today",
@@ -33926,7 +33958,7 @@
      "/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314"
     ],
     "first_seen": "2026-12-14 18:41 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "New Freedom-Pennsylvania-United States of America",
     "posted_raw": "Posted Yesterday",
     "title": "Air Cooled Chiller Engineering Intern"
@@ -33936,7 +33968,7 @@
      "/job/New-Freedom-Pennsylvania-United-States-of-America/Compressor-Design-Engineer-Intern_WD30287752"
     ],
     "first_seen": "2026-12-14 22:46 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "New Freedom-Pennsylvania-United States of America",
     "posted_first": "2026-12-14",
     "posted_raw": "Posted Yesterday",
@@ -45672,7 +45704,7 @@
    },
    "R49872": {
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Roy, Utah, United States of America",
     "posted_first": "2026-08-31",
     "posted_raw": "2026-08-31T00:00:00.000+0000",
@@ -46901,6 +46933,12 @@
     "last_seen": "2026-12-16",
     "posted_first": "2026-12-15",
     "title": "Summer 2027 - Electrical Design Engineer Intern Electrical Architecture"
+   },
+   "1466552933": {
+    "first_seen": "2026-12-16 00:36 UTC",
+    "last_seen": "2026-12-16",
+    "posted_first": "2026-12-15",
+    "title": "Summer 2027 - Electrical Design Engineer Intern 1"
    }
   },
   "seeded": true
@@ -52869,7 +52907,7 @@
      "/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859"
     ],
     "first_seen": "2026-12-15 16:23 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "6625 Excellence Way, Plano, TX, USA",
     "posted_raw": "Posted Today",
     "title": "Product Management Intern"
@@ -52879,7 +52917,7 @@
      "/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864"
     ],
     "first_seen": "2026-12-14 19:51 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "6625 Excellence Way, Plano, TX, USA",
     "posted_raw": "Posted Yesterday",
     "title": "Mobile Networks Marketing & Strategy Intern"
@@ -65607,7 +65645,7 @@
      "/job/Rockville-MD/Commercial-Strategy---Ops-Intern_R101482"
     ],
     "first_seen": "2026-12-02 21:41 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Rockville, MD",
     "posted_raw": "Posted 13 Days Ago",
     "title": "Commercial Strategy & Ops Intern"
@@ -65639,7 +65677,7 @@
      "/job/Rockville-MD/Mechanical-Engineering-Intern_R101489"
     ],
     "first_seen": "2026-12-03 21:11 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Rockville, MD",
     "posted_raw": "Posted 12 Days Ago",
     "title": "Mechanical Engineering Intern"
@@ -66450,7 +66488,7 @@
     "posted_first": "2026-08-18",
     "posted_raw": "2026-08-18T14:33:28-04:00",
     "title": "Community Engagement Intern (Summer 2027)",
-    "updated_raw": "2026-12-15T17:45:33-05:00"
+    "updated_raw": "2026-12-15T18:49:08-05:00"
    },
    "7886320003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -66493,7 +66531,7 @@
     "posted_first": "2026-08-18",
     "posted_raw": "2026-08-18T11:50:54-04:00",
     "title": "Global Supply Management Intern (Summer 2027)",
-    "updated_raw": "2026-12-15T17:45:33-05:00"
+    "updated_raw": "2026-12-15T18:49:08-05:00"
    },
    "7891219003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -66527,7 +66565,7 @@
     "posted_first": "2026-08-18",
     "posted_raw": "2026-08-18T18:50:59-04:00",
     "title": "Supply Chain Business Operations Intern (Summer 2027)",
-    "updated_raw": "2026-12-15T17:45:33-05:00"
+    "updated_raw": "2026-12-15T18:49:08-05:00"
    },
    "7893921003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -66630,7 +66668,7 @@
     "posted_first": "2026-08-19",
     "posted_raw": "2026-08-19T12:19:54-04:00",
     "title": "Controls Engineer Intern (Summer 2027)",
-    "updated_raw": "2026-12-15T17:45:33-05:00"
+    "updated_raw": "2026-12-15T18:49:08-05:00"
    },
    "7904002003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -66785,7 +66823,7 @@
     "posted_first": "2026-09-15",
     "posted_raw": "2026-09-15T21:17:05-04:00",
     "title": "Commercial Marketplace Strategy and Operations Intern (Summer 2027)",
-    "updated_raw": "2026-12-15T17:45:33-05:00"
+    "updated_raw": "2026-12-15T18:49:08-05:00"
    },
    "7985004003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -66794,7 +66832,7 @@
     "posted_first": "2026-09-02",
     "posted_raw": "2026-09-02T20:53:04-04:00",
     "title": "Launch & Scale MBA Intern (Summer 2027)",
-    "updated_raw": "2026-12-15T17:45:33-05:00",
+    "updated_raw": "2026-12-15T18:49:08-05:00",
     "updated_seen": "2026-12-08"
    },
    "7986848003": {
@@ -66827,7 +66865,7 @@
     "posted_first": "2026-09-10",
     "posted_raw": "2026-09-10T11:54:02-04:00",
     "title": "Data Analytics Intern (Summer 2027)",
-    "updated_raw": "2026-12-15T17:45:33-05:00"
+    "updated_raw": "2026-12-15T18:49:08-05:00"
    },
    "7990677003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -66866,7 +66904,7 @@
     "posted_first": "2026-09-21",
     "posted_raw": "2026-09-21T13:12:41-04:00",
     "title": "Flight Test Engineer Intern (Spring 2027)",
-    "updated_raw": "2026-12-15T17:45:33-05:00"
+    "updated_raw": "2026-12-15T18:49:08-05:00"
    },
    "8002829003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -66903,7 +66941,7 @@
     "posted_first": "2026-10-09",
     "posted_raw": "2026-10-09T18:28:36-04:00",
     "title": "Firmware Engineer Intern (Summer 2027)",
-    "updated_raw": "2026-12-15T17:45:33-05:00"
+    "updated_raw": "2026-12-15T18:49:08-05:00"
    }
   },
   "seeded": true
