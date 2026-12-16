@@ -9516,6 +9516,12 @@
     "loc": "Bedford, Massachusetts",
     "title": "Spring 2027 Software Co-op"
    },
+   "766": {
+    "first_seen": "2026-12-16 16:28 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Bedford, Massachusetts",
+    "title": "Spring 2027 Software Co-op"
+   },
    "768": {
     "first_seen": "2026-11-11 04:51 UTC",
     "last_seen": "2026-11-23",
@@ -29490,6 +29496,14 @@
     "posted_raw": "2026-12-08",
     "title": "Global Cyber Security Software Intern (Masters)",
     "updated_seen": "2026-12-08"
+   },
+   "164238": {
+    "first_seen": "2026-12-16 16:28 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "United States",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16",
+    "title": "Sales- Summer 2027 Intern"
    }
   },
   "seeded": true
@@ -29828,6 +29842,14 @@
     "posted_first": "2026-12-11",
     "posted_raw": "2026-12-11",
     "title": "Human Resource Intern"
+   },
+   "121213": {
+    "first_seen": "2026-12-16 16:28 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Winsted, CT, United States",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16",
+    "title": "Engineer Intern"
    }
   },
   "seeded": true
@@ -45725,7 +45747,7 @@
     "last_seen": "2026-12-16",
     "loc": "Mc Connellsburg, Pennsylvania, United States of America",
     "posted_first": "2026-11-13",
-    "posted_raw": "2026-12-15T00:00:00.000+0000",
+    "posted_raw": "2026-12-16T00:00:00.000+0000",
     "redated_seen": "2026-12-16",
     "title": "Advanced Manufacturing Intern - Masters",
     "updated_seen": "2026-11-13"
@@ -47266,6 +47288,17 @@
     "first_seen": "2026-12-16 16:00 UTC",
     "last_seen": "2026-12-16",
     "title": "Financial Rotational Intern - Summer 2027"
+   },
+   "1466947333": {
+    "first_seen": "2026-12-16 16:28 UTC",
+    "last_seen": "2026-12-16",
+    "title": "MBA summer internship: Mobility Strategy - Advanced Technology and New Business Models"
+   },
+   "1466947733": {
+    "first_seen": "2026-12-16 16:28 UTC",
+    "last_seen": "2026-12-16",
+    "posted_first": "2026-12-16",
+    "title": "2027 Summer Internship - Advanced Mobility Tech Engineering"
    }
   },
   "seeded": true
@@ -63822,7 +63855,7 @@
     "posted_first": "2025-11-13",
     "posted_raw": "2025-11-13T13:08:50-05:00",
     "title": "Environmental Health & Safety (EHS) Internship – Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "7824765003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -63840,7 +63873,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:47:02-04:00",
     "title": "Manufacturing Engineering Internship - Spring 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "7824772003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -63849,7 +63882,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:47:47-04:00",
     "title": "Vehicle Integration & Test Internship - Spring 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "7824781003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -63876,7 +63909,7 @@
     "posted_first": "2026-08-07",
     "posted_raw": "2026-08-07T12:47:25-04:00",
     "title": "Site Reliability Internship - Spring 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "7824815003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -63930,7 +63963,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T02:06:02-04:00",
     "title": "Cybersecurity Internship - Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "8005846003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -63948,7 +63981,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T02:06:38-04:00",
     "title": "Avionics Engineering Internship - Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "8010159003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -63957,7 +63990,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T02:03:43-04:00",
     "title": "Flight Software Internship - Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "8010166003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -63966,7 +63999,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T01:59:57-04:00",
     "title": "Manufacturing Engineering Internship - Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "8010167003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -64002,7 +64035,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T01:55:33-04:00",
     "title": "Vehicle Integration & Test Internship - Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "8010172003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -64020,7 +64053,7 @@
     "posted_first": "2026-10-01",
     "posted_raw": "2026-10-01T12:30:00-04:00",
     "title": "Aerodynamics & Analysis Engineering Internship - Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "8010682003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -64038,7 +64071,7 @@
     "posted_first": "2026-10-21",
     "posted_raw": "2026-10-21T20:04:34-04:00",
     "title": "Pharmaceutical Lab Internship (Crystallization) Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "8041944003": {
     "first_seen": "2026-11-10 16:13 UTC",
@@ -64056,7 +64089,7 @@
     "posted_first": "2026-11-06",
     "posted_raw": "2026-11-06T18:24:30-05:00",
     "title": "Site Reliability Internship - Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "8222826003": {
     "first_seen": "2026-12-07 18:11 UTC",
@@ -64065,7 +64098,7 @@
     "posted_first": "2026-12-07",
     "posted_raw": "2026-12-07T12:47:37-05:00",
     "title": "Supply Chain Internship - Summer 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    },
    "8227114003": {
     "first_seen": "2026-12-09 01:57 UTC",
@@ -64074,7 +64107,7 @@
     "posted_first": "2026-12-08",
     "posted_raw": "2026-12-08T20:33:23-05:00",
     "title": "Structures Engineering Internship - Spring 2027",
-    "updated_raw": "2026-12-16T10:45:51-05:00"
+    "updated_raw": "2026-12-16T10:52:01-05:00"
    }
   },
   "seeded": true
