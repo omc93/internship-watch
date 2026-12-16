@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 349 of 536 companies (14 more waiting out a rate limit)
+Working: 350 of 536 companies (13 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -624,7 +624,7 @@ Working: 349 of 536 companies (14 more waiting out a rate limit)
 |---|---|---|---|---|
 | Jabil | ✅ ok | workday | 0 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 1 | config |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 2 | cache |
 
 ## Aerospace, space & defense
