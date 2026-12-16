@@ -374,9 +374,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573668,
-  "last_ok": 1797389518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -848,9 +848,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621565,
-  "last_ok": 1797389518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -955,9 +955,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573554,
-  "last_ok": 1797389518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -2198,9 +2198,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8293464,
-  "last_ok": 1797389518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2248,9 +2248,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831404,
-  "last_ok": 1797389518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -2836,9 +2836,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797387967,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -2988,9 +2988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283768,
-  "last_ok": 1797389518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1220,
@@ -3082,9 +3082,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797389658,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1220,
@@ -4007,9 +4007,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573368,
-  "last_ok": 1797389518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4459,9 +4459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283796,
-  "last_ok": 1797389658,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4637,9 +4637,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8284929,
-  "last_ok": 1797389517,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797391973,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
