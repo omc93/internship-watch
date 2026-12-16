@@ -608,11 +608,11 @@
    },
    "JR00049918": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Pinetops, North Carolina, United States of America",
     "posted_first": "2026-11-09",
     "posted_raw": "2026-12-08T00:00:00.000+0000",
-    "redated_seen": "2026-12-15",
+    "redated_seen": "2026-12-16",
     "title": "Environmental Specialist Intern- Summer 2027"
    },
    "JR00049932": {
@@ -714,7 +714,7 @@
    },
    "JR00052688": {
     "first_seen": "2026-12-14 20:52 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "loc": "Hackettstown, New Jersey, United States of America",
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T00:00:00.000+0000",
@@ -16765,6 +16765,22 @@
    "cobot"
   ],
   "ids": {
+   "413b33ca-8093-484e-9fc7-a434ed1e2686": {
+    "first_seen": "2026-12-16 01:01 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-16T00:40:48.277+00:00",
+    "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate"
+   },
+   "4ebb8088-8efe-4944-b8fd-08747ef7db27": {
+    "first_seen": "2026-12-16 01:01 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-16T00:43:53.447+00:00",
+    "title": "AI Research Engineer Intern"
+   },
    "55e5c261-148e-4447-b1e9-b0cdb4f3df9a": {
     "first_seen": "2026-12-16 00:36 UTC",
     "last_seen": "2026-12-16",
@@ -16773,6 +16789,30 @@
     "posted_raw": "2026-12-16T00:04:55.291+00:00",
     "title": "Mechanical Engineer Intern, Design & Validation"
    },
+   "588be72a-87f1-4c61-80df-19d8656113f7": {
+    "first_seen": "2026-12-16 01:01 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-16T00:25:20.477+00:00",
+    "title": "Test Engineering Intern"
+   },
+   "bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0": {
+    "first_seen": "2026-12-16 01:01 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-16T00:35:31.777+00:00",
+    "title": "SWE Intern, Autonomy - Rising Senior"
+   },
+   "bd9e3402-4d7f-48ad-8ce8-febb81364b56": {
+    "first_seen": "2026-12-16 01:01 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-16T00:32:08.983+00:00",
+    "title": "SWE Intern, Autonomy"
+   },
    "bf3aded4-d792-4ad1-b3c8-af21f642a494": {
     "first_seen": "2026-12-16 00:36 UTC",
     "last_seen": "2026-12-16",
@@ -16780,6 +16820,14 @@
     "posted_first": "2026-12-15",
     "posted_raw": "2026-12-15T23:55:28.848+00:00",
     "title": "Mechanical Engineer Intern — Rising Senior"
+   },
+   "dccda7eb-ecb0-4b68-ad18-cc974c6904a5": {
+    "first_seen": "2026-12-16 01:01 UTC",
+    "last_seen": "2026-12-16",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-15",
+    "posted_raw": "2026-12-16T00:30:30.031+00:00",
+    "title": "SWE Intern, Agentic Robotics - Graduate"
    },
    "e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a": {
     "first_seen": "2026-12-15 22:14 UTC",
