@@ -608,11 +608,11 @@
    },
    "JR00049918": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Pinetops, North Carolina, United States of America",
     "posted_first": "2026-11-09",
     "posted_raw": "2026-12-08T00:00:00.000+0000",
-    "redated_seen": "2026-12-16",
+    "redated_seen": "2026-12-17",
     "title": "Environmental Specialist Intern- Summer 2027"
    },
    "JR00049932": {
@@ -714,7 +714,7 @@
    },
    "JR00052688": {
     "first_seen": "2026-12-14 20:52 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Hackettstown, New Jersey, United States of America",
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T00:00:00.000+0000",
@@ -6753,7 +6753,7 @@
    },
    "131044BR": {
     "first_seen": "2026-12-09 09:30 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Endicott, New York, United States",
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02T13:05:50.434+0000",
@@ -6914,11 +6914,11 @@
    },
    "131676BR": {
     "first_seen": "2026-11-17 22:26 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Nashua, New Hampshire, United States",
     "posted_first": "2026-11-10",
     "posted_raw": "2026-12-02T13:05:50.228+0000",
-    "redated_seen": "2026-12-16",
+    "redated_seen": "2026-12-17",
     "title": "Supply Chain Intern II, Summer 2027"
    },
    "131749BR": {
@@ -7009,11 +7009,11 @@
    },
    "132094BR": {
     "first_seen": "2026-11-17 22:26 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Wayne, New Jersey, United States",
     "posted_first": "2026-11-10",
     "posted_raw": "2026-12-02T13:05:50.227+0000",
-    "redated_seen": "2026-12-16",
+    "redated_seen": "2026-12-17",
     "title": "Electrical Engineering Internship Summer 2027"
    },
    "132187BR": {
@@ -46306,7 +46306,7 @@
    },
    "R49803": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Roy, Utah, United States of America",
     "posted_first": "2026-08-31",
     "posted_raw": "2026-08-31T00:00:00.000+0000",
@@ -46314,7 +46314,7 @@
    },
    "R49814": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Garner, Iowa, United States of America",
     "posted_first": "2026-08-31",
     "posted_raw": "2026-08-31T00:00:00.000+0000",
@@ -46474,7 +46474,7 @@
    },
    "R50186": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Appleton, Wisconsin, United States of America",
     "posted_first": "2026-09-09",
     "posted_raw": "2026-09-09T00:00:00.000+0000",
@@ -47648,6 +47648,12 @@
     "first_seen": "2026-12-16 18:55 UTC",
     "last_seen": "2026-12-17",
     "title": "Digital Marketing Design Intern - Summer 2027"
+   },
+   "1467043833": {
+    "first_seen": "2026-12-17 00:39 UTC",
+    "last_seen": "2026-12-17",
+    "posted_first": "2026-12-17",
+    "title": "Summer Internship 2027 - Vehicle Integration Validation Intern"
    }
   },
   "seeded": true
