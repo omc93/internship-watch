@@ -1,4 +1,8 @@
 {
+ "10x Genomics": {
+  "ids": {},
+  "seeded": false
+ },
  "1X": {
   "fp": [
    3,
@@ -849,6 +853,15 @@
   },
   "seeded": true
  },
+ "ALSO": {
+  "fp": [
+   3,
+   "ashby",
+   "ridealso"
+  ],
+  "ids": {},
+  "seeded": true
+ },
  "AMD": {
   "fp": [
    3,
@@ -1152,6 +1165,15 @@
     "title": "Manufacturing Intern"
    }
   },
+  "seeded": true
+ },
+ "AMP Robotics": {
+  "fp": [
+   3,
+   "greenhouse",
+   "ampsortation"
+  ],
+  "ids": {},
   "seeded": true
  },
  "ASML": {
@@ -4050,6 +4072,41 @@
   },
   "seeded": true
  },
+ "Amazon Annapurna Labs": {
+  "fp": [
+   3,
+   "amazon",
+   "Annapurna Labs intern",
+   "annapurna"
+  ],
+  "ids": {
+   "10517535": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Cupertino, California, USA",
+    "posted_first": "2026-08-27",
+    "posted_raw": "August 27, 2026",
+    "title": "ASIC Engineer Intern, Annapurna Labs - 2027"
+   },
+   "10517567": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Cupertino, California, USA",
+    "posted_first": "2026-08-27",
+    "posted_raw": "August 27, 2026",
+    "title": "Software Development Engineer Intern, Annapurna Labs - 2027"
+   },
+   "10517649": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, Texas, USA",
+    "posted_first": "2026-08-27",
+    "posted_raw": "August 27, 2026",
+    "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027"
+   }
+  },
+  "seeded": true
+ },
  "Amazon Lab126": {
   "fp": [
    3,
@@ -4885,6 +4942,10 @@
   ],
   "ids": {},
   "seeded": true
+ },
+ "Anyware Robotics": {
+  "ids": {},
+  "seeded": false
  },
  "Apex Space": {
   "fp": [
@@ -5738,6 +5799,11 @@
   "seeded": true
  },
  "Archer Aviation": {
+  "fp": [
+   3,
+   "greenhouse",
+   "archer56"
+  ],
   "ids": {},
   "seeded": true
  },
@@ -8663,6 +8729,248 @@
     "posted_first": "2026-12-09",
     "posted_raw": "2026-12-09T00:00:00.000+0000",
     "title": "Intern – Project Management Specialist – 2027"
+   }
+  },
+  "seeded": true
+ },
+ "Base Power": {
+  "fp": [
+   3,
+   "ashby",
+   "base-power"
+  ],
+  "ids": {
+   "0594dd17-1291-4802-90fb-14e0d775d2d6": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-10-30",
+    "posted_raw": "2026-10-30T18:22:49.383+00:00",
+    "title": "Manufacturing Test Engineering Intern"
+   },
+   "0f7fefdb-7218-40c6-893f-859b08fb3935": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-15",
+    "posted_raw": "2026-09-15T14:21:54.588+00:00",
+    "title": "Deployments Engineering Intern"
+   },
+   "1b275bc7-7ea3-49f2-a41a-209431458d36": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-16",
+    "posted_raw": "2026-09-16T23:16:43.287+00:00",
+    "title": "Accounting Intern"
+   },
+   "21470d4f-c3bd-4e04-a15a-2b45f8fe7b64": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-18",
+    "posted_raw": "2026-09-18T22:54:21.651+00:00",
+    "title": "Growth Intern"
+   },
+   "35b85c17-d6bc-4645-83f0-782049febce7": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-14",
+    "posted_raw": "2026-09-15T01:23:20.722+00:00",
+    "title": "Finance & Business Operations, MBA Intern"
+   },
+   "5353ea33-57d4-46fa-9a96-e392a3f841bc": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-09T02:14:50.685+00:00",
+    "title": "Software Engineering Intern"
+   },
+   "5b89ac7c-732a-460a-bf28-ed729ee057af": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Carlos, CA",
+    "posted_first": "2026-12-11",
+    "posted_raw": "2026-12-11T23:32:11.644+00:00",
+    "title": "Electrical Engineering Intern"
+   },
+   "5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-15",
+    "posted_raw": "2026-09-15T14:17:05.293+00:00",
+    "title": "Design Intern"
+   },
+   "61f6d0de-3a8e-4c53-90bc-eb5a9f890de9": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-16",
+    "posted_raw": "2026-09-16T23:18:10.643+00:00",
+    "title": "Supply Chain Intern - Procurement"
+   },
+   "6c56e236-888e-423d-9f68-764bd9a4742d": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-05-18",
+    "posted_raw": "2026-05-18T21:31:14.996+00:00",
+    "title": "Manufacturing Controls Engineering Intern"
+   },
+   "717274d7-09dc-4176-b307-07301074b87f": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-30",
+    "posted_raw": "2026-09-30T21:34:37.852+00:00",
+    "title": "Mechanical Engineering Intern"
+   },
+   "7284737d-7e04-43e0-af1f-858103f64e97": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-30",
+    "posted_raw": "2026-09-30T21:34:59.586+00:00",
+    "title": "Electrical Engineering Intern"
+   },
+   "78e16b51-faf1-4c80-93d5-8c3b078195ee": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-10-29",
+    "posted_raw": "2026-10-29T21:59:24.262+00:00",
+    "title": "Video Content Intern"
+   },
+   "7ba325d9-4256-4567-83a4-8dd9c72a0d10": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-18",
+    "posted_raw": "2026-09-18T15:46:19.434+00:00",
+    "title": "Hardware Sourcing Intern"
+   },
+   "7be0dc29-e42c-4a1f-8512-fd94c13aabf2": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-15",
+    "posted_raw": "2026-09-15T14:21:41.748+00:00",
+    "title": "Deployments Operations Intern"
+   },
+   "7fce3b16-c132-453b-a836-a3bcbd21abd2": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-13",
+    "posted_raw": "2026-09-13T22:59:38.659+00:00",
+    "title": "Supply Chain Tooling Engineer Intern"
+   },
+   "805b2e2d-d067-4b40-8284-35d6f2a313a4": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Carlos, CA",
+    "posted_first": "2026-12-11",
+    "posted_raw": "2026-12-11T23:31:45.463+00:00",
+    "title": "Hardware Engineering Intern"
+   },
+   "8397f115-7806-4911-a12b-6231852c3443": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-10-29",
+    "posted_raw": "2026-10-29T15:44:33.560+00:00",
+    "title": "Power Systems Engineering Intern"
+   },
+   "8546526d-e545-48b4-8537-0bc85e986f93": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-14",
+    "posted_raw": "2026-09-14T23:42:17.989+00:00",
+    "title": "Material Planning Intern"
+   },
+   "a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-09T02:14:15.183+00:00",
+    "title": "Embedded Software Engineering Intern"
+   },
+   "a92c9d93-eac0-4da5-b3f2-edf1eeef146b": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-05-18",
+    "posted_raw": "2026-05-18T22:06:49.747+00:00",
+    "title": "Manufacturing Engineering Intern"
+   },
+   "aaf3b9dc-e691-44db-9281-fd9ddcbd07e9": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-08T15:45:22.889+00:00",
+    "title": "Supplier Industrialization Engineering Intern"
+   },
+   "b6b2332e-1226-4575-b2c9-9e5258f2540e": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-09T02:15:31.789+00:00",
+    "title": "Quantitative Developer Intern"
+   },
+   "bef96e47-d08d-4717-a2be-28975b367a89": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-14",
+    "posted_raw": "2026-09-14T18:51:56.274+00:00",
+    "title": "Member Experience Intern"
+   },
+   "c52ee85f-368f-4fdf-ad6d-b44b5c4a9977": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-23",
+    "posted_raw": "2026-09-23T16:42:25.807+00:00",
+    "title": "Organic Social Content Intern"
+   },
+   "c6228333-5f84-4363-9a3a-fd1dfb8ad1a2": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-08-25",
+    "posted_raw": "2026-08-25T21:41:54.472+00:00",
+    "title": "Hardware Technical Program Management Intern"
+   },
+   "f22cee0e-55d9-42cd-806e-1c1fc7217770": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-05-21",
+    "posted_raw": "2026-05-21T21:09:03.523+00:00",
+    "title": "Hardware Engineering Intern"
+   },
+   "fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-30",
+    "posted_raw": "2026-09-30T22:31:02.552+00:00",
+    "title": "Hardware Reliability & Test Engineering Intern"
+   },
+   "fe71e011-a23a-4651-8f8a-9c0fcb5f1f22": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-06-29",
+    "posted_raw": "2026-06-29T23:37:41.679+00:00",
+    "title": "Sales Intern"
    }
   },
   "seeded": true
@@ -11950,8 +12258,20 @@
   "seeded": true
  },
  "Boom Supersonic": {
-  "ids": {},
-  "seeded": false
+  "fp": [
+   3,
+   "rippling",
+   "boom-supersonic"
+  ],
+  "ids": {
+   "4053f749-3d30-4d71-a64c-5fa79e162bbf": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Centennial, CO",
+    "title": "Summer 2027 Engineering and Tech Internship"
+   }
+  },
+  "seeded": true
  },
  "BorgWarner": {
   "fp": [
@@ -13775,7 +14095,7 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--Materials-Engineering-Co-op_JR-051138"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: Materials Engineering Co-op"
@@ -13785,7 +14105,7 @@
      "/job/Fond-du-Lac-WI/Merucry-Marine--Product-Management-Intern---Parts---Accessories_JR-051142"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Merucry Marine: Product Management Intern – Parts & Accessories"
@@ -13804,7 +14124,7 @@
      "/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Oshkosh, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: G3 Software Engineering Intern"
@@ -13824,7 +14144,7 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--UX-UI-Design-Intern_JR-051163"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: UX/UI Design Intern"
@@ -13834,7 +14154,7 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--Experience-Management-Intern_JR-051184"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: Experience Management Intern"
@@ -13864,7 +14184,7 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: Product Management Intern – Oils & Lubricants"
@@ -13874,7 +14194,7 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--Industrial-Design-Intern_JR-051217"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: Industrial Design Intern"
@@ -13884,9 +14204,9 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--Supply-Chain-Co-Op_JR-051234"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Mercury Marine: Supply Chain Co-Op"
    },
    "JR-051237": {
@@ -13942,7 +14262,7 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--Quality-Engineering-Co-op_JR-051391"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: Quality Engineering Co-op"
@@ -13962,7 +14282,7 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--Manufacturing-Engineering-Co-op_JR-051444"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: Manufacturing Engineering Co-op"
@@ -13972,7 +14292,7 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--NVH-Engineering-Intern_JR-051456"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: NVH Engineering Intern"
@@ -13992,7 +14312,7 @@
      "/job/Fond-du-Lac-WI/Mercury-Marine--Category-Content-Management-Intern_JR-051501"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fond du Lac, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: Category Content Management Intern"
@@ -14022,7 +14342,7 @@
      "/job/Brownsburg-IN/Mercury-Marine--Operations-Management-Intern_JR-051585"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Brownsburg, IN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mercury Marine: Operations Management Intern"
@@ -16790,6 +17110,15 @@
   },
   "seeded": true
  },
+ "Charge Robotics": {
+  "fp": [
+   3,
+   "ashby",
+   "charge-robotics"
+  ],
+  "ids": {},
+  "seeded": true
+ },
  "ChargePoint": {
   "fp": [
    3,
@@ -17215,6 +17544,40 @@
  "Continental": {
   "ids": {},
   "seeded": false
+ },
+ "Contoro Robotics": {
+  "fp": [
+   3,
+   "ashby",
+   "contoro"
+  ],
+  "ids": {
+   "64b2ecb3-4136-47a1-af89-5a3b984d6645": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10T17:42:47.540+00:00",
+    "title": "Robotics Engineer Intern, Mechanical"
+   },
+   "6a1f0c10-3e5f-4899-ad86-38036a9cd434": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-11-23",
+    "posted_raw": "2026-11-23T22:22:43.034+00:00",
+    "title": "Robotics Software Engineer Intern, Autonomy [Automation]"
+   },
+   "cf7c8043-8fbe-4c7e-b91f-ee6db2a616c5": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Austin, TX",
+    "posted_first": "2026-09-16",
+    "posted_raw": "2026-09-16T17:35:48.287+00:00",
+    "title": "Robotics Engineer Intern - Test & Validation (Fall 2026)"
+   }
+  },
+  "seeded": true
  },
  "Cooper Standard": {
   "fp": [
@@ -17692,6 +18055,40 @@
  "Covariant": {
   "ids": {},
   "seeded": false
+ },
+ "Cowboy Space (formerly Aetherflux)": {
+  "fp": [
+   3,
+   "ashby",
+   "cowboyspace"
+  ],
+  "ids": {
+   "56d1d7e4-fa7e-4c25-aa8b-6828447fc64a": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Carlos, California",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T17:19:26.022+00:00",
+    "title": "Intern, Software Engineering, 2027"
+   },
+   "785956e4-2d57-4b5a-9621-c2e54e99ccc0": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Kent, Washington",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T17:28:00.337+00:00",
+    "title": "Internship 2027"
+   },
+   "a2d4e530-7852-4374-8094-991595a82bad": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Kent, Washington",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T23:20:02.148+00:00",
+    "title": "Intern, Launch & Satellite 2027"
+   }
+  },
+  "seeded": true
  },
  "Crane Aerospace & Electronics": {
   "fp": [
@@ -23470,6 +23867,28 @@
   "ids": {},
   "seeded": false
  },
+ "Foundation Robotics": {
+  "fp": [
+   3,
+   "rippling",
+   "foundation-robotics"
+  ],
+  "ids": {
+   "11905d9b-49ea-49fa-8fd3-3912a1d7d4f0": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco, CA",
+    "title": "Mechanical Engineer Intern"
+   },
+   "6be9c342-d335-4955-83c9-3d4482811307": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco, CA",
+    "title": "Electrical Engineer Intern"
+   }
+  },
+  "seeded": true
+ },
  "Fox Factory": {
   "fp": [
    3,
@@ -23497,6 +23916,133 @@
     "loc": "US, MI, Coldwater",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineering Intern"
+   }
+  },
+  "seeded": true
+ },
+ "Freeform": {
+  "fp": [
+   3,
+   "greenhouse",
+   "freeformfuturecorp"
+  ],
+  "ids": {
+   "7872198003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-08-14",
+    "posted_raw": "2026-08-14T20:52:46-04:00",
+    "title": "Software Engineering Intern (Summer 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "7894117003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-08-18",
+    "posted_raw": "2026-08-18T13:58:31-04:00",
+    "title": "Mechanical Engineering Intern (Summer 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "7895657003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-08-19",
+    "posted_raw": "2026-08-19T18:59:19-04:00",
+    "title": "Electrical Engineering Intern (Summer 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "7895700003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-08-19",
+    "posted_raw": "2026-08-19T18:59:11-04:00",
+    "title": "Manufacturing Engineering Intern (Summer 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "7895787003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-08-19",
+    "posted_raw": "2026-08-19T18:59:03-04:00",
+    "title": "Process Engineering Intern (Summer 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "7907965003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-08-19",
+    "posted_raw": "2026-08-19T18:53:47-04:00",
+    "title": "Materials Engineering Intern (Summer 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "7921114003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-08-24",
+    "posted_raw": "2026-08-24T12:39:49-04:00",
+    "title": "Mechanical Engineering Intern (Spring 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "7963719003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-08-24",
+    "posted_raw": "2026-08-24T12:47:40-04:00",
+    "title": "Additive Engineering Intern (Summer 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "7982398003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-08-31",
+    "posted_raw": "2026-08-31T17:07:13-04:00",
+    "title": "Electrical Engineering Intern (Spring 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "8004101003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-09-29",
+    "posted_raw": "2026-09-29T16:57:55-04:00",
+    "title": "Manufacturing Engineering Intern, CNC Machining (Summer 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "8013422003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-10-05",
+    "posted_raw": "2026-10-05T14:43:18-04:00",
+    "title": "Manufacturing Engineering Intern (Spring 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "8013423003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-10-05",
+    "posted_raw": "2026-10-05T14:43:22-04:00",
+    "title": "Additive Engineering Intern (Spring 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
+   },
+   "8013424003": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA (On-site)",
+    "posted_first": "2026-10-05",
+    "posted_raw": "2026-10-05T14:43:15-04:00",
+    "title": "Process Engineering Intern (Spring 2027)",
+    "updated_raw": "2026-12-14T13:55:36-05:00"
    }
   },
   "seeded": true
@@ -26549,6 +27095,116 @@
     "posted_first": "2026-03-17",
     "posted_raw": "2026-03-18T03:41:00+0000",
     "title": "Linux Automation Intern"
+   }
+  },
+  "seeded": true
+ },
+ "General Galactic": {
+  "fp": [
+   3,
+   "greenhouse",
+   "generalgalactic"
+  ],
+  "ids": {
+   "4429027009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "El Segundo, CA",
+    "posted_first": "2026-10-01",
+    "posted_raw": "2026-10-01T17:11:54-04:00",
+    "title": "Summer Engineering Internship",
+    "updated_raw": "2026-12-04T12:30:41-05:00"
+   }
+  },
+  "seeded": true
+ },
+ "General Matter": {
+  "fp": [
+   3,
+   "greenhouse",
+   "generalmatter"
+  ],
+  "ids": {
+   "5376060008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA",
+    "posted_first": "2026-08-20",
+    "posted_raw": "2026-08-20T21:06:46-04:00",
+    "title": "Summer 2027 Internship - Manufacturing Engineering",
+    "updated_raw": "2026-12-08T19:50:09-05:00"
+   },
+   "5376633008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA",
+    "posted_first": "2026-08-26",
+    "posted_raw": "2026-08-26T16:08:40-04:00",
+    "title": "Summer 2027 Internship - Environmental, Health & Safety (EHS)",
+    "updated_raw": "2026-12-08T19:50:09-05:00"
+   },
+   "5376639008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA",
+    "posted_first": "2026-08-20",
+    "posted_raw": "2026-08-20T21:08:56-04:00",
+    "title": "Summer 2027 Internship - Electrical Engineering (Buildings)",
+    "updated_raw": "2026-12-08T19:50:09-05:00"
+   },
+   "5377117008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA",
+    "posted_first": "2026-08-26",
+    "posted_raw": "2026-08-26T16:12:34-04:00",
+    "title": "Summer 2027 Internship - Architectural Engineering",
+    "updated_raw": "2026-12-08T19:50:09-05:00"
+   },
+   "5377119008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "South Bay, Los Angeles",
+    "posted_first": "2026-09-01",
+    "posted_raw": "2026-09-01T21:53:24-04:00",
+    "title": "Summer 2027 Internship - Business Development",
+    "updated_raw": "2026-12-08T19:50:09-05:00"
+   },
+   "5377122008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA",
+    "posted_first": "2026-09-02",
+    "posted_raw": "2026-09-02T15:55:01-04:00",
+    "title": "Summer 2027 Internship - Civil Engineering",
+    "updated_raw": "2026-12-08T19:50:09-05:00"
+   },
+   "5440483008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA",
+    "posted_first": "2026-10-05",
+    "posted_raw": "2026-10-05T17:08:21-04:00",
+    "title": "Summer 2027 Internship - Information Technology",
+    "updated_raw": "2026-12-08T19:50:09-05:00"
+   },
+   "5448019008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Los Angeles, CA",
+    "posted_first": "2026-10-15",
+    "posted_raw": "2026-10-15T14:25:40-04:00",
+    "title": "Summer 2027 Internship - Information Security Engineer",
+    "updated_raw": "2026-12-09T21:13:20-05:00"
+   },
+   "5473803008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Paducah, Kentucky, United States",
+    "posted_first": "2026-11-05",
+    "posted_raw": "2026-11-05T15:56:09-05:00",
+    "title": "Summer 2027 Internship - Field Engineer",
+    "updated_raw": "2026-12-08T19:50:09-05:00"
    }
   },
   "seeded": true
@@ -36947,6 +37603,214 @@
   "ids": {},
   "seeded": false
  },
+ "Lightmatter": {
+  "fp": [
+   3,
+   "greenhouse",
+   "lightmatter"
+  ],
+  "ids": {
+   "5468924008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA; Mountain View, CA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T16:49:35-05:00",
+    "title": "Chip Architecture Intern – Summer 2027",
+    "updated_raw": "2026-11-19T12:26:04-05:00"
+   },
+   "5473539008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T13:55:20-05:00",
+    "title": "IT and Security Intern – Summer 2027",
+    "updated_raw": "2026-11-19T12:27:10-05:00"
+   },
+   "5473572008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA",
+    "posted_first": "2026-11-05",
+    "posted_raw": "2026-11-05T16:40:53-05:00",
+    "title": "Photonics Characterization Intern- Winter 2026",
+    "updated_raw": "2026-11-05T16:40:53-05:00"
+   },
+   "5473740008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T19:10:30-05:00",
+    "title": "Package Layout Automation Internship - Summer 2027",
+    "updated_raw": "2026-11-11T19:41:08-05:00"
+   },
+   "5473749008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T13:07:08-05:00",
+    "title": "Analog Engineering Intern - Summer 2027",
+    "updated_raw": "2026-11-19T12:17:26-05:00"
+   },
+   "5473774008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T13:27:35-05:00",
+    "title": "Analog Engineering Intern - Summer 2027",
+    "updated_raw": "2026-11-19T12:18:23-05:00"
+   },
+   "5473816008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA",
+    "posted_first": "2026-11-12",
+    "posted_raw": "2026-11-12T17:48:39-05:00",
+    "title": "Electrical Engineering Intern - Summer 2027",
+    "updated_raw": "2026-11-19T12:22:36-05:00"
+   },
+   "5473822008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T14:16:44-05:00",
+    "title": "Systems Engineering, Intern Summer 2027",
+    "updated_raw": "2026-11-19T12:28:14-05:00"
+   },
+   "5473871008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T17:50:12-05:00",
+    "title": "Packaging Thermal and Mechanical Analysis Internship - Summer 2027",
+    "updated_raw": "2026-11-11T19:39:35-05:00"
+   },
+   "5474684008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-24",
+    "posted_raw": "2026-11-24T17:58:59-05:00",
+    "title": "Design Verification, Intern Summer 2027",
+    "updated_raw": "2026-11-24T17:58:59-05:00"
+   },
+   "5474807008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA",
+    "posted_first": "2026-11-12",
+    "posted_raw": "2026-11-12T17:36:03-05:00",
+    "title": "Data & AI Platform, Intern - Summer 2027",
+    "updated_raw": "2026-11-16T13:11:43-05:00"
+   },
+   "5475081008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA; Mountain View, CA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T17:01:46-05:00",
+    "title": "Analog Engineering Intern - Summer 2027",
+    "updated_raw": "2026-11-19T12:20:34-05:00"
+   },
+   "5475089008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T18:45:32-05:00",
+    "title": "Supply Chain Internship - Summer 2027",
+    "updated_raw": "2026-11-11T19:35:35-05:00"
+   },
+   "5478834008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-16",
+    "posted_raw": "2026-11-16T18:21:12-05:00",
+    "title": "Optical Packaging Integration Internship – Summer 2027",
+    "updated_raw": "2026-11-16T18:21:12-05:00"
+   },
+   "5479605008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T16:05:58-05:00",
+    "title": "Photonics Engineer Intern - Summer 2027",
+    "updated_raw": "2026-11-11T16:05:58-05:00"
+   },
+   "5479611008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T16:08:03-05:00",
+    "title": "Photonics Layout Intern - Summer 2027",
+    "updated_raw": "2026-11-11T16:08:03-05:00"
+   },
+   "5479684008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-11",
+    "posted_raw": "2026-11-11T17:49:07-05:00",
+    "title": "Packaging Mechanical Design Internship - Summer 2027",
+    "updated_raw": "2026-11-11T19:38:13-05:00"
+   },
+   "5479814008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-12",
+    "posted_raw": "2026-11-12T17:53:55-05:00",
+    "title": "Electrical Engineering Intern – Summer 2027",
+    "updated_raw": "2026-11-19T12:23:36-05:00"
+   },
+   "5479849008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-11-18",
+    "posted_raw": "2026-11-18T16:04:44-05:00",
+    "title": "Photonics Circuit Simulation Intern – Summer 2027",
+    "updated_raw": "2026-11-18T16:05:16-05:00"
+   },
+   "5481668008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA",
+    "posted_first": "2026-11-13",
+    "posted_raw": "2026-11-13T12:18:06-05:00",
+    "title": "Physical Design, Intern (Summer 2027)",
+    "updated_raw": "2026-11-13T12:18:06-05:00"
+   },
+   "5493962008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Boston, MA",
+    "posted_first": "2026-11-24",
+    "posted_raw": "2026-11-24T17:59:01-05:00",
+    "title": "Design Verification, Intern Summer 2027",
+    "updated_raw": "2026-11-24T17:59:01-05:00"
+   },
+   "5506048008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T15:28:03-05:00",
+    "title": "Laser Development Intern – Summer 2027",
+    "updated_raw": "2026-12-09T15:28:03-05:00"
+   }
+  },
+  "seeded": true
+ },
  "Linamar": {
   "ids": {},
   "seeded": false
@@ -37068,6 +37932,15 @@
    "lucidmotors"
   ],
   "ids": {
+   "5290756007": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Newark, CA",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T21:52:46-05:00",
+    "title": "Intern, IT Strategy Analyst, Summer 2027",
+    "updated_raw": "2026-12-16T21:52:46-05:00"
+   },
    "5290758007": {
     "first_seen": "2026-12-01 19:36 UTC",
     "last_seen": "2026-12-17",
@@ -37085,6 +37958,15 @@
     "posted_raw": "2026-12-15T20:08:10-05:00",
     "title": "Intern, IT Applications Engineering, Summer 2027",
     "updated_raw": "2026-12-15T20:08:10-05:00"
+   },
+   "5290762007": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Newark, CA",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-16T21:57:23-05:00",
+    "title": "Intern, Associate HR Systems Functional Analyst, Summer 2027",
+    "updated_raw": "2026-12-16T21:57:23-05:00"
    },
    "5290774007": {
     "first_seen": "2026-12-09 20:55 UTC",
@@ -37860,6 +38742,70 @@
   "ids": {},
   "seeded": false
  },
+ "Mach Industries": {
+  "fp": [
+   3,
+   "greenhouse",
+   "machindustries"
+  ],
+  "ids": {
+   "4397035009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Huntington Beach, California, United States; San Francisco, California, United States; San Luis Obispo, California, United States; Victorville, California, United States",
+    "posted_first": "2026-09-10",
+    "posted_raw": "2026-09-10T11:58:00-04:00",
+    "title": "Spring 2027 Engineering Internship",
+    "updated_raw": "2026-12-07T17:11:26-05:00"
+   },
+   "4420611009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Huntington Beach, California, United States; San Francisco, California, United States; San Luis Obispo, California, United States; Victorville, California, United States",
+    "posted_first": "2026-09-25",
+    "posted_raw": "2026-09-25T14:12:55-04:00",
+    "title": "Summer 2027 Engineering Internship, Mechanical",
+    "updated_raw": "2026-12-07T17:11:26-05:00"
+   },
+   "4420623009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Huntington Beach, California, United States; San Francisco, California, United States",
+    "posted_first": "2026-09-25",
+    "posted_raw": "2026-09-25T14:12:40-04:00",
+    "title": "Summer 2027 Engineering Internship, Electrical",
+    "updated_raw": "2026-12-07T17:11:26-05:00"
+   },
+   "4420626009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Huntington Beach, California, United States; San Francisco, California, United States",
+    "posted_first": "2026-09-25",
+    "posted_raw": "2026-09-25T14:13:37-04:00",
+    "title": "Summer 2027 Engineering Internship, Software/GNC",
+    "updated_raw": "2026-12-07T17:11:26-05:00"
+   },
+   "4420631009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Huntington Beach, California, United States; Victorville, California, United States",
+    "posted_first": "2026-09-25",
+    "posted_raw": "2026-09-25T14:12:21-04:00",
+    "title": "Summer 2027 Engineering Internship, Aerospace",
+    "updated_raw": "2026-12-07T17:11:26-05:00"
+   },
+   "4429928009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Huntington Beach, California, United States; Victorville, California, United States",
+    "posted_first": "2026-10-01",
+    "posted_raw": "2026-10-01T14:27:46-04:00",
+    "title": "Summer 2027 Engineering Internship, Manufacturing",
+    "updated_raw": "2026-12-07T17:11:26-05:00"
+   }
+  },
+  "seeded": true
+ },
  "Machina Labs": {
   "fp": [
    3,
@@ -38295,6 +39241,56 @@
  "Martinrea": {
   "ids": {},
   "seeded": false
+ },
+ "Matic Robots": {
+  "fp": [
+   3,
+   "ashby",
+   "MaticRobots"
+  ],
+  "ids": {
+   "2f93fe19-0d71-4972-98da-8baf9d4ab05e": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Menlo Park, CA",
+    "posted_first": "2026-10-20",
+    "posted_raw": "2026-10-20T18:53:20.247+00:00",
+    "title": "Electrical Design Engineer Intern"
+   },
+   "4b9f178f-5346-443d-899e-4d8a76372517": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Menlo Park, CA",
+    "posted_first": "2026-10-19",
+    "posted_raw": "2026-10-19T19:04:17.381+00:00",
+    "title": "Mechanical Design Engineer Intern"
+   },
+   "655f8bb2-26f0-4324-acd6-f9c0d0d24f6b": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Menlo Park, CA",
+    "posted_first": "2026-10-14",
+    "posted_raw": "2026-10-15T00:10:12.642+00:00",
+    "title": "Product Design Intern"
+   },
+   "8b54e0f3-caf5-4ee7-a26a-25c5aa290eb0": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Menlo Park, CA",
+    "posted_first": "2026-12-03",
+    "posted_raw": "2026-12-03T20:57:21.694+00:00",
+    "title": "Supply Chain Intern"
+   },
+   "92a24480-15df-4413-9736-91a4efd5058a": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Menlo Park, CA",
+    "posted_first": "2026-10-19",
+    "posted_raw": "2026-10-19T19:11:05.132+00:00",
+    "title": "Manufacturing Design Engineer Intern"
+   }
+  },
+  "seeded": true
  },
  "Matternet": {
   "ids": {},
@@ -43283,6 +44279,15 @@
   },
   "seeded": true
  },
+ "Nextpower (formerly Nextracker)": {
+  "fp": [
+   3,
+   "workday",
+   "https://nextracker.wd5.myworkdayjobs.com/nextpower_careers"
+  ],
+  "ids": {},
+  "seeded": true
+ },
  "Nimble Robotics": {
   "fp": [
    3,
@@ -45964,6 +46969,15 @@
   },
   "seeded": true
  },
+ "Onto Innovation": {
+  "fp": [
+   3,
+   "workday",
+   "https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers"
+  ],
+  "ids": {},
+  "seeded": true
+ },
  "Orbit Fab": {
   "fp": [
    3,
@@ -48339,8 +49353,13 @@
   "seeded": true
  },
  "Persona AI": {
+  "fp": [
+   3,
+   "ashby",
+   "persona.ai"
+  ],
   "ids": {},
-  "seeded": false
+  "seeded": true
  },
  "Phantom Space": {
   "ids": {},
@@ -48433,6 +49452,88 @@
  "Pirelli North America": {
   "ids": {},
   "seeded": false
+ },
+ "Pivotal": {
+  "fp": [
+   3,
+   "lever",
+   "pivotal"
+  ],
+  "ids": {
+   "092eb283-16ac-4f68-a6e9-b6a0a9564067": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, CA",
+    "posted_first": "2026-11-19",
+    "posted_raw": "1795110387391",
+    "title": "Internship, Autonomy - Path Planning (Summer 2027)"
+   },
+   "23e45f4a-ab7f-4d45-9ec8-bae2ced5d583": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, CA",
+    "posted_first": "2026-11-09",
+    "posted_raw": "1794266220560",
+    "title": "Internship, Maintenance, Repair & Overhaul Engineering (Summer 2027)"
+   },
+   "29781cde-7907-45fa-91d2-5e48518ebfdd": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, CA",
+    "posted_first": "2026-12-14",
+    "posted_raw": "1797270876700",
+    "title": "Internship, Quality (Spring 2027)"
+   },
+   "2c5e6abf-3244-4e46-9c18-fab3fc1c050d": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, CA",
+    "posted_first": "2026-11-19",
+    "posted_raw": "1795110443075",
+    "title": "Internship, GNC Engineering (Summer 2027)"
+   },
+   "3a80913d-886a-4d22-bf5e-9a011b157ec4": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, CA",
+    "posted_first": "2026-11-09",
+    "posted_raw": "1794266071992",
+    "title": "Internship, Software Engineering (Summer 2027)"
+   },
+   "442a0450-f911-4ac1-a112-03374217f7fb": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, CA",
+    "posted_first": "2026-11-09",
+    "posted_raw": "1794266111164",
+    "title": "Internship, Electrical Engineering (Summer 2027)"
+   },
+   "67927cb0-cf1a-4775-93be-61db3efe684b": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, CA",
+    "posted_first": "2026-11-09",
+    "posted_raw": "1794266185897",
+    "title": "Internship, Flight Test Engineer (Summer 2027)"
+   },
+   "711d6c44-a1f9-4ab4-943f-b6e8d53194be": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, CA",
+    "posted_first": "2026-11-20",
+    "posted_raw": "1795222541825",
+    "title": "Internship, Supply Chain Analyst (Summer 2027)"
+   },
+   "b834685e-f5b7-4d70-a25a-b7c7510f530b": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, CA",
+    "posted_first": "2026-11-19",
+    "posted_raw": "1795111412482",
+    "title": "Internship, Quality (Summer 2027)"
+   }
+  },
+  "seeded": true
  },
  "Planet Labs": {
   "fp": [
@@ -52433,6 +53534,52 @@
   },
   "seeded": true
  },
+ "Rendezvous Robotics": {
+  "fp": [
+   3,
+   "greenhouse",
+   "rendezvousrobotics"
+  ],
+  "ids": {
+   "4329123009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Golden, CO",
+    "posted_first": "2026-07-22",
+    "posted_raw": "2026-07-22T18:08:08-04:00",
+    "title": "Mechanical Engineering Intern (Spring 2027)",
+    "updated_raw": "2026-07-22T18:08:08-04:00"
+   },
+   "4332465009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Golden, CO",
+    "posted_first": "2026-07-27",
+    "posted_raw": "2026-07-27T13:47:51-04:00",
+    "title": "GNC Intern (Spring 2027)",
+    "updated_raw": "2026-07-27T13:47:51-04:00"
+   },
+   "4408587009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Golden, CO",
+    "posted_first": "2026-09-16",
+    "posted_raw": "2026-09-16T13:47:48-04:00",
+    "title": "GNC Intern (Summer 2027)",
+    "updated_raw": "2026-09-16T13:47:48-04:00"
+   },
+   "4408601009": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Golden, CO",
+    "posted_first": "2026-09-16",
+    "posted_raw": "2026-09-16T13:56:30-04:00",
+    "title": "Mechanical Engineering Intern (Summer 2027)",
+    "updated_raw": "2026-09-16T13:56:30-04:00"
+   }
+  },
+  "seeded": true
+ },
  "Rheem": {
   "ids": {},
   "seeded": false
@@ -52890,6 +54037,165 @@
     "posted_first": "2026-12-10",
     "posted_raw": "2026-12-10T18:22:00+0000",
     "title": "UIUC Research Park Intern - Data Analytics Intern"
+   }
+  },
+  "seeded": true
+ },
+ "Rivian and Volkswagen Group Technologies": {
+  "fp": [
+   3,
+   "ashby",
+   "rivianvw.tech"
+  ],
+  "ids": {
+   "046d2458-3f89-4745-ab71-1f9936788fd4": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Irvine, California",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-02T22:40:10.685+00:00",
+    "title": "Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027)"
+   },
+   "220a440e-5298-4450-a00d-a4fb6391c1d6": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Irvine, California",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-03T00:21:08.784+00:00",
+    "title": "Software Engineering Intern - Connected Systems (May/June - December 2027)"
+   },
+   "30c3af69-2dfc-4224-9abc-b2d9c0c41048": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, California",
+    "posted_first": "2026-10-22",
+    "posted_raw": "2026-10-22T22:23:34.662+00:00",
+    "title": "Software Engineering Intern - Embedded Platforms (Summer 2027)"
+   },
+   "45c38077-8bc0-43d2-aae6-e4602a7102d4": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Irvine, California",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-03T00:30:56.516+00:00",
+    "title": "Software Engineering Intern - Vehicle Controls (May/June - December 2027)"
+   },
+   "526c87f2-fba4-4744-8b87-1cb949b5cdfc": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Champaign, Illinois",
+    "posted_first": "2026-10-09",
+    "posted_raw": "2026-10-09T14:46:24.390+00:00",
+    "title": "Hardware Thermal Simulation Engineering Intern at UIUC Research Park (January-August 2027)"
+   },
+   "62e45b20-cbdc-4d16-9466-00bc158b7a7f": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, California",
+    "posted_first": "2026-10-22",
+    "posted_raw": "2026-10-22T22:23:05.353+00:00",
+    "title": "Software Engineering Intern - Connected Systems (Summer 2027)"
+   },
+   "69cf5348-3371-44b5-88ad-796c5fc61a61": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, California",
+    "posted_first": "2026-12-04",
+    "posted_raw": "2026-12-04T22:08:33.807+00:00",
+    "title": "Mechanical Lab Engineering Intern (May/June - December 2027)"
+   },
+   "7967cd44-5469-48b8-b69f-f036e4098464": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, California",
+    "posted_first": "2026-10-22",
+    "posted_raw": "2026-10-22T22:20:12.162+00:00",
+    "title": "Data Engineering Intern - AI & Analytics (Summer 2027)"
+   },
+   "7cc3dd48-631f-45ec-ae95-46c7cf05b160": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, California",
+    "posted_first": "2026-10-22",
+    "posted_raw": "2026-10-22T22:22:03.131+00:00",
+    "title": "Software Engineering Intern - Applications, Infotainment & Mobile (Summer 2027)"
+   },
+   "7dabfc30-b9b7-4227-a6f8-38f169f599aa": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, California",
+    "posted_first": "2026-12-01",
+    "posted_raw": "2026-12-01T17:39:28.774+00:00",
+    "title": "Technical Program Management Intern (Summer 2027)"
+   },
+   "bd4056f5-e391-4d27-9314-70122a4fa34c": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, California",
+    "posted_first": "2026-12-02",
+    "posted_raw": "2026-12-02T21:37:32.018+00:00",
+    "title": "Data Engineering Intern - AI & Analytics (May/June - December 2027)"
+   },
+   "cb3559f0-2514-45f1-8d36-a11fa1dded0c": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, California",
+    "posted_first": "2026-10-22",
+    "posted_raw": "2026-10-22T22:23:48.417+00:00",
+    "title": "Software Engineering Intern - Vehicle Controls (Summer 2027)"
+   },
+   "e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Palo Alto, California",
+    "posted_first": "2026-10-22",
+    "posted_raw": "2026-10-22T22:20:37.730+00:00",
+    "title": "Electromechanical Design Engineering Intern (Summer 2027)"
+   },
+   "f421a524-72da-4dd6-a549-bbee9e98622e": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Champaign, Illinois",
+    "posted_first": "2026-09-25",
+    "posted_raw": "2026-09-25T19:13:58.742+00:00",
+    "title": "Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)"
+   }
+  },
+  "seeded": true
+ },
+ "RoboForce": {
+  "fp": [
+   3,
+   "greenhouse",
+   "roboforce"
+  ],
+  "ids": {
+   "5181214008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Milpitas, CA",
+    "posted_first": "2026-04-14",
+    "posted_raw": "2026-04-14T17:51:45-04:00",
+    "title": "Robotics Electrical Engineering Intern (Fall/Winter 2026)",
+    "updated_raw": "2026-10-01T21:11:10-04:00"
+   },
+   "5441463008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Milpitas, CA",
+    "posted_first": "2026-10-01",
+    "posted_raw": "2026-10-01T21:09:34-04:00",
+    "title": "Robotics Mechanical Engineering Intern (Fall/Winter 2026)",
+    "updated_raw": "2026-10-01T21:09:34-04:00"
+   },
+   "5470001008": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Milpitas, CA",
+    "posted_first": "2026-11-03",
+    "posted_raw": "2026-11-03T17:45:01-05:00",
+    "title": "Machine Learning Engineer Intern, AI & Robotics",
+    "updated_raw": "2026-11-05T13:20:59-05:00"
    }
   },
   "seeded": true
@@ -53506,6 +54812,43 @@
  "Roush": {
   "ids": {},
   "seeded": false
+ },
+ "Rugged Robotics": {
+  "fp": [
+   3,
+   "greenhouse",
+   "ruggedrobotics"
+  ],
+  "ids": {
+   "4724214005": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Houston, TX",
+    "posted_first": "2026-10-08",
+    "posted_raw": "2026-10-08T07:33:46-04:00",
+    "title": "Electrical Engineering Intern/Co-op (Spring or Summer '27)",
+    "updated_raw": "2026-10-08T07:42:36-04:00"
+   },
+   "4730900005": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Houston, TX",
+    "posted_first": "2026-10-08",
+    "posted_raw": "2026-10-08T07:34:16-04:00",
+    "title": "Mechanical Engineering Intern/Co-op (Spring or Summer 2027)",
+    "updated_raw": "2026-10-08T07:41:47-04:00"
+   },
+   "4730908005": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Houston, TX",
+    "posted_first": "2026-10-08",
+    "posted_raw": "2026-10-08T07:41:12-04:00",
+    "title": "Robotic Software Intern/Co-op (Spring or Summer 2027)",
+    "updated_raw": "2026-10-08T07:43:34-04:00"
+   }
+  },
+  "seeded": true
  },
  "SLB": {
   "ids": {},
@@ -56342,6 +57685,48 @@
   },
   "seeded": true
  },
+ "Simbe Robotics": {
+  "fp": [
+   3,
+   "lever",
+   "SimbeRobotics"
+  ],
+  "ids": {
+   "715377a7-1dc0-41b9-8146-ac2d2d752ca3": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco Bay Area",
+    "posted_first": "2026-10-13",
+    "posted_raw": "1791944911536",
+    "title": "Hardware / Mechanical Engineering Intern — Spring & Summer 2027"
+   },
+   "96ee45fb-f094-4751-a43d-3e376f32667f": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco Bay Area",
+    "posted_first": "2026-10-13",
+    "posted_raw": "1791942320830",
+    "title": "Data Analytics & Data Science Intern — Spring & Summer 2027"
+   },
+   "d8e862ca-212d-4a88-af74-de400b0c6bf8": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco Bay Area",
+    "posted_first": "2026-10-13",
+    "posted_raw": "1791947178033",
+    "title": "Computer Vision / Applied AI Intern — Summer 2027"
+   },
+   "d91f42b9-50b8-4b5f-8daf-00281d7dd61c": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco Bay Area",
+    "posted_first": "2026-10-13",
+    "posted_raw": "1791928714615",
+    "title": "Robot Software Engineer Intern — Spring & Summer 2027"
+   }
+  },
+  "seeded": true
+ },
  "Skild AI": {
   "ids": {},
   "seeded": false
@@ -56591,11 +57976,20 @@
   "ids": {},
   "seeded": true
  },
+ "Skyways": {
+  "fp": [
+   3,
+   "lever",
+   "skyways"
+  ],
+  "ids": {},
+  "seeded": true
+ },
  "Slate Auto": {
   "fp": [
    3,
-   "ashby",
-   "slate"
+   "workday",
+   "https://recar.wd108.myworkdayjobs.com/SLATEcareers"
   ],
   "ids": {},
   "seeded": true
@@ -56808,6 +58202,15 @@
     "updated_raw": "2026-12-12T18:48:43-05:00"
    }
   },
+  "seeded": true
+ },
+ "Span": {
+  "fp": [
+   3,
+   "ashby",
+   "span"
+  ],
+  "ids": {},
   "seeded": true
  },
  "Specialized": {
@@ -58551,6 +59954,32 @@
   "ids": {},
   "seeded": false
  },
+ "Sunday Robotics": {
+  "fp": [
+   3,
+   "ashby",
+   "sunday"
+  ],
+  "ids": {
+   "438e399c-2976-4897-b796-1f1daba2be50": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Redwood City, CA",
+    "posted_first": "2026-12-03",
+    "posted_raw": "2026-12-04T00:57:09.476+00:00",
+    "title": "Robotics Systems Engineering Intern - Spring 2027"
+   },
+   "fc993997-fb7f-4977-bdff-f09c51d96bf6": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Redwood City, CA",
+    "posted_first": "2026-11-16",
+    "posted_raw": "2026-11-16T19:45:41.110+00:00",
+    "title": "Manufacturing Engineering Intern (Winter 2027)"
+   }
+  },
+  "seeded": true
+ },
  "Supernal": {
   "ids": {},
   "seeded": false
@@ -59541,6 +60970,72 @@
    "terranorbitalcorporation"
   ],
   "ids": {},
+  "seeded": true
+ },
+ "Terranova": {
+  "fp": [
+   3,
+   "ashby",
+   "Terranova"
+  ],
+  "ids": {
+   "58b4f28b-80eb-449a-ad41-63469edb8c6d": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Berkeley",
+    "posted_first": "2026-09-25",
+    "posted_raw": "2026-09-26T02:52:28.287+00:00",
+    "title": "Controls/Robotics Intern"
+   },
+   "7ba048ea-818d-46b5-8ff8-3ce58d39bcc6": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Berkeley",
+    "posted_first": "2026-11-19",
+    "posted_raw": "2026-11-20T02:16:17.592+00:00",
+    "title": "Mechanical/Test Engineering Intern"
+   },
+   "8d28627e-0828-4acc-833d-cf53c4cce31f": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Berkeley",
+    "posted_first": "2026-12-12",
+    "posted_raw": "2026-12-12T20:06:33.445+00:00",
+    "title": "Embedded Systems Intern – Summer 2027"
+   },
+   "8fdce1f7-a1df-4e64-8f10-c78771a399da": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Berkeley",
+    "posted_first": "2026-09-25",
+    "posted_raw": "2026-09-26T02:53:05.132+00:00",
+    "title": "Embedded Systems Intern"
+   },
+   "9839405f-c1f8-4a98-8801-0ec5bf603ccf": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Berkeley",
+    "posted_first": "2026-12-12",
+    "posted_raw": "2026-12-12T17:16:53.845+00:00",
+    "title": "Mechanical/Test Engineering Intern – Summer 2027"
+   },
+   "b6ce03c4-07b6-45e1-94e9-24b3ec17d942": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Berkeley",
+    "posted_first": "2026-11-03",
+    "posted_raw": "2026-11-03T06:53:12.665+00:00",
+    "title": "AI Intern — Part-Time, Temporary (In Person)"
+   },
+   "f4c1bbd8-da21-43a5-918f-bd25aa841656": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Berkeley",
+    "posted_first": "2026-12-12",
+    "posted_raw": "2026-12-12T20:07:21.474+00:00",
+    "title": "Controls/Robotics Intern – Summer 2027"
+   }
+  },
   "seeded": true
  },
  "Tesla": {
@@ -64720,6 +66215,70 @@
   },
   "seeded": true
  },
+ "Verkada": {
+  "fp": [
+   3,
+   "greenhouse",
+   "verkada"
+  ],
+  "ids": {
+   "5056164007": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Mateo, CA United States",
+    "posted_first": "2026-09-08",
+    "posted_raw": "2026-09-08T17:55:09-04:00",
+    "title": "Technical Support Engineering Intern - Spring 2027",
+    "updated_raw": "2026-12-09T22:06:36-05:00"
+   },
+   "5210813007": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Mateo, CA United States",
+    "posted_first": "2026-08-25",
+    "posted_raw": "2026-08-25T14:11:57-04:00",
+    "title": "Backend Software Engineering Intern 2027",
+    "updated_raw": "2026-12-09T22:06:36-05:00"
+   },
+   "5210942007": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Mateo, CA United States",
+    "posted_first": "2026-08-25",
+    "posted_raw": "2026-08-25T14:12:05-04:00",
+    "title": "Frontend Software Engineering Intern 2027",
+    "updated_raw": "2026-12-09T22:06:36-05:00"
+   },
+   "5211595007": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Mateo, CA United States",
+    "posted_first": "2026-08-25",
+    "posted_raw": "2026-08-25T14:12:01-04:00",
+    "title": "Embedded Software Engineering Intern 2027",
+    "updated_raw": "2026-12-09T22:06:36-05:00"
+   },
+   "5213881007": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Mateo, CA United States",
+    "posted_first": "2026-08-25",
+    "posted_raw": "2026-08-25T14:12:08-04:00",
+    "title": "Security Software Engineering Intern 2027",
+    "updated_raw": "2026-12-16T16:46:14-05:00"
+   },
+   "5219131007": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Mateo, CA United States",
+    "posted_first": "2026-08-25",
+    "posted_raw": "2026-08-25T14:12:17-04:00",
+    "title": "Mobile Software Engineering Intern 2027",
+    "updated_raw": "2026-12-09T22:06:36-05:00"
+   }
+  },
+  "seeded": true
+ },
  "Vermeer": {
   "fp": [
    3,
@@ -65570,6 +67129,47 @@
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02T16:43:51.336Z",
     "title": "Spring 2027 3D Modeling/Drafting Co-op"
+   }
+  },
+  "seeded": true
+ },
+ "Walt Disney Imagineering": {
+  "fp": [
+   3,
+   "html",
+   "https://www.disneycareers.com/en/search-jobs/imagineering%20intern",
+   "/job/"
+  ],
+  "ids": {
+   "https://www.disneycareers.com/en/job/anaheim/finance-intern-spring-2027/391/104365106944": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "title": "Finance Intern, Spring 2027"
+   },
+   "https://www.disneycareers.com/en/job/lisbon/finance-intern/391/104591076528": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "title": "Finance Intern"
+   },
+   "https://www.disneycareers.com/en/job/shanghai/bpm-intern/391/104325457600": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "title": "BPM Intern"
+   },
+   "https://www.disneycareers.com/en/job/shanghai/finance-and-accounting-intern/391/104325432672": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "title": "Finance and Accounting Intern"
+   },
+   "https://www.disneycareers.com/en/job/shanghai/finance-intern/391/104580792032": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "title": "Finance Intern"
+   },
+   "https://www.disneycareers.com/en/job/shanghai/intern-antipiracy/391/104325463136": {
+    "first_seen": "2026-12-17 03:07 UTC",
+    "last_seen": "2026-12-17",
+    "title": "Intern-Antipiracy"
    }
   },
   "seeded": true
