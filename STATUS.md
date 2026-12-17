@@ -1,13 +1,7 @@
 # Internship watch status
 
-Working: 382 of 566 companies (2 more waiting out a rate limit)
+Working: 383 of 566 companies (1 more waiting out a rate limit)
 
-
-## New this run
-
-- **GE Vernova**: [GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-2) Schenectady
-- **Teradyne**: [Hardware Verification Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Verification-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1459634800/) Agoura Hills, CA
-- **Dana**: [Process Engineering Intern/Co-Op](https://jobs.dana.com/job/Ft_Wayne-Process-Engineering-InternCo-Op-IN-46808-1998/1459643800/) Ft.Wayne, IN
 
 ## Aerospace, space & defense
 
@@ -290,7 +284,7 @@ Working: 382 of 566 companies (2 more waiting out a rate limit)
 | Dyson | ✅ ok | workday | 0 | config |
 | NVIDIA | ✅ ok | workday | 2 | config |
 | Johnson & Johnson | ✅ ok | workday | 1 | config |
-| Abbott | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 2 | config |
