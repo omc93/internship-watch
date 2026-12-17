@@ -3062,9 +3062,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283966,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513088,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1277,
@@ -4914,9 +4914,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513088,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
