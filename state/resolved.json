@@ -115,9 +115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797471245,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797472717,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -3703,9 +3703,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797471245,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797472717,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1244,
@@ -4626,9 +4626,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797471245,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797472717,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
