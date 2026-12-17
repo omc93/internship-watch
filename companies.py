@@ -12,6 +12,7 @@ Each entry has:
                ("radancy", "https://careers.example.com")
                ("html", "https://search-url", r"link-regex")
                ("amazon", "search words")
+               ("pinpoint", "subdomain")       ("rippling", "slug")
                ("none", "reason")         - skip; site blocks automated checks
 If an ats entry stops working, the checker falls back to discovering it again
 from the careers page.
@@ -57,7 +58,8 @@ AEROSPACE = [
     dict(name="Honeywell", careers="https://careers.honeywell.com/us/en",
          ats=('oracle', 'https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1')),
     dict(name="Howmet Aerospace", careers="https://www.howmet.com/careers/"),
-    dict(name="Impulse Space", careers="https://www.impulsespace.com/careers"),
+    dict(name="Impulse Space", careers="https://www.impulsespace.com/careers",
+         ats=("pinpoint", "impulsespace")),        # Ashby's "impulse" is a different company
     dict(name="Joby Aviation", careers="https://www.jobyaviation.com/careers/",
          ats=('none', 'uses iCIMS, which blocks automated checks')),
     dict(name="L3Harris", careers="https://careers.l3harris.com",
@@ -77,7 +79,8 @@ AEROSPACE = [
          ats=("workday", "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway")),
     dict(name="Safran", careers="https://www.safran-group.com/jobs",
          ats=('none', 'site blocks automated checks')),
-    dict(name="Shield AI", careers="https://shield.ai/careers/"),
+    dict(name="Shield AI", careers="https://shield.ai/careers/",
+         ats=("ashby", "shield")),
     dict(name="Sierra Nevada Corporation", careers="https://www.sncorp.com/careers/"),
     dict(name="Sierra Space", careers="https://www.sierraspace.com/careers/",
          ats=('workday', 'https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site')),
@@ -228,7 +231,8 @@ INDUSTRIAL = [
     dict(name="Emerson / National Instruments", careers="https://www.emerson.com/en-us/careers"),
     dict(name="Fictiv", careers="https://www.fictiv.com/careers",
          ats=('greenhouse', 'fictiv')),
-    dict(name="Flex", careers="https://flex.com/careers"),
+    dict(name="Flex", careers="https://flex.com/careers",
+         ats=("workday", "https://flextronics.wd1.myworkdayjobs.com/Careers")),
     dict(name="Flowserve", careers="https://www.flowserve.com/en/careers/"),
     dict(name="Formlabs", careers="https://formlabs.com/company/careers/"),
     dict(name="Fortive", careers="https://www.fortive.com/careers"),
@@ -429,7 +433,8 @@ AEROSPACE += [
     dict(name="Benchmark Space Systems", careers="https://www.benchmarkspacesystems.com/careers",
          ats=('breezy', 'benchmark-space-systems-inc')),
     dict(name="X-Bow Systems", careers="https://www.xbowsystems.com/careers"),
-    dict(name="Astra", careers="https://astra.com/careers/"),
+    dict(name="Astra", careers="https://astra.com/careers/",
+         ats=("rippling", "astra")),
     dict(name="Skyryse", careers="https://www.skyryse.com/careers"),
     dict(name="Merlin Labs", careers="https://www.merlinlabs.com/careers"),
     dict(name="ZeroAvia", careers="https://zeroavia.com/careers/"),
@@ -468,7 +473,8 @@ ROBOTICS += [
     dict(name="Gatik", careers="https://gatik.ai/careers/"),
     dict(name="Applied Intuition", careers="https://www.appliedintuition.com/careers"),
     dict(name="Physical Intelligence", careers="https://www.physicalintelligence.company/join-us"),
-    dict(name="Sanctuary AI", careers="https://www.sanctuary.ai/careers"),
+    dict(name="Sanctuary AI", careers="https://www.sanctuary.ai/careers",
+         ats=("none", "uses Kula, not supported yet; mostly Canadian roles")),
     dict(name="Berkshire Grey", careers="https://www.berkshiregrey.com/careers/",
          ats=('bamboohr', 'berkshiregrey')),
     dict(name="Seegrid", careers="https://www.seegrid.com/careers"),
@@ -476,7 +482,8 @@ ROBOTICS += [
     dict(name="Exotec", careers="https://www.exotec.com/careers/",
          ats=('workable', 'exotec')),
     dict(name="Brinc", careers="https://brincdrones.com/careers/"),
-    dict(name="Flock Safety", careers="https://www.flocksafety.com/careers"),
+    dict(name="Flock Safety", careers="https://www.flocksafety.com/careers",
+         ats=("ashby", "Flock%20Safety")),
     dict(name="Vicarious Surgical", careers="https://www.vicarioussurgical.com/careers"),
     dict(name="Moon Surgical", careers="https://www.moonsurgical.com/careers"),
     dict(name="Johnson & Johnson", careers="https://www.careers.jnj.com",
@@ -605,7 +612,8 @@ INDUSTRIAL += [
     dict(name="Zap Energy", careers="https://www.zapenergy.com/careers",
          ats=('rippling', 'zap-energy-careers')),
     dict(name="Type One Energy", careers="https://typeoneenergy.com/careers/"),
-    dict(name="Thea Energy", careers="https://thea.energy/careers/"),
+    dict(name="Thea Energy", careers="https://thea.energy/careers/",
+         ats=("none", "careers page has no job board to read")),
     dict(name="Pacific Fusion", careers="https://www.pacificfusion.com/careers"),
     dict(name="Antora Energy", careers="https://antoraenergy.com/careers"),
     dict(name="Oceaneering", careers="https://www.oceaneering.com/careers/",
@@ -816,7 +824,7 @@ INDUSTRIAL += [
     dict(name="General Matter", careers="https://job-boards.greenhouse.io/generalmatter",
          ats=("greenhouse", "generalmatter")),
     dict(name="10x Genomics", careers="https://www.10xgenomics.com/careers",
-         ats=("html", "https://www.10xgenomics.com/careers/jobs", r"/careers/jobs/\d+")),
+         ats=("none", "its site refuses automated checks")),
     dict(name="Walt Disney Imagineering", careers="https://www.disneycareers.com/en",
          # Disney lists its best keyword matches first, so one page of this search is enough.
          ats=("html", "https://www.disneycareers.com/en/search-jobs/imagineering%20intern", r"/job/")),

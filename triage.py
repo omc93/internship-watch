@@ -225,7 +225,7 @@ EXCLUDE_RULES = [
                               r"analytics|cyber|security|machine learning|\bml\b|\bai\b|"
                               r"artificial intelligence|computer science|developer|devops|\bweb\b|"
                               r"cloud|firmware|embedded|network|\bapi\b|\bsw\b|mobile (app|qa|dev)|\bios\b|android|infotainment"),
-    ("business role", r"finance|financial|account(ing|ant)|inventory|\bhr\b|human resource|people|talent|recruit|"
+    ("business role", r"finance|financial|account(ing|ant)|inventory|\bhr\b|human resource|people|(?<!emerging )talent|recruit|"
                       r"marketing|sales|supply chain|procurement|purchasing|sourcing|logistics|legal|"
                       r"\blaw\b|communications|public relations|business|strategy|brand|"
                       r"interior design|graphic|\bux\b|\bui\b|user experience|product manage|"
@@ -259,6 +259,13 @@ OTHER_ENG = re.compile(r"engineer|electrical|electronics|avionic|\brf\b|faciliti
                        r"energy|power|nuclear|mining|hydraulic|structural|\bgnc\b|guidance", re.I)
 
 
+# Small companies often post one opening for every team, e.g. "Internship 2027" or
+# "2027 Summer Intern". The title alone can't rule those out.
+NO_FIELD_NAMED = re.compile(
+    r"(?:[\W_]|20\d\d|spring|summer|fall|autumn|winter|interns?(?:hips?)?|co-?ops?|program|general|"
+    r"opportunity|opportunities|undergraduate|student|applications?|and|or)+", re.I)
+
+
 def relevance(title):
     """Return (label, reason). Labels: "strong fit", "fit", "needs review", "excluded".
 
@@ -278,6 +285,8 @@ def relevance(title):
             return "fit", reason
     if OTHER_ENG.search(t):
         return "needs review", "other engineering discipline"
+    if NO_FIELD_NAMED.fullmatch(t) and re.search(r"intern|co-?op", t, re.I):
+        return "needs review", "title doesn't name a field"
     return "excluded", "not an engineering title"
 
 

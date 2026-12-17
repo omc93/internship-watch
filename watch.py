@@ -105,7 +105,7 @@ ENG_RE = re.compile(
 NONENG_RE = re.compile(
     r"software|\bit\b|information technology|information systems|\bdata\b|analytics|cyber|security|"
     r"machine learning|\bml\b|\bai\b|artificial intelligence|computer science|developer|devops|web|"
-    r"cloud|finance|financial|accounting|\bhr\b|human resource|people|talent|recruit|marketing|sales|"
+    r"cloud|finance|financial|accounting|\bhr\b|human resource|people|(?<!emerging )talent|recruit|marketing|sales|"
     r"supply chain|procurement|purchasing|sourcing|logistics|legal|law|communications|public relations|"
     r"business|strategy|brand|interior design|graphic|\bux\b|\bui\b|user experience|product manage|"
     r"program manage|project manage|government relations|policy|customer experience|events|"
@@ -711,6 +711,17 @@ def fetch_workable(slug):
             for j in d.get("jobs", [])]
 
 
+def fetch_pinpoint(sub):
+    """Pinpoint career sites (SUB.pinpointhq.com). The list has no date; the job page does."""
+    d = http(f"https://{sub}.pinpointhq.com/en/postings.json")
+    out = []
+    for j in d.get("data", []):
+        loc = j.get("location") or {}
+        place = [(loc.get("city") or loc.get("name") or "").strip(), (loc.get("province") or "").strip()]
+        out.append(posting(j["id"], j.get("title", ""), j.get("url", ""), ", ".join(x for x in place if x)))
+    return out
+
+
 def fetch_breezy(sub):
     d = http(f"https://{sub}.breezy.hr/json")
     out = []
@@ -728,7 +739,7 @@ FETCHERS = {
     "amazon": fetch_amazon, "successfactors": fetch_successfactors, "jibe": fetch_jibe,
     "eightfold": fetch_eightfold, "taleo": fetch_taleo, "sfxml": fetch_sfxml,
     "cws": fetch_cws, "ukg": fetch_ukg, "bamboohr": fetch_bamboohr, "rippling": fetch_rippling,
-    "workable": fetch_workable, "breezy": fetch_breezy,
+    "workable": fetch_workable, "breezy": fetch_breezy, "pinpoint": fetch_pinpoint,
 }
 
 

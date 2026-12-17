@@ -576,5 +576,39 @@ class CompanyList(unittest.TestCase):
             owners[key] = c["name"]
 
 
+class JobBoardsAndTitles(unittest.TestCase):
+    def test_emerging_talent_program_is_not_mistaken_for_hr(self):
+        t = "Emerging Talent - Mechanical/Aerospace Engineering Internship"
+        self.assertEqual(triage.relevance(t)[0], "strong fit")
+        self.assertTrue(watch.is_engineering(t))
+        self.assertEqual(triage.relevance("Talent Acquisition Intern")[0], "excluded")
+
+    def test_titles_without_a_field_go_to_review(self):
+        for t in ("Internship 2027", "2027 Summer Intern", "Summer 2027 Internship", "Co-Op - Fall 2027"):
+            self.assertEqual(triage.relevance(t)[0], "needs review", t)
+        for t in ("Finance Intern, Summer 2027", "Accounting Co-op", "Sommelier Intern 2027", "Summer 2027"):
+            self.assertEqual(triage.relevance(t)[0], "excluded", t)
+
+    def test_pinpoint_list_is_read_and_date_comes_from_the_job_page(self):
+        url = "https://acme.pinpointhq.com/en/postings/abc"
+        page = ('<h1>Propulsion Test Engineering Intern</h1><a>Apply now</a>'
+                '<script>{"datePosted":"2026-11-10T15:00:00+00:00","addressCountry":"US"}</script>')
+
+        def fake(u, *a, **k):
+            if u.endswith("postings.json"):
+                return {"data": [{"id": "7", "title": "Propulsion Test Engineering Intern ", "url": url,
+                                  "location": {"city": "Redondo Beach", "province": "California"}}]}
+            return page, url
+        saved, watch.http = watch.http, fake
+        try:
+            p = watch.fetch_pinpoint("acme")[0]
+            self.assertEqual(p["location"], "Redondo Beach, California")
+            p = watch.enrich("pinpoint", p)
+        finally:
+            watch.http = saved
+        self.assertEqual(p["status"], "open")
+        self.assertEqual(triage.classify(p, "today", NOW)[0], "alert")
+
+
 if __name__ == "__main__":
     unittest.main()
