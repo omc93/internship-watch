@@ -156,9 +156,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283868,
-  "last_ok": 1797521073,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797523175,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1268,
@@ -558,9 +558,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319294,
-  "last_ok": 1797521842,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797523175,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -3750,9 +3750,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.263402,
-  "last_ok": 1797521842,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797523175,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1289,
