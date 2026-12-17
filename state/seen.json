@@ -2500,6 +2500,17 @@
     "loc": "Moorpark, CA",
     "posted_raw": "Posted 2 Days Ago",
     "title": "Electrical Engineering Intern"
+   },
+   "9639": {
+    "aliases": [
+     "/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639"
+    ],
+    "first_seen": "2026-12-17 19:05 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Luis Obispo, CA",
+    "posted_first": "2026-12-17",
+    "posted_raw": "Posted Today",
+    "title": "Electrical Engineering Intern"
    }
   },
   "seeded": true
@@ -8110,6 +8121,14 @@
     "posted_raw": "11/20/26",
     "title": "SF-O-CS-GR,CIC Intern"
    },
+   "201276": {
+    "first_seen": "2026-12-17 19:05 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-17",
+    "posted_raw": "12/17/26",
+    "title": "Quality Management Parts, Body Intern (Summer 2027)"
+   },
    "201514": {
     "first_seen": "2026-11-24 19:51 UTC",
     "last_seen": "2026-12-06",
@@ -9991,7 +10010,7 @@
      "/job/Jung-gu-Seoul/LTSA-Operation-Support-Intern_JR-23230-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Jung-gu, Seoul",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "LTSA Operation Support Intern"
@@ -10191,10 +10210,10 @@
      "/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25379"
     ],
     "first_seen": "2026-11-24 19:24 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fremont, California",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp"
    },
    "JR-25381": {
@@ -10273,9 +10292,9 @@
      "/job/Newark-Delaware/Electrical-Engineering-Intern_JR-25416"
     ],
     "first_seen": "2026-11-24 17:38 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Newark, Delaware",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Electrical Engineering Intern"
    },
    "JR-25455": {
@@ -10303,10 +10322,10 @@
      "/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463"
     ],
     "first_seen": "2026-12-04 22:07 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "San Jose, California",
     "posted_first": "2026-12-04",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Structural Analysis (FEA) Intern, Modeling"
    },
    "JR-25464": {
@@ -10344,10 +10363,10 @@
      "/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611"
     ],
     "first_seen": "2026-12-04 22:38 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "San Jose, California",
     "posted_first": "2026-12-04",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Fuel Cell Stack Reliability Intern"
    },
    "JR-25612": {
@@ -10355,9 +10374,9 @@
      "/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612"
     ],
     "first_seen": "2026-12-04 20:56 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "MLOps Software Engineering Intern (MS/PhD)"
    },
    "JR-25614": {
@@ -10365,9 +10384,9 @@
      "/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614"
     ],
     "first_seen": "2026-12-04 21:35 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Data Science Intern, Edge AI / Model Optimization (MS/PhD)"
    },
    "JR-25623": {
@@ -10375,10 +10394,10 @@
      "/job/San-Jose-California/Electrical-Engineering-Intern_JR-25623"
     ],
     "first_seen": "2026-11-24 23:58 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "San Jose, California",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Electrical Engineering Intern"
    },
    "JR-25629": {
@@ -10386,10 +10405,10 @@
      "/job/San-Jose-California/Controls-Engineering-Intern_JR-25629"
     ],
     "first_seen": "2026-12-04 22:38 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "San Jose, California",
     "posted_first": "2026-12-04",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Controls Engineering Intern"
    },
    "JR-25645": {
@@ -10397,10 +10416,10 @@
      "/job/Fremont-California/Equipment-Engineering-Intern_JR-25645-1"
     ],
     "first_seen": "2026-11-24 23:58 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fremont, California",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Equipment Engineering Intern"
    },
    "JR-25647": {
@@ -10419,10 +10438,10 @@
      "/job/San-Jose-California/Controls-Engineering-Intern_JR-25650"
     ],
     "first_seen": "2026-12-04 19:33 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "San Jose, California",
     "posted_first": "2026-12-04",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Controls Engineering Intern"
    },
    "JR-25722": {
@@ -10440,10 +10459,10 @@
      "/job/Fremont-California/Electrical-Engineering-Intern--Microgrids_JR-25723"
     ],
     "first_seen": "2026-12-04 23:46 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fremont, California",
     "posted_first": "2026-12-04",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Electrical Engineering Intern, Microgrids"
    },
    "JR-25725": {
@@ -10451,10 +10470,10 @@
      "/job/Fremont-California/Electrical-Engineering-Intern--Inverters_JR-25725"
     ],
     "first_seen": "2026-12-04 19:33 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Fremont, California",
     "posted_first": "2026-12-04",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Electrical Engineering Intern, Inverters"
    },
    "JR-25783": {
@@ -10462,10 +10481,10 @@
      "/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783"
     ],
     "first_seen": "2026-12-01 16:00 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Newark, Delaware",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "Manufacturing Industrial Engineering Intern"
    },
    "JR-25788": {
@@ -10473,10 +10492,10 @@
      "/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788"
     ],
     "first_seen": "2026-12-03 21:26 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Newark, Delaware",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Manufacturing Engineering Intern"
    },
    "JR-25789": {
@@ -10484,10 +10503,10 @@
      "/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789"
     ],
     "first_seen": "2026-12-03 21:26 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Newark, Delaware",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Manufacturing Engineering Intern"
    },
    "JR-25813": {
@@ -19221,6 +19240,12 @@
     "last_seen": "2026-12-17",
     "posted_first": "2026-12-17",
     "title": "Process Engineering Intern/Co-Op"
+   },
+   "1459643800": {
+    "first_seen": "2026-12-17 19:05 UTC",
+    "last_seen": "2026-12-17",
+    "posted_first": "2026-12-17",
+    "title": "Process Engineering Intern/Co-Op"
    }
   },
   "seeded": true
@@ -26347,6 +26372,17 @@
     "loc": "Wilmington NC USA",
     "posted_raw": "Posted Yesterday",
     "title": "GE Vernova Finance Intern - Summer 2027"
+   },
+   "R5062511": {
+    "aliases": [
+     "/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-2"
+    ],
+    "first_seen": "2026-12-17 19:05 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Schenectady",
+    "posted_first": "2026-12-17",
+    "posted_raw": "Posted Today",
+    "title": "GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)"
    }
   },
   "seeded": true
@@ -33108,6 +33144,14 @@
     "posted_first": "2026-12-15",
     "posted_raw": "2026-12-16T01:23:01.411Z",
     "title": "Manufacturing Software Engineering Intern"
+   },
+   "744000167741019": {
+    "first_seen": "2026-12-17 19:05 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T18:48:27.903Z",
+    "title": "Medical Device Biological Safety, Sterilization and Reprocessing Intern"
    }
   },
   "seeded": true
@@ -50173,6 +50217,15 @@
     "title": "Intern, Communications",
     "updated_raw": "2026-12-16T16:08:32-05:00"
    },
+   "8458485": {
+    "first_seen": "2026-12-17 19:05 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T13:23:07-05:00",
+    "title": "Intern, Geometric Software Engineer",
+    "updated_raw": "2026-12-17T13:23:07-05:00"
+   },
    "8458605": {
     "first_seen": "2026-12-17 17:57 UTC",
     "last_seen": "2026-12-17",
@@ -52698,6 +52751,16 @@
     "loc": "US-VA-ARLINGTON-108 ~ 1100 Wilson Blvd ~ ROSSLYN HQ",
     "posted_raw": "Posted 24 Days Ago",
     "title": "MBA Intern: Corporate Strategy & Development (Summer 2027)"
+   },
+   "01888146": {
+    "aliases": [
+     "/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1"
+    ],
+    "first_seen": "2026-12-17 19:05 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "US-IA-CEDAR RAPIDS-121 ~ 350 Collins Rd NE ~ BLDG 121",
+    "posted_raw": "Posted Today",
+    "title": "Software Engineering Intern (Summer 2027)"
    },
    "01888202": {
     "aliases": [
@@ -55886,6 +55949,11 @@
     "first_seen": "2026-12-09 18:27 UTC",
     "last_seen": "2026-12-17",
     "title": "Intern Supplier Quality"
+   },
+   "1434583633": {
+    "first_seen": "2026-12-17 19:05 UTC",
+    "last_seen": "2026-12-17",
+    "title": "Central Quality Intern"
    },
    "1435085433": {
     "first_seen": "2026-11-11 04:51 UTC",
@@ -61540,6 +61608,12 @@
     "last_seen": "2026-12-17",
     "posted_first": "2026-12-16",
     "title": "Hardware Verification Engineering Intern (Teradyne, North Reading, MA)"
+   },
+   "1459634800": {
+    "first_seen": "2026-12-17 19:05 UTC",
+    "last_seen": "2026-12-17",
+    "posted_first": "2026-12-17",
+    "title": "Hardware Verification Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)"
    }
   },
   "seeded": true
@@ -61683,7 +61757,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T17:30:46-05:00",
     "title": "Operations Readiness Intern",
-    "updated_raw": "2026-12-04T22:00:36-05:00"
+    "updated_raw": "2026-12-17T13:36:46-05:00"
    },
    "4535490009": {
     "first_seen": "2026-12-04 23:12 UTC",
@@ -61692,7 +61766,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T17:50:42-05:00",
     "title": "Project Engineering Intern",
-    "updated_raw": "2026-12-04T21:55:56-05:00"
+    "updated_raw": "2026-12-17T13:47:24-05:00"
    },
    "4535500009": {
     "first_seen": "2026-12-04 23:12 UTC",
@@ -61701,7 +61775,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T17:59:56-05:00",
     "title": "Fuel Performance Model Validation Intern",
-    "updated_raw": "2026-12-04T21:44:17-05:00"
+    "updated_raw": "2026-12-17T13:34:36-05:00"
    },
    "4535607009": {
     "first_seen": "2026-12-05 01:32 UTC",
@@ -61710,7 +61784,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T19:58:09-05:00",
     "title": "Reactor Computational Fluid Dynamics Intern",
-    "updated_raw": "2026-12-04T21:59:10-05:00"
+    "updated_raw": "2026-12-17T13:49:10-05:00"
    },
    "4535613009": {
     "first_seen": "2026-12-05 01:32 UTC",
@@ -61719,7 +61793,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T20:07:35-05:00",
     "title": "Fuel Delivery Support Intern",
-    "updated_raw": "2026-12-04T21:48:08-05:00"
+    "updated_raw": "2026-12-17T13:19:36-05:00"
    },
    "4535618009": {
     "first_seen": "2026-12-05 01:32 UTC",
@@ -61737,7 +61811,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T20:32:51-05:00",
     "title": "Probabilistic Risk Assessment (PRA) Engineer Intern",
-    "updated_raw": "2026-12-04T21:52:36-05:00"
+    "updated_raw": "2026-12-17T13:46:06-05:00"
    },
    "4535625009": {
     "first_seen": "2026-12-05 02:00 UTC",
@@ -61746,7 +61820,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T20:49:05-05:00",
     "title": "R&D Radiochemistry Intern - TPI",
-    "updated_raw": "2026-12-04T21:58:04-05:00"
+    "updated_raw": "2026-12-17T13:48:34-05:00"
    },
    "4535630009": {
     "first_seen": "2026-12-05 02:44 UTC",
@@ -61755,7 +61829,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T20:57:31-05:00",
     "title": "Operations Technical Data Intern",
-    "updated_raw": "2026-12-04T21:51:25-05:00"
+    "updated_raw": "2026-12-17T13:37:34-05:00"
    },
    "4535635009": {
     "first_seen": "2026-12-05 02:44 UTC",
@@ -61773,7 +61847,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T21:19:51-05:00",
     "title": "Health Physicist Intern",
-    "updated_raw": "2026-12-04T21:50:18-05:00"
+    "updated_raw": "2026-12-17T13:36:09-05:00"
    },
    "4557005009": {
     "first_seen": "2026-12-16 20:50 UTC",
@@ -63569,7 +63643,7 @@
      "/job/Bloomington-MN/Mechatronics-Engineering-Co-Op_JR17153"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechatronics Engineering Co-Op"
@@ -63609,7 +63683,7 @@
      "/job/Bloomington-MN/Spatial-Data-R-D-Intern---The-Toro-Company_JR17187"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Spatial Data R&D Intern - The Toro Company"
@@ -63619,7 +63693,7 @@
      "/job/Iron-Mountain-MI/EHS-Intern---BOSS-Snowplow_JR17203"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Iron Mountain, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "EHS Intern - BOSS Snowplow"
@@ -63629,7 +63703,7 @@
      "/job/Perry-OK/Video-and-Interactive-Training-Production-Intern---Ditch-Witch_JR17214"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Perry, OK",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Video and Interactive Training Production Intern - Ditch Witch"
@@ -63660,7 +63734,7 @@
      "/job/Lake-Mills-WI/Mechanical-Engineering-Intern---HammerHead_JR17392"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Lake Mills, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechanical Engineering Intern - HammerHead"
@@ -63700,7 +63774,7 @@
      "/job/Tomah-WI/Operations-Management-Intern---The-Toro-Company_JR17598"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Tomah, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Operations Management Intern - The Toro Company"
@@ -63730,7 +63804,7 @@
      "/job/Lake-Mills-WI/Manufacturing-Engineering-Intern---HammerHead_JR17635"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Lake Mills, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineering Intern - HammerHead"
@@ -63751,7 +63825,7 @@
      "/job/Bloomington-MN/Social-Community-Intern---The-Toro-Company_JR17639"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Social Community Intern - The Toro Company"
@@ -63761,7 +63835,7 @@
      "/job/Bloomington-MN/Marketing-Intern--Mass-Retail---The-Toro-Company_JR17701"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Marketing Intern, Mass Retail - The Toro Company"
@@ -63781,7 +63855,7 @@
      "/job/Bloomington-MN/Information-Technology-Unified-Communications-Intern---The-Toro-Company_JR17713"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Information Technology Unified Communications Intern - The Toro Company"
@@ -63791,7 +63865,7 @@
      "/job/Bloomington-MN/Parts-Business-Operations---Marketing-Intern---The-Toro-Company_JR17726"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Parts Business Operations & Marketing Intern - The Toro Company"
@@ -63801,9 +63875,9 @@
      "/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "CX and Customer Lifetime Value - Operations Analyst Intern - The Toro Company"
    },
    "JR17845": {
@@ -63811,7 +63885,7 @@
      "/job/Bloomington-MN/Advanced-Manufacturing-Engineering-Intern---The-Toro-Company_JR17845"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Advanced Manufacturing Engineering Intern - The Toro Company"
@@ -63821,9 +63895,9 @@
      "/job/Bloomington-MN/Community-Impact-Intern---The-Toro-Company_JR17931"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Community Impact Intern - The Toro Company"
    },
    "JR17932": {
@@ -63831,9 +63905,9 @@
      "/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Data Science Intern - The Toro Company"
    },
    "JR18000": {
@@ -63841,9 +63915,9 @@
      "/job/Perry-OK/Environment--Health--and-Safety--EHS--Intern---Ditch-Witch_JR18000"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Perry, OK",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "Environment, Health, and Safety (EHS) Intern - Ditch Witch"
    },
    "JR18010": {
@@ -63851,9 +63925,9 @@
      "/job/Bloomington-MN/Automation-Engineering-Intern---The-Toro-Company_JR18010"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "Automation Engineering Intern - The Toro Company"
    },
    "JR18051": {
@@ -69892,7 +69966,7 @@
     "posted_first": "2026-08-18",
     "posted_raw": "2026-08-18T12:31:26-04:00",
     "title": "Mechanical Engineer Intern (Summer 2027)",
-    "updated_raw": "2026-12-17T12:29:14-05:00"
+    "updated_raw": "2026-12-17T13:48:49-05:00"
    },
    "7867044003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -69908,7 +69982,7 @@
     "posted_first": "2026-08-18",
     "posted_raw": "2026-08-18T14:33:28-04:00",
     "title": "Community Engagement Intern (Summer 2027)",
-    "updated_raw": "2026-12-17T12:29:14-05:00"
+    "updated_raw": "2026-12-17T13:48:49-05:00"
    },
    "7886320003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -69951,7 +70025,7 @@
     "posted_first": "2026-08-18",
     "posted_raw": "2026-08-18T11:50:54-04:00",
     "title": "Global Supply Management Intern (Summer 2027)",
-    "updated_raw": "2026-12-17T12:29:14-05:00"
+    "updated_raw": "2026-12-17T13:48:49-05:00"
    },
    "7891219003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -69985,7 +70059,7 @@
     "posted_first": "2026-08-18",
     "posted_raw": "2026-08-18T18:50:59-04:00",
     "title": "Supply Chain Business Operations Intern (Summer 2027)",
-    "updated_raw": "2026-12-17T12:29:14-05:00"
+    "updated_raw": "2026-12-17T13:48:49-05:00"
    },
    "7893921003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -70088,7 +70162,7 @@
     "posted_first": "2026-08-19",
     "posted_raw": "2026-08-19T12:19:54-04:00",
     "title": "Controls Engineer Intern (Summer 2027)",
-    "updated_raw": "2026-12-17T12:29:14-05:00"
+    "updated_raw": "2026-12-17T13:48:49-05:00"
    },
    "7904002003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -70252,7 +70326,7 @@
     "posted_first": "2026-09-02",
     "posted_raw": "2026-09-02T20:53:04-04:00",
     "title": "Launch & Scale MBA Intern (Summer 2027)",
-    "updated_raw": "2026-12-17T12:29:14-05:00",
+    "updated_raw": "2026-12-17T13:48:49-05:00",
     "updated_seen": "2026-12-08"
    },
    "7986848003": {
@@ -70324,7 +70398,7 @@
     "posted_first": "2026-09-21",
     "posted_raw": "2026-09-21T13:12:41-04:00",
     "title": "Flight Test Engineer Intern (Spring 2027)",
-    "updated_raw": "2026-12-17T12:29:14-05:00"
+    "updated_raw": "2026-12-17T13:48:49-05:00"
    },
    "8002829003": {
     "first_seen": "2026-11-10 18:53 UTC",
@@ -70361,7 +70435,7 @@
     "posted_first": "2026-10-09",
     "posted_raw": "2026-10-09T18:28:36-04:00",
     "title": "Firmware Engineer Intern (Summer 2027)",
-    "updated_raw": "2026-12-17T12:29:14-05:00"
+    "updated_raw": "2026-12-17T13:48:49-05:00"
    }
   },
   "seeded": true
