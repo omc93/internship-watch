@@ -559,5 +559,22 @@ class Delivery(unittest.TestCase):
         self.assertTrue([t for t, *_ in sent if t.startswith("To review")])
 
 
+class CompanyList(unittest.TestCase):
+    def test_every_entry_is_usable_and_no_two_companies_share_a_job_board(self):
+        from companies import COMPANIES
+        names = [c["name"] for c in COMPANIES]
+        self.assertEqual(sorted(names), sorted(set(names)))
+        owners = {}
+        for c in COMPANIES:
+            self.assertTrue(c["careers"].startswith("https://"), c["name"])
+            ats = c.get("ats")
+            if not ats or ats[0] == "none":
+                continue
+            self.assertIn(ats[0], watch.FETCHERS, c["name"])
+            key = json.dumps(ats).lower()
+            self.assertNotIn(key, owners, f"{c['name']} and {owners.get(key)} share a board")
+            owners[key] = c["name"]
+
+
 if __name__ == "__main__":
     unittest.main()

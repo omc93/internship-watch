@@ -24,7 +24,7 @@ AEROSPACE = [
     dict(name="Anduril", careers="https://www.anduril.com/careers",
          ats=("greenhouse", "andurilindustries")),
     dict(name="Archer Aviation", careers="https://www.archer.com/careers",
-         ats=('none', 'job site not supported yet')),
+         ats=("greenhouse", "archer56")),       # "archer" is a vet clinic's board
     dict(name="Astranis", careers="https://www.astranis.com/careers"),
     dict(name="Astro Mechanica", careers="https://www.astromecha.co/careers"),
     dict(name="Axiom Space", careers="https://www.axiomspace.com/careers"),
@@ -105,7 +105,7 @@ AEROSPACE = [
          ats=('greenhouse', 'flyzipline')),
     # Added: non-defense aerospace
     dict(name="Boom Supersonic", careers="https://boomsupersonic.com/careers",
-         ats=('none', "job board isn't publicly readable")),
+         ats=("rippling", "boom-supersonic")),
     dict(name="BETA Technologies", careers="https://www.beta.team/careers"),
     dict(name="Varda Space", careers="https://www.varda.com/careers"),
     dict(name="Apex Space", careers="https://www.apexspace.com/careers"),
@@ -203,7 +203,8 @@ AUTOMOTIVE = [
     dict(name="Zoox", careers="https://zoox.com/careers"),
     dict(name="Kodiak Robotics", careers="https://kodiak.ai/careers"),
     dict(name="Scout Motors", careers="https://www.scoutmotors.com/careers"),
-    dict(name="Slate Auto", careers="https://www.slate.auto/careers"),
+    dict(name="Slate Auto", careers="https://www.slate.auto/careers",
+         ats=("workday", "https://recar.wd108.myworkdayjobs.com/SLATEcareers")),
     dict(name="Divergent", careers="https://www.divergent3d.com/careers"),
     dict(name="Polaris", careers="https://www.polaris.com/en-us/careers/"),
     dict(name="Harley-Davidson", careers="https://careers.harley-davidson.com",
@@ -683,7 +684,8 @@ ROBOTICS += [
     dict(name="Overland AI", careers="https://www.overland.ai/careers"),
     dict(name="Forterra", careers="https://www.forterra.com/careers"),
     dict(name="Field AI", careers="https://www.fieldai.com/careers"),
-    dict(name="Persona AI", careers="https://www.personainc.ai/careers"),
+    dict(name="Persona AI", careers="https://www.personainc.ai/careers",
+         ats=("ashby", "persona.ai")),
     dict(name="The Bot Company", careers="https://www.bot.co/careers"),
     dict(name="Mytra", careers="https://www.mytra.ai/careers"),
     dict(name="Chef Robotics", careers="https://www.chefrobotics.ai/careers"),
@@ -756,6 +758,78 @@ AUTOMOTIVE += [
     dict(name="Accelera by Cummins", careers="https://www.accelerazero.com/careers"),
     dict(name="Pirelli North America", careers="https://corporate.pirelli.com/corporate/en-ww/careers/"),
     dict(name="Hankook Tire America", careers="https://www.hankooktire.com/us/en/company/careers.html"),
+]
+
+# ------------------------------------------------------------------ added batch 5
+# Companies from the summer 2027 internship sheet that weren't watched yet. Every job
+# board below was opened and matched to the company on 2026-12-16.
+AEROSPACE += [
+    dict(name="Skyways", careers="https://jobs.lever.co/skyways", ats=("lever", "skyways")),
+    dict(name="Pivotal", careers="https://jobs.lever.co/pivotal", ats=("lever", "pivotal")),
+    dict(name="Rendezvous Robotics", careers="https://job-boards.greenhouse.io/rendezvousrobotics",
+         ats=("greenhouse", "rendezvousrobotics")),
+    dict(name="General Galactic", careers="https://job-boards.greenhouse.io/generalgalactic",
+         ats=("greenhouse", "generalgalactic")),
+    dict(name="Mach Industries", careers="https://job-boards.greenhouse.io/machindustries",
+         ats=("greenhouse", "machindustries")),
+    dict(name="Cowboy Space (formerly Aetherflux)", careers="https://www.cowboyspace.com/careers",
+         ats=("ashby", "cowboyspace")),
+]
+
+ROBOTICS += [
+    dict(name="Charge Robotics", careers="https://jobs.ashbyhq.com/charge-robotics",
+         ats=("ashby", "charge-robotics")),
+    dict(name="Sunday Robotics", careers="https://jobs.ashbyhq.com/sunday", ats=("ashby", "sunday")),
+    dict(name="Contoro Robotics", careers="https://jobs.ashbyhq.com/contoro", ats=("ashby", "contoro")),
+    dict(name="RoboForce", careers="https://job-boards.greenhouse.io/roboforce",
+         ats=("greenhouse", "roboforce")),
+    dict(name="AMP Robotics", careers="https://job-boards.greenhouse.io/ampsortation",
+         ats=("greenhouse", "ampsortation")),
+    dict(name="Anyware Robotics", careers="https://anyware-robotics.com/company/",
+         ats=("html", "https://jobs.gusto.com/boards/anyware-robotics-e7cbbd33-db1c-470e-93b3-020992d24e20",
+              r"/postings/")),
+    dict(name="Simbe Robotics", careers="https://jobs.lever.co/SimbeRobotics",
+         ats=("lever", "SimbeRobotics")),
+    dict(name="Rugged Robotics", careers="https://job-boards.greenhouse.io/ruggedrobotics",
+         ats=("greenhouse", "ruggedrobotics")),
+    dict(name="Foundation Robotics", careers="https://ats.rippling.com/foundation-robotics/jobs",
+         ats=("rippling", "foundation-robotics")),
+    dict(name="Matic Robots", careers="https://jobs.ashbyhq.com/MaticRobots",
+         ats=("ashby", "MaticRobots")),
+    dict(name="Terranova", careers="https://jobs.ashbyhq.com/Terranova", ats=("ashby", "Terranova")),
+]
+
+AUTOMOTIVE += [
+    dict(name="Rivian and Volkswagen Group Technologies", careers="https://jobs.ashbyhq.com/rivianvw.tech",
+         ats=("ashby", "rivianvw.tech")),
+    dict(name="ALSO", careers="https://jobs.ashbyhq.com/ridealso", ats=("ashby", "ridealso")),
+]
+
+INDUSTRIAL += [
+    dict(name="Verkada", careers="https://www.verkada.com/careers/", ats=("greenhouse", "verkada")),
+    dict(name="Nextpower (formerly Nextracker)",
+         careers="https://nextracker.wd5.myworkdayjobs.com/nextpower_careers",
+         ats=("workday", "https://nextracker.wd5.myworkdayjobs.com/nextpower_careers")),
+    dict(name="Span", careers="https://jobs.ashbyhq.com/span", ats=("ashby", "span")),
+    dict(name="Base Power", careers="https://jobs.ashbyhq.com/base-power", ats=("ashby", "base-power")),
+    dict(name="Freeform", careers="https://job-boards.greenhouse.io/freeformfuturecorp",
+         ats=("greenhouse", "freeformfuturecorp")),
+    dict(name="General Matter", careers="https://job-boards.greenhouse.io/generalmatter",
+         ats=("greenhouse", "generalmatter")),
+    dict(name="10x Genomics", careers="https://www.10xgenomics.com/careers",
+         ats=("html", "https://www.10xgenomics.com/careers/jobs", r"/careers/jobs/\d+")),
+    dict(name="Walt Disney Imagineering", careers="https://www.disneycareers.com/en",
+         # Disney lists its best keyword matches first, so one page of this search is enough.
+         ats=("html", "https://www.disneycareers.com/en/search-jobs/imagineering%20intern", r"/job/")),
+]
+
+SEMICONDUCTOR += [
+    dict(name="Onto Innovation", careers="https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers",
+         ats=("workday", "https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers")),
+    dict(name="Lightmatter", careers="https://job-boards.greenhouse.io/lightmatter",
+         ats=("greenhouse", "lightmatter")),
+    dict(name="Amazon Annapurna Labs", careers="https://www.amazon.jobs/en/teams/annapurna-labs",
+         ats=("amazon", "Annapurna Labs intern", "annapurna")),
 ]
 
 GROUPS = {
