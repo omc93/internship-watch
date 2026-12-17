@@ -1834,9 +1834,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574024,
-  "last_ok": 1797517306,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797520177,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1280,
@@ -4747,9 +4747,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283796,
-  "last_ok": 1797517306,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797520177,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
