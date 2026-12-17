@@ -656,9 +656,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572553,
-  "last_ok": 1797486263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797488370,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -995,9 +995,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2664974,
-  "last_ok": 1797486263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797488370,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1652,9 +1652,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794627981.823611,
-  "last_ok": 1797486263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797488370,
+  "note": "config",
+  "status": "ok"
  },
  "Flock Safety": {
   "ats": [
@@ -2443,9 +2443,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574052,
-  "last_ok": 1797483936,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797488370,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1265,
@@ -2719,9 +2719,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.557298,
-  "last_ok": 1797485042,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797488370,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1272,
@@ -3750,9 +3750,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.263402,
-  "last_ok": 1797483936,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797488370,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1272,
@@ -4747,9 +4747,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283796,
-  "last_ok": 1797486263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797488370,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
