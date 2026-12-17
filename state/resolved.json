@@ -1428,9 +1428,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290617,
-  "last_ok": 1797513036,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797515377,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1264,
