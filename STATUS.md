@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 375 of 566 companies (7 more waiting out a rate limit)
+Working: 381 of 566 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -266,17 +266,17 @@ Working: 375 of 566 companies (7 more waiting out a rate limit)
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 2 | config |
-| GE HealthCare | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ✅ ok | workday | 0 | config |
-| Silicon Labs | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Silicon Labs | ✅ ok | workday | 1 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 | Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 1 | cache |
 
@@ -297,7 +297,7 @@ Working: 375 of 566 companies (7 more waiting out a rate limit)
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
-| Gentex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Gentex | ✅ ok | workday | 0 | cache |
 | Valeo | ✅ ok | workday | 1 | cache |
 | Cooper Standard | ✅ ok | workday | 2 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
@@ -318,7 +318,7 @@ Working: 375 of 566 companies (7 more waiting out a rate limit)
 | Xylem | ✅ ok | workday | 0 | cache |
 | Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
-| X-energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| X-energy | ✅ ok | workday | 3 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
@@ -334,7 +334,7 @@ Working: 375 of 566 companies (7 more waiting out a rate limit)
 | Graco | ✅ ok | workday | 3 | cache |
 | Plug Power | ✅ ok | workday | 0 | cache |
 | Vistra | ✅ ok | workday | 1 | cache |
-| Hexcel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Hexcel | ✅ ok | workday | 1 | cache |
 | Nextpower (formerly Nextracker) | ✅ ok | workday | 0 | config |
 
 ## Semiconductor equipment
