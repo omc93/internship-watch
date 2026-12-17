@@ -51826,9 +51826,9 @@
      "/job/US-PR-SANTA-ISABEL-B1--Felicia-Industrial-Park---St-B1--BLDG-1/Operational-Excellence--OPEX--Co-Op--January-2027---Onsite-_01886048"
     ],
     "first_seen": "2026-11-10 16:13 UTC",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-17",
     "loc": "US-PR-SANTA ISABEL-B1 ~ Felicia Industrial Park - St B1 ~ BLDG 1",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Operational Excellence (OPEX) Co-Op (January 2027) (Onsite)"
    },
    "01886102": {
@@ -66112,8 +66112,9 @@
     "first_seen": "2026-11-13 18:27 UTC",
     "last_seen": "2026-12-17",
     "loc": "Hamilton, OH",
-    "posted_raw": "Posted 30+ Days Ago",
-    "title": "VPS/Process Co-Op (Spring 2027)"
+    "posted_raw": "Posted Today",
+    "title": "VPS/Process Intern",
+    "updated_seen": "2026-12-17"
    },
    "REQ2026080168": {
     "aliases": [
