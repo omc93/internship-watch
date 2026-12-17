@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 382 of 566 companies (9 more waiting out a rate limit)
+Working: 383 of 566 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -392,7 +392,7 @@ Working: 382 of 566 companies (9 more waiting out a rate limit)
 | Tokyo Electron | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 1 | config |
 | Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
-| HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| HP | ✅ ok | workday | 0 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 | Peloton | ✅ ok | greenhouse | 0 | cache |
 | SharkNinja | ✅ ok | radancy | 2 | cache |
