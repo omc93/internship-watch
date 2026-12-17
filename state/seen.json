@@ -30377,6 +30377,14 @@
     "posted_raw": "2026-08-27",
     "title": "Offering Management – Summer 2027 Intern"
    },
+   "156200": {
+    "first_seen": "2026-12-17 20:50 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Charlotte, NC, United States",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17",
+    "title": "Cybersecurity Data Engineering & AI/Analytics Intern"
+   },
    "156496": {
     "first_seen": "2026-11-10 16:13 UTC",
     "last_seen": "2026-12-17",
@@ -36969,6 +36977,12 @@
     "first_seen": "2026-11-20 02:30 UTC",
     "last_seen": "2026-11-20",
     "title": "Intern, Systems Engineering"
+   },
+   "https://careers.l3harris.com/en/job/palm-bay/intern-systems-engineer/4832/104733155424": {
+    "first_seen": "2026-12-17 20:50 UTC",
+    "last_seen": "2026-12-17",
+    "posted_first": "2026-12-17",
+    "title": "Intern, Systems Engineer"
    },
    "https://careers.l3harris.com/en/job/rochester/software-engineering-intern/4832/100436664928": {
     "first_seen": "2026-11-11 04:18 UTC",
@@ -50395,6 +50409,15 @@
     "title": "Intern, Spacecraft Systems Engineer",
     "updated_raw": "2026-12-08T17:53:20-05:00"
    },
+   "8458821": {
+    "first_seen": "2026-12-17 20:50 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T15:09:03-05:00",
+    "title": "Intern, Edge AI",
+    "updated_raw": "2026-12-17T15:09:03-05:00"
+   },
    "8460727": {
     "first_seen": "2026-12-10 22:37 UTC",
     "last_seen": "2026-12-17",
@@ -57209,6 +57232,15 @@
     "posted_raw": "2026-11-09T10:51:26-05:00",
     "title": "Intern, Production",
     "updated_raw": "2026-11-19T12:23:01-05:00"
+   },
+   "5330065007": {
+    "first_seen": "2026-12-17 20:50 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Novi, Michigan, United States",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T15:12:40-05:00",
+    "title": "Kettering Co-Op, Engineering",
+    "updated_raw": "2026-12-17T15:12:40-05:00"
    }
   },
   "seeded": true
