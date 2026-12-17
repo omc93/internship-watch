@@ -740,9 +740,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317533,
-  "last_ok": 1797506955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797509272,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -1457,9 +1457,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578604,
-  "last_ok": 1797506955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797509272,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1261,
@@ -1652,9 +1652,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794627981.823611,
-  "last_ok": 1797506955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797509272,
+  "note": "config",
+  "status": "ok"
  },
  "Flock Safety": {
   "ats": [
@@ -2965,9 +2965,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572515,
-  "last_ok": 1797506955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797509272,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1285,
@@ -2999,9 +2999,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797507069,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797509272,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3976,9 +3976,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283849,
-  "last_ok": 1797506955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797509272,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4369,9 +4369,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574083,
-  "last_ok": 1797506955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797509272,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -4769,9 +4769,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317568,
-  "last_ok": 1797506955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797509272,
+  "note": "cache",
+  "status": "ok"
  },
  "Toyota": {
   "ats": [
