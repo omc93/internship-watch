@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 371 of 566 companies (13 more waiting out a rate limit)
+Working: 378 of 566 companies (6 more waiting out a rate limit)
 
-
-## New this run
-
-- **Vistra**: [Summer Intern Undergrad - Engineering](https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Glen-Rose-Texas/Summer-Intern-Undergrad---Engineering_40017173) Glen Rose, Texas
 
 ## Aerospace, space & defense
 
@@ -271,7 +267,7 @@ Working: 371 of 566 companies (13 more waiting out a rate limit)
 | AeroVironment | ✅ ok | workday | 2 | cache |
 | Crane Aerospace & Electronics | ✅ ok | workday | 7 | cache |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 2 | config |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
 | Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Vantor | ✅ ok | workday | 0 | cache |
@@ -296,7 +292,7 @@ Working: 371 of 566 companies (13 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
@@ -614,10 +610,10 @@ Working: 371 of 566 companies (13 more waiting out a rate limit)
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Firefly Aerospace | ✅ ok | workday | 2 | config |
 | GE Aerospace | ✅ ok | workday | 0 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 3 | cache |
 | Northrop Grumman | ✅ ok | workday | 0 | config |
 | Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Space | ✅ ok | workday | 0 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
 | Lanteris Space Systems | ✅ ok | workday | 11 | config |
@@ -671,7 +667,7 @@ Working: 371 of 566 companies (13 more waiting out a rate limit)
 | Terex | ✅ ok | workday | 1 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 2 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 0 | cache |
@@ -688,9 +684,9 @@ Working: 371 of 566 companies (13 more waiting out a rate limit)
 | Jabil | ✅ ok | workday | 2 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 1 | config |
 | Xylem | ✅ ok | workday | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
-| X-energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| X-energy | ✅ ok | workday | 1 | cache |
 | Trane Technologies | ✅ ok | workday | 18 | config |
 | Carrier | ✅ ok | workday | 0 | config |
 | GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
