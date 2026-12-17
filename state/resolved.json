@@ -3552,9 +3552,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.263402,
-  "last_ok": 1797464489,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797467285,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1262,

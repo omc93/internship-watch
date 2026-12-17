@@ -4160,11 +4160,11 @@
  [
   "Aerospace, space & defense",
   "RTX (Collins, Pratt & Whitney, Raytheon)",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  100,
+  2,
+  "config"
  ],
  [
   "Aerospace, space & defense",
