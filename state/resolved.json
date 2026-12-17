@@ -145,9 +145,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513346,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -212,9 +212,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283892,
-  "last_ok": 1797512048,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513346,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1263,
@@ -1801,9 +1801,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578642,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513346,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -1812,9 +1812,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574226,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513346,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -3255,9 +3255,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513346,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1277,
@@ -3931,9 +3931,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513346,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1263,
@@ -3976,9 +3976,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283849,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513346,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4100,9 +4100,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311856,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513346,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4747,9 +4747,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283796,
-  "last_ok": 1797511184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797513346,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
