@@ -995,9 +995,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2664974,
-  "last_ok": 1797519530,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797521997,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1243,9 +1243,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290467,
-  "last_ok": 1797519530,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797521997,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1291,
@@ -2083,9 +2083,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2620919,
-  "last_ok": 1797519530,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797521997,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1288,
@@ -2560,9 +2560,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.257857,
-  "last_ok": 1797519530,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797521997,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 1291,
@@ -2999,9 +2999,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797519530,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797521997,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3931,9 +3931,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797519530,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797521997,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1267,
