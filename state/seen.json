@@ -6767,10 +6767,11 @@
    },
    "129771BR": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-17",
     "loc": "Cedar Rapids, Iowa, United States",
     "posted_first": "2026-11-10",
-    "posted_raw": "2026-11-11T05:02:31.531+0000",
+    "posted_raw": "2026-12-02T13:05:50.227+0000",
+    "redated_seen": "2026-12-17",
     "title": "Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems"
    },
    "129772BR": {
@@ -19208,6 +19209,18 @@
     "last_seen": "2026-12-17",
     "posted_first": "2026-12-17",
     "title": "Quality Engineering Intern/Co-Op"
+   },
+   "1459620000": {
+    "first_seen": "2026-12-17 18:27 UTC",
+    "last_seen": "2026-12-17",
+    "posted_first": "2026-12-17",
+    "title": "Automation Engineering Intern/Co-op"
+   },
+   "1459626300": {
+    "first_seen": "2026-12-17 18:27 UTC",
+    "last_seen": "2026-12-17",
+    "posted_first": "2026-12-17",
+    "title": "Process Engineering Intern/Co-Op"
    }
   },
   "seeded": true
@@ -28341,6 +28354,12 @@
     "first_seen": "2026-11-20 22:19 UTC",
     "last_seen": "2026-12-17",
     "title": "Application Engineering Intern - Summer 2027"
+   },
+   "609090417": {
+    "first_seen": "2026-12-17 18:27 UTC",
+    "last_seen": "2026-12-17",
+    "posted_first": "2026-12-17",
+    "title": "Continuous Improvement Co-Op - Summer & Fall 2027"
    }
   },
   "seeded": true
@@ -28898,7 +28917,7 @@
     "posted_first": "2026-09-04",
     "posted_raw": "2026-09-04T15:12:37-04:00",
     "title": "Mechanical Engineering Intern (2027)",
-    "updated_raw": "2026-10-14T15:12:32-04:00"
+    "updated_raw": "2026-12-17T13:07:23-05:00"
    }
   },
   "seeded": true
@@ -30033,7 +30052,7 @@
     "last_seen": "2026-12-17",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-17",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -50091,6 +50110,15 @@
    "planetlabs"
   ],
   "ids": {
+   "8448331": {
+    "first_seen": "2026-12-17 18:27 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T13:12:31-05:00",
+    "title": "Intern, GTM Business Systems & Automation",
+    "updated_raw": "2026-12-17T13:12:31-05:00"
+   },
    "8448489": {
     "first_seen": "2026-12-11 01:38 UTC",
     "last_seen": "2026-12-17",
@@ -50198,6 +50226,42 @@
     "posted_raw": "2026-12-10T17:53:46-05:00",
     "title": "Intern, Financial Planning & Analysis",
     "updated_raw": "2026-12-10T17:57:03-05:00"
+   },
+   "8460762": {
+    "first_seen": "2026-12-17 18:27 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T12:52:54-05:00",
+    "title": "Intern, Human Resources & Tech Enablement",
+    "updated_raw": "2026-12-17T12:52:54-05:00"
+   },
+   "8460869": {
+    "first_seen": "2026-12-17 18:27 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T12:52:50-05:00",
+    "title": "Intern, Talent Management & Career Growth",
+    "updated_raw": "2026-12-17T12:52:50-05:00"
+   },
+   "8460944": {
+    "first_seen": "2026-12-17 18:27 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T13:13:26-05:00",
+    "title": "Intern, Total Rewards",
+    "updated_raw": "2026-12-17T13:13:26-05:00"
+   },
+   "8496900": {
+    "first_seen": "2026-12-17 18:27 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "San Francisco, CA",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T13:02:04-05:00",
+    "title": "Intern, Radiometry Software Engineering - Calibration & Validation",
+    "updated_raw": "2026-12-17T13:02:04-05:00"
    }
   },
   "seeded": true
@@ -61595,12 +61659,13 @@
    },
    "4535287009": {
     "first_seen": "2026-12-04 22:38 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "loc": "Bellevue, WA",
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T16:49:08-05:00",
-    "title": "AI Developer Intern - Finance",
-    "updated_raw": "2026-12-04T21:32:29-05:00"
+    "title": "AI Analyst Intern",
+    "updated_raw": "2026-12-17T13:13:15-05:00",
+    "updated_seen": "2026-12-17"
    },
    "4535321009": {
     "first_seen": "2026-12-04 22:38 UTC",
@@ -61609,7 +61674,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T16:59:39-05:00",
     "title": "Digital Twin Developer Intern",
-    "updated_raw": "2026-12-04T21:34:34-05:00"
+    "updated_raw": "2026-12-17T13:16:00-05:00"
    },
    "4535350009": {
     "first_seen": "2026-12-04 23:12 UTC",
@@ -61663,7 +61728,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T20:22:00-05:00",
     "title": "Equipment Supply Management Intern",
-    "updated_raw": "2026-12-16T16:07:18-05:00"
+    "updated_raw": "2026-12-17T13:17:22-05:00"
    },
    "4535620009": {
     "first_seen": "2026-12-05 02:00 UTC",
@@ -61699,7 +61764,7 @@
     "posted_first": "2026-12-04",
     "posted_raw": "2026-12-04T21:09:32-05:00",
     "title": "Business Development and Strategy Intern",
-    "updated_raw": "2026-12-04T21:35:45-05:00"
+    "updated_raw": "2026-12-17T13:14:41-05:00"
    },
    "4535637009": {
     "first_seen": "2026-12-05 02:44 UTC",
@@ -61717,7 +61782,7 @@
     "posted_first": "2026-12-16",
     "posted_raw": "2026-12-16T15:28:41-05:00",
     "title": "AI Developer Intern",
-    "updated_raw": "2026-12-16T15:28:41-05:00"
+    "updated_raw": "2026-12-17T13:13:58-05:00"
    }
   },
   "seeded": true
@@ -67923,6 +67988,11 @@
     "first_seen": "2026-12-17 03:07 UTC",
     "last_seen": "2026-12-17",
     "title": "Finance Intern"
+   },
+   "https://www.disneycareers.com/en/job/new-york/finance-intern-summer-2027/391/104148139728": {
+    "first_seen": "2026-12-17 18:27 UTC",
+    "last_seen": "2026-12-17",
+    "title": "Finance Intern, Summer 2027"
    },
    "https://www.disneycareers.com/en/job/shanghai/bpm-intern/391/104325457600": {
     "first_seen": "2026-12-17 03:07 UTC",
