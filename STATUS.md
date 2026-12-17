@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 294 of 566 companies (98 more waiting out a rate limit)
+Working: 295 of 566 companies (97 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -636,7 +636,7 @@ Working: 294 of 566 companies (98 more waiting out a rate limit)
 | Applied Materials | ✅ ok | radancy | 0 | config |
 | Entegris | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | KLA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Lam Research | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Lam Research | ✅ ok | eightfold | 5 | config |
 | Onto Innovation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Lightmatter | ✅ ok | greenhouse | 14 | config |
 | Amazon Annapurna Labs | ✅ ok | amazon | 1 | config |
