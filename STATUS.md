@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 371 of 566 companies (11 more waiting out a rate limit)
+Working: 375 of 566 companies (7 more waiting out a rate limit)
 
-
-## New this run
-
-- **Carpenter Technology**: [Metallurgy Intern](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Latrobe-PA/Metallurgy-Intern_27122) Latrobe, PA
-- **Dana**: [Quality Engineering Intern/Co-Op](https://jobs.dana.com/job/Ft_Wayne-Quality-Engineering-InternCo-Op-IN-46808-1998/1459570400/) Ft.Wayne, IN
 
 ## Aerospace, space & defense
 
@@ -320,7 +315,7 @@ Working: 371 of 566 companies (11 more waiting out a rate limit)
 | GE Vernova | ✅ ok | workday | 0 | config |
 | Jabil | ✅ ok | workday | 2 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
-| Xylem | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Xylem | ✅ ok | workday | 0 | cache |
 | Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | X-energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -328,7 +323,7 @@ Working: 371 of 566 companies (11 more waiting out a rate limit)
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 1 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 3 | config |
 | Micron | ✅ ok | workday | 3 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
@@ -340,7 +335,7 @@ Working: 371 of 566 companies (11 more waiting out a rate limit)
 | Plug Power | ✅ ok | workday | 0 | cache |
 | Vistra | ✅ ok | workday | 1 | cache |
 | Hexcel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Nextpower (formerly Nextracker) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nextpower (formerly Nextracker) | ✅ ok | workday | 0 | config |
 
 ## Semiconductor equipment
 
@@ -639,7 +634,7 @@ Working: 371 of 566 companies (11 more waiting out a rate limit)
 | Celestica | ✅ ok | successfactors | 0 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 8 | cache |
 | Corning | ✅ ok | successfactors | 6 | config |
-| Eaton | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Eaton | ✅ ok | eightfold | 24 | config |
 | Emerson / National Instruments | ✅ ok | oracle | 5 | cache |
 | Fictiv | ✅ ok | greenhouse | 0 | config |
 | Formlabs | ✅ ok | greenhouse | 11 | cache |
