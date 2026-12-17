@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 377 of 566 companies (7 more waiting out a rate limit)
+Working: 384 of 566 companies
 
-
-## New this run
-
-- **Terex**: [Manufacturing Engineering Intern, Heil Environmental](https://terex.wd1.myworkdayjobs.com/terexcareers/job/US-AL-Fort-Payne-Heil/Manufacturing-Engineering-Intern--Heil-Environmental_REQ-15765) US-AL Fort Payne Heil
 
 ## Aerospace, space & defense
 
@@ -273,20 +269,20 @@ Working: 377 of 566 companies (7 more waiting out a rate limit)
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | GE Aerospace | ✅ ok | workday | 3 | config |
 | Moog | ✅ ok | workday | 1 | cache |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Northrop Grumman | ✅ ok | workday | 0 | config |
+| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 2 | config |
 | Sierra Space | ✅ ok | workday | 6 | config |
 | Leidos | ✅ ok | workday | 0 | config |
-| KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KBR | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
 | Draper | ✅ ok | workday | 1 | config |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Boston Dynamics | ✅ ok | workday | 8 | cache |
 | Stryker | ✅ ok | workday | 0 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
 | Globus Medical | ✅ ok | workday | 2 | cache |
@@ -325,7 +321,7 @@ Working: 377 of 566 companies (7 more waiting out a rate limit)
 | Allison Transmission | ✅ ok | workday | 1 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 1 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Valeo | ✅ ok | workday | 1 | cache |
@@ -353,7 +349,7 @@ Working: 377 of 566 companies (7 more waiting out a rate limit)
 | Dow | ✅ ok | workday | 1 | config |
 | Intel | ✅ ok | workday | 3 | config |
 | Micron | ✅ ok | workday | 25 | cache |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 1 | found on careers page |
 | Generac | ✅ ok | workday | 2 | config |
 | Bloom Energy | ✅ ok | workday | 3 | config |
