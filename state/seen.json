@@ -8201,6 +8201,14 @@
     "posted_first": "2026-12-03",
     "posted_raw": "12/3/26",
     "title": "Internship Digital Transformation & AI"
+   },
+   "203729": {
+    "first_seen": "2026-12-17 19:37 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-17",
+    "posted_raw": "12/17/26",
+    "title": "Manufacturing Engineering/Assembly Technical Planning/ Interior, Exterior Intern (Summer 2027)"
    }
   },
   "seeded": true
@@ -33152,6 +33160,14 @@
     "posted_first": "2026-12-17",
     "posted_raw": "2026-12-17T18:48:27.903Z",
     "title": "Medical Device Biological Safety, Sterilization and Reprocessing Intern"
+   },
+   "744000167742699": {
+    "first_seen": "2026-12-17 19:37 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-17",
+    "posted_raw": "2026-12-17T19:04:45.251Z",
+    "title": "Software Engineering Intern"
    }
   },
   "seeded": true
@@ -57089,6 +57105,11 @@
     "last_seen": "2026-12-17",
     "title": "Social /Shark Social Studio Co-op Spring 2027 (January to June 2027)"
    },
+   "https://careers.sharkninja.com/job/irvine/spring-2027-social-content-studio-co-op-january-to-june/47204/104730642704": {
+    "first_seen": "2026-12-17 19:37 UTC",
+    "last_seen": "2026-12-17",
+    "title": "Spring 2027: Social Content Studio Co-op (January to June)"
+   },
    "https://careers.sharkninja.com/job/london/electronical-engineer-intern/47204/103375091904": {
     "first_seen": "2026-11-16 12:26 UTC",
     "last_seen": "2026-12-10",
@@ -57260,6 +57281,11 @@
     "first_seen": "2026-11-16 19:46 UTC",
     "last_seen": "2026-12-15",
     "title": "Spring 2027: Service Desk Co-op (January to June)"
+   },
+   "https://careers.sharkninja.com/job/needham/spring-2027-social-media-and-content-intern-january-to-june/47204/104730642752": {
+    "first_seen": "2026-12-17 19:37 UTC",
+    "last_seen": "2026-12-17",
+    "title": "Spring 2027: Social Media & Content Intern (January to June)"
    },
    "https://careers.sharkninja.com/job/needham/spring-2027-talent-acceleration-co-op-january-to-june/47204/103272116192": {
     "first_seen": "2026-11-13 23:52 UTC",
@@ -57600,7 +57626,8 @@
     "loc": "Seattle, WA, US",
     "posted_first": "2026-11-17",
     "posted_raw": "2026-11-17T15:34:12.182+00:00",
-    "title": "Program Manager, Intern Experience"
+    "title": "Senior Program Manager, Intern Experience",
+    "updated_seen": "2026-12-17"
    },
    "c546e532-4378-41d3-8ef3-4861cc3427e6": {
     "first_seen": "2026-12-17 03:43 UTC",
@@ -68687,6 +68714,14 @@
     "posted_first": "2026-11-17",
     "posted_raw": "1794958115",
     "title": "Intern, Engineering"
+   },
+   "34405818618": {
+    "first_seen": "2026-12-17 19:37 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Benton Harbor,Michigan,USA",
+    "posted_first": "2026-12-17",
+    "posted_raw": "1797534723",
+    "title": "The Possibilities at Home (P@TH) Internship - May 2027"
    }
   },
   "seeded": true
