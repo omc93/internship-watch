@@ -9190,7 +9190,7 @@
     "first_seen": "2026-12-14 19:51 UTC",
     "last_seen": "2026-12-17",
     "loc": "Batesville, Indiana",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "UI/UX Industrial Design Co-op"
    },
    "JR-213630": {
@@ -9220,7 +9220,7 @@
     "first_seen": "2026-12-14 20:42 UTC",
     "last_seen": "2026-12-17",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - Process Development Engineering"
    },
    "JR-213987": {
@@ -9242,6 +9242,16 @@
     "loc": "Round Lake, Illinois",
     "posted_raw": "Posted 8 Days Ago",
     "title": "Intern, Pharma R&D"
+   },
+   "JR-214290": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern---R-D-Project-Management_JR-214290-1"
+    ],
+    "first_seen": "2026-12-17 22:40 UTC",
+    "last_seen": "2026-12-17",
+    "loc": "Round Lake, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern - R&D Project Management"
    },
    "JR-214296": {
     "aliases": [
@@ -9332,7 +9342,7 @@
     "first_seen": "2026-12-14 15:05 UTC",
     "last_seen": "2026-12-17",
     "loc": "Raleigh, North Carolina",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern, R&D Software"
    },
    "JR-214592": {
@@ -9342,7 +9352,7 @@
     "first_seen": "2026-12-14 15:40 UTC",
     "last_seen": "2026-12-17",
     "loc": "Raleigh, North Carolina",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - Software Systems Engineer"
    },
    "JR-214598": {
@@ -9352,7 +9362,7 @@
     "first_seen": "2026-12-14 15:40 UTC",
     "last_seen": "2026-12-17",
     "loc": "Deerfield, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Intern - Commercial Analytics"
    },
    "JR-214618": {
@@ -9372,7 +9382,7 @@
     "first_seen": "2026-12-14 15:40 UTC",
     "last_seen": "2026-12-17",
     "loc": "Deerfield, Illinois",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Marketing Summer Internship - US Advanced Surgery"
    },
    "JR-214804": {
@@ -30003,7 +30013,7 @@
      "/job/USA---UT--Salt-Lake-City-Matrix/Engineering-Intern_R020612"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "USA - UT- Salt Lake City Matrix",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -30013,7 +30023,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020730"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -30023,7 +30033,7 @@
      "/job/USA---PA---Pottsville/Co-Op_R020731"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "USA - PA - Pottsville",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-Op"
@@ -30033,7 +30043,7 @@
      "/job/USA---MA---Amesbury/Operational-Excellence---Continuous-Improvement-Intern_R020750"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "loc": "USA - MA - Amesbury",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Operational Excellence / Continuous Improvement Intern"
@@ -61826,6 +61836,12 @@
     "first_seen": "2026-12-17 20:27 UTC",
     "last_seen": "2026-12-17",
     "title": "Software Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)"
+   },
+   "1459757800": {
+    "first_seen": "2026-12-17 22:40 UTC",
+    "last_seen": "2026-12-17",
+    "posted_first": "2026-12-17",
+    "title": "Analog and Mixed Signal ASIC Design Intern, Summer 2027, (Teradyne, Agoura Hills, CA)"
    }
   },
   "seeded": true
