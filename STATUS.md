@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 369 of 566 companies (13 more waiting out a rate limit)
+Working: 370 of 566 companies (12 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -554,7 +554,7 @@ Working: 369 of 566 companies (13 more waiting out a rate limit)
 | Marelli | ✅ ok | successfactors | 0 | cache |
 | Gentherm | ✅ ok | successfactors | 7 | cache |
 | Stoneridge | ✅ ok | workday | 0 | cache |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 | Factorial Energy | ✅ ok | greenhouse | 0 | cache |
 | Amprius | ✅ ok | workable | 0 | cache |
 | Multimatic | ✅ ok | workday | 0 | cache |
