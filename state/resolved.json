@@ -3261,9 +3261,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797543678,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797547503,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1293,

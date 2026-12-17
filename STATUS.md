@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 380 of 566 companies (4 more waiting out a rate limit)
+Working: 381 of 566 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -426,7 +426,7 @@ Working: 380 of 566 companies (4 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
 ## Industrial equipment & manufacturing
