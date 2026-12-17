@@ -57,7 +57,13 @@ NOTIFY_STATE_FILE = os.path.join(STATE_DIR, "notify.json")
 # Companies whose drops must not be missed: urgent phone alert (breaks through Focus /
 # Do Not Disturb when the ntfy app is allowed to), plus a GitHub issue that @mentions you
 # (GitHub email + GitHub mobile push), plus email if ALERT_EMAIL is set.
-TOP_COMPANIES = {c.strip() for c in (os.environ.get("TOP_COMPANIES") or "Firefly Aerospace").split(",")
+# The list below is always on; the repository variable TOP_COMPANIES adds more names.
+ALWAYS_TOP = """Firefly Aerospace, Lanteris Space Systems, Verkada, Redwood Materials, Agility Robotics,
+Nextpower (formerly Nextracker), Charge Robotics, Nuro, Figure, Apptronik, Antora Energy, Pyka,
+Sunday Robotics, 1X, Lucid Motors, Walt Disney Imagineering, Boeing, Archer Aviation, Persona AI,
+Contoro Robotics, Physical Intelligence, Skyways, Terran Orbital, Span, Dusty Robotics, ALSO,
+Turion Space, AST SpaceMobile, Onto Innovation, Astroscale US, RoboForce, AMP Robotics"""
+TOP_COMPANIES = {c.strip() for c in (ALWAYS_TOP + "," + (os.environ.get("TOP_COMPANIES") or "")).split(",")
                  if c.strip()}
 ALERT_EMAIL = (os.environ.get("ALERT_EMAIL") or "").strip()
 REVIEW_DIGEST_HOURS = 6      # the low-priority review list is batched, so real alerts stand out

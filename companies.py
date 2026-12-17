@@ -424,7 +424,8 @@ INDUSTRIAL += [
 
 # ------------------------------------------------------------------ added batch 3
 AEROSPACE += [
-    dict(name="Lanteris Space Systems", careers="https://www.lanteris.com/careers"),
+    dict(name="Lanteris Space Systems", careers="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace",
+         ats=("workday", "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace")),
     dict(name="Terran Orbital", careers="https://terranorbital.com/careers/"),
     dict(name="Astrolab", careers="https://astrolab.space/careers"),
     dict(name="Lunar Outpost", careers="https://www.lunaroutpost.com/careers"),

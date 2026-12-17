@@ -55,8 +55,8 @@ Days are counted in America/Chicago.
 
 ## How alerts reach you
 
-- **Top companies** (repository variable `TOP_COMPANIES`, comma-separated; default
-  `Firefly Aerospace`): one **urgent** ntfy push per company listing every new role,
+- **Top companies** (`ALWAYS_TOP` in `watch.py`, plus any names in the repository variable
+  `TOP_COMPANIES`, comma-separated): one **urgent** ntfy push per company listing every new role,
   a **GitHub issue** that @mentions you (GitHub emails you and pushes to the GitHub
   mobile app), and an **email** if the secret `ALERT_EMAIL` is set.
 - **Other alerts**: one high-priority ntfy push per role.

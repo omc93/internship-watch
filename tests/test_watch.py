@@ -20,6 +20,14 @@ import watch  # noqa: E402
 NOW = datetime(2026, 11, 10, 22, 0, tzinfo=timezone.utc)      # Nov 10, 4:00 PM in Chicago
 
 
+class TopCompanyNames(unittest.TestCase):
+    def test_every_top_company_is_watched(self):
+        import companies
+        names = {c["name"] for v in vars(companies).values() if isinstance(v, list)
+                 for c in v if isinstance(c, dict) and "name" in c}
+        self.assertEqual(watch.TOP_COMPANIES - names, set())
+
+
 class Dates(unittest.TestCase):
     def test_unseen_30_day_old_role_is_not_recent(self):
         for mode in ("today", "last_48_hours"):
