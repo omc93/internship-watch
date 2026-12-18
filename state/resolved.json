@@ -922,9 +922,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621565,
-  "last_ok": 1797583266,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797585641,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -3259,9 +3259,9 @@
    "https://nextracker.wd5.myworkdayjobs.com/nextpower_careers"
   ],
   "fails": 0,
-  "last_ok": 1797583266,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797585641,
+  "note": "config",
+  "status": "ok"
  },
  "Nimble Robotics": {
   "ats": [
@@ -4855,9 +4855,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8294466,
-  "last_ok": 1797583266,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797585641,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
@@ -4971,9 +4971,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8284929,
-  "last_ok": 1797583266,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797585641,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
