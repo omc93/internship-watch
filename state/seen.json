@@ -28576,7 +28576,7 @@
      "/job/Audubon-PA/Co-op_JR104625"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Audubon, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Co-op"
@@ -28606,7 +28606,7 @@
      "/job/Audubon-PA/XMLNAME-2027-Co-Op---Internship--Project-Engineer_JR108109"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Audubon, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Co-Op & Internship, Project Engineer"
@@ -30239,7 +30239,7 @@
     "last_seen": "2026-12-18",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-18",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -37555,6 +37555,17 @@
     "loc": "Palo Alto, CA",
     "posted_raw": "Posted Yesterday",
     "title": "Intern, Human Resources"
+   },
+   "R24669": {
+    "aliases": [
+     "/job/Mountain-View-CA/Intern--Structures-Design-Engineering_R24669"
+    ],
+    "first_seen": "2026-12-18 05:49 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "2 Locations",
+    "posted_first": "2026-12-17",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Structures Design Engineering"
    }
   },
   "seeded": true
@@ -66792,9 +66803,9 @@
      "/job/Zaragoza/Project-Buyer-Internship_REQ2025065431"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Zaragoza",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Project Buyer Internship"
    },
    "REQ2025067303": {
@@ -66812,7 +66823,7 @@
      "/job/Martos/Proyect-Buyer-Internship_REQ2025068182"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Martos",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Project Buyer Internship"
@@ -66841,9 +66852,9 @@
      "/job/Martos/Production-Supervisor-Internship_REQ2026070707"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Martos",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "Production Supervisor Internship"
    },
    "REQ2026071136": {
@@ -66881,7 +66892,7 @@
      "/job/Martos/Electronic-Productivity-Buyer-Internship_REQ2026073299"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Martos",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Electronic Productivity Buyer Internship"
@@ -66891,7 +66902,7 @@
      "/job/Martos/Quality-Engineer-Internship_REQ2026073346"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Martos",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Quality Engineer Internship"
@@ -66911,7 +66922,7 @@
      "/job/Auburn-Hills-MI/Project-Management-Intern--Year-Round-_REQ2026077255"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Auburn Hills, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Project Management Intern (Year-Round)"
@@ -66921,7 +66932,7 @@
      "/job/Martos/Product-Technical-Engineer-Internship_REQ2026077555"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Martos",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Product Technical Engineer Internship"
@@ -66931,10 +66942,10 @@
      "/job/Martos/Norms---Regulation-Engineer-Internship_REQ2026077560"
     ],
     "first_seen": "2026-11-26 10:17 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Martos",
     "posted_first": "2026-11-26",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Norms & Regulation Engineer Internship"
    },
    "REQ2026078940": {
@@ -67040,7 +67051,7 @@
      "/job/Troy-MI/Environmental-Test---Validation-Intern--Year-Round-_REQ2026080833"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Troy, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Environmental Test & Validation Intern (Year-Round)"
@@ -67050,9 +67061,9 @@
      "/job/Nilai/Logistics-Trainee-Internship_REQ2026080899"
     ],
     "first_seen": "2026-12-01 06:48 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Nilai",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted 16 Days Ago",
     "title": "Logistics Trainee/Internship"
    },
    "REQ2026080987": {
@@ -67110,9 +67121,9 @@
      "/job/Reno-NV/VPS-Intern--Year-Round-_REQ2026082013"
     ],
     "first_seen": "2026-11-19 17:12 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Reno, NV",
-    "posted_raw": "Posted 27 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "VPS Engineering Intern (12 Months in Duration)"
    },
    "REQ2026082014": {
@@ -67199,10 +67210,10 @@
      "/job/Greensburg-IN/Valeo-Production-Systems-Engineering-Intern-Trainee_REQ2026083925"
     ],
     "first_seen": "2026-12-03 22:38 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Greensburg, IN",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Valeo Production Systems Engineering Intern/Trainee"
    }
   },
