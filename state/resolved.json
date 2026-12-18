@@ -4106,9 +4106,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311856,
-  "last_ok": 1797549103,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797553995,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4920,9 +4920,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797551263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797553995,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
