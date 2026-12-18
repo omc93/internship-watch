@@ -1651,9 +1651,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1797628110,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797630232,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -1833,9 +1833,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574226,
-  "last_ok": 1797625954,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797630232,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -2723,9 +2723,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797491547.5462213,
-  "last_ok": 1797628110,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797630232,
+  "note": "config",
+  "status": "ok"
  },
  "Lear": {
   "ats": [
@@ -4136,9 +4136,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311856,
-  "last_ok": 1797628056,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797630232,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -5277,9 +5277,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1797628110,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797630232,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
