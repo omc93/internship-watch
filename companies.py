@@ -840,6 +840,23 @@ SEMICONDUCTOR += [
          ats=("amazon", "Annapurna Labs intern", "annapurna")),
 ]
 
+# ------------------------------------------------------------------ added batch 6
+# Late recruiters found on 2026-12-17. Each board was opened and matched to the company.
+AEROSPACE += [
+    dict(name="Samara Aerospace", careers="https://job-boards.greenhouse.io/samaraaerospace",
+         ats=("greenhouse", "samaraaerospace")),
+    dict(name="Antares", careers="https://jobs.ashbyhq.com/antares", ats=("ashby", "antares")),
+]
+ROBOTICS += [
+    dict(name="Waymo", careers="https://careers.withwaymo.com/jobs",
+         ats=("greenhouse", "waymo")),
+    dict(name="Deft AI", careers="https://jobs.ashbyhq.com/deft-ai", ats=("ashby", "deft-ai")),
+]
+INDUSTRIAL += [
+    dict(name="Valar Atomics", careers="https://job-boards.greenhouse.io/valaratomics",
+         ats=("greenhouse", "valaratomics")),
+]
+
 GROUPS = {
     "Aerospace, space & defense": AEROSPACE,
     "Robotics & autonomous vehicles": ROBOTICS,
@@ -849,3 +866,4 @@ GROUPS = {
 }
 
 COMPANIES = [dict(c, group=g) for g, lst in GROUPS.items() for c in lst]
+
