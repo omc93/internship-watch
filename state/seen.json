@@ -2498,7 +2498,7 @@
     "first_seen": "2026-12-14 20:45 UTC",
     "last_seen": "2026-12-18",
     "loc": "Simi Valley, CA",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Finance Intern"
    },
    "9633": {
@@ -2508,7 +2508,7 @@
     "first_seen": "2026-12-15 22:42 UTC",
     "last_seen": "2026-12-18",
     "loc": "Moorpark, CA",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Electrical Engineering Intern"
    },
    "9639": {
@@ -9312,7 +9312,7 @@
     "first_seen": "2026-12-17 22:40 UTC",
     "last_seen": "2026-12-18",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Intern - R&D Project Management"
    },
    "JR-214296": {
@@ -10202,7 +10202,7 @@
     "first_seen": "2026-12-08 16:32 UTC",
     "last_seen": "2026-12-18",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Energy Transition Solutions Intern (MBA)"
    },
    "JR-25354": {
@@ -10414,7 +10414,7 @@
     "first_seen": "2026-12-08 16:32 UTC",
     "last_seen": "2026-12-18",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "AI Ecosystem Sales Associate Intern"
    },
    "JR-25456": {
@@ -10540,7 +10540,7 @@
     "last_seen": "2026-12-18",
     "loc": "San Jose, California",
     "posted_first": "2026-12-08",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Manufacturing Engineer Intern"
    },
    "JR-25650": {
@@ -10561,7 +10561,7 @@
     "first_seen": "2026-12-08 16:32 UTC",
     "last_seen": "2026-12-18",
     "loc": "San Jose, California",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Program Management Intern"
    },
    "JR-25723": {
@@ -10627,7 +10627,7 @@
     "last_seen": "2026-12-18",
     "loc": "San Jose, California",
     "posted_first": "2026-12-08",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Mechanical Engineering Intern"
    },
    "JR-26063": {
@@ -17783,7 +17783,7 @@
     "first_seen": "2026-12-05 02:44 UTC",
     "last_seen": "2026-12-18",
     "loc": "Anchorage, AK",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Intern, Alaska ANSEP University Success 2027"
    }
   },
@@ -21721,7 +21721,7 @@
     "first_seen": "2026-12-14 18:40 UTC",
     "last_seen": "2026-12-18",
     "loc": "Decatur, TX",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "AI Continuous Improvement Co-Op"
    },
    "REQ-14675": {
@@ -25164,7 +25164,7 @@
     "first_seen": "2026-12-16 10:17 UTC",
     "last_seen": "2026-12-18",
     "loc": "Haifa HEALTHCARE HA IL 2",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "V&V Intern"
    }
   },
@@ -26192,7 +26192,7 @@
     "first_seen": "2026-11-18 14:58 UTC",
     "last_seen": "2026-12-18",
     "loc": "Clearwater",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "GE Vernova Manufacturing Engineer Intern - Summer 2027"
    },
    "R5059449": {
@@ -26485,7 +26485,7 @@
     "first_seen": "2026-12-17 17:57 UTC",
     "last_seen": "2026-12-18",
     "loc": "Cambridge",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Enterprise Strategy Intern Spring 2027 Jan - April"
    },
    "R5061936": {
@@ -26509,6 +26509,27 @@
     "posted_raw": "Posted Yesterday",
     "title": "GE Vernova Steam Service Engineering Co-op - Spring 2027"
    },
+   "R5062074": {
+    "aliases": [
+     "/job/Barcelona/Alarm-Persistence-and-Recovery-Architecture-Internship_R5062074-2"
+    ],
+    "first_seen": "2026-12-18 08:41 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Barcelona",
+    "posted_raw": "Posted Today",
+    "title": "Alarm Persistence and Recovery Architecture Internship"
+   },
+   "R5062079": {
+    "aliases": [
+     "/job/Barcelona/Redefinition-of-Parameter-Architecture-for-Controls-Internship_R5062079-2"
+    ],
+    "first_seen": "2026-12-18 08:41 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Barcelona",
+    "posted_first": "2026-12-18",
+    "posted_raw": "Posted Today",
+    "title": "Redefinition of Parameter Architecture for Controls Internship"
+   },
    "R5062114": {
     "aliases": [
      "/job/Wilmington-NC-USA/GE-Vernova-Finance-Intern---Summer-2027_R5062114-2"
@@ -26527,7 +26548,7 @@
     "last_seen": "2026-12-18",
     "loc": "Schenectady",
     "posted_first": "2026-12-17",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)"
    },
    "R5062580": {
@@ -32954,7 +32975,7 @@
     "first_seen": "2026-12-17 05:05 UTC",
     "last_seen": "2026-12-18",
     "loc": "US, Arizona, Phoenix",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "Facilities Technician Intern"
    },
    "JR0290004": {
@@ -33005,7 +33026,7 @@
     "first_seen": "2026-12-17 05:05 UTC",
     "last_seen": "2026-12-18",
     "loc": "US, Oregon, Hillsboro",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted 2 Days Ago",
     "title": "AI/LLM Engineering PhD Intern"
    }
   },
@@ -40170,7 +40191,7 @@
     "first_seen": "2026-12-17 19:51 UTC",
     "last_seen": "2026-12-18",
     "loc": "Lafayette, Colorado, United States of America",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Marketing Intern – Summer 2027"
    }
   },
@@ -44388,10 +44409,11 @@
      "/job/US-CA-Santa-Clara/Flow-Network-Modeling-and-CFD-Digital-Twins-Intern--Summer-2027---Heat-Rejection_JR2031622"
     ],
     "first_seen": "2026-12-16 01:02 UTC",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-18",
     "loc": "2 Locations",
     "posted_raw": "Posted Today",
-    "title": "Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection"
+    "title": "Flow Network Modeling and CFD Digital Twins Intern- Summer 2027",
+    "updated_seen": "2026-12-18"
    },
    "JR2031670": {
     "aliases": [
@@ -53112,7 +53134,7 @@
     "first_seen": "2026-12-17 19:05 UTC",
     "last_seen": "2026-12-18",
     "loc": "US-IA-CEDAR RAPIDS-121 ~ 350 Collins Rd NE ~ BLDG 121",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Software Engineering Intern (Summer 2027)"
    },
    "01888202": {
@@ -53779,7 +53801,7 @@
     "first_seen": "2026-12-17 19:59 UTC",
     "last_seen": "2026-12-18",
     "loc": "US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Networking and Machine Learning Research Intern (Onsite)"
    },
    "01892577": {
@@ -53789,7 +53811,7 @@
     "first_seen": "2026-12-17 19:59 UTC",
     "last_seen": "2026-12-18",
     "loc": "US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Networking Research Graduate Intern (Onsite)"
    },
    "01892605": {
@@ -58067,7 +58089,7 @@
      "/job/Hagerstown-MD/Quality-Engineer-I--For-2026-Interns-Only-_R0030583"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Hagerstown, MD",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Quality Engineer II (For Summer 2026 SNC Interns Only)"
@@ -58303,7 +58325,7 @@
      "/job/Louisville-CO/Systems-Engineer-II--For-SNC-Summer-2026-Interns-Only-_R0031123"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Louisville, CO",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Systems Engineer II (For SNC Summer 2026 Interns Only)"
@@ -61203,7 +61225,7 @@
     "first_seen": "2026-12-17 09:07 UTC",
     "last_seen": "2026-12-18",
     "loc": "East London, London",
-    "posted_raw": "Posted Today",
+    "posted_raw": "Posted Yesterday",
     "title": "Sales Support Specialist Intern Trauma"
    },
    "R578454": {
@@ -64164,7 +64186,7 @@
     "last_seen": "2026-12-18",
     "loc": "Perry, OK",
     "posted_first": "2026-12-15",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 3 Days Ago",
     "title": "Test Engineering Intern - Ditch Witch"
    },
    "JR17379": {
@@ -64385,7 +64407,7 @@
     "first_seen": "2026-12-09 21:40 UTC",
     "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Logistics and Order Services Intern - The Toro Company"
    },
    "JR18069": {
@@ -64395,7 +64417,7 @@
     "first_seen": "2026-12-11 18:46 UTC",
     "last_seen": "2026-12-18",
     "loc": "Lake Mills, WI",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Digital Marketing Intern - HammerHead"
    }
   },
@@ -67746,7 +67768,7 @@
     "first_seen": "2026-11-14 15:23 UTC",
     "last_seen": "2026-12-18",
     "loc": "Pella, Iowa, USA - The Center",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Bilingual Human Resources Intern (Spanish/English)",
     "updated_seen": "2026-11-30"
    },
