@@ -2550,9 +2550,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2634218,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568926,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -3157,9 +3157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283768,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568926,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1303,
@@ -4173,9 +4173,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573335,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568926,
+  "note": "config",
+  "status": "ok"
  },
  "Simbe Robotics": {
   "ats": [
@@ -4271,9 +4271,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573368,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568926,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
