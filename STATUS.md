@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 379 of 571 companies (8 more waiting out a rate limit)
+Working: 380 of 571 companies (7 more waiting out a rate limit)
 
-
-## New this run
-
-- **Corning**: [Process Engineer Intern - Summer 2027](https://corningjobs.corning.com/job/Hemlock-Process-Engineer-Intern-Summer-2027-MI-48626/1459904000/) Hemlock, MI
-- **Vistra**: [Summer Intern Undergrad - Engineering](https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Beaver-Valley/Summer-Intern-Undergrad---Engineering_40017198) Beaver Valley
 
 ## Aerospace, space & defense
 
@@ -450,7 +445,7 @@ Working: 379 of 571 companies (8 more waiting out a rate limit)
 | Brinc | ✅ ok | ashby | 0 | cache |
 | Flock Safety | ✅ ok | ashby | 0 | config |
 | Abbott | ✅ ok | workday | 0 | config |
-| Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 6 | config |
 | Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |

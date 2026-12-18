@@ -1478,9 +1478,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2578604,
-  "last_ok": 1797606884,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797609497,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1308,
