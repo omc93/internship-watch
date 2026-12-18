@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 387 of 571 companies (2 more waiting out a rate limit)
+Working: 389 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -647,7 +647,7 @@ Working: 387 of 571 companies (2 more waiting out a rate limit)
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | HP | ✅ ok | workday | 1 | config |
 | Sonos | ✅ ok | workday | 0 | config |
-| YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| YETI | ✅ ok | workday | 0 | config |
 | Specialized | ✅ ok | workday | 0 | cache |
 | Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 1 | cache |
@@ -717,7 +717,7 @@ Working: 387 of 571 companies (2 more waiting out a rate limit)
 |---|---|---|---|---|
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
-| Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ✅ ok | workday | 0 | config |
