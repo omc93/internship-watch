@@ -18353,6 +18353,18 @@
     "last_seen": "2026-12-18",
     "posted_first": "2026-12-18",
     "title": "Quality Engineering Intern - Summer 2027"
+   },
+   "1459896100": {
+    "first_seen": "2026-12-18 15:56 UTC",
+    "last_seen": "2026-12-18",
+    "posted_first": "2026-12-18",
+    "title": "Electrical/Controls Engineer Intern - Summer 2027"
+   },
+   "1459904000": {
+    "first_seen": "2026-12-18 15:56 UTC",
+    "last_seen": "2026-12-18",
+    "posted_first": "2026-12-18",
+    "title": "Process Engineer Intern - Summer 2027"
    }
   },
   "seeded": true
@@ -20067,6 +20079,16 @@
     "loc": "Wiesbaden (DEU)",
     "posted_raw": "Posted Yesterday",
     "title": "Campus internship 2027 – Advanced Digital Science and Engineering"
+   },
+   "R2070602": {
+    "aliases": [
+     "/job/Terneuzen-NLD/Campus-Internship-2027---Research---Development_R2070602"
+    ],
+    "first_seen": "2026-12-18 15:56 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Terneuzen (NLD)",
+    "posted_raw": "Posted Today",
+    "title": "Campus Internship 2027 - Research & Development"
    }
   },
   "seeded": true
@@ -26481,7 +26503,7 @@
     "first_seen": "2026-12-09 21:24 UTC",
     "last_seen": "2026-12-18",
     "loc": "2 Locations",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Decarbonization Analyst Intern – Scope 3 Category 11 & SBTi"
    },
    "R5061268": {
@@ -56774,6 +56796,11 @@
     "first_seen": "2026-12-18 14:37 UTC",
     "last_seen": "2026-12-18",
     "title": "Intern"
+   },
+   "1467895533": {
+    "first_seen": "2026-12-18 15:56 UTC",
+    "last_seen": "2026-12-18",
+    "title": "Master Data Intern"
    }
   },
   "seeded": true
@@ -68178,6 +68205,17 @@
     "loc": "Glen Rose, Texas",
     "posted_first": "2026-12-17",
     "posted_raw": "Posted Yesterday",
+    "title": "Summer Intern Undergrad - Engineering"
+   },
+   "40017198": {
+    "aliases": [
+     "/job/Beaver-Valley/Summer-Intern-Undergrad---Engineering_40017198"
+    ],
+    "first_seen": "2026-12-18 15:56 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Beaver Valley",
+    "posted_first": "2026-12-18",
+    "posted_raw": "Posted Today",
     "title": "Summer Intern Undergrad - Engineering"
    }
   },
