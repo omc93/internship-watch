@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 367 of 571 companies (21 more waiting out a rate limit)
+Working: 370 of 571 companies (18 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -327,7 +327,7 @@ Working: 367 of 571 companies (21 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 13 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Planet Labs | ✅ ok | greenhouse | 1 | cache |
 | Spire Global | ✅ ok | greenhouse | 0 | cache |
 | Muon Space | ✅ ok | greenhouse | 6 | cache |
@@ -430,7 +430,7 @@ Working: 367 of 571 companies (21 more waiting out a rate limit)
 | Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 22 | config |
-| NVIDIA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| NVIDIA | ✅ ok | workday | 0 | config |
 | Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
 | Pickle Robot | ✅ ok | lever | 0 | cache |
 | Plus One Robotics | ✅ ok | bamboohr | 0 | config |
@@ -509,7 +509,7 @@ Working: 367 of 571 companies (21 more waiting out a rate limit)
 | John Deere | ✅ ok | successfactors | 1 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
 | Lucid Motors | ✅ ok | greenhouse | 8 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 29 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 31 | config |
 | Toyota | ✅ ok | phenom | 0 | cache |
