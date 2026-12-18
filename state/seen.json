@@ -7349,7 +7349,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -7387,7 +7387,7 @@
      "/job/USA-NE---Columbus-Molding-Center/Molding-Reliability-Engineering-Intern_R-559082"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "USA NE - Columbus (Molding Center)",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Molding Reliability Engineering Intern"
@@ -7397,10 +7397,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -7408,10 +7408,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -7419,10 +7419,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -7455,6 +7455,17 @@
     "loc": "USA NJ - Franklin Lakes",
     "posted_raw": "Posted Yesterday",
     "title": "R&D Project Management Office Intern (Biomedical or Mechanical Engineering)"
+   },
+   "R-563057": {
+    "aliases": [
+     "/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057"
+    ],
+    "first_seen": "2026-12-18 15:14 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "USA NE - Columbus (East)",
+    "posted_first": "2026-12-17",
+    "posted_raw": "Posted Yesterday",
+    "title": "Staked Engineering Intern"
    },
    "https://jobs.bd.com/en/job/columbus/controls-tech-intern/159/102302041376": {
     "first_seen": "2026-11-14 03:46 UTC",
@@ -8212,6 +8223,14 @@
     "posted_first": "2026-11-20",
     "posted_raw": "11/20/26",
     "title": "SF-O-CS-GR,CIC Intern"
+   },
+   "201263": {
+    "first_seen": "2026-12-18 15:14 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Spartanburg, SC, USA,",
+    "posted_first": "2026-12-18",
+    "posted_raw": "12/18/26",
+    "title": "Intern Quality Management Parts & Project Coordination, Interior and Exterior (Summer 2027)"
    },
    "201276": {
     "first_seen": "2026-12-17 19:05 UTC",
@@ -30309,7 +30328,7 @@
     "last_seen": "2026-12-18",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-18",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -38738,9 +38757,9 @@
      "/job/Hong-Kong/Marketing-Intern_148850"
     ],
     "first_seen": "2026-11-25 08:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Hong Kong",
-    "posted_raw": "Posted 22 Days Ago",
+    "posted_raw": "Posted 23 Days Ago",
     "title": "Marketing Intern"
    }
   },
