@@ -1838,11 +1838,11 @@
  [
   "Aerospace, space & defense",
   "RTX (Collins, Pratt & Whitney, Raytheon)",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2171,11 +2171,11 @@
  [
   "Aerospace, space & defense",
   "Terran Orbital",
-  "blocked",
+  "ok",
   "greenhouse",
+  19,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2189,11 +2189,11 @@
  [
   "Aerospace, space & defense",
   "Voyager Technologies",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  198,
+  3,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2216,11 +2216,11 @@
  [
   "Aerospace, space & defense",
   "Skyryse",
-  "blocked",
+  "ok",
   "greenhouse",
+  26,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2252,11 +2252,11 @@
  [
   "Aerospace, space & defense",
   "Wing",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  41,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2270,11 +2270,11 @@
  [
   "Aerospace, space & defense",
   "KBR",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2315,38 +2315,38 @@
  [
   "Aerospace, space & defense",
   "AST SpaceMobile",
-  "blocked",
+  "ok",
   "greenhouse",
+  255,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Capella Space",
-  "blocked",
+  "ok",
   "greenhouse",
+  15,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "BlackSky",
-  "blocked",
+  "ok",
   "greenhouse",
+  33,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "HawkEye 360",
-  "blocked",
+  "ok",
   "greenhouse",
+  33,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2360,11 +2360,11 @@
  [
   "Aerospace, space & defense",
   "Gravitics",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  19,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2387,20 +2387,20 @@
  [
   "Aerospace, space & defense",
   "Karman Space & Defense",
-  "blocked",
+  "ok",
   "greenhouse",
+  283,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Quantum Space",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  60,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2414,29 +2414,29 @@
  [
   "Aerospace, space & defense",
   "Whisper Aero",
-  "blocked",
+  "ok",
   "greenhouse",
+  14,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Heart Aerospace",
-  "blocked",
+  "ok",
   "greenhouse",
   0,
   0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Astronics",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  87,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2819,11 +2819,11 @@
  [
   "Aerospace, space & defense",
   "Axiom Space",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2927,11 +2927,11 @@
  [
   "Aerospace, space & defense",
   "Leidos",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2945,11 +2945,11 @@
  [
   "Aerospace, space & defense",
   "Draper",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -3116,11 +3116,11 @@
  [
   "Robotics & autonomous vehicles",
   "Abbott",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3278,11 +3278,11 @@
  [
   "Robotics & autonomous vehicles",
   "Fox Factory",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3692,11 +3692,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Nissan",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3953,11 +3953,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Terex",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",

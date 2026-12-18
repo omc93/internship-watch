@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 349 of 571 companies (38 more waiting out a rate limit)
+Working: 372 of 571 companies (15 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -296,7 +296,7 @@ Working: 349 of 571 companies (38 more waiting out a rate limit)
 | Loft Orbital | ✅ ok | lever | 0 | config |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 20 | cache |
-| RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Shield AI | ✅ ok | ashby | 14 | config |
 | Skydio | ✅ ok | ashby | 12 | cache |
 | SpaceX | ✅ ok | greenhouse | 8 | config |
@@ -333,36 +333,36 @@ Working: 349 of 571 companies (38 more waiting out a rate limit)
 | United Airlines | ✅ ok | phenom | 0 | cache |
 | Amazon Project Kuiper | ✅ ok | amazon | 0 | config |
 | Amazon Prime Air | ✅ ok | amazon | 1 | config |
-| Terran Orbital | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Terran Orbital | ✅ ok | greenhouse | 0 | cache |
 | Lunar Outpost | ✅ ok | bamboohr | 1 | cache |
-| Voyager Technologies | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Voyager Technologies | ✅ ok | greenhouse | 3 | cache |
 | Benchmark Space Systems | ✅ ok | breezy | 0 | config |
 | Astra | ✅ ok | rippling | 0 | config |
-| Skyryse | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Skyryse | ✅ ok | greenhouse | 0 | cache |
 | Merlin Labs | ✅ ok | lever | 0 | cache |
 | Pyka | ✅ ok | lever | 1 | cache |
 | Elroy Air | ✅ ok | lever | 0 | cache |
-| Wing | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 3 | cache |
-| KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KBR | ✅ ok | workday | 0 | config |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
 | Atomos Space | ✅ ok | ashby | 0 | config |
 | Reflect Orbital | ✅ ok | ashby | 1 | cache |
-| AST SpaceMobile | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Capella Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| BlackSky | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| HawkEye 360 | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| AST SpaceMobile | ✅ ok | greenhouse | 0 | cache |
+| Capella Space | ✅ ok | greenhouse | 0 | cache |
+| BlackSky | ✅ ok | greenhouse | 0 | cache |
+| HawkEye 360 | ✅ ok | greenhouse | 0 | cache |
 | Astroscale US | ✅ ok | ashby | 0 | cache |
-| Gravitics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Gravitics | ✅ ok | greenhouse | 1 | cache |
 | Orbit Fab | ✅ ok | rippling | 0 | cache |
 | Interlune | ✅ ok | breezy | 0 | cache |
-| Karman Space & Defense | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Quantum Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Karman Space & Defense | ✅ ok | greenhouse | 0 | cache |
+| Quantum Space | ✅ ok | greenhouse | 1 | cache |
 | Regent Craft | ✅ ok | ashby | 12 | cache |
-| Whisper Aero | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Heart Aerospace | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Astronics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Whisper Aero | ✅ ok | greenhouse | 0 | cache |
+| Heart Aerospace | ✅ ok | greenhouse | 0 | cache |
+| Astronics | ✅ ok | greenhouse | 1 | cache |
 | ATI | ✅ ok | phenom | 22 | cache |
 | Williams International | ✅ ok | ukg | 1 | cache |
 | ThinkOrbital | ✅ ok | ashby | 0 | cache |
@@ -415,7 +415,7 @@ Working: 349 of 571 companies (38 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 2 | cache |
-| Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Axiom Space | ✅ ok | workday | 0 | cache |
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ✅ ok | workday | 0 | config |
 | Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -427,9 +427,9 @@ Working: 349 of 571 companies (38 more waiting out a rate limit)
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
 | Lanteris Space Systems | ✅ ok | workday | 12 | config |
-| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Leidos | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
-| Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Draper | ✅ ok | workday | 1 | config |
 | Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Cubic | ✅ ok | workday | 0 | cache |
 
@@ -453,7 +453,7 @@ Working: 349 of 571 companies (38 more waiting out a rate limit)
 | Brinc | ✅ ok | ashby | 0 | cache |
 | Flock Safety | ✅ ok | ashby | 0 | config |
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
-| Abbott | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -471,7 +471,7 @@ Working: 349 of 571 companies (38 more waiting out a rate limit)
 | Whoop | ✅ ok | ashby | 0 | cache |
 | YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
-| Fox Factory | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
 | Logitech | ✅ ok | workday | 0 | cache |
 | Toyota Research Institute | ✅ ok | lever | 22 | config |
@@ -522,7 +522,7 @@ Working: 349 of 571 companies (38 more waiting out a rate limit)
 | John Deere | ✅ ok | successfactors | 1 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
 | Lucid Motors | ✅ ok | greenhouse | 8 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 29 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 32 | config |
 | Toyota | ✅ ok | phenom | 0 | cache |
@@ -551,7 +551,7 @@ Working: 349 of 571 companies (38 more waiting out a rate limit)
 | Michelin North America | ✅ ok | workday | 0 | config |
 | Redwood Materials | ✅ ok | greenhouse | 1 | cache |
 | QuantumScape | ✅ ok | successfactors | 0 | cache |
-| Terex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Terex | ✅ ok | workday | 1 | cache |
 | Manitowoc | ✅ ok | oracle | 3 | cache |
 | Wabtec | ✅ ok | smartrecruiters | 4 | config |
 | Hyliion | ✅ ok | greenhouse | 0 | cache |
