@@ -1572,7 +1572,7 @@
   "",
   0,
   0,
-  "jibe failed (URLError: <urlopen error timed out>) | no job system found on careers page"
+  "jibe failed (URLError: <urlopen error timed out>) | careers page: HTTPError"
  ],
  [
   "Aerospace, space & defense",
@@ -1617,7 +1617,7 @@
   "",
   0,
   0,
-  "jibe failed (URLError: <urlopen error timed out>) | careers page: HTTPError"
+  "jibe failed (URLError: <urlopen error timed out>) | no job system found on careers page"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -1626,7 +1626,7 @@
   "",
   0,
   0,
-  "jibe failed (TimeoutError: The read operation timed out) | jibe failed (TimeoutError: The read operation timed out) | careers page: TimeoutError"
+  "jibe failed (HTTPError: HTTP Error 403: Forbidden) | jibe failed (HTTPError: HTTP Error 403: Forbidden) | careers page: HTTPError"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -1638,130 +1638,40 @@
   "jibe failed (URLError: <urlopen error timed out>) | no job system found on careers page"
  ],
  [
-  "Industrial equipment & manufacturing",
-  "Xylem",
+  "Aerospace, space & defense",
+  "Dassault Falcon Jet",
   "ok",
-  "workday",
-  60,
+  "ukg",
+  46,
   0,
-  "cache"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
-  "Carrier",
-  "ok",
-  "workday",
-  120,
+  "Baker Hughes",
+  "error",
+  "",
   0,
-  "config"
+  0,
+  "phenom failed (ValueError: no Phenom job data on page) | no job system found on careers page"
+ ],
+ [
+  "Aerospace, space & defense",
+  "AeroVironment",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Aerospace, space & defense",
   "Airbus",
   "ok",
   "workday",
-  160,
-  1,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "RTX (Collins, Pratt & Whitney, Raytheon)",
-  "ok",
-  "workday",
-  160,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Carpenter Technology",
-  "ok",
-  "workday",
-  40,
-  9,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Edwards Lifesciences",
-  "ok",
-  "workday",
-  60,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Tokyo Electron",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Silicon Labs",
-  "ok",
-  "workday",
   40,
   1,
   "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Logitech",
-  "ok",
-  "workday",
-  40,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "General Motors",
-  "ok",
-  "workday",
-  60,
-  3,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Stellantis",
-  "ok",
-  "cws",
-  41,
-  3,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Otis",
-  "ok",
-  "workday",
-  120,
-  1,
-  "found on careers page"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Stoneridge",
-  "ok",
-  "workday",
-  11,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "AeroVironment",
-  "ok",
-  "workday",
-  20,
-  1,
-  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1801,19 +1711,10 @@
  ],
  [
   "Aerospace, space & defense",
-  "Axiom Space",
-  "ok",
-  "workday",
-  40,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
   "BAE Systems",
   "ok",
   "phenom",
-  771,
+  810,
   15,
   "config"
  ],
@@ -1838,11 +1739,11 @@
  [
   "Aerospace, space & defense",
   "Boeing",
-  "ok",
+  "blocked",
   "workday",
-  140,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Aerospace, space & defense",
@@ -1885,8 +1786,8 @@
   "Curtiss-Wright",
   "ok",
   "workday",
-  133,
-  1,
+  40,
+  0,
   "cache"
  ],
  [
@@ -1903,8 +1804,8 @@
   "GE Aerospace",
   "ok",
   "workday",
-  40,
-  0,
+  80,
+  2,
   "config"
  ],
  [
@@ -1966,7 +1867,7 @@
   "Loft Orbital",
   "ok",
   "lever",
-  75,
+  74,
   0,
   "config"
  ],
@@ -2008,21 +1909,21 @@
  ],
  [
   "Aerospace, space & defense",
+  "RTX (Collins, Pratt & Whitney, Raytheon)",
+  "ok",
+  "workday",
+  160,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
   "Shield AI",
   "ok",
   "ashby",
   729,
   14,
   "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Sierra Nevada Corporation",
-  "ok",
-  "workday",
-  40,
-  2,
-  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2083,7 +1984,7 @@
   "Triumph Group",
   "ok",
   "successfactors",
-  34,
+  33,
   0,
   "cache"
  ],
@@ -2126,18 +2027,18 @@
  [
   "Aerospace, space & defense",
   "Woodward",
-  "ok",
+  "blocked",
   "workday",
-  20,
   0,
-  "cache"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Aerospace, space & defense",
   "Zipline",
   "ok",
   "greenhouse",
-  276,
+  277,
   3,
   "config"
  ],
@@ -2155,7 +2056,7 @@
   "BETA Technologies",
   "ok",
   "greenhouse",
-  126,
+  127,
   0,
   "cache"
  ],
@@ -2212,24 +2113,6 @@
   68,
   13,
   "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Rolls-Royce",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Dassault Falcon Jet",
-  "error",
-  "",
-  0,
-  0,
-  "ukg failed (HTTPError: HTTP Error 403: Forbidden) | ukg failed (HTTPError: HTTP Error 403: Forbidden) | no job system found on careers page"
  ],
  [
   "Aerospace, space & defense",
@@ -2323,15 +2206,6 @@
  ],
  [
   "Aerospace, space & defense",
-  "Natilus",
-  "ok",
-  "workable",
-  12,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
   "Momentus",
   "ok",
   "greenhouse",
@@ -2353,7 +2227,7 @@
   "United Airlines",
   "ok",
   "phenom",
-  89,
+  87,
   0,
   "cache"
  ],
@@ -2482,15 +2356,6 @@
   322,
   3,
   "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Leidos",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2692,20 +2557,20 @@
  ],
  [
   "Aerospace, space & defense",
+  "Carpenter Technology",
+  "ok",
+  "workday",
+  40,
+  9,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
   "Williams International",
   "ok",
   "ukg",
   106,
   1,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Cubic",
-  "ok",
-  "workday",
-  86,
-  0,
   "cache"
  ],
  [
@@ -2848,7 +2713,7 @@
   "Boston Dynamics",
   "ok",
   "workday",
-  60,
+  93,
   8,
   "cache"
  ],
@@ -2962,15 +2827,6 @@
  ],
  [
   "Robotics & autonomous vehicles",
-  "Stryker",
-  "ok",
-  "workday",
-  140,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
   "Medtronic",
   "ok",
   "workday",
@@ -2983,7 +2839,7 @@
   "Boston Scientific",
   "ok",
   "successfactors",
-  250,
+  249,
   7,
   "cache"
  ],
@@ -2992,7 +2848,7 @@
   "Zimmer Biomet",
   "ok",
   "phenom",
-  392,
+  388,
   2,
   "cache"
  ],
@@ -3091,7 +2947,7 @@
   "Dyson",
   "ok",
   "workday",
-  80,
+  20,
   0,
   "config"
  ],
@@ -3118,7 +2974,7 @@
   "NVIDIA",
   "ok",
   "workday",
-  80,
+  100,
   0,
   "config"
  ],
@@ -3217,7 +3073,7 @@
   "Johnson & Johnson",
   "ok",
   "workday",
-  20,
+  40,
   0,
   "config"
  ],
@@ -3226,9 +3082,18 @@
   "Abbott",
   "ok",
   "workday",
-  20,
-  0,
+  400,
+  1,
   "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Edwards Lifesciences",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3244,8 +3109,8 @@
   "Baxter",
   "ok",
   "workday",
-  20,
-  0,
+  80,
+  2,
   "config"
  ],
  [
@@ -3253,17 +3118,8 @@
   "GE HealthCare",
   "ok",
   "workday",
-  100,
+  40,
   0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Thermo Fisher",
-  "ok",
-  "workday",
-  574,
-  7,
   "config"
  ],
  [
@@ -3273,6 +3129,15 @@
   "amazon",
   0,
   0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Silicon Labs",
+  "ok",
+  "workday",
+  40,
+  1,
   "config"
  ],
  [
@@ -3343,7 +3208,7 @@
   "YETI",
   "ok",
   "workday",
-  40,
+  20,
   0,
   "config"
  ],
@@ -3361,17 +3226,8 @@
   "Fox Factory",
   "ok",
   "workday",
-  20,
+  40,
   1,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Specialized",
-  "ok",
-  "workday",
-  95,
-  0,
   "cache"
  ],
  [
@@ -3520,15 +3376,6 @@
  ],
  [
   "Robotics & autonomous vehicles",
-  "Cognex",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
   "Zebra Technologies",
   "ok",
   "workday",
@@ -3658,7 +3505,7 @@
   "AGCO",
   "ok",
   "successfactors",
-  77,
+  75,
   3,
   "config"
  ],
@@ -3667,7 +3514,7 @@
   "BMW",
   "ok",
   "successfactors",
-  202,
+  203,
   29,
   "config"
  ],
@@ -3694,7 +3541,7 @@
   "CNH",
   "ok",
   "successfactors",
-  282,
+  281,
   40,
   "config"
  ],
@@ -3703,7 +3550,7 @@
   "Daimler Truck",
   "ok",
   "workday",
-  20,
+  57,
   0,
   "cache"
  ],
@@ -3718,10 +3565,19 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
+  "General Motors",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
   "Honda",
   "ok",
   "phenom",
-  317,
+  307,
   0,
   "cache"
  ],
@@ -3766,7 +3622,7 @@
   "Oshkosh",
   "ok",
   "phenom",
-  505,
+  510,
   29,
   "cache"
  ],
@@ -3853,6 +3709,15 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
+  "Stellantis",
+  "ok",
+  "cws",
+  41,
+  3,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
   "Motional",
   "ok",
   "greenhouse",
@@ -3899,18 +3764,18 @@
  [
   "Automotive, trucks & heavy equipment",
   "BorgWarner",
-  "ok",
+  "blocked",
   "workday",
-  60,
-  3,
-  "config"
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Aptiv",
   "ok",
   "workday",
-  60,
+  80,
   0,
   "config"
  ],
@@ -3946,8 +3811,8 @@
   "Allison Transmission",
   "ok",
   "workday",
-  20,
-  1,
+  61,
+  4,
   "cache"
  ],
  [
@@ -3973,18 +3838,27 @@
   "Goodyear",
   "ok",
   "workday",
-  40,
+  20,
   0,
   "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Bridgestone Americas",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Michelin North America",
   "ok",
   "workday",
-  20,
+  80,
   0,
-  "cache"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4002,15 +3876,6 @@
   "successfactors",
   19,
   0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Terex",
-  "ok",
-  "workday",
-  20,
-  1,
   "cache"
  ],
  [
@@ -4117,16 +3982,7 @@
   "BRP",
   "ok",
   "phenom",
-  57,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Gentex",
-  "ok",
-  "workday",
-  20,
+  55,
   0,
   "cache"
  ],
@@ -4151,11 +4007,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Valeo",
-  "ok",
+  "blocked",
   "workday",
-  40,
   0,
-  "cache"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4192,15 +4048,6 @@
   67,
   0,
   "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Cooper Standard",
-  "ok",
-  "workday",
-  40,
-  2,
-  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4267,6 +4114,24 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
+  "Stoneridge",
+  "ok",
+  "workday",
+  10,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Adient",
+  "ok",
+  "workday",
+  20,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
   "Factorial Energy",
   "ok",
   "greenhouse",
@@ -4315,7 +4180,7 @@
   "Rivian and Volkswagen Group Technologies",
   "ok",
   "ashby",
-  165,
+  164,
   3,
   "config"
  ],
@@ -4331,11 +4196,11 @@
  [
   "Industrial equipment & manufacturing",
   "Allegion",
-  "ok",
+  "blocked",
   "workday",
-  20,
   0,
-  "cache"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4345,15 +4210,6 @@
   250,
   14,
   "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Baker Hughes",
-  "error",
-  "",
-  0,
-  0,
-  "phenom failed (ValueError: no Phenom job data on page) | no job system found on careers page"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4379,7 +4235,7 @@
   "ok",
   "successfactors",
   250,
-  1,
+  2,
   "config"
  ],
  [
@@ -4411,28 +4267,10 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "Flex",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Flowserve",
-  "ok",
-  "workday",
-  40,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
   "Formlabs",
   "ok",
   "greenhouse",
-  275,
+  277,
   11,
   "cache"
  ],
@@ -4441,18 +4279,9 @@
   "Fortive",
   "ok",
   "oracle",
-  180,
+  181,
   5,
   "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "GE Vernova",
-  "ok",
-  "workday",
-  160,
-  4,
-  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4486,8 +4315,8 @@
   "Jabil",
   "ok",
   "workday",
-  130,
-  3,
+  60,
+  0,
   "cache"
  ],
  [
@@ -4513,7 +4342,7 @@
   "Stanley Black & Decker",
   "ok",
   "workday",
-  20,
+  60,
   0,
   "config"
  ],
@@ -4531,9 +4360,18 @@
   "TechnipFMC",
   "ok",
   "successfactors",
-  130,
+  134,
   4,
   "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Xylem",
+  "ok",
+  "workday",
+  60,
+  0,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4558,18 +4396,9 @@
   "Shell USA",
   "ok",
   "workday",
-  40,
+  20,
   0,
   "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "ConocoPhillips",
-  "ok",
-  "workday",
-  24,
-  0,
-  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4627,15 +4456,6 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "X-energy",
-  "ok",
-  "workday",
-  40,
-  3,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
   "Kairos Power",
   "ok",
   "greenhouse",
@@ -4663,6 +4483,15 @@
  ],
  [
   "Industrial equipment & manufacturing",
+  "Carrier",
+  "ok",
+  "workday",
+  80,
+  0,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
   "Whirlpool",
   "ok",
   "eightfold",
@@ -4681,29 +4510,29 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "3M",
-  "ok",
+  "Dow",
+  "blocked",
   "workday",
-  20,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
-  "Dow",
-  "ok",
+  "Samsung (US)",
+  "blocked",
   "workday",
-  60,
-  1,
-  "config"
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
   "Intel",
   "ok",
   "workday",
-  40,
-  0,
+  80,
+  1,
   "config"
  ],
  [
@@ -4711,8 +4540,8 @@
   "Micron",
   "ok",
   "workday",
-  60,
-  1,
+  120,
+  2,
   "cache"
  ],
  [
@@ -4720,17 +4549,26 @@
   "Johnson Controls",
   "ok",
   "workday",
-  40,
+  159,
   0,
   "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Otis",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
   "Generac",
   "ok",
   "workday",
-  60,
-  2,
+  220,
+  5,
   "config"
  ],
  [
@@ -4765,8 +4603,8 @@
   "Toro",
   "ok",
   "workday",
-  20,
-  0,
+  40,
+  1,
   "cache"
  ],
  [
@@ -4900,18 +4738,18 @@
   "Bechtel",
   "ok",
   "phenom",
-  602,
+  604,
   0,
   "cache"
  ],
  [
   "Industrial equipment & manufacturing",
   "Vistra",
-  "ok",
+  "blocked",
   "workday",
-  20,
-  1,
-  "cache"
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4945,8 +4783,8 @@
   "Hexcel",
   "ok",
   "workday",
-  40,
-  1,
+  20,
+  0,
   "cache"
  ],
  [
@@ -4954,7 +4792,7 @@
   "NASA JPL",
   "ok",
   "phenom",
-  145,
+  147,
   0,
   "cache"
  ],
@@ -5050,24 +4888,6 @@
  ],
  [
   "Semiconductor equipment",
-  "Entegris",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Semiconductor equipment",
-  "KLA",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Semiconductor equipment",
   "Lam Research",
   "ok",
   "eightfold",
@@ -5103,8 +4923,116 @@
   "config"
  ],
  [
+  "Aerospace, space & defense",
+  "Axiom Space",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Sierra Nevada Corporation",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Rolls-Royce",
+  "ok",
+  "workday",
+  60,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Natilus",
+  "ok",
+  "workable",
+  12,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Leidos",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Cubic",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Stryker",
+  "ok",
+  "workday",
+  80,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Thermo Fisher",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
   "Robotics & autonomous vehicles",
   "Illumina",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Tokyo Electron",
+  "ok",
+  "workday",
+  40,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Specialized",
+  "ok",
+  "workday",
+  20,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Logitech",
+  "ok",
+  "workday",
+  40,
+  0,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Cognex",
   "ok",
   "workday",
   40,
@@ -5113,16 +5041,16 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Michelin North America",
+  "Terex",
   "ok",
   "workday",
-  20,
-  0,
-  "config"
+  60,
+  1,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Adient",
+  "Gentex",
   "ok",
   "workday",
   20,
@@ -5130,12 +5058,84 @@
   "cache"
  ],
  [
+  "Automotive, trucks & heavy equipment",
+  "Cooper Standard",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
   "Industrial equipment & manufacturing",
-  "Samsung (US)",
+  "Flex",
+  "ok",
+  "workday",
+  100,
+  0,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Flowserve",
+  "ok",
+  "workday",
+  40,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "GE Vernova",
+  "ok",
+  "workday",
+  160,
+  4,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "X-energy",
+  "ok",
+  "workday",
+  40,
+  3,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "3M",
+  "ok",
+  "workday",
+  40,
+  0,
+  "config"
+ ],
+ [
+  "Semiconductor equipment",
+  "Entegris",
   "ok",
   "workday",
   60,
   0,
   "config"
+ ],
+ [
+  "Semiconductor equipment",
+  "KLA",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "ConocoPhillips",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ]
 ]
