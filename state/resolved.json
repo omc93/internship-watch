@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283892,
-  "last_ok": 1797622309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797626400,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1315,
@@ -3025,9 +3025,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797622480,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797626400,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
