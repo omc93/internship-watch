@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 383 of 571 companies (6 more waiting out a rate limit)
+Working: 388 of 571 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -629,7 +629,7 @@ Working: 383 of 571 companies (6 more waiting out a rate limit)
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | Nissan | ✅ ok | workday | 0 | config |
 | Slate Auto | ✅ ok | workday | 0 | config |
-| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BorgWarner | ✅ ok | workday | 2 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Allison Transmission | ✅ ok | workday | 1 | cache |
@@ -692,7 +692,7 @@ Working: 383 of 571 companies (6 more waiting out a rate limit)
 | Moog | ✅ ok | workday | 4 | cache |
 | Sierra Nevada Corporation | ✅ ok | workday | 2 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
-| KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KBR | ✅ ok | workday | 0 | config |
 
 ## Robotics & autonomous vehicles
 
@@ -715,6 +715,6 @@ Working: 383 of 571 companies (6 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Carrier | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Plug Power | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Hexcel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carrier | ✅ ok | workday | 0 | config |
+| Plug Power | ✅ ok | workday | 0 | cache |
+| Hexcel | ✅ ok | workday | 1 | cache |
