@@ -2712,9 +2712,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795820116.04403,
-  "last_ok": 1797581677,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1797583554,
+  "note": "config",
+  "status": "ok"
  },
  "Lanteris Space Systems": {
   "ats": [
