@@ -6784,11 +6784,11 @@
    },
    "129771BR": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Rapids, Iowa, United States",
     "posted_first": "2026-11-10",
     "posted_raw": "2026-12-02T13:05:50.227+0000",
-    "redated_seen": "2026-12-17",
+    "redated_seen": "2026-12-18",
     "title": "Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems"
    },
    "129772BR": {
@@ -8231,6 +8231,14 @@
     "posted_first": "2026-12-03",
     "posted_raw": "12/3/26",
     "title": "Internship Digital Transformation & AI"
+   },
+   "203151": {
+    "first_seen": "2026-12-18 01:33 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Woodcliff Lake, NJ, USA,",
+    "posted_first": "2026-12-18",
+    "posted_raw": "12/18/26",
+    "title": "Intern, Treasury Reporting - Spring 2027 - Summer 2027"
    },
    "203729": {
     "first_seen": "2026-12-17 19:37 UTC",
@@ -22703,10 +22711,10 @@
      "/job/Briggs-TX/Internship---Engine-Test---Summer-2027_JR100483"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Engine Test - Summer 2027"
    },
    "JR100484": {
@@ -22714,10 +22722,10 @@
      "/job/Briggs-TX/Internship---Test---Summer-2027_JR100484"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Test - Summer 2027"
    },
    "JR100485": {
@@ -22725,7 +22733,7 @@
      "/job/Vandenberg-CA/Internship---Launch-Site---Summer-2027_JR100485"
     ],
     "first_seen": "2026-12-07 18:48 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Vandenberg, CA",
     "posted_first": "2026-12-07",
     "posted_raw": "Posted 10 Days Ago",
@@ -22736,10 +22744,10 @@
      "/job/Cedar-Park-TX/Internship---Launch-Site-Development---Summer-2027_JR100486"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Launch Site Development - Summer 2027"
    },
    "JR100487": {
@@ -22747,10 +22755,10 @@
      "/job/Briggs-TX/Internship---Ground-Support-Equipment---Summer-2027_JR100487"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "2 Locations",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Ground Support Equipment - Summer 2027"
    },
    "JR100488": {
@@ -22769,9 +22777,9 @@
      "/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Software Engineering - Summer 2027"
    },
    "JR100492": {
@@ -22779,7 +22787,7 @@
      "/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492"
     ],
     "first_seen": "2026-12-07 18:48 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
     "posted_raw": "Posted 10 Days Ago",
@@ -22801,7 +22809,7 @@
      "/job/Briggs-TX/Internship---Systems-Engineering---Summer-2027_JR100494"
     ],
     "first_seen": "2026-12-07 20:40 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "2 Locations",
     "posted_first": "2026-12-07",
     "posted_raw": "Posted 10 Days Ago",
@@ -22812,10 +22820,10 @@
      "/job/Briggs-TX/Internship---Quality-Assurance---Summer-2027_JR100495"
     ],
     "first_seen": "2026-12-07 18:48 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Quality Assurance - Summer 2027"
    },
    "JR100496": {
@@ -22823,10 +22831,10 @@
      "/job/Briggs-TX/Internship---Materials---Processes---Summer-2027_JR100496"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Materials & Processes - Summer 2027"
    },
    "JR100497": {
@@ -22834,10 +22842,10 @@
      "/job/Briggs-TX/Internship---Manufacturing--Tooling-Design----Summer-2027_JR100497"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Manufacturing (Tooling Design) - Summer 2027"
    },
    "JR100498": {
@@ -22845,10 +22853,10 @@
      "/job/Briggs-TX/Internship---Manufacturing----Machine-Shop----Summer-2027_JR100498"
     ],
     "first_seen": "2026-12-07 18:48 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Manufacturing - (Machine Shop) - Summer 2027"
    },
    "JR100499": {
@@ -22856,10 +22864,10 @@
      "/job/Briggs-TX/Internship---Structures-Manufacturing--Composites----Summer-2027_JR100499"
     ],
     "first_seen": "2026-12-07 18:48 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Structures Manufacturing (Composites) - Summer 2027"
    },
    "JR100500": {
@@ -22867,7 +22875,7 @@
      "/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500"
     ],
     "first_seen": "2026-12-07 18:48 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Briggs, TX",
     "posted_first": "2026-12-07",
     "posted_raw": "Posted 10 Days Ago",
@@ -22878,10 +22886,10 @@
      "/job/Cedar-Park-TX/Internship---Electrical-Components-Manufacturing---Summer-2027_JR100501"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Electrical Components Manufacturing - Summer 2027"
    },
    "JR100503": {
@@ -22889,10 +22897,10 @@
      "/job/Cedar-Park-TX/Internship---Assembly--Integration----Test--Spacecraft----Summer-2027_JR100503"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Assembly, Integration, & Test (Spacecraft) - Summer 2027"
    },
    "JR100504": {
@@ -22900,10 +22908,10 @@
      "/job/Cedar-Park-TX/Internship---Mission-Operations--Spacecraft----Summer-2027_JR100504"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Mission Operations (Spacecraft) - Summer 2027"
    },
    "JR100505": {
@@ -22911,9 +22919,9 @@
      "/job/Cedar-Park-TX/Internship---Supply-Chain---Summer-2027_JR100505"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Supply Chain - Summer 2027"
    },
    "JR100506": {
@@ -22921,9 +22929,9 @@
      "/job/Cedar-Park-TX/Internship---Accounting---Summer-2027_JR100506"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Accounting - Summer 2027"
    },
    "JR100507": {
@@ -22931,10 +22939,10 @@
      "/job/Cedar-Park-TX/Internship---Mechanical-Engineering---Summer-2027_JR100507"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Mechanical Engineering - Summer 2027"
    },
    "JR100509": {
@@ -22942,9 +22950,9 @@
      "/job/Cedar-Park-TX/Internship---Human-Resources---Summer-2027_JR100509"
     ],
     "first_seen": "2026-12-07 18:11 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Cedar Park, TX",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Internship - Human Resources - Summer 2027"
    },
    "JR100534": {
@@ -30151,8 +30159,8 @@
     "last_seen": "2026-12-18",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
-    "redated_seen": "2026-12-17",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "redated_seen": "2026-12-18",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
    "12666": {
