@@ -1,7 +1,11 @@
 # Internship watch status
 
-Working: 290 of 571 companies (87 more waiting out a rate limit)
+Working: 290 of 571 companies (99 more waiting out a rate limit)
 
+
+## New this run
+
+- **PACCAR / Peterbilt / Kenworth**: [Summer 2027 - Advanced Manufacturing Engineer Intern 2](https://jobs.paccar.com/job/Kirkland-Summer-2027-Advanced-Manufacturing-Engineer-Intern-2-WA-98033/1467979933/) Kirkland, WA
 
 ## Aerospace, space & defense
 
@@ -236,7 +240,7 @@ Working: 290 of 571 companies (87 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Spirit AeroSystems | ❌ error |  |  | jibe failed (URLError: <urlopen error timed out>) / careers page: URLError |
-| General Dynamics Mission Systems | ❌ error |  |  | jibe failed (URLError: <urlopen error timed out>) / careers page: HTTPError |
+| General Dynamics Mission Systems | ❌ error |  |  | jibe failed (URLError: <urlopen error timed out>) / no job system found on careers page |
 | Viasat | ❌ error |  |  | jibe failed (URLError: <urlopen error timed out>) / careers page: URLError |
 
 ## Robotics & autonomous vehicles
@@ -260,356 +264,48 @@ Working: 290 of 571 companies (87 more waiting out a rate limit)
 | Schneider Electric | ❌ error |  |  | jibe failed (TimeoutError: The read operation timed out) / jibe failed (TimeoutError: The read operation timed out) / ca |
 | Johns Hopkins APL | ❌ error |  |  | jibe failed (URLError: <urlopen error timed out>) / no job system found on careers page |
 
-## Robotics & autonomous vehicles
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| Abbott | ✅ ok | workday | 0 | config |
-| YETI | ✅ ok | workday | 0 | config |
-
 ## Automotive, trucks & heavy equipment
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Daimler Truck | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| General Motors | ✅ ok | workday | 0 | config |
-| BorgWarner | ✅ ok | workday | 3 | config |
-
-## Industrial equipment & manufacturing
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| GE Appliances | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Airbus | ✅ ok | workday | 0 | config |
-| AeroVironment | ✅ ok | workday | 1 | cache |
-| Anduril | ✅ ok | greenhouse | 20 | config |
-| Archer Aviation | ✅ ok | greenhouse | 0 | config |
-| Astranis | ✅ ok | greenhouse | 19 | cache |
-| Astro Mechanica | ✅ ok | ashby | 5 | cache |
-| BAE Systems | ✅ ok | phenom | 14 | config |
-| Bell Flight | ✅ ok | taleo | 2 | config |
-| Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Boeing | ✅ ok | workday | 0 | config |
-| Bombardier | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / successfactors failed (URLError: <urlopen error timed out> |
-| Castelion | ✅ ok | html | 10 | config |
-| CesiumAstro | ✅ ok | lever | 10 | cache |
-| Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
-| Hermeus | ✅ ok | lever | 14 | cache |
-| Honeywell | ✅ ok | oracle | 16 | config |
-| Howmet Aerospace | ✅ ok | oracle | 15 | cache |
-| Impulse Space | ✅ ok | pinpoint | 6 | config |
-| L3Harris | ✅ ok | radancy | 0 | config |
-| Loft Orbital | ✅ ok | lever | 0 | config |
-| Relativity Space | ✅ ok | greenhouse | 0 | cache |
-| Rocket Lab | ✅ ok | greenhouse | 20 | cache |
-| Shield AI | ✅ ok | ashby | 15 | config |
-| Skydio | ✅ ok | ashby | 12 | cache |
-| SpaceX | ✅ ok | greenhouse | 8 | config |
-| Stoke Space | ✅ ok | greenhouse | 1 | config |
-| Stratolaunch | ✅ ok | greenhouse | 3 | cache |
-| Textron (Textron Aviation, Bell, university hiring) | ✅ ok | taleo | 5 | config |
-| Triumph Group | ✅ ok | successfactors | 0 | cache |
-| True Anomaly | ✅ ok | greenhouse | 0 | config |
-| United Launch Alliance | ✅ ok | successfactors | 1 | config |
-| Vast Space | ✅ ok | greenhouse | 2 | cache |
-| Zipline | ✅ ok | greenhouse | 3 | config |
-| Boom Supersonic | ✅ ok | rippling | 1 | config |
-| BETA Technologies | ✅ ok | greenhouse | 0 | cache |
-| Varda Space | ✅ ok | greenhouse | 9 | cache |
-| Apex Space | ✅ ok | ashby | 3 | cache |
-| K2 Space | ✅ ok | greenhouse | 0 | config |
-| Venus Aerospace | ✅ ok | lever | 0 | cache |
-| Ursa Major | ✅ ok | greenhouse | 1 | cache |
-| Reliable Robotics | ✅ ok | ashby | 12 | cache |
-| Dassault Falcon Jet | ❌ error |  |  | ukg failed (HTTPError: HTTP Error 403: Forbidden) / ukg failed (HTTPError: HTTP Error 403: Forbidden) / no job system fo |
-| Planet Labs | ✅ ok | greenhouse | 2 | cache |
-| Spire Global | ✅ ok | greenhouse | 0 | cache |
-| Muon Space | ✅ ok | greenhouse | 6 | cache |
-| Albedo | ✅ ok | greenhouse | 0 | cache |
-| Starfish Space | ✅ ok | ashby | 4 | cache |
-| Inversion Space | ✅ ok | greenhouse | 4 | cache |
-| Northwood Space | ✅ ok | ashby | 0 | cache |
-| Portal Space Systems | ✅ ok | greenhouse | 0 | cache |
-| Outpost Space | ✅ ok | ashby | 0 | cache |
-| Electra.aero | ✅ ok | greenhouse | 0 | cache |
-| Natilus | ✅ ok | workable | 0 | config |
-| Momentus | ✅ ok | greenhouse | 0 | cache |
-| Southwest Airlines | ✅ ok | phenom | 0 | cache |
-| United Airlines | ✅ ok | phenom | 0 | cache |
-| Amazon Project Kuiper | ✅ ok | amazon | 0 | config |
-| Amazon Prime Air | ✅ ok | amazon | 1 | config |
-| Terran Orbital | ✅ ok | greenhouse | 0 | cache |
-| Lunar Outpost | ✅ ok | bamboohr | 1 | cache |
-| Voyager Technologies | ✅ ok | greenhouse | 3 | cache |
-| Benchmark Space Systems | ✅ ok | breezy | 0 | config |
-| Astra | ✅ ok | rippling | 0 | config |
-| Skyryse | ✅ ok | greenhouse | 0 | cache |
-| Merlin Labs | ✅ ok | lever | 0 | cache |
-| Pyka | ✅ ok | lever | 1 | cache |
-| Elroy Air | ✅ ok | lever | 0 | cache |
-| Wing | ✅ ok | greenhouse | 1 | cache |
-| Saronic | ✅ ok | ashby | 3 | cache |
-| Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
-| Turion Space | ✅ ok | ashby | 0 | cache |
-| Atomos Space | ✅ ok | ashby | 0 | config |
-| Reflect Orbital | ✅ ok | ashby | 1 | cache |
-| AST SpaceMobile | ✅ ok | greenhouse | 0 | cache |
-| Capella Space | ✅ ok | greenhouse | 0 | cache |
-| BlackSky | ✅ ok | greenhouse | 0 | cache |
-| HawkEye 360 | ✅ ok | greenhouse | 0 | cache |
-| Astroscale US | ✅ ok | ashby | 0 | cache |
-| Gravitics | ✅ ok | greenhouse | 1 | cache |
-| Orbit Fab | ✅ ok | rippling | 0 | cache |
-| Interlune | ✅ ok | breezy | 0 | cache |
-| Karman Space & Defense | ✅ ok | greenhouse | 0 | cache |
-| Quantum Space | ✅ ok | greenhouse | 1 | cache |
-| Regent Craft | ✅ ok | ashby | 12 | cache |
-| Whisper Aero | ✅ ok | greenhouse | 0 | cache |
-| Heart Aerospace | ✅ ok | greenhouse | 0 | cache |
-| Astronics | ✅ ok | greenhouse | 1 | cache |
-| ATI | ✅ ok | phenom | 22 | cache |
-| Williams International | ✅ ok | ukg | 1 | cache |
-| ThinkOrbital | ✅ ok | ashby | 0 | cache |
-| Skyways | ✅ ok | lever | 0 | config |
-| Pivotal | ✅ ok | lever | 6 | config |
-| Rendezvous Robotics | ✅ ok | greenhouse | 4 | config |
-| General Galactic | ✅ ok | greenhouse | 1 | config |
-| Mach Industries | ✅ ok | greenhouse | 5 | config |
-| Cowboy Space (formerly Aetherflux) | ✅ ok | ashby | 1 | config |
-| Samara Aerospace | ✅ ok | greenhouse | 0 | config |
-| Antares | ✅ ok | ashby | 1 | config |
-
-## Robotics & autonomous vehicles
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| 1X | ✅ ok | ashby | 0 | cache |
-| ABB | ✅ ok | phenom | 8 | config |
-| Aeva | ✅ ok | lever | 0 | cache |
-| Agility Robotics | ✅ ok | greenhouse | 0 | config |
-| Amazon Robotics | ✅ ok | amazon | 7 | config |
-| Apptronik | ✅ ok | greenhouse | 0 | config |
-| Figure | ✅ ok | greenhouse | 4 | config |
-| Intuitive Surgical | ✅ ok | smartrecruiters | 3 | config |
-| Nuro | ✅ ok | greenhouse | 0 | cache |
-| Symbotic | ✅ ok | html | 0 | config |
-| Teradyne | ✅ ok | successfactors | 8 | config |
-| Dexterity | ✅ ok | lever | 0 | cache |
-| Path Robotics | ✅ ok | greenhouse | 1 | cache |
-| Locus Robotics | ✅ ok | greenhouse | 0 | cache |
-| Carbon Robotics | ✅ ok | ashby | 0 | cache |
-| Machina Labs | ✅ ok | ashby | 1 | cache |
-| Hadrian | ✅ ok | ashby | 1 | cache |
-| Neuralink | ✅ ok | greenhouse | 8 | cache |
-| Boston Scientific | ✅ ok | successfactors | 7 | cache |
-| Zimmer Biomet | ✅ ok | phenom | 2 | cache |
-| Gecko Robotics | ✅ ok | ashby | 1 | cache |
-| Formic | ✅ ok | greenhouse | 0 | cache |
-| Bright Machines | ✅ ok | lever | 1 | cache |
-| Dusty Robotics | ✅ ok | rippling | 0 | cache |
-| Serve Robotics | ✅ ok | ashby | 0 | cache |
-| Collaborative Robotics | ✅ ok | ashby | 6 | config |
-| Built Robotics | ✅ ok | ashby | 0 | cache |
-| TerraFirma Robotics | ✅ ok | ashby | 0 | config |
-| Dell Technologies | ✅ ok | oracle | 1 | config |
-| Texas Instruments | ✅ ok | oracle | 19 | config |
-| Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
-| Pickle Robot | ✅ ok | lever | 0 | cache |
-| Plus One Robotics | ✅ ok | bamboohr | 0 | config |
-| Outrider | ✅ ok | greenhouse | 0 | cache |
-| Applied Intuition | ✅ ok | ashby | 0 | cache |
-| Physical Intelligence | ✅ ok | ashby | 1 | cache |
-| Berkshire Grey | ✅ ok | bamboohr | 1 | config |
-| Exotec | ✅ ok | workable | 0 | config |
-| Brinc | ✅ ok | ashby | 0 | cache |
-| Flock Safety | ✅ ok | ashby | 0 | config |
-| Amazon Lab126 | ✅ ok | amazon | 0 | config |
-| Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
-| Peloton | ✅ ok | greenhouse | 0 | cache |
-| SharkNinja | ✅ ok | radancy | 2 | cache |
-| Oura | ✅ ok | greenhouse | 0 | cache |
-| Whoop | ✅ ok | ashby | 0 | cache |
-| Toyota Research Institute | ✅ ok | lever | 22 | config |
-| RAI Institute | ✅ ok | lever | 0 | cache |
-| Blue River Technology | ✅ ok | greenhouse | 0 | cache |
-| Bedrock Robotics | ✅ ok | ashby | 6 | cache |
-| Overland AI | ✅ ok | rippling | 0 | cache |
-| Field AI | ✅ ok | lever | 1 | cache |
-| Persona AI | ✅ ok | ashby | 0 | config |
-| The Bot Company | ✅ ok | ashby | 0 | cache |
-| Mytra | ✅ ok | rippling | 0 | cache |
-| Standard Bots | ✅ ok | ashby | 0 | cache |
-| Viam | ✅ ok | greenhouse | 0 | cache |
-| Nimble Robotics | ✅ ok | greenhouse | 0 | cache |
-| RightHand Robotics | ✅ ok | breezy | 0 | cache |
-| Agtonomy | ✅ ok | lever | 0 | cache |
-| Wayve | ✅ ok | ashby | 0 | cache |
-| Pronto | ✅ ok | greenhouse | 0 | cache |
-| Keyence | ✅ ok | successfactors | 0 | cache |
-| Charge Robotics | ✅ ok | ashby | 0 | config |
-| Sunday Robotics | ✅ ok | ashby | 2 | config |
-| Contoro Robotics | ✅ ok | ashby | 2 | config |
-| RoboForce | ✅ ok | greenhouse | 2 | config |
-| AMP Robotics | ✅ ok | greenhouse | 0 | config |
-| Simbe Robotics | ✅ ok | lever | 1 | config |
-| Rugged Robotics | ✅ ok | greenhouse | 2 | config |
-| Foundation Robotics | ✅ ok | rippling | 2 | config |
-| Matic Robots | ✅ ok | ashby | 4 | config |
-| Terranova | ✅ ok | ashby | 4 | config |
-| Waymo | ✅ ok | greenhouse | 0 | config |
-| Deft AI | ✅ ok | ashby | 2 | config |
+| Blue Origin | ✅ ok | workday | 0 | config |
+| Bombardier | ✅ ok | successfactors | 18 | config |
+| Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| AGCO | ✅ ok | successfactors | 3 | config |
-| BMW | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / successfactors failed (URLError: <urlopen error timed out> |
-| Bosch | ✅ ok | smartrecruiters | 13 | config |
-| CNH | ✅ ok | successfactors | 40 | config |
-| Ford | ✅ ok | radancy | 0 | config |
-| Honda | ✅ ok | phenom | 0 | cache |
-| John Deere | ✅ ok | successfactors | 1 | config |
-| Komatsu | ✅ ok | successfactors | 4 | config |
-| Lucid Motors | ✅ ok | greenhouse | 10 | config |
-| Oshkosh | ✅ ok | phenom | 29 | cache |
-| PACCAR / Peterbilt / Kenworth | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / successfactors failed (URLError: <urlopen error timed out> |
-| Toyota | ✅ ok | phenom | 0 | cache |
-| Volvo Group | ✅ ok | successfactors | 2 | config |
-| Zoox | ✅ ok | lever | 7 | cache |
-| Kodiak Robotics | ✅ ok | greenhouse | 0 | cache |
-| Scout Motors | ✅ ok | greenhouse | 1 | cache |
-| Divergent | ✅ ok | greenhouse | 2 | cache |
-| Harley-Davidson | ✅ ok | successfactors | 0 | config |
-| Stellantis | ✅ ok | cws | 3 | config |
-| Motional | ✅ ok | greenhouse | 0 | cache |
-| May Mobility | ✅ ok | greenhouse | 0 | cache |
-| Torc Robotics | ✅ ok | greenhouse | 0 | cache |
-| Stack AV | ✅ ok | greenhouse | 0 | cache |
-| Harbinger Motors | ✅ ok | greenhouse | 0 | cache |
-| Lear | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / no job system found on careers page |
-| ZF | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / careers page: URLError |
-| Dana | ✅ ok | successfactors | 7 | config |
-| American Axle | ✅ ok | radancy | 2 | cache |
-| Redwood Materials | ✅ ok | greenhouse | 1 | cache |
-| QuantumScape | ✅ ok | successfactors | 0 | cache |
-| Manitowoc | ✅ ok | oracle | 3 | cache |
-| Wabtec | ✅ ok | smartrecruiters | 4 | config |
-| Hyliion | ✅ ok | greenhouse | 0 | cache |
-| Volvo Cars | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / successfactors failed (URLError: <urlopen error timed out> |
-| Our Next Energy | ✅ ok | ukg | 0 | config |
-| Sila Nanotechnologies | ✅ ok | greenhouse | 0 | cache |
-| Solid Power | ✅ ok | greenhouse | 0 | cache |
-| Group14 | ✅ ok | greenhouse | 0 | cache |
-| ChargePoint | ✅ ok | greenhouse | 1 | cache |
-| Blue Bird | ✅ ok | ukg | 1 | config |
-| BRP | ✅ ok | phenom | 0 | cache |
-| Tenneco | ✅ ok | successfactors | 0 | cache |
-| Schaeffler | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / successfactors failed (URLError: <urlopen error timed out> |
-| Nexteer | ✅ ok | successfactors | 6 | cache |
-| Garrett Motion | ✅ ok | oracle | 0 | cache |
-| Timken | ✅ ok | successfactors | 0 | cache |
-| Gates | ✅ ok | successfactors | 0 | cache |
-| Waabi | ✅ ok | lever | 0 | cache |
-| Plus | ✅ ok | lever | 0 | cache |
-| Textron Specialized Vehicles | ✅ ok | taleo | 6 | config |
-| Jaguar Land Rover North America | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / careers page: URLError |
-| Faraday Future | ✅ ok | greenhouse | 0 | cache |
-| Marelli | ✅ ok | successfactors | 0 | cache |
-| Gentherm | ✅ ok | successfactors | 6 | cache |
-| Factorial Energy | ✅ ok | greenhouse | 0 | cache |
-| Amprius | ✅ ok | workable | 0 | cache |
-| New Flyer / NFI | ✅ ok | workable | 0 | cache |
-| Rivian and Volkswagen Group Technologies | ✅ ok | ashby | 2 | config |
-| ALSO | ✅ ok | ashby | 0 | config |
+| BMW | ✅ ok | successfactors | 29 | config |
+| PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 33 | config |
+| Lear | ✅ ok | successfactors | 0 | cache |
+| ZF | ✅ ok | successfactors | 10 | cache |
+| Volvo Cars | ✅ ok | successfactors | 0 | config |
+| Schaeffler | ✅ ok | successfactors | 11 | config |
+| Jaguar Land Rover North America | ✅ ok | successfactors | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| AMETEK | ✅ ok | successfactors | 15 | config |
-| Baker Hughes | ❌ error |  |  | phenom failed (ValueError: no Phenom job data on page) / no job system found on careers page |
-| Celestica | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / successfactors failed (URLError: <urlopen error timed out> |
-| Commonwealth Fusion Systems | ✅ ok | lever | 8 | cache |
-| Corning | ✅ ok | successfactors | 12 | config |
-| Eaton | ✅ ok | eightfold | 23 | config |
-| Emerson / National Instruments | ✅ ok | oracle | 5 | cache |
-| Fictiv | ✅ ok | greenhouse | 0 | config |
-| Formlabs | ✅ ok | greenhouse | 10 | cache |
-| Fortive | ✅ ok | oracle | 5 | cache |
-| Hubbell | ✅ ok | successfactors | 10 | config |
-| Infinitum | ✅ ok | greenhouse | 0 | cache |
-| ITW | ✅ ok | phenom | 23 | cache |
-| NOV | ✅ ok | oracle | 3 | cache |
-| Re:Build Manufacturing | ✅ ok | greenhouse | 1 | cache |
-| TE Connectivity | ✅ ok | successfactors | 9 | config |
-| TechnipFMC | ✅ ok | successfactors | 4 | config |
-| ExxonMobil | ✅ ok | successfactors | 3 | config |
-| Chevron | ✅ ok | radancy | 0 | cache |
-| Shell USA | ✅ ok | workday | 0 | config |
-| Phillips 66 | ✅ ok | successfactors | 2 | cache |
-| Halliburton | ✅ ok | radancy | 0 | cache |
-| Helion Energy | ✅ ok | ashby | 0 | cache |
-| TAE Technologies | ✅ ok | ashby | 0 | cache |
-| Form Energy | ✅ ok | ashby | 0 | cache |
-| Fervo Energy | ✅ ok | greenhouse | 0 | cache |
-| Kairos Power | ✅ ok | greenhouse | 5 | cache |
-| Radiant Industries | ✅ ok | ashby | 0 | cache |
-| Whirlpool | ✅ ok | eightfold | 4 | config |
-| Daikin Comfort Technologies | ✅ ok | ukg | 0 | config |
-| Mitsubishi Power Americas | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / no job system found on careers page |
-| Ingersoll Rand | ✅ ok | successfactors | 4 | config |
-| Pentair | ✅ ok | phenom | 1 | cache |
-| Chart Industries | ✅ ok | successfactors | 0 | cache |
-| First Solar | ✅ ok | oracle | 12 | cache |
-| Oklo | ✅ ok | greenhouse | 0 | cache |
-| TerraPower | ✅ ok | greenhouse | 5 | cache |
-| Westinghouse | ✅ ok | successfactors | 10 | cache |
-| BWX Technologies | ✅ ok | successfactors | 12 | cache |
-| Zap Energy | ✅ ok | rippling | 0 | config |
-| Pacific Fusion | ✅ ok | greenhouse | 6 | cache |
-| Antora Energy | ✅ ok | greenhouse | 0 | cache |
-| Oceaneering | ✅ ok | oracle | 9 | config |
-| Bechtel | ✅ ok | phenom | 0 | cache |
-| Oncor | ✅ ok | ukg | 2 | config |
-| CenterPoint Energy | ✅ ok | successfactors | 1 | cache |
-| NextEra Energy | ✅ ok | successfactors | 18 | cache |
-| NASA JPL | ✅ ok | phenom | 0 | cache |
-| MIT Lincoln Laboratory | ✅ ok | successfactors | 29 | cache |
-| Verkada | ✅ ok | greenhouse | 2 | config |
-| Span | ✅ ok | ashby | 0 | config |
-| Base Power | ✅ ok | ashby | 14 | config |
-| Freeform | ✅ ok | greenhouse | 12 | config |
-| General Matter | ✅ ok | greenhouse | 5 | config |
-| Walt Disney Imagineering | ✅ ok | html | 0 | config |
-| Valar Atomics | ✅ ok | greenhouse | 0 | config |
-
-## Semiconductor equipment
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| Applied Materials | ✅ ok | radancy | 0 | config |
-| Lam Research | ✅ ok | eightfold | 5 | config |
-| Lightmatter | ✅ ok | greenhouse | 13 | config |
-| Amazon Annapurna Labs | ✅ ok | amazon | 1 | config |
+| Baker Hughes | ✅ ok | phenom | 8 | cache |
+| Celestica | ✅ ok | successfactors | 2 | config |
+| Mitsubishi Power Americas | ✅ ok | successfactors | 1 | cache |
 
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Firefly Aerospace | ✅ ok | workday | 0 | config |
-| GE Aerospace | ✅ ok | workday | 0 | config |
+| Axiom Space | ✅ ok | workday | 0 | cache |
+| Crane Aerospace & Electronics | ✅ ok | workday | 0 | cache |
 | Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Wisk Aero | ✅ ok | workday | 0 | cache |
-| Lanteris Space Systems | ✅ ok | workday | 11 | config |
 | Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
 ## Automotive, trucks & heavy equipment
@@ -622,10 +318,8 @@ Working: 290 of 571 companies (87 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Sierra Nevada Corporation | ✅ ok | workday | 2 | cache |
 | Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Woodward | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -723,3 +417,338 @@ Working: 290 of 571 companies (87 more waiting out a rate limit)
 | Entegris | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | KLA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Onto Innovation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+
+## Aerospace, space & defense
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Anduril | ✅ ok | greenhouse | 20 | config |
+| Archer Aviation | ✅ ok | greenhouse | 0 | config |
+| Astranis | ✅ ok | greenhouse | 19 | cache |
+| Astro Mechanica | ✅ ok | ashby | 5 | cache |
+| BAE Systems | ✅ ok | phenom | 15 | config |
+| Bell Flight | ✅ ok | taleo | 2 | config |
+| Castelion | ✅ ok | html | 10 | config |
+| CesiumAstro | ✅ ok | lever | 10 | cache |
+| Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
+| Hermeus | ✅ ok | lever | 14 | cache |
+| Honeywell | ✅ ok | oracle | 16 | config |
+| Howmet Aerospace | ✅ ok | oracle | 15 | cache |
+| Impulse Space | ✅ ok | pinpoint | 6 | config |
+| L3Harris | ✅ ok | radancy | 0 | config |
+| Loft Orbital | ✅ ok | lever | 0 | config |
+| Relativity Space | ✅ ok | greenhouse | 0 | cache |
+| Rocket Lab | ✅ ok | greenhouse | 20 | cache |
+| Shield AI | ✅ ok | ashby | 15 | config |
+| Skydio | ✅ ok | ashby | 12 | cache |
+| SpaceX | ✅ ok | greenhouse | 8 | config |
+| Stoke Space | ✅ ok | greenhouse | 1 | config |
+| Stratolaunch | ✅ ok | greenhouse | 3 | cache |
+| Textron (Textron Aviation, Bell, university hiring) | ✅ ok | taleo | 5 | config |
+| Triumph Group | ✅ ok | successfactors | 0 | cache |
+| True Anomaly | ✅ ok | greenhouse | 0 | config |
+| United Launch Alliance | ✅ ok | successfactors | 1 | config |
+| Vast Space | ✅ ok | greenhouse | 2 | cache |
+| Zipline | ✅ ok | greenhouse | 3 | config |
+| Boom Supersonic | ✅ ok | rippling | 1 | config |
+| BETA Technologies | ✅ ok | greenhouse | 0 | cache |
+| Varda Space | ✅ ok | greenhouse | 9 | cache |
+| Apex Space | ✅ ok | ashby | 3 | cache |
+| K2 Space | ✅ ok | greenhouse | 0 | config |
+| Venus Aerospace | ✅ ok | lever | 0 | cache |
+| Ursa Major | ✅ ok | greenhouse | 1 | cache |
+| Reliable Robotics | ✅ ok | ashby | 12 | cache |
+| Planet Labs | ✅ ok | greenhouse | 2 | cache |
+| Spire Global | ✅ ok | greenhouse | 0 | cache |
+| Muon Space | ✅ ok | greenhouse | 6 | cache |
+| Albedo | ✅ ok | greenhouse | 0 | cache |
+| Starfish Space | ✅ ok | ashby | 4 | cache |
+| Inversion Space | ✅ ok | greenhouse | 4 | cache |
+| Northwood Space | ✅ ok | ashby | 0 | cache |
+| Portal Space Systems | ✅ ok | greenhouse | 0 | cache |
+| Outpost Space | ✅ ok | ashby | 0 | cache |
+| Electra.aero | ✅ ok | greenhouse | 0 | cache |
+| Natilus | ✅ ok | workable | 0 | config |
+| Momentus | ✅ ok | greenhouse | 0 | cache |
+| Southwest Airlines | ✅ ok | phenom | 0 | cache |
+| United Airlines | ✅ ok | phenom | 0 | cache |
+| Amazon Project Kuiper | ✅ ok | amazon | 0 | config |
+| Amazon Prime Air | ✅ ok | amazon | 1 | config |
+| Terran Orbital | ✅ ok | greenhouse | 0 | cache |
+| Lunar Outpost | ✅ ok | bamboohr | 1 | cache |
+| Voyager Technologies | ✅ ok | greenhouse | 3 | cache |
+| Benchmark Space Systems | ✅ ok | breezy | 0 | config |
+| Astra | ✅ ok | rippling | 0 | config |
+| Skyryse | ✅ ok | greenhouse | 0 | cache |
+| Merlin Labs | ✅ ok | lever | 0 | cache |
+| Pyka | ✅ ok | lever | 1 | cache |
+| Elroy Air | ✅ ok | lever | 0 | cache |
+| Wing | ✅ ok | greenhouse | 1 | cache |
+| Saronic | ✅ ok | ashby | 3 | cache |
+| Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
+| Turion Space | ✅ ok | ashby | 0 | cache |
+| Atomos Space | ✅ ok | ashby | 0 | config |
+| Reflect Orbital | ✅ ok | ashby | 1 | cache |
+| AST SpaceMobile | ✅ ok | greenhouse | 0 | cache |
+| Capella Space | ✅ ok | greenhouse | 0 | cache |
+| BlackSky | ✅ ok | greenhouse | 0 | cache |
+| HawkEye 360 | ✅ ok | greenhouse | 0 | cache |
+| Astroscale US | ✅ ok | ashby | 0 | cache |
+| Gravitics | ✅ ok | greenhouse | 1 | cache |
+| Orbit Fab | ✅ ok | rippling | 0 | cache |
+| Interlune | ✅ ok | breezy | 0 | cache |
+| Karman Space & Defense | ✅ ok | greenhouse | 0 | cache |
+| Quantum Space | ✅ ok | greenhouse | 1 | cache |
+| Regent Craft | ✅ ok | ashby | 12 | cache |
+| Whisper Aero | ✅ ok | greenhouse | 0 | cache |
+| Heart Aerospace | ✅ ok | greenhouse | 0 | cache |
+| Astronics | ✅ ok | greenhouse | 1 | cache |
+| ATI | ✅ ok | phenom | 22 | cache |
+| Williams International | ✅ ok | ukg | 1 | cache |
+| ThinkOrbital | ✅ ok | ashby | 0 | cache |
+| Skyways | ✅ ok | lever | 0 | config |
+| Pivotal | ✅ ok | lever | 6 | config |
+| Rendezvous Robotics | ✅ ok | greenhouse | 4 | config |
+| General Galactic | ✅ ok | greenhouse | 1 | config |
+| Mach Industries | ✅ ok | greenhouse | 5 | config |
+| Cowboy Space (formerly Aetherflux) | ✅ ok | ashby | 1 | config |
+| Samara Aerospace | ✅ ok | greenhouse | 0 | config |
+| Antares | ✅ ok | ashby | 1 | config |
+
+## Robotics & autonomous vehicles
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| 1X | ✅ ok | ashby | 0 | cache |
+| ABB | ✅ ok | phenom | 14 | config |
+| Aeva | ✅ ok | lever | 0 | cache |
+| Agility Robotics | ✅ ok | greenhouse | 0 | config |
+| Amazon Robotics | ✅ ok | amazon | 7 | config |
+| Apptronik | ✅ ok | greenhouse | 0 | config |
+| Figure | ✅ ok | greenhouse | 4 | config |
+| Intuitive Surgical | ✅ ok | smartrecruiters | 3 | config |
+| Nuro | ✅ ok | greenhouse | 0 | cache |
+| Symbotic | ✅ ok | html | 0 | config |
+| Teradyne | ✅ ok | successfactors | 8 | config |
+| Dexterity | ✅ ok | lever | 0 | cache |
+| Path Robotics | ✅ ok | greenhouse | 1 | cache |
+| Locus Robotics | ✅ ok | greenhouse | 0 | cache |
+| Carbon Robotics | ✅ ok | ashby | 0 | cache |
+| Machina Labs | ✅ ok | ashby | 1 | cache |
+| Hadrian | ✅ ok | ashby | 1 | cache |
+| Neuralink | ✅ ok | greenhouse | 8 | cache |
+| Boston Scientific | ✅ ok | successfactors | 7 | cache |
+| Zimmer Biomet | ✅ ok | phenom | 2 | cache |
+| Gecko Robotics | ✅ ok | ashby | 1 | cache |
+| Formic | ✅ ok | greenhouse | 0 | cache |
+| Bright Machines | ✅ ok | lever | 1 | cache |
+| Dusty Robotics | ✅ ok | rippling | 0 | cache |
+| Serve Robotics | ✅ ok | ashby | 0 | cache |
+| Collaborative Robotics | ✅ ok | ashby | 6 | config |
+| Built Robotics | ✅ ok | ashby | 0 | cache |
+| TerraFirma Robotics | ✅ ok | ashby | 0 | config |
+| Dell Technologies | ✅ ok | oracle | 1 | config |
+| Texas Instruments | ✅ ok | oracle | 18 | config |
+| Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
+| Pickle Robot | ✅ ok | lever | 0 | cache |
+| Plus One Robotics | ✅ ok | bamboohr | 0 | config |
+| Outrider | ✅ ok | greenhouse | 0 | cache |
+| Applied Intuition | ✅ ok | ashby | 0 | cache |
+| Physical Intelligence | ✅ ok | ashby | 1 | cache |
+| Berkshire Grey | ✅ ok | bamboohr | 1 | config |
+| Exotec | ✅ ok | workable | 0 | config |
+| Brinc | ✅ ok | ashby | 0 | cache |
+| Flock Safety | ✅ ok | ashby | 0 | config |
+| Abbott | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Amazon Lab126 | ✅ ok | amazon | 0 | config |
+| Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
+| Peloton | ✅ ok | greenhouse | 0 | cache |
+| SharkNinja | ✅ ok | radancy | 2 | cache |
+| Oura | ✅ ok | greenhouse | 0 | cache |
+| Whoop | ✅ ok | ashby | 0 | cache |
+| Toyota Research Institute | ✅ ok | lever | 22 | config |
+| RAI Institute | ✅ ok | lever | 0 | cache |
+| Blue River Technology | ✅ ok | greenhouse | 0 | cache |
+| Bedrock Robotics | ✅ ok | ashby | 6 | cache |
+| Overland AI | ✅ ok | rippling | 0 | cache |
+| Field AI | ✅ ok | lever | 1 | cache |
+| Persona AI | ✅ ok | ashby | 0 | config |
+| The Bot Company | ✅ ok | ashby | 0 | cache |
+| Mytra | ✅ ok | rippling | 0 | cache |
+| Standard Bots | ✅ ok | ashby | 0 | cache |
+| Viam | ✅ ok | greenhouse | 0 | cache |
+| Nimble Robotics | ✅ ok | greenhouse | 0 | cache |
+| RightHand Robotics | ✅ ok | breezy | 0 | cache |
+| Agtonomy | ✅ ok | lever | 0 | cache |
+| Wayve | ✅ ok | ashby | 0 | cache |
+| Pronto | ✅ ok | greenhouse | 0 | cache |
+| Keyence | ✅ ok | successfactors | 0 | cache |
+| Charge Robotics | ✅ ok | ashby | 0 | config |
+| Sunday Robotics | ✅ ok | ashby | 2 | config |
+| Contoro Robotics | ✅ ok | ashby | 2 | config |
+| RoboForce | ✅ ok | greenhouse | 2 | config |
+| AMP Robotics | ✅ ok | greenhouse | 0 | config |
+| Simbe Robotics | ✅ ok | lever | 1 | config |
+| Rugged Robotics | ✅ ok | greenhouse | 2 | config |
+| Foundation Robotics | ✅ ok | rippling | 2 | config |
+| Matic Robots | ✅ ok | ashby | 4 | config |
+| Terranova | ✅ ok | ashby | 4 | config |
+| Waymo | ✅ ok | greenhouse | 0 | config |
+| Deft AI | ✅ ok | ashby | 2 | config |
+
+## Automotive, trucks & heavy equipment
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| AGCO | ✅ ok | successfactors | 3 | config |
+| Bosch | ✅ ok | smartrecruiters | 13 | config |
+| CNH | ✅ ok | successfactors | 40 | config |
+| Ford | ✅ ok | radancy | 0 | config |
+| General Motors | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Honda | ✅ ok | phenom | 0 | cache |
+| John Deere | ✅ ok | successfactors | 1 | config |
+| Komatsu | ✅ ok | successfactors | 4 | config |
+| Lucid Motors | ✅ ok | greenhouse | 10 | config |
+| Oshkosh | ✅ ok | phenom | 29 | cache |
+| Toyota | ✅ ok | phenom | 0 | cache |
+| Volvo Group | ✅ ok | successfactors | 2 | config |
+| Zoox | ✅ ok | lever | 7 | cache |
+| Kodiak Robotics | ✅ ok | greenhouse | 0 | cache |
+| Scout Motors | ✅ ok | greenhouse | 1 | cache |
+| Divergent | ✅ ok | greenhouse | 2 | cache |
+| Harley-Davidson | ✅ ok | successfactors | 0 | config |
+| Stellantis | ✅ ok | cws | 3 | config |
+| Motional | ✅ ok | greenhouse | 0 | cache |
+| May Mobility | ✅ ok | greenhouse | 0 | cache |
+| Torc Robotics | ✅ ok | greenhouse | 0 | cache |
+| Stack AV | ✅ ok | greenhouse | 0 | cache |
+| Harbinger Motors | ✅ ok | greenhouse | 0 | cache |
+| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dana | ✅ ok | successfactors | 7 | config |
+| American Axle | ✅ ok | radancy | 2 | cache |
+| Redwood Materials | ✅ ok | greenhouse | 1 | cache |
+| QuantumScape | ✅ ok | successfactors | 0 | cache |
+| Manitowoc | ✅ ok | oracle | 3 | cache |
+| Wabtec | ✅ ok | smartrecruiters | 4 | config |
+| Hyliion | ✅ ok | greenhouse | 0 | cache |
+| Our Next Energy | ✅ ok | ukg | 0 | config |
+| Sila Nanotechnologies | ✅ ok | greenhouse | 0 | cache |
+| Solid Power | ✅ ok | greenhouse | 0 | cache |
+| Group14 | ✅ ok | greenhouse | 0 | cache |
+| ChargePoint | ✅ ok | greenhouse | 1 | cache |
+| Blue Bird | ✅ ok | ukg | 1 | config |
+| BRP | ✅ ok | phenom | 0 | cache |
+| Tenneco | ✅ ok | successfactors | 0 | cache |
+| Nexteer | ✅ ok | successfactors | 6 | cache |
+| Garrett Motion | ✅ ok | oracle | 0 | cache |
+| Timken | ✅ ok | successfactors | 0 | cache |
+| Gates | ✅ ok | successfactors | 0 | cache |
+| Waabi | ✅ ok | lever | 0 | cache |
+| Plus | ✅ ok | lever | 0 | cache |
+| Textron Specialized Vehicles | ✅ ok | taleo | 6 | config |
+| Faraday Future | ✅ ok | greenhouse | 0 | cache |
+| Marelli | ✅ ok | successfactors | 0 | cache |
+| Gentherm | ✅ ok | successfactors | 6 | cache |
+| Factorial Energy | ✅ ok | greenhouse | 0 | cache |
+| Amprius | ✅ ok | workable | 0 | cache |
+| New Flyer / NFI | ✅ ok | workable | 0 | cache |
+| Rivian and Volkswagen Group Technologies | ✅ ok | ashby | 2 | config |
+| ALSO | ✅ ok | ashby | 0 | config |
+
+## Industrial equipment & manufacturing
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| AMETEK | ✅ ok | successfactors | 15 | config |
+| Commonwealth Fusion Systems | ✅ ok | lever | 8 | cache |
+| Corning | ✅ ok | successfactors | 12 | config |
+| Eaton | ✅ ok | eightfold | 23 | config |
+| Emerson / National Instruments | ✅ ok | oracle | 5 | cache |
+| Fictiv | ✅ ok | greenhouse | 0 | config |
+| Formlabs | ✅ ok | greenhouse | 10 | cache |
+| Fortive | ✅ ok | oracle | 5 | cache |
+| Hubbell | ✅ ok | successfactors | 10 | config |
+| Infinitum | ✅ ok | greenhouse | 0 | cache |
+| ITW | ✅ ok | phenom | 25 | cache |
+| NOV | ✅ ok | oracle | 3 | cache |
+| Re:Build Manufacturing | ✅ ok | greenhouse | 1 | cache |
+| TE Connectivity | ✅ ok | successfactors | 9 | config |
+| TechnipFMC | ✅ ok | successfactors | 4 | config |
+| ExxonMobil | ✅ ok | successfactors | 3 | config |
+| Chevron | ✅ ok | radancy | 0 | cache |
+| Phillips 66 | ✅ ok | successfactors | 2 | cache |
+| Halliburton | ✅ ok | radancy | 0 | cache |
+| Helion Energy | ✅ ok | ashby | 0 | cache |
+| TAE Technologies | ✅ ok | ashby | 0 | cache |
+| Form Energy | ✅ ok | ashby | 0 | cache |
+| Fervo Energy | ✅ ok | greenhouse | 0 | cache |
+| Kairos Power | ✅ ok | greenhouse | 5 | cache |
+| Radiant Industries | ✅ ok | ashby | 0 | cache |
+| Whirlpool | ✅ ok | eightfold | 4 | config |
+| Daikin Comfort Technologies | ✅ ok | ukg | 0 | config |
+| Ingersoll Rand | ✅ ok | successfactors | 4 | config |
+| Pentair | ✅ ok | phenom | 1 | cache |
+| Chart Industries | ✅ ok | successfactors | 0 | cache |
+| First Solar | ✅ ok | oracle | 12 | cache |
+| Oklo | ✅ ok | greenhouse | 0 | cache |
+| TerraPower | ✅ ok | greenhouse | 5 | cache |
+| Westinghouse | ✅ ok | successfactors | 10 | cache |
+| BWX Technologies | ✅ ok | successfactors | 12 | cache |
+| Zap Energy | ✅ ok | rippling | 0 | config |
+| Pacific Fusion | ✅ ok | greenhouse | 6 | cache |
+| Antora Energy | ✅ ok | greenhouse | 0 | cache |
+| Oceaneering | ✅ ok | oracle | 9 | config |
+| Bechtel | ✅ ok | phenom | 0 | cache |
+| Oncor | ✅ ok | ukg | 2 | config |
+| CenterPoint Energy | ✅ ok | successfactors | 1 | cache |
+| NextEra Energy | ✅ ok | successfactors | 18 | cache |
+| NASA JPL | ✅ ok | phenom | 0 | cache |
+| MIT Lincoln Laboratory | ✅ ok | successfactors | 29 | cache |
+| Verkada | ✅ ok | greenhouse | 2 | config |
+| Span | ✅ ok | ashby | 0 | config |
+| Base Power | ✅ ok | ashby | 14 | config |
+| Freeform | ✅ ok | greenhouse | 12 | config |
+| General Matter | ✅ ok | greenhouse | 5 | config |
+| Walt Disney Imagineering | ✅ ok | html | 0 | config |
+| Valar Atomics | ✅ ok | greenhouse | 0 | config |
+
+## Semiconductor equipment
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| Applied Materials | ✅ ok | radancy | 0 | config |
+| Lam Research | ✅ ok | eightfold | 5 | config |
+| Lightmatter | ✅ ok | greenhouse | 13 | config |
+| Amazon Annapurna Labs | ✅ ok | amazon | 1 | config |
+
+## Aerospace, space & defense
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| Firefly Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Wisk Aero | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Lanteris Space Systems | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+
+## Industrial equipment & manufacturing
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+
+## Aerospace, space & defense
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Boeing | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+
+## Robotics & autonomous vehicles
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
