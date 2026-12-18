@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 386 of 571 companies (3 more waiting out a rate limit)
+Working: 389 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -421,7 +421,7 @@ Working: 386 of 571 companies (3 more waiting out a rate limit)
 | Neuralink | ✅ ok | greenhouse | 8 | cache |
 | Boston Scientific | ✅ ok | successfactors | 7 | cache |
 | Zimmer Biomet | ✅ ok | phenom | 2 | cache |
-| Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Globus Medical | ✅ ok | workday | 1 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Gecko Robotics | ✅ ok | ashby | 1 | cache |
 | Formic | ✅ ok | greenhouse | 0 | cache |
@@ -461,7 +461,7 @@ Working: 386 of 571 companies (3 more waiting out a rate limit)
 | Oura | ✅ ok | greenhouse | 0 | cache |
 | Whoop | ✅ ok | ashby | 0 | cache |
 | YETI | ✅ ok | workday | 0 | config |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 | Toyota Research Institute | ✅ ok | lever | 22 | config |
 | RAI Institute | ✅ ok | lever | 0 | cache |
 | Blue River Technology | ✅ ok | greenhouse | 0 | cache |
@@ -593,7 +593,7 @@ Working: 386 of 571 companies (3 more waiting out a rate limit)
 | Flowserve | ✅ ok | workday | 3 | cache |
 | Formlabs | ✅ ok | greenhouse | 11 | cache |
 | Fortive | ✅ ok | oracle | 5 | cache |
-| GE Vernova | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Vernova | ✅ ok | workday | 4 | config |
 | Hubbell | ✅ ok | successfactors | 12 | config |
 | Infinitum | ✅ ok | greenhouse | 0 | cache |
 | ITW | ✅ ok | phenom | 25 | cache |

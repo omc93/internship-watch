@@ -1855,9 +1855,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574024,
-  "last_ok": 1797587750,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797590372,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1313,
@@ -2019,9 +2019,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.829059,
-  "last_ok": 1797587750,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797590372,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1313,
@@ -2824,9 +2824,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573509,
-  "last_ok": 1797587750,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797590372,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1313,
