@@ -129,9 +129,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2598102,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587803,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1298,
@@ -569,9 +569,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319294,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587803,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -2036,9 +2036,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300772,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587803,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2991,9 +2991,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572515,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587803,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1322,
@@ -4350,9 +4350,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573483,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587803,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
