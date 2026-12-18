@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 384 of 571 companies (4 more waiting out a rate limit)
+Working: 385 of 571 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -633,7 +633,7 @@ Working: 384 of 571 companies (4 more waiting out a rate limit)
 | Terex | ✅ ok | workday | 1 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 2 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 0 | cache |
