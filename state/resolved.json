@@ -1178,9 +1178,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311887,
-  "last_ok": 1797596566,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797599404,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 1324,
