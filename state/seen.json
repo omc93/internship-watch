@@ -4997,6 +4997,40 @@
   },
   "seeded": true
  },
+ "Antares": {
+  "fp": [
+   3,
+   "ashby",
+   "antares"
+  ],
+  "ids": {
+   "08f923d7-9989-4e4e-8e45-81dbfb95e483": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Los Angeles",
+    "posted_first": "2026-12-16",
+    "posted_raw": "2026-12-17T01:02:27.961+00:00",
+    "title": "Systems Engineering Intern - Summer 2027"
+   },
+   "0ba5a72f-35b5-451e-b05a-8f96c9d3101e": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "DC",
+    "posted_first": "2026-10-30",
+    "posted_raw": "2026-10-31T00:25:30.553+00:00",
+    "title": "Government Affairs Intern"
+   },
+   "749bf6f3-b376-4a5c-84d6-949691d194f8": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Los Angeles",
+    "posted_first": "2026-12-03",
+    "posted_raw": "2026-12-04T00:36:52.602+00:00",
+    "title": "Nuclear Engineering Intern (MS/PhD) - Summer 2027"
+   }
+  },
+  "seeded": true
+ },
  "Antora Energy": {
   "fp": [
    3,
@@ -19344,6 +19378,32 @@
     "posted_first": "2026-09-02",
     "posted_raw": "2026-09-02T20:09:51.107Z",
     "title": "SUPPLY CHAIN COOP"
+   }
+  },
+  "seeded": true
+ },
+ "Deft AI": {
+  "fp": [
+   3,
+   "ashby",
+   "deft-ai"
+  ],
+  "ids": {
+   "0d16afe8-30a9-43df-90d5-ccba1cb97b69": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "San Francisco",
+    "posted_first": "2026-04-15",
+    "posted_raw": "2026-04-15T23:13:08.470+00:00",
+    "title": "Electrical Engineer Intern (Spring-Summer 2026)"
+   },
+   "1bef1405-cd24-4da7-b1e7-0ca02e8f5eb2": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "San Francisco",
+    "posted_first": "2026-04-15",
+    "posted_raw": "2026-04-15T23:11:23.880+00:00",
+    "title": "Mechanical Engineer Intern (Spring-Summer 2026)"
    }
   },
   "seeded": true
@@ -55787,6 +55847,15 @@
   "ids": {},
   "seeded": false
  },
+ "Samara Aerospace": {
+  "fp": [
+   3,
+   "greenhouse",
+   "samaraaerospace"
+  ],
+  "ids": {},
+  "seeded": true
+ },
  "Samsung (US)": {
   "fp": [
    3,
@@ -66610,6 +66679,15 @@
   },
   "seeded": true
  },
+ "Valar Atomics": {
+  "fp": [
+   3,
+   "greenhouse",
+   "valaratomics"
+  ],
+  "ids": {},
+  "seeded": true
+ },
  "Valeo": {
   "fp": [
    3,
@@ -68404,6 +68482,394 @@
     "first_seen": "2026-12-17 03:07 UTC",
     "last_seen": "2026-12-18",
     "title": "Intern-Antipiracy"
+   }
+  },
+  "seeded": true
+ },
+ "Waymo": {
+  "fp": [
+   3,
+   "greenhouse",
+   "waymo"
+  ],
+  "ids": {
+   "8165014": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "San Francisco, California, United States",
+    "posted_first": "2026-09-01",
+    "posted_raw": "2026-09-01T12:19:08-04:00",
+    "title": "2027 Summer Intern, MBA, Operations Planning",
+    "updated_raw": "2026-12-07T14:48:05-05:00"
+   },
+   "8197014": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "San Francisco, California, United States",
+    "posted_first": "2026-09-14",
+    "posted_raw": "2026-09-14T18:08:49-04:00",
+    "title": "2027 Summer Intern, MBA, Strategic Finance",
+    "updated_raw": "2026-12-07T14:48:05-05:00"
+   },
+   "8197899": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-09-14",
+    "posted_raw": "2026-09-14T15:03:20-04:00",
+    "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+    "updated_raw": "2026-12-07T14:48:05-05:00"
+   },
+   "8198582": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Los Angeles, California, United States",
+    "posted_first": "2026-09-15",
+    "posted_raw": "2026-09-15T14:51:38-04:00",
+    "title": "2027 Summer Intern, MBA, Salesforce Product Owner",
+    "updated_raw": "2026-12-07T14:48:05-05:00"
+   },
+   "8210138": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California",
+    "posted_first": "2026-09-17",
+    "posted_raw": "2026-09-17T14:43:59-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Conflict Behavior",
+    "updated_raw": "2026-12-07T14:48:05-05:00"
+   },
+   "8221851": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California, USA",
+    "posted_first": "2026-09-21",
+    "posted_raw": "2026-09-21T17:40:43-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
+    "updated_raw": "2026-12-07T14:48:05-05:00"
+   },
+   "8221956": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA; San Francisco, CA, USA",
+    "posted_first": "2026-09-22",
+    "posted_raw": "2026-09-22T18:02:12-04:00",
+    "title": "2027 Summer Intern, PhD, Data Science",
+    "updated_raw": "2026-12-07T14:48:05-05:00"
+   },
+   "8227640": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-09-24",
+    "posted_raw": "2026-09-24T13:31:20-04:00",
+    "title": "2027 Summer Intern, PhD, Research Scientist, Foundation Models",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8233746": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-09-25",
+    "posted_raw": "2026-09-25T17:01:50-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8234161": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-09-25",
+    "posted_raw": "2026-09-25T17:55:21-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8237997": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-09-28",
+    "posted_raw": "2026-09-28T17:05:14-04:00",
+    "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8240198": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-09-30",
+    "posted_raw": "2026-09-30T14:03:17-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8243556": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-01",
+    "posted_raw": "2026-10-01T11:38:02-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8243732": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-02",
+    "posted_raw": "2026-10-02T15:28:49-04:00",
+    "title": "2027 Summer Intern, PhD, Research, World Action Model",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8244128": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California, USA",
+    "posted_first": "2026-10-15",
+    "posted_raw": "2026-10-15T12:20:24-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Semantics",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8257006": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA; San Francisco, CA, USA",
+    "posted_first": "2026-10-09",
+    "posted_raw": "2026-10-09T19:25:21-04:00",
+    "title": "2027 Summer Intern, PhD, Research, Post Training",
+    "updated_raw": "2026-12-08T10:51:37-05:00"
+   },
+   "8257205": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-05",
+    "posted_raw": "2026-10-05T15:44:22-04:00",
+    "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8257801": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-06",
+    "posted_raw": "2026-10-07T00:37:15-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Research, Perception Foundation Models",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8262154": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-08",
+    "posted_raw": "2026-10-08T14:41:58-04:00",
+    "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8265173": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-08",
+    "posted_raw": "2026-10-08T15:53:38-04:00",
+    "title": "2027 Summer Intern, PhD, Research, World Modeling Evaluation",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8279620": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-13",
+    "posted_raw": "2026-10-13T17:16:06-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
+    "updated_raw": "2026-12-07T14:48:06-05:00"
+   },
+   "8283558": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California, United States",
+    "posted_first": "2026-10-19",
+    "posted_raw": "2026-10-19T16:24:47-04:00",
+    "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
+    "updated_raw": "2026-12-10T16:58:19-05:00"
+   },
+   "8287385": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-23",
+    "posted_raw": "2026-10-23T15:55:17-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
+    "updated_raw": "2026-12-07T14:48:07-05:00"
+   },
+   "8289816": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA; San Francisco, CA, USA",
+    "posted_first": "2026-10-19",
+    "posted_raw": "2026-10-19T11:56:12-04:00",
+    "title": "2027 Summer Intern, PhD, Research, Behavior Post-training",
+    "updated_raw": "2026-12-07T14:48:07-05:00"
+   },
+   "8292367": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-19",
+    "posted_raw": "2026-10-19T11:58:23-04:00",
+    "title": "2027 Summer Intern, PhD, Research Scientist, Visual Reasoning",
+    "updated_raw": "2026-12-07T14:48:07-05:00"
+   },
+   "8301854": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-19",
+    "posted_raw": "2026-10-19T16:34:41-04:00",
+    "title": "2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning",
+    "updated_raw": "2026-12-07T14:48:07-05:00"
+   },
+   "8304574": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "San Francisco, CA, USA",
+    "posted_first": "2026-10-23",
+    "posted_raw": "2026-10-23T20:36:01-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+    "updated_raw": "2026-12-07T14:48:07-05:00"
+   },
+   "8306779": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-22",
+    "posted_raw": "2026-10-22T16:34:46-04:00",
+    "title": "2027 Summer Intern, PhD, Research, RSI for Autonomous Driving",
+    "updated_raw": "2026-12-07T14:48:07-05:00"
+   },
+   "8306841": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-22",
+    "posted_raw": "2026-10-22T16:30:33-04:00",
+    "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
+    "updated_raw": "2026-12-07T14:48:07-05:00"
+   },
+   "8306867": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-22",
+    "posted_raw": "2026-10-22T16:33:13-04:00",
+    "title": "2027 Summer Intern, PhD, Research, Multimodal Foundation Models",
+    "updated_raw": "2026-12-07T14:48:07-05:00"
+   },
+   "8319171": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-27",
+    "posted_raw": "2026-10-27T12:19:18-04:00",
+    "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer",
+    "updated_raw": "2026-12-17T13:45:25-05:00"
+   },
+   "8337719": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-10-30",
+    "posted_raw": "2026-10-30T16:19:59-04:00",
+    "title": "2027 Summer Intern, PhD, Research Scientist",
+    "updated_raw": "2026-12-17T13:46:32-05:00"
+   },
+   "8350832": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "San Francisco, California, USA",
+    "posted_first": "2026-11-06",
+    "posted_raw": "2026-11-06T09:21:23-05:00",
+    "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
+    "updated_raw": "2026-12-07T14:48:08-05:00"
+   },
+   "8351210": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California, United States",
+    "posted_first": "2026-11-06",
+    "posted_raw": "2026-11-06T15:59:41-05:00",
+    "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
+    "updated_raw": "2026-12-07T14:48:08-05:00"
+   },
+   "8358262": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California, United States",
+    "posted_first": "2026-11-06",
+    "posted_raw": "2026-11-06T15:50:56-05:00",
+    "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
+    "updated_raw": "2026-12-17T14:09:23-05:00"
+   },
+   "8414710": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California, United States",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30T12:57:27-05:00",
+    "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
+    "updated_raw": "2026-12-07T14:48:09-05:00"
+   },
+   "8415223": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California, USA",
+    "posted_first": "2026-11-25",
+    "posted_raw": "2026-11-25T12:25:05-05:00",
+    "title": "2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation",
+    "updated_raw": "2026-12-07T14:48:09-05:00"
+   },
+   "8418200": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-11-30",
+    "posted_raw": "2026-11-30T13:04:33-05:00",
+    "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
+    "updated_raw": "2026-12-07T14:48:09-05:00"
+   },
+   "8458009": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California",
+    "posted_first": "2026-12-07",
+    "posted_raw": "2026-12-07T14:47:50-05:00",
+    "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+    "updated_raw": "2026-12-11T10:12:22-05:00"
+   },
+   "8464008": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California",
+    "posted_first": "2026-12-08",
+    "posted_raw": "2026-12-08T15:02:42-05:00",
+    "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+    "updated_raw": "2026-12-11T10:11:26-05:00"
+   },
+   "8465430": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, California, United States",
+    "posted_first": "2026-12-09",
+    "posted_raw": "2026-12-09T14:38:30-05:00",
+    "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+    "updated_raw": "2026-12-09T14:38:30-05:00"
+   },
+   "8471060": {
+    "first_seen": "2026-12-18 05:04 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Mountain View, CA, USA",
+    "posted_first": "2026-12-10",
+    "posted_raw": "2026-12-10T17:06:38-05:00",
+    "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
+    "updated_raw": "2026-12-10T17:06:38-05:00"
    }
   },
   "seeded": true
