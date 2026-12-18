@@ -2084,9 +2084,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2620919,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568976,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1310,
@@ -4106,9 +4106,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311856,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568976,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4140,9 +4140,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828374,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568976,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -4151,9 +4151,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828399,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568976,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4469,9 +4469,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572482,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568976,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1310,
@@ -4931,9 +4931,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8284929,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568976,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -5238,9 +5238,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828401,
-  "last_ok": 1797566295,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797568976,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1303,
