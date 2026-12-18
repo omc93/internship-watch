@@ -4499,7 +4499,7 @@
    },
    "https://careers.dauch.com/en/job/three-rivers/production-college-co-op/44944/104349150016": {
     "first_seen": "2026-12-08 18:15 UTC",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-18",
     "title": "Production College Co-Op"
    }
   },
@@ -18424,6 +18424,12 @@
     "first_seen": "2026-12-18 18:16 UTC",
     "last_seen": "2026-12-18",
     "title": "Software Engineering Intern - Summer 2027"
+   },
+   "1460003200": {
+    "first_seen": "2026-12-18 18:46 UTC",
+    "last_seen": "2026-12-18",
+    "posted_first": "2026-12-18",
+    "title": "Mechanical Testing Intern - Materials and Mechanics - Summer 2027"
    }
   },
   "seeded": true
@@ -33176,7 +33182,7 @@
     "last_seen": "2026-12-18",
     "loc": "US, Arizona, Phoenix",
     "posted_first": "2026-12-15",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Facilities Services Undergraduate Intern"
    },
    "JR0290233": {
@@ -39004,6 +39010,15 @@
     "title": "AME Intern - Tech Developmnent",
     "updated_raw": "2026-12-18T12:43:09-05:00"
    },
+   "5290820007": {
+    "first_seen": "2026-12-18 18:46 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Phoenix, AZ",
+    "posted_first": "2026-12-18",
+    "posted_raw": "2026-12-18T13:00:00-05:00",
+    "title": "AME Intern - Vehicle ExT",
+    "updated_raw": "2026-12-18T13:00:00-05:00"
+   },
    "5290822007": {
     "first_seen": "2026-12-18 16:58 UTC",
     "last_seen": "2026-12-18",
@@ -41754,6 +41769,16 @@
     "posted_raw": "Posted Today",
     "title": "Intern - Micron Legal"
    },
+   "JR120703": {
+    "aliases": [
+     "/job/San-Jose-CA/Intern---SSD-Firmware_JR120703"
+    ],
+    "first_seen": "2026-12-18 18:46 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "San Jose, CA",
+    "posted_raw": "Posted Today",
+    "title": "Intern - SSD Firmware"
+   },
    "JR121170": {
     "aliases": [
      "/job/Boise-ID---Main-Site/Intern---Product-Applications-Engineer_JR121170"
@@ -42398,6 +42423,17 @@
     "posted_raw": "Posted 4 Days Ago",
     "title": "Intern, Design Engineering"
    },
+   "R-26-21961": {
+    "aliases": [
+     "/job/Buffalo-NY/Intern--Product-Engineering_R-26-21961"
+    ],
+    "first_seen": "2026-12-18 18:46 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Buffalo, NY",
+    "posted_first": "2026-12-18",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Product Engineering"
+   },
    "R-26-21965": {
     "aliases": [
      "/job/Buffalo-NY/Intern--Manufacturing-Industrial_R-26-21965"
@@ -42493,6 +42529,16 @@
     "posted_first": "2026-12-17",
     "posted_raw": "Posted Yesterday",
     "title": "Intern, Development & Additive Manufacturing - FastWorks"
+   },
+   "R-26-22181": {
+    "aliases": [
+     "/job/Buffalo-NY/Intern--EHS_R-26-22181"
+    ],
+    "first_seen": "2026-12-18 18:46 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Buffalo, NY",
+    "posted_raw": "Posted Today",
+    "title": "Intern, EHS"
    }
   },
   "seeded": true
@@ -64415,7 +64461,7 @@
      "/job/Bloomington-MN/Mechatronics-Engineering-Co-Op_JR17153"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechatronics Engineering Co-Op"
@@ -64455,7 +64501,7 @@
      "/job/Bloomington-MN/Spatial-Data-R-D-Intern---The-Toro-Company_JR17187"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Spatial Data R&D Intern - The Toro Company"
@@ -64465,7 +64511,7 @@
      "/job/Iron-Mountain-MI/EHS-Intern---BOSS-Snowplow_JR17203"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Iron Mountain, MI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "EHS Intern - BOSS Snowplow"
@@ -64475,7 +64521,7 @@
      "/job/Perry-OK/Video-and-Interactive-Training-Production-Intern---Ditch-Witch_JR17214"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Perry, OK",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Video and Interactive Training Production Intern - Ditch Witch"
@@ -64546,7 +64592,7 @@
      "/job/Tomah-WI/Operations-Management-Intern---The-Toro-Company_JR17598"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Tomah, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Operations Management Intern - The Toro Company"
@@ -64576,7 +64622,7 @@
      "/job/Lake-Mills-WI/Manufacturing-Engineering-Intern---HammerHead_JR17635"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Lake Mills, WI",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineering Intern - HammerHead"
@@ -64597,7 +64643,7 @@
      "/job/Bloomington-MN/Social-Community-Intern---The-Toro-Company_JR17639"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Social Community Intern - The Toro Company"
@@ -64607,7 +64653,7 @@
      "/job/Bloomington-MN/Marketing-Intern--Mass-Retail---The-Toro-Company_JR17701"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Marketing Intern, Mass Retail - The Toro Company"
@@ -64627,7 +64673,7 @@
      "/job/Bloomington-MN/Information-Technology-Unified-Communications-Intern---The-Toro-Company_JR17713"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Information Technology Unified Communications Intern - The Toro Company"
@@ -64637,7 +64683,7 @@
      "/job/Bloomington-MN/Parts-Business-Operations---Marketing-Intern---The-Toro-Company_JR17726"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Parts Business Operations & Marketing Intern - The Toro Company"
@@ -64647,9 +64693,9 @@
      "/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "CX and Customer Lifetime Value - Operations Analyst Intern - The Toro Company"
    },
    "JR17845": {
@@ -64657,7 +64703,7 @@
      "/job/Bloomington-MN/Advanced-Manufacturing-Engineering-Intern---The-Toro-Company_JR17845"
     ],
     "first_seen": "2026-12-02 18:14 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Advanced Manufacturing Engineering Intern - The Toro Company"
@@ -64667,9 +64713,9 @@
      "/job/Bloomington-MN/Community-Impact-Intern---The-Toro-Company_JR17931"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 23 Days Ago",
+    "posted_raw": "Posted 24 Days Ago",
     "title": "Community Impact Intern - The Toro Company"
    },
    "JR17932": {
@@ -64677,9 +64723,9 @@
      "/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 24 Days Ago",
+    "posted_raw": "Posted 25 Days Ago",
     "title": "Data Science Intern - The Toro Company"
    },
    "JR18000": {
@@ -64687,9 +64733,9 @@
      "/job/Perry-OK/Environment--Health--and-Safety--EHS--Intern---Ditch-Witch_JR18000"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Perry, OK",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Environment, Health, and Safety (EHS) Intern - Ditch Witch"
    },
    "JR18010": {
@@ -64697,9 +64743,9 @@
      "/job/Bloomington-MN/Automation-Engineering-Intern---The-Toro-Company_JR18010"
     ],
     "first_seen": "2026-12-02 00:01 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 17 Days Ago",
     "title": "Automation Engineering Intern - The Toro Company"
    },
    "JR18051": {
