@@ -26533,7 +26533,7 @@
     "first_seen": "2026-12-15 16:23 UTC",
     "last_seen": "2026-12-18",
     "loc": "Schenectady",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Product Management Leadership Program - Summer Internship"
    },
    "R5061946": {
@@ -26713,8 +26713,9 @@
      "/job/Waukesha-WI---USA/Industrial-Design-Intern_JR15337"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-11-13",
-    "posted_raw": "Posted 30+ Days Ago",
+    "last_seen": "2026-12-18",
+    "loc": "Waukesha, WI - USA",
+    "posted_raw": "Posted Today",
     "title": "Industrial Design Intern"
    },
    "JR16255": {
@@ -35687,9 +35688,9 @@
      "/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196"
     ],
     "first_seen": "2026-12-10 15:34 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-18",
     "loc": "Glendale-Wisconsin-United States of America",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Software Engineering Intern"
    },
    "WD30287314": {
@@ -35701,6 +35702,16 @@
     "loc": "New Freedom-Pennsylvania-United States of America",
     "posted_raw": "Posted 3 Days Ago",
     "title": "Air Cooled Chiller Engineering Intern"
+   },
+   "WD30287524": {
+    "aliases": [
+     "/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1"
+    ],
+    "first_seen": "2026-12-18 14:49 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Linthicum-Maryland-United States of America",
+    "posted_raw": "Posted Today",
+    "title": "BEST Sales Intern - Security Systems"
    },
    "WD30287752": {
     "aliases": [
