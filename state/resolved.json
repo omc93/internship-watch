@@ -3005,9 +3005,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828366,
-  "last_ok": 1797560459,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797561853,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
