@@ -422,9 +422,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573668,
-  "last_ok": 1797551263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797554135,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -1401,9 +1401,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573037,
-  "last_ok": 1797551263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797554135,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1296,
@@ -1447,9 +1447,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1797551263,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1797554135,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [
@@ -1675,9 +1675,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8304696,
-  "last_ok": 1797551263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797554135,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 1296,
@@ -2517,9 +2517,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290653,
-  "last_ok": 1797551263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797554135,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -4375,9 +4375,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574083,
-  "last_ok": 1797551263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797554135,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -5277,9 +5277,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.55734,
-  "last_ok": 1797551263,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797554135,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1296,
