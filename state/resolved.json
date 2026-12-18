@@ -751,9 +751,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317533,
-  "last_ok": 1797579780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797581859,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -995,9 +995,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8289523,
-  "last_ok": 1797579780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797581859,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1449,9 +1449,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290617,
-  "last_ok": 1797577624,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797581859,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1295,
@@ -1540,9 +1540,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319235,
-  "last_ok": 1797577625,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797581859,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 1295,
@@ -2036,9 +2036,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300772,
-  "last_ok": 1797579780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797581859,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -3957,9 +3957,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797573853,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797581859,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1295,
@@ -4350,9 +4350,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573483,
-  "last_ok": 1797577625,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797581859,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4499,9 +4499,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572482,
-  "last_ok": 1797579126,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797581859,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1316,
