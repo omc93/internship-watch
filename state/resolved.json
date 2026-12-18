@@ -1254,9 +1254,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290467,
-  "last_ok": 1797599389,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797601629,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1328,
@@ -2581,9 +2581,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.257857,
-  "last_ok": 1797599389,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797601629,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 1328,

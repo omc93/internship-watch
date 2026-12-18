@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 382 of 571 companies (6 more waiting out a rate limit)
+Working: 384 of 571 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -669,7 +669,7 @@ Working: 382 of 571 companies (6 more waiting out a rate limit)
 | Rolls-Royce | ✅ ok | workday | 0 | config |
 | Natilus | ✅ ok | workable | 0 | config |
 | Leidos | ✅ ok | workday | 0 | config |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
@@ -706,7 +706,7 @@ Working: 382 of 571 companies (6 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Entegris | ✅ ok | workday | 0 | config |
-| KLA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KLA | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 
