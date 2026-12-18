@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 384 of 571 companies (5 more waiting out a rate limit)
+Working: 387 of 571 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -284,7 +284,7 @@ Working: 384 of 571 companies (5 more waiting out a rate limit)
 | Caterpillar | ✅ ok | workday | 0 | config |
 | Stellantis | ✅ ok | cws | 3 | config |
 | BorgWarner | ✅ ok | workday | 2 | config |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
@@ -628,7 +628,7 @@ Working: 384 of 571 companies (5 more waiting out a rate limit)
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | GE Aerospace | ✅ ok | workday | 2 | config |
 | Moog | ✅ ok | workday | 4 | cache |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Northrop Grumman | ✅ ok | workday | 2 | config |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 2 | cache |
 | Sierra Space | ✅ ok | workday | 6 | config |
@@ -662,7 +662,7 @@ Working: 384 of 571 companies (5 more waiting out a rate limit)
 | Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
 | Logitech | ✅ ok | workday | 0 | cache |
-| Cognex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 1 | cache |
 
 ## Automotive, trucks & heavy equipment

@@ -1145,9 +1145,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8295605,
-  "last_ok": 1797611946,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797613916,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -3298,9 +3298,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.828371,
-  "last_ok": 1797611946,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797613916,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -4960,9 +4960,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797609364,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797613916,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
