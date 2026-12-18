@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283868,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587867,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1298,
@@ -751,9 +751,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317533,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587867,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -867,9 +867,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797069825.5687542,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587867,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1271,9 +1271,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283687,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587867,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1410,9 +1410,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831401,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587867,
+  "note": "config",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
@@ -3177,9 +3177,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283768,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587867,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1312,
@@ -4971,9 +4971,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8284929,
-  "last_ok": 1797585641,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587867,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -5031,9 +5031,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573945,
-  "last_ok": 1797585490,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797587867,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
