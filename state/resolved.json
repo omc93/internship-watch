@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797581677,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797583539,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283892,
-  "last_ok": 1797581677,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797583539,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1296,
@@ -2104,9 +2104,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2620919,
-  "last_ok": 1797581677,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797583539,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1317,
@@ -2723,9 +2723,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797491547.5462213,
-  "last_ok": 1797581677,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797583539,
+  "note": "config",
+  "status": "ok"
  },
  "Lear": {
   "ats": [
@@ -3957,9 +3957,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283634,
-  "last_ok": 1797581859,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797583539,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1296,
@@ -4136,9 +4136,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311856,
-  "last_ok": 1797581677,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797583539,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4783,9 +4783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283796,
-  "last_ok": 1797581677,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797583539,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
