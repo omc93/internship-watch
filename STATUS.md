@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 373 of 566 companies (10 more waiting out a rate limit)
+Working: 376 of 566 companies (7 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -264,7 +264,7 @@ Working: 373 of 566 companies (10 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Sierra Space | ✅ ok | workday | 6 | config |
 
 ## Robotics & autonomous vehicles
@@ -624,7 +624,7 @@ Working: 373 of 566 companies (10 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 2 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Axiom Space | ✅ ok | workday | 0 | cache |
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -710,7 +710,7 @@ Working: 373 of 566 companies (10 more waiting out a rate limit)
 | X-energy | ✅ ok | workday | 3 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
 | Carrier | ✅ ok | workday | 0 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 3 | config |
 | Intel | ✅ ok | workday | 3 | config |
