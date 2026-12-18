@@ -25637,8 +25637,9 @@
      "/job/Parsippany/Supply-Chain-Intern_R5050338"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-16",
-    "posted_raw": "Posted 5 Days Ago",
+    "last_seen": "2026-12-18",
+    "loc": "Parsippany",
+    "posted_raw": "Posted Today",
     "title": "Supply Chain Intern"
    },
    "R5050417": {
@@ -25646,8 +25647,9 @@
      "/job/Findlay-Township/PCS-Application-Engineering-Co-Op-Intern---Summer-2027_R5050417-2"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-13",
-    "posted_raw": "Posted 9 Days Ago",
+    "last_seen": "2026-12-18",
+    "loc": "Findlay Township",
+    "posted_raw": "Posted Today",
     "title": "PCS Application Engineering Co-Op/Intern - Summer 2027"
    },
    "R5050450": {
@@ -25829,8 +25831,9 @@
      "/job/Findlay-Township/Spring-Co-Op-Intern_R5052922-2"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-11-13",
-    "posted_raw": "Posted 10 Days Ago",
+    "last_seen": "2026-12-18",
+    "loc": "Findlay Township",
+    "posted_raw": "Posted Today",
     "title": "Power Conversion and Storage Solutions Spring Co-Op/Intern 2027 Jan-May"
    },
    "R5053037": {
@@ -27111,6 +27114,16 @@
     "posted_raw": "Posted 4 Days Ago",
     "title": "2027 Summer Operations Training & Development Intern",
     "updated_seen": "2026-12-14"
+   },
+   "JR19431": {
+    "aliases": [
+     "/job/Waukesha-WI---USA/Operations-Strategy---Transformation-Intern_JR19431"
+    ],
+    "first_seen": "2026-12-18 22:36 UTC",
+    "last_seen": "2026-12-18",
+    "loc": "Waukesha, WI - USA",
+    "posted_raw": "Posted Today",
+    "title": "Operations Strategy & Transformation Intern"
    }
   },
   "seeded": true
