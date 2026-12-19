@@ -146,7 +146,7 @@
  [
   "Aerospace, space & defense",
   "Astrolab",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -155,7 +155,7 @@
  [
   "Aerospace, space & defense",
   "Agile Space Industries",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -164,7 +164,7 @@
  [
   "Aerospace, space & defense",
   "X-Bow Systems",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -173,7 +173,7 @@
  [
   "Aerospace, space & defense",
   "ZeroAvia",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -182,7 +182,7 @@
  [
   "Aerospace, space & defense",
   "Ducommun",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -191,7 +191,7 @@
  [
   "Aerospace, space & defense",
   "HEICO",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -200,7 +200,7 @@
  [
   "Aerospace, space & defense",
   "Kaman",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -209,7 +209,7 @@
  [
   "Aerospace, space & defense",
   "Kratos",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -218,7 +218,7 @@
  [
   "Aerospace, space & defense",
   "GKN Aerospace",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -227,7 +227,7 @@
  [
   "Aerospace, space & defense",
   "Piper Aircraft",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -236,7 +236,7 @@
  [
   "Aerospace, space & defense",
   "Garmin",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -245,7 +245,7 @@
  [
   "Aerospace, space & defense",
   "Jacobs",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -254,7 +254,7 @@
  [
   "Aerospace, space & defense",
   "Phase Four",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -263,7 +263,7 @@
  [
   "Aerospace, space & defense",
   "Argo Space",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -479,7 +479,7 @@
  [
   "Robotics & autonomous vehicles",
   "Gatik",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -488,7 +488,7 @@
  [
   "Robotics & autonomous vehicles",
   "Seegrid",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -497,7 +497,7 @@
  [
   "Robotics & autonomous vehicles",
   "Vecna Robotics",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -506,7 +506,7 @@
  [
   "Robotics & autonomous vehicles",
   "Vicarious Surgical",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -515,7 +515,7 @@
  [
   "Robotics & autonomous vehicles",
   "Moon Surgical",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -524,7 +524,7 @@
  [
   "Robotics & autonomous vehicles",
   "NXP",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -533,7 +533,7 @@
  [
   "Robotics & autonomous vehicles",
   "Infineon",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -542,7 +542,7 @@
  [
   "Robotics & autonomous vehicles",
   "GoPro",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -551,7 +551,7 @@
  [
   "Robotics & autonomous vehicles",
   "SRAM",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -560,7 +560,7 @@
  [
   "Robotics & autonomous vehicles",
   "Bose",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -830,7 +830,7 @@
  [
   "Automotive, trucks & heavy equipment",
   "Thor Industries",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -839,7 +839,7 @@
  [
   "Automotive, trucks & heavy equipment",
   "Winnebago Industries",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -848,7 +848,7 @@
  [
   "Automotive, trucks & heavy equipment",
   "Yamaha Motor USA",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -857,7 +857,7 @@
  [
   "Automotive, trucks & heavy equipment",
   "Autoliv",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -866,7 +866,7 @@
  [
   "Automotive, trucks & heavy equipment",
   "Forvia",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -875,7 +875,7 @@
  [
   "Automotive, trucks & heavy equipment",
   "Visteon",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -884,7 +884,7 @@
  [
   "Automotive, trucks & heavy equipment",
   "Mack Trucks",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -893,7 +893,7 @@
  [
   "Automotive, trucks & heavy equipment",
   "Bollinger Motors",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1289,7 +1289,7 @@
  [
   "Industrial equipment & manufacturing",
   "Kohler",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1298,7 +1298,7 @@
  [
   "Industrial equipment & manufacturing",
   "Rheem",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1307,7 +1307,7 @@
  [
   "Industrial equipment & manufacturing",
   "Siemens Energy",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1316,7 +1316,7 @@
  [
   "Industrial equipment & manufacturing",
   "Lincoln Electric",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1325,7 +1325,7 @@
  [
   "Industrial equipment & manufacturing",
   "Kennametal",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1334,7 +1334,7 @@
  [
   "Industrial equipment & manufacturing",
   "Nordson",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1343,16 +1343,16 @@
  [
   "Industrial equipment & manufacturing",
   "Dover",
-  "unresolved",
+  "error",
   "",
   0,
   0,
-  "no job system found on careers page"
+  "careers page: HTTPError"
  ],
  [
   "Industrial equipment & manufacturing",
   "IDEX",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1361,7 +1361,7 @@
  [
   "Industrial equipment & manufacturing",
   "Regal Rexnord",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1370,7 +1370,7 @@
  [
   "Industrial equipment & manufacturing",
   "Enphase",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1379,7 +1379,7 @@
  [
   "Industrial equipment & manufacturing",
   "Fluence",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1388,7 +1388,7 @@
  [
   "Industrial equipment & manufacturing",
   "NuScale",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1397,7 +1397,7 @@
  [
   "Industrial equipment & manufacturing",
   "Type One Energy",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1406,7 +1406,7 @@
  [
   "Industrial equipment & manufacturing",
   "Fluor",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1415,7 +1415,7 @@
  [
   "Industrial equipment & manufacturing",
   "Burns & McDonnell",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1424,7 +1424,7 @@
  [
   "Industrial equipment & manufacturing",
   "Quanta Services",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1433,7 +1433,7 @@
  [
   "Industrial equipment & manufacturing",
   "NRG",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1442,7 +1442,7 @@
  [
   "Industrial equipment & manufacturing",
   "Solar Turbines",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1451,7 +1451,7 @@
  [
   "Industrial equipment & manufacturing",
   "Sandia National Labs",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1460,7 +1460,7 @@
  [
   "Industrial equipment & manufacturing",
   "Los Alamos National Lab",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1469,7 +1469,7 @@
  [
   "Industrial equipment & manufacturing",
   "Southwest Research Institute",
-  "unresolved",
+  "error",
   "",
   0,
   0,
@@ -1640,29 +1640,29 @@
  [
   "Robotics & autonomous vehicles",
   "NVIDIA",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite ValueError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
   "Johnson & Johnson",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://jj.wd5.myworkdayjobs.com/JJ ValueError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
   "YETI",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -1676,38 +1676,38 @@
  [
   "Robotics & autonomous vehicles",
   "Logitech",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://logitech.wd5.myworkdayjobs.com/Logitech WorkdayBlocked"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "General Motors",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Michelin North America",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: URLError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Stoneridge",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://stoneridge.wd5.myworkdayjobs.com/Careers ValueError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -1721,29 +1721,677 @@
  [
   "Aerospace, space & defense",
   "Carpenter Technology",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cartech.wd5.myworkdayjobs.com/CTCExternal ValueError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Goodyear",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers ValueError"
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Aerospace, space & defense",
   "AeroVironment",
-  "error",
-  "",
+  "blocked",
+  "workday",
   0,
   0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://avav.wd1.myworkdayjobs.com/AVAV ValueError"
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Crane Aerospace & Electronics",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "X-energy",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Axiom Space",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Blue Origin",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Curtiss-Wright",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Moog",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Northrop Grumman",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "RTX (Collins, Pratt & Whitney, Raytheon)",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Sierra Nevada Corporation",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Sierra Space",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Woodward",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Rolls-Royce",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Vantor",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Draper",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Cubic",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Boston Dynamics",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Stryker",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Medtronic",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Globus Medical",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Edwards Lifesciences",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Illumina",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Tokyo Electron",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Silicon Labs",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Sonos",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Trek Bicycle",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Fox Factory",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Cognex",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Caterpillar",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Daimler Truck",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Nissan",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "BorgWarner",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Aptiv",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Magna",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Allison Transmission",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Bridgestone Americas",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Terex",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Brunswick",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Gentex",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Cooper Standard",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Vermeer",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Allegion",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Flex",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Flowserve",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "GE Vernova",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Jabil",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Stanley Black & Decker",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Xylem",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "ConocoPhillips",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "GE Appliances",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "3M",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Dow",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Samsung (US)",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Intel",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Micron",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Johnson Controls",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Otis",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Generac",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Bloom Energy",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Toro",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Graco",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Plug Power",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Vistra",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Hexcel",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Nextpower (formerly Nextracker)",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Semiconductor equipment",
+  "Entegris",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Semiconductor equipment",
+  "KLA",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Semiconductor equipment",
+  "Onto Innovation",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Airbus",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Dyson",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Valeo",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Adient",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Carrier",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Aerospace, space & defense",
@@ -1786,8 +2434,8 @@
   "BAE Systems",
   "ok",
   "phenom",
-  787,
-  15,
+  771,
+  14,
   "config"
  ],
  [
@@ -1798,15 +2446,6 @@
   5,
   2,
   "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Boeing",
-  "ok",
-  "radancy",
-  60,
-  0,
-  "found on careers page"
  ],
  [
   "Aerospace, space & defense",
@@ -1834,15 +2473,6 @@
   494,
   10,
   "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Crane Aerospace & Electronics",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cranecompany.wd5.myworkdayjobs.com/Careers ValueError"
  ],
  [
   "Aerospace, space & defense",
@@ -1895,7 +2525,7 @@
   "ok",
   "radancy",
   60,
-  1,
+  0,
   "config"
  ],
  [
@@ -2227,7 +2857,7 @@
   "United Airlines",
   "ok",
   "phenom",
-  105,
+  95,
   0,
   "cache"
  ],
@@ -2515,7 +3145,7 @@
   "ATI",
   "ok",
   "phenom",
-  217,
+  218,
   21,
   "cache"
  ],
@@ -2623,8 +3253,8 @@
   "ABB",
   "ok",
   "phenom",
-  603,
-  7,
+  600,
+  14,
   "config"
  ],
  [
@@ -2785,7 +3415,7 @@
   "Zimmer Biomet",
   "ok",
   "phenom",
-  383,
+  382,
   2,
   "cache"
  ],
@@ -3298,8 +3928,8 @@
   "BMW",
   "ok",
   "successfactors",
-  199,
-  29,
+  195,
+  28,
   "config"
  ],
  [
@@ -3312,375 +3942,6 @@
   "config"
  ],
  [
-  "Industrial equipment & manufacturing",
-  "X-energy",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://xenergy.wd5.myworkdayjobs.com/X-energyUS ValueError"
- ],
- [
-  "Aerospace, space & defense",
-  "Axiom Space",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site ValueError"
- ],
- [
-  "Aerospace, space & defense",
-  "Blue Origin",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
- ],
- [
-  "Aerospace, space & defense",
-  "Curtiss-Wright",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site ValueError"
- ],
- [
-  "Aerospace, space & defense",
-  "Firefly Aerospace",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "GE Aerospace",
-  "ok",
-  "phenom",
-  607,
-  13,
-  "found on careers page"
- ],
- [
-  "Aerospace, space & defense",
-  "Moog",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site ValueError"
- ],
- [
-  "Aerospace, space & defense",
-  "Northrop Grumman",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
- ],
- [
-  "Aerospace, space & defense",
-  "RTX (Collins, Pratt & Whitney, Raytheon)",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
- ],
- [
-  "Aerospace, space & defense",
-  "Sierra Nevada Corporation",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site ValueError"
- ],
- [
-  "Aerospace, space & defense",
-  "Sierra Space",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site ValueError; workday:https://snc.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site ValueError"
- ],
- [
-  "Aerospace, space & defense",
-  "Wisk Aero",
-  "ok",
-  "workday",
-  0,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Woodward",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://woodward.wd5.myworkdayjobs.com/woodward ValueError"
- ],
- [
-  "Aerospace, space & defense",
-  "Rolls-Royce",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Aerospace, space & defense",
-  "Lanteris Space Systems",
-  "ok",
-  "workday",
-  40,
-  12,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Leidos",
-  "ok",
-  "radancy",
-  60,
-  0,
-  "found on careers page"
- ],
- [
-  "Aerospace, space & defense",
-  "KBR",
-  "ok",
-  "phenom",
-  598,
-  4,
-  "found on careers page"
- ],
- [
-  "Aerospace, space & defense",
-  "Vantor",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://maxar.wd1.myworkdayjobs.com/Vantor ValueError"
- ],
- [
-  "Aerospace, space & defense",
-  "Draper",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://draper.wd5.myworkdayjobs.com/Draper_Careers ValueError"
- ],
- [
-  "Aerospace, space & defense",
-  "Cubic",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cubic.wd1.myworkdayjobs.com/cubic_USA_careers ValueError; workday:https://cubic.wd1.myworkdayjobs.com/cubic_global_careers ValueError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Boston Dynamics",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics ValueError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Stryker",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers ValueError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Medtronic",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: URLError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Globus Medical",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers ValueError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "PROCEPT BioRobotics",
-  "ok",
-  "workday",
-  53,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Abbott",
-  "ok",
-  "phenom",
-  596,
-  0,
-  "found on careers page"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Edwards Lifesciences",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "BD",
-  "ok",
-  "radancy",
-  60,
-  1,
-  "found on careers page"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Baxter",
-  "ok",
-  "radancy",
-  60,
-  0,
-  "found on careers page"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "GE HealthCare",
-  "ok",
-  "phenom",
-  600,
-  0,
-  "found on careers page"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Thermo Fisher",
-  "ok",
-  "phenom",
-  778,
-  0,
-  "found on careers page"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Illumina",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers ValueError; workday:https://illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting ValueError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Tokyo Electron",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://tel.wd3.myworkdayjobs.com/TET_Career WorkdayBlocked; workday:https://tel.wd3.myworkdayjobs.com/TES_Career ValueError; workday:https://tel.wd3.myworkdayjobs.com/TEE_Careers WorkdayBlock"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Silicon Labs",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "HP",
-  "ok",
-  "greenhouse",
-  26,
-  0,
-  "guessed from company name - verify"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Sonos",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | careers page: HTTPError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Trek Bicycle",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://trekbikes.wd1.myworkdayjobs.com/TREK ValueError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Fox Factory",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | workday:https://foxfactory.wd1.myworkdayjobs.com/FOX ValueError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Cognex",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | careers page: HTTPError"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Zebra Technologies",
-  "ok",
-  "workday",
-  40,
-  1,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Caterpillar",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (TimeoutError: The read operation timed out) | no job system found on careers page"
- ],
- [
   "Automotive, trucks & heavy equipment",
   "CNH",
   "ok",
@@ -3688,15 +3949,6 @@
   276,
   40,
   "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Daimler Truck",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://dtna.wd5.myworkdayjobs.com/DTNA_external ValueError"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3712,7 +3964,7 @@
   "Honda",
   "ok",
   "phenom",
-  317,
+  320,
   0,
   "cache"
  ],
@@ -3745,19 +3997,10 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Nissan",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Automotive, trucks & heavy equipment",
   "Oshkosh",
   "ok",
   "phenom",
-  505,
+  511,
   28,
   "cache"
  ],
@@ -3814,15 +4057,6 @@
   178,
   1,
   "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Slate Auto",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3898,33 +4132,6 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "BorgWarner",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Aptiv",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Magna",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Automotive, trucks & heavy equipment",
   "Lear",
   "ok",
   "successfactors",
@@ -3940,15 +4147,6 @@
   250,
   9,
   "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Allison Transmission",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://allisontransmission.wd1.myworkdayjobs.com/ATI-External WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3970,15 +4168,6 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Bridgestone Americas",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://bridgestone.wd5.myworkdayjobs.com/external WorkdayBlocked"
- ],
- [
-  "Automotive, trucks & heavy equipment",
   "Redwood Materials",
   "ok",
   "greenhouse",
@@ -3994,15 +4183,6 @@
   19,
   0,
   "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Terex",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://terex.wd1.myworkdayjobs.com/terexcareers WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4096,30 +4276,12 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Brunswick",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Automotive, trucks & heavy equipment",
   "BRP",
   "ok",
   "phenom",
-  56,
+  54,
   0,
   "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Gentex",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://gentex.wd5.myworkdayjobs.com/Gentex WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4174,15 +4336,6 @@
   64,
   0,
   "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Cooper Standard",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4267,24 +4420,6 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Multimatic",
-  "ok",
-  "workday",
-  40,
-  0,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Vermeer",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://vermeer.wd5.myworkdayjobs.com/externalcareersite WorkdayBlocked"
- ],
- [
-  "Automotive, trucks & heavy equipment",
   "New Flyer / NFI",
   "ok",
   "workable",
@@ -4312,15 +4447,6 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "Allegion",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://allegion.wd5.myworkdayjobs.com/careers WorkdayBlocked"
- ],
- [
-  "Industrial equipment & manufacturing",
   "AMETEK",
   "ok",
   "successfactors",
@@ -4333,7 +4459,7 @@
   "Baker Hughes",
   "ok",
   "phenom",
-  609,
+  612,
   8,
   "cache"
  ],
@@ -4378,7 +4504,7 @@
   "Emerson / National Instruments",
   "ok",
   "oracle",
-  330,
+  328,
   5,
   "cache"
  ],
@@ -4390,24 +4516,6 @@
   98,
   0,
   "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Flex",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Flowserve",
-  "error",
-  "",
-  0,
-  0,
-  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://flowserve.wd1.myworkdayjobs.com/applied WorkdayBlocked"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4426,15 +4534,6 @@
   181,
   5,
   "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "GE Vernova",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4459,18 +4558,9 @@
   "ITW",
   "ok",
   "phenom",
-  596,
-  23,
+  599,
+  25,
   "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Jabil",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4492,15 +4582,6 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "Stanley Black & Decker",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
   "TE Connectivity",
   "ok",
   "successfactors",
@@ -4519,15 +4600,6 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "Xylem",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
   "ExxonMobil",
   "ok",
   "successfactors",
@@ -4543,15 +4615,6 @@
   60,
   0,
   "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "ConocoPhillips",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4627,111 +4690,12 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "Trane Technologies",
-  "ok",
-  "workday",
-  60,
-  0,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
   "Whirlpool",
   "ok",
   "eightfold",
   19,
   4,
   "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "GE Appliances",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "3M",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Dow",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Samsung (US)",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Intel",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Micron",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Johnson Controls",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Otis",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Generac",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Bloom Energy",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4753,24 +4717,6 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "Toro",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Graco",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
   "Ingersoll Rand",
   "ok",
   "successfactors",
@@ -4783,7 +4729,7 @@
   "Pentair",
   "ok",
   "phenom",
-  124,
+  121,
   1,
   "cache"
  ],
@@ -4795,15 +4741,6 @@
   10,
   0,
   "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Plug Power",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4891,18 +4828,9 @@
   "Bechtel",
   "ok",
   "phenom",
-  607,
+  601,
   0,
   "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Vistra",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4933,19 +4861,10 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "Hexcel",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Industrial equipment & manufacturing",
   "NASA JPL",
   "ok",
   "phenom",
-  148,
+  149,
   0,
   "cache"
  ],
@@ -4966,15 +4885,6 @@
   361,
   2,
   "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Nextpower (formerly Nextracker)",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -5041,39 +4951,12 @@
  ],
  [
   "Semiconductor equipment",
-  "Entegris",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Semiconductor equipment",
-  "KLA",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
- ],
- [
-  "Semiconductor equipment",
   "Lam Research",
   "ok",
   "eightfold",
   34,
   5,
   "config"
- ],
- [
-  "Semiconductor equipment",
-  "Onto Innovation",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Semiconductor equipment",
@@ -5095,7 +4978,61 @@
  ],
  [
   "Aerospace, space & defense",
-  "Airbus",
+  "Boeing",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Firefly Aerospace",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "GE Aerospace",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Wisk Aero",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Lanteris Space Systems",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Leidos",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "KBR",
   "blocked",
   "workday",
   0,
@@ -5104,7 +5041,70 @@
  ],
  [
   "Robotics & autonomous vehicles",
-  "Dyson",
+  "PROCEPT BioRobotics",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Abbott",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "BD",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Baxter",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "GE HealthCare",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Thermo Fisher",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "HP",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Zebra Technologies",
   "blocked",
   "workday",
   0,
@@ -5113,7 +5113,7 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Valeo",
+  "Slate Auto",
   "blocked",
   "workday",
   0,
@@ -5122,7 +5122,7 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Adient",
+  "Multimatic",
   "blocked",
   "workday",
   0,
@@ -5131,7 +5131,7 @@
  ],
  [
   "Industrial equipment & manufacturing",
-  "Carrier",
+  "Trane Technologies",
   "blocked",
   "workday",
   0,
