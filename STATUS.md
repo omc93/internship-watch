@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 384 of 571 companies (4 more waiting out a rate limit)
+Working: 385 of 571 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -625,7 +625,7 @@ Working: 384 of 571 companies (4 more waiting out a rate limit)
 | Trane Technologies | ✅ ok | workday | 0 | config |
 | Carrier | ✅ ok | workday | 0 | config |
 | Whirlpool | ✅ ok | eightfold | 4 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
