@@ -922,9 +922,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621565,
-  "last_ok": 1797714054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797715849,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -2824,9 +2824,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172059,
-  "last_ok": 1797714054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797715849,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1370,
@@ -4136,9 +4136,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1797714054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797715849,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
