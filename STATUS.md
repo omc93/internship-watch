@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 388 of 571 companies (1 more waiting out a rate limit)
+Working: 389 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -625,7 +625,7 @@ Working: 388 of 571 companies (1 more waiting out a rate limit)
 | Dow | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 1 | cache |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 1 | cache |
 | Generac | ✅ ok | workday | 6 | config |
 | Bloom Energy | ✅ ok | workday | 4 | config |

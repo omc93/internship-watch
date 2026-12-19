@@ -2548,9 +2548,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.427221,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686591,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
