@@ -995,9 +995,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8289523,
-  "last_ok": 1797639936,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797643995,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1178,9 +1178,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311887,
-  "last_ok": 1797640901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797643995,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 1344,
@@ -1557,9 +1557,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.1850536,
-  "last_ok": 1797641818,
-  "note": "workable is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1797643995,
+  "note": "config",
+  "status": "ok"
  },
  "ExxonMobil": {
   "ats": [
@@ -1695,9 +1695,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8304696,
-  "last_ok": 1797640901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797643995,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 1337,
@@ -2006,11 +2006,11 @@
    "greenhouse",
    "gillig"
   ],
-  "fails": 235,
-  "last_discovery": 1797641818.1839855,
+  "fails": 236,
+  "last_discovery": 1797643995.8797352,
   "last_ok": 1797139970,
-  "note": "greenhouse is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "note": "greenhouse failed (HTTPError: HTTP Error 404: Not Found) | greenhouse:gillig HTTPError",
+  "status": "error"
  },
  "Globus Medical": {
   "ats": [
@@ -2490,11 +2490,11 @@
    "greenhouse",
    "jetzero"
   ],
-  "fails": 520,
-  "last_discovery": 1797641818.1839817,
+  "fails": 521,
+  "last_discovery": 1797643995.8797195,
   "last_ok": 1796536044,
-  "note": "greenhouse is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "note": "greenhouse failed (HTTPError: HTTP Error 404: Not Found) | careers page: HTTPError",
+  "status": "error"
  },
  "Joby Aviation": {
   "fails": 1347,
@@ -3177,9 +3177,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283768,
-  "last_ok": 1797639936,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797643995,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1337,
@@ -3194,9 +3194,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.161981,
-  "last_ok": 1797641818,
-  "note": "workable is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1797643995,
+  "note": "config",
+  "status": "ok"
  },
  "Navistar (International)": {
   "ats": [
@@ -3281,9 +3281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797640901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797643995,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1337,
@@ -3776,9 +3776,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.263402,
-  "last_ok": 1797639936,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797643995,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1344,
