@@ -2570,9 +2570,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9899652,
-  "last_ok": 1797680098,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797682050,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
