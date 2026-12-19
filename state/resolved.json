@@ -239,11 +239,11 @@
    "workday",
    "https://allegion.wd5.myworkdayjobs.com/careers"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797669893.4258866,
-  "last_ok": 1797663927,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797671672,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -1027,11 +1027,11 @@
    "workday",
    "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797669893.4252405,
-  "last_ok": 1797663927,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797671672,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1419,11 +1419,11 @@
    "workday",
    "https://draper.wd5.myworkdayjobs.com/Draper_Careers"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797669893.4233825,
-  "last_ok": 1797663927,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797671672,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1349,
@@ -3296,11 +3296,11 @@
    "workday",
    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1797667347.9888954,
-  "last_ok": 1797663927,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797671672,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -4301,9 +4301,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9941099,
-  "last_ok": 1797669893,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797671672,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -5286,11 +5286,11 @@
    "workday",
    "https://woodward.wd5.myworkdayjobs.com/woodward"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1797669893.4233708,
-  "last_ok": 1797663927,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797671672,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1349,
