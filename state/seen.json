@@ -30610,7 +30610,7 @@
     "last_seen": "2026-12-19",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-19",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -33703,6 +33703,22 @@
     "posted_first": "2026-12-17",
     "posted_raw": "2026-12-17T19:04:45.251Z",
     "title": "Software Engineering Intern"
+   },
+   "744000168004679": {
+    "first_seen": "2026-12-19 20:15 UTC",
+    "last_seen": "2026-12-19",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-19",
+    "posted_raw": "2026-12-19T19:51:56.967Z",
+    "title": "Brand and Content Strategy Intern"
+   },
+   "744000168004689": {
+    "first_seen": "2026-12-19 20:15 UTC",
+    "last_seen": "2026-12-19",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-19",
+    "posted_raw": "2026-12-19T19:51:59.225Z",
+    "title": "Brand and Creative Studio Editor Intern"
    }
   },
   "seeded": true
