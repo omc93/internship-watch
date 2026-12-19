@@ -667,9 +667,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572553,
-  "last_ok": 1797648171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797650789,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -1855,9 +1855,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574024,
-  "last_ok": 1797648171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797650789,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1340,
@@ -3036,9 +3036,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8314066,
-  "last_ok": 1797648171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797650789,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -5031,9 +5031,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573945,
-  "last_ok": 1797648171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797650789,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
