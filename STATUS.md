@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 379 of 571 companies (8 more waiting out a rate limit)
+Working: 382 of 571 companies (5 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -367,7 +367,7 @@ Working: 379 of 571 companies (8 more waiting out a rate limit)
 | ATI | ✅ ok | phenom | 21 | cache |
 | Carpenter Technology | ✅ ok | workday | 9 | cache |
 | Williams International | ✅ ok | ukg | 1 | cache |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
 | ThinkOrbital | ✅ ok | ashby | 0 | cache |
 | Skyways | ✅ ok | lever | 0 | config |
 | Pivotal | ✅ ok | lever | 6 | config |
@@ -442,7 +442,7 @@ Working: 379 of 571 companies (8 more waiting out a rate limit)
 | SharkNinja | ✅ ok | radancy | 2 | cache |
 | Oura | ✅ ok | greenhouse | 0 | cache |
 | Whoop | ✅ ok | ashby | 0 | cache |
-| YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
@@ -661,7 +661,7 @@ Working: 379 of 571 companies (8 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| AeroVironment | ✅ ok | workday | 1 | cache |
 | GE Aerospace | ✅ ok | workday | 1 | config |
 | Sierra Space | ✅ ok | workday | 6 | config |
 | Leidos | ✅ ok | workday | 0 | config |
