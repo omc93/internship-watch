@@ -1562,8 +1562,8 @@
  "Abbott": {
   "fp": [
    3,
-   "workday",
-   "https://abbott.wd5.myworkdayjobs.com/abbottcareers"
+   "phenom",
+   "https://www.jobs.abbott/us/en"
   ],
   "ids": {
    "31155780": {
@@ -1612,12 +1612,12 @@
      "/job/United-States---Illinois---Waukegan/XMLNAME-2027-IT-Intern_31159432"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "United States - Illinois - Waukegan",
+    "last_seen": "2026-12-19",
+    "loc": "Waukegan, Illinois, United States",
     "posted_first": "2026-10-09",
-    "posted_raw": "Posted 30+ Days Ago",
-    "title": "2027 IT Intern",
-    "updated_seen": "2026-12-12"
+    "posted_raw": "2026-10-09T00:00:00.000+0000",
+    "title": "2027 Business Technology Services Intern",
+    "updated_seen": "2026-12-19"
    },
    "31160134": {
     "aliases": [
@@ -1662,10 +1662,10 @@
      "/job/United-States---Illinois---Abbott-Park/XMLNAME-2027-Abbott-MBA-Internship_31160732"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "3 Locations",
+    "last_seen": "2026-12-19",
+    "loc": "Abbott Park, Illinois, United States",
     "posted_first": "2026-10-05",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-10-05T00:00:00.000+0000",
     "title": "2027 Abbott MBA Internship"
    },
    "31160750": {
@@ -1715,10 +1715,10 @@
      "/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-IT-Cancer-Diagnostics-Intern_31162235"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "United States > Madison : 1 Exact Lane",
+    "last_seen": "2026-12-19",
+    "loc": "Madison, Wisconsin, United States",
     "posted_first": "2026-11-19",
-    "posted_raw": "Posted 29 Days Ago",
+    "posted_raw": "2026-11-19T00:00:00.000+0000",
     "title": "2027 IT Cancer Diagnostics Intern"
    },
    "31162236": {
@@ -1776,10 +1776,10 @@
      "/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-General-Business-Cancer-Diagnostics-Internship_31163482"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "United States > Madison : 1 Exact Lane",
+    "last_seen": "2026-12-19",
+    "loc": "Madison, Wisconsin, United States",
     "posted_first": "2026-12-09",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "2026-12-09T00:00:00.000+0000",
     "title": "2027 General Business Cancer Diagnostics Internship"
    },
    "31164972": {
@@ -7375,8 +7375,8 @@
  "BD": {
   "fp": [
    3,
-   "workday",
-   "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA"
+   "radancy",
+   "https://jobs.bd.com"
   ],
   "ids": {
    "R-553921": {
@@ -7506,6 +7506,17 @@
     "first_seen": "2026-11-14 03:46 UTC",
     "last_seen": "2026-11-16",
     "title": "Controls Tech Intern"
+   },
+   "https://jobs.bd.com/en/job/columbus/staked-engineering-intern/159/104735420976": {
+    "first_seen": "2026-12-19 08:02 UTC",
+    "last_seen": "2026-12-19",
+    "posted_first": "2026-12-17",
+    "title": "Staked Engineering Intern"
+   },
+   "https://jobs.bd.com/en/job/franklin-lakes/r-and-d-project-management-office-intern-biomedical-or-mechanical-engineering/159/104729364608": {
+    "first_seen": "2026-12-19 08:02 UTC",
+    "last_seen": "2026-12-19",
+    "title": "R&D Project Management Office Intern (Biomedical or Mechanical Engineering)"
    },
    "https://jobs.bd.com/en/job/kuala-lumpur/intern-order-management-japanese-speaker/159/103543728512": {
     "first_seen": "2026-11-21 07:50 UTC",
@@ -9239,8 +9250,8 @@
  "Baxter": {
   "fp": [
    3,
-   "workday",
-   "https://baxter.wd1.myworkdayjobs.com/baxter"
+   "radancy",
+   "https://jobs.baxter.com"
   ],
   "ids": {
    "JR-207560": {
@@ -9597,6 +9608,11 @@
     "last_seen": "2026-12-12",
     "posted_first": "2026-12-09",
     "title": "Intern - Product Development Engineering"
+   },
+   "https://jobs.baxter.com/en/job/round-lake/intern-r-and-d-project-management/152/104739048896": {
+    "first_seen": "2026-12-19 08:02 UTC",
+    "last_seen": "2026-12-19",
+    "title": "Intern - R&D Project Management"
    },
    "https://jobs.baxter.com/en/job/round-lake/intern-r-and-d/152/104359416368": {
     "first_seen": "2026-12-10 07:56 UTC",
@@ -11421,8 +11437,8 @@
  "Boeing": {
   "fp": [
    3,
-   "workday",
-   "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS"
+   "radancy",
+   "https://jobs.boeing.com"
   ],
   "ids": {
    "JR2026521717": {
@@ -24594,8 +24610,8 @@
  "GE Aerospace": {
   "fp": [
    3,
-   "workday",
-   "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite"
+   "phenom",
+   "https://careers.geaerospace.com/global/en"
   ],
   "ids": {
    "/job/Pittsburgh/Military-DoD-SkillBridge-Internship---Maintenance-Technician_R5040995-1": {
@@ -24695,10 +24711,10 @@
      "/job/Evendale/US-Communications-Intern---Summer-2027_R5039319-1"
     ],
     "first_seen": "2026-11-30 17:14 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Evendale",
+    "last_seen": "2026-12-19",
+    "loc": "Evendale, Ohio, United States of America",
     "posted_first": "2026-11-30",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "2026-11-30T00:00:00.000+0000",
     "title": "US Communications Intern - Summer 2027"
    },
    "R5040302": {
@@ -24732,10 +24748,10 @@
      "/job/Hooksett/Environmental-Health-Safety-Intern---Hooksett--NH---Summer-2027_R5041385-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Hooksett",
+    "last_seen": "2026-12-19",
+    "loc": "Hooksett, New Hampshire, United States of America",
     "posted_first": "2026-10-13",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-10-13T00:00:00.000+0000",
     "title": "Environmental/Health/Safety Intern – Hooksett, NH – Summer 2027"
    },
    "R5041386": {
@@ -24743,10 +24759,10 @@
      "/job/Hooksett/Manufacturing-Supply-Chain-Intern---Hooksett--NH---Summer-2027_R5041386-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Hooksett",
+    "last_seen": "2026-12-19",
+    "loc": "Hooksett, New Hampshire, United States of America",
     "posted_first": "2026-10-13",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-10-13T00:00:00.000+0000",
     "title": "Manufacturing/Supply Chain Intern – Hooksett, NH – Summer 2027"
    },
    "R5041531": {
@@ -24833,10 +24849,10 @@
      "/job/Bohemia/Propulsion-Performance-Engineering-Intern---Bohemia--NY---Summer-2027_R5042754-2"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Bohemia",
+    "last_seen": "2026-12-19",
+    "loc": "Bohemia, New York, United States of America",
     "posted_first": "2026-11-05",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-11-05T00:00:00.000+0000",
     "title": "Propulsion Performance Engineering Intern - Bohemia, NY - Summer 2027"
    },
    "R5042864": {
@@ -24844,10 +24860,10 @@
      "/job/Bohemia/Digital-Systems-Intern---Bohemia--NY---Summer-2027_R5042864-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Bohemia",
+    "last_seen": "2026-12-19",
+    "loc": "Bohemia, New York, United States of America",
     "posted_first": "2026-11-10",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-11-10T00:00:00.000+0000",
     "title": "Design Engineering Intern - Bohemia, NY - Summer 2027",
     "updated_seen": "2026-11-11"
    },
@@ -24875,10 +24891,10 @@
      "/job/Bohemia/Test-and-Manufacturing-Operations-Intern---Bohemia--NY---Summer-2027_R5042960-1"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Bohemia",
+    "last_seen": "2026-12-19",
+    "loc": "Bohemia, New York, United States of America",
     "posted_first": "2026-11-12",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-11-12T00:00:00.000+0000",
     "title": "Test and Manufacturing Operations Intern - Bohemia, NY - Summer 2027"
    },
    "R5042961": {
@@ -24886,10 +24902,10 @@
      "/job/Bohemia/Digital-Systems-Engineering-Intern---Bohemia--NY---Summer-2027_R5042961-1"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Bohemia",
+    "last_seen": "2026-12-19",
+    "loc": "Bohemia, New York, United States of America",
     "posted_first": "2026-11-13",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-11-13T00:00:00.000+0000",
     "title": "Digital Systems Engineering Intern - Bohemia, NY - Summer 2027"
    },
    "R5043004": {
@@ -24897,10 +24913,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Controls---Optimization-Internship--2027_R5043004-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Niskayuna",
+    "last_seen": "2026-12-19",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-11-17",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-11-17T00:00:00.000+0000",
     "title": "GE Aerospace Research - Controls & Optimization Internship, 2027"
    },
    "R5043209": {
@@ -24918,10 +24934,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Composites-Internship--2027_R5043408"
     ],
     "first_seen": "2026-11-17 20:54 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Niskayuna",
+    "last_seen": "2026-12-19",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-11-17",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-11-17T00:00:00.000+0000",
     "title": "GE Aerospace Research - Composites Internship, 2027"
    },
    "R5043479": {
@@ -24971,10 +24987,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1"
     ],
     "first_seen": "2026-12-01 17:34 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Niskayuna",
+    "last_seen": "2026-12-19",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
     "title": "GE Aerospace Research - 2027 Internship: Enterprise Optimization"
    },
    "R5044049": {
@@ -24982,11 +24998,11 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1"
     ],
     "first_seen": "2026-12-02 14:32 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Niskayuna",
+    "last_seen": "2026-12-19",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 7 Days Ago",
-    "redated_seen": "2026-12-12",
+    "posted_raw": "2026-12-11T00:00:00.000+0000",
+    "redated_seen": "2026-12-19",
     "title": "GE Aerospace Research - 2027 Internship: Electric Machines and Systems"
    },
    "R5044259": {
@@ -25015,10 +25031,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1"
     ],
     "first_seen": "2026-12-11 17:39 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Niskayuna",
+    "last_seen": "2026-12-19",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "2026-12-11T00:00:00.000+0000",
     "title": "GE Aerospace Research - 2027 Internship: Power Controls & Systems"
    },
    "R5044741": {
@@ -25026,10 +25042,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Mechanical-Components-and-Systems-Internship--2027_R5044741-2"
     ],
     "first_seen": "2026-12-16 13:00 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Niskayuna",
+    "last_seen": "2026-12-19",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "2026-12-16T00:00:00.000+0000",
     "title": "GE Aerospace Research - Mechanical Components and Systems Internship, 2027"
    },
    "R5044764": {
@@ -25038,9 +25054,9 @@
     ],
     "first_seen": "2026-12-16 17:12 UTC",
     "last_seen": "2026-12-19",
-    "loc": "Niskayuna",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "2026-12-16T00:00:00.000+0000",
     "title": "GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship"
    },
    "R5044766": {
@@ -25049,9 +25065,9 @@
     ],
     "first_seen": "2026-12-16 17:12 UTC",
     "last_seen": "2026-12-19",
-    "loc": "Niskayuna",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "2026-12-16T00:00:00.000+0000",
     "title": "GE Aerospace Research - Advanced Manufacturing Lab - Ultrasonic Inspection and Signal Processing, 2027 Internship"
    },
    "R5044911": {
@@ -25060,9 +25076,9 @@
     ],
     "first_seen": "2026-12-18 17:52 UTC",
     "last_seen": "2026-12-19",
-    "loc": "Niskayuna",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-18",
-    "posted_raw": "Posted Today",
+    "posted_raw": "2026-12-18T00:00:00.000+0000",
     "title": "GE Aerospace Research - Advanced Manufacturing Lab - Laser Manufacturing, 2027 Internship"
    }
   },
@@ -25179,8 +25195,8 @@
  "GE HealthCare": {
   "fp": [
    3,
-   "workday",
-   "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite"
+   "phenom",
+   "https://careers.gehealthcare.com/global/en"
   ],
   "ids": {
    "R4040613": {
@@ -29485,8 +29501,8 @@
  "HP": {
   "fp": [
    3,
-   "workday",
-   "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite"
+   "greenhouse",
+   "hp"
   ],
   "ids": {
    "3166958": {
@@ -36094,8 +36110,8 @@
  "KBR": {
   "fp": [
    3,
-   "workday",
-   "https://kbr.wd5.myworkdayjobs.com/KBR_Careers"
+   "phenom",
+   "https://careers.trinzic.com/us/en"
   ],
   "ids": {
    "R2129380": {
@@ -36103,7 +36119,7 @@
      "/job/Chantilly-Virginia/KBR-Mission-Technology-Solutions--MTS----Defense---Intel-Internship-Program_R2129380"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-19",
     "loc": "Chantilly, Virginia, United States of America",
     "posted_first": "2026-10-08",
     "posted_raw": "2026-10-08T00:00:00.000+0000",
@@ -36114,7 +36130,7 @@
      "/job/Sioux-Falls-South-Dakota/Data-Processing-Systems-Engineer-Intern_R2130060"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-19",
     "loc": "Sioux Falls, South Dakota, United States of America",
     "posted_first": "2026-10-08",
     "posted_raw": "2026-10-08T00:00:00.000+0000",
@@ -36125,7 +36141,7 @@
      "/job/Sioux-Falls-South-Dakota/Image-Processing-Software-Engineer-Intern_R2130067"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-19",
     "loc": "Sioux Falls, South Dakota, United States of America",
     "posted_first": "2026-10-08",
     "posted_raw": "2026-10-08T00:00:00.000+0000",
@@ -36139,7 +36155,7 @@
    },
    "R3001173": {
     "first_seen": "2026-11-21 07:50 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-19",
     "loc": "Chantilly, Virginia, United States of America",
     "posted_first": "2026-11-18",
     "posted_raw": "2026-11-18T00:00:00.000+0000",
@@ -36147,7 +36163,7 @@
    },
    "R3001231": {
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-19",
     "loc": "Chantilly, Virginia, United States of America",
     "posted_first": "2026-11-05",
     "posted_raw": "2026-11-05T00:00:00.000+0000",
@@ -36155,7 +36171,7 @@
    },
    "R3001233": {
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-19",
     "loc": "Chantilly, Virginia, United States of America",
     "posted_first": "2026-11-05",
     "posted_raw": "2026-11-05T00:00:00.000+0000",
@@ -36163,7 +36179,7 @@
    },
    "R3001234": {
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-19",
     "loc": "Chantilly, Virginia, United States of America",
     "posted_first": "2026-11-05",
     "posted_raw": "2026-11-05T00:00:00.000+0000",
@@ -36171,7 +36187,7 @@
    },
    "R3001235": {
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-19",
     "loc": "Chantilly, Virginia, United States of America",
     "posted_first": "2026-11-05",
     "posted_raw": "2026-11-05T00:00:00.000+0000",
@@ -36179,7 +36195,7 @@
    },
    "R3001236": {
     "first_seen": "2026-11-13 23:52 UTC",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-19",
     "loc": "Chantilly, Virginia, United States of America",
     "posted_first": "2026-11-05",
     "posted_raw": "2026-11-05T00:00:00.000+0000",
@@ -37999,8 +38015,8 @@
  "Leidos": {
   "fp": [
    3,
-   "workday",
-   "https://leidos.wd5.myworkdayjobs.com/External"
+   "radancy",
+   "https://careers.leidos.com"
   ],
   "ids": {
    "R-00190764": {
@@ -38776,6 +38792,11 @@
     "posted_first": "2026-12-18",
     "posted_raw": "Posted Today",
     "title": "Systems Engineering Intern"
+   },
+   "https://careers.leidos.com/job/huntsville/finance-and-business-operations-intern/46819/104349247744": {
+    "first_seen": "2026-12-19 08:02 UTC",
+    "last_seen": "2026-12-19",
+    "title": "Finance and Business Operations Intern"
    }
   },
   "seeded": true
@@ -64388,8 +64409,8 @@
  "Thermo Fisher": {
   "fp": [
    3,
-   "workday",
-   "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers"
+   "phenom",
+   "https://jobs.thermofisher.com/global/en"
   ],
   "ids": {
    "R-01334328": {
@@ -64537,10 +64558,10 @@
      "/job/Marietta-Ohio-USA/Supply-Chain-Co-op_R-01366630"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-18",
-    "loc": "Marietta, Ohio, USA",
+    "last_seen": "2026-12-19",
+    "loc": "Marietta, Ohio, United States of America",
     "posted_first": "2026-09-16",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-09-16T00:00:00.000+0000",
     "title": "Supply Chain Co-op"
    },
    "R-01367368": {
@@ -64596,10 +64617,10 @@
      "/job/Sofia-Bulgaria/Intern--Commercial-Finance_R-01373954"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "loc": "Sofia, Bulgaria",
     "posted_first": "2026-11-04",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-11-04T00:00:00.000+0000",
     "title": "Intern, Commercial Finance"
    },
    "R-01373958": {

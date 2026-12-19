@@ -1640,29 +1640,29 @@
  [
   "Robotics & autonomous vehicles",
   "NVIDIA",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Johnson & Johnson",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://jj.wd5.myworkdayjobs.com/JJ ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "YETI",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -1685,29 +1685,29 @@
  [
   "Automotive, trucks & heavy equipment",
   "General Motors",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Michelin North America",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: URLError"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Stoneridge",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://stoneridge.wd5.myworkdayjobs.com/Careers ValueError"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -1721,29 +1721,29 @@
  [
   "Aerospace, space & defense",
   "Carpenter Technology",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cartech.wd5.myworkdayjobs.com/CTCExternal ValueError"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Goodyear",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers ValueError"
  ],
  [
   "Aerospace, space & defense",
   "AeroVironment",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://avav.wd1.myworkdayjobs.com/AVAV ValueError"
  ],
  [
   "Aerospace, space & defense",
@@ -1802,11 +1802,11 @@
  [
   "Aerospace, space & defense",
   "Boeing",
-  "blocked",
-  "workday",
+  "ok",
+  "radancy",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "found on careers page"
  ],
  [
   "Aerospace, space & defense",
@@ -1838,11 +1838,11 @@
  [
   "Aerospace, space & defense",
   "Crane Aerospace & Electronics",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cranecompany.wd5.myworkdayjobs.com/Careers ValueError"
  ],
  [
   "Aerospace, space & defense",
@@ -3314,119 +3314,119 @@
  [
   "Industrial equipment & manufacturing",
   "X-energy",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://xenergy.wd5.myworkdayjobs.com/X-energyUS ValueError"
  ],
  [
   "Aerospace, space & defense",
   "Axiom Space",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site ValueError"
  ],
  [
   "Aerospace, space & defense",
   "Blue Origin",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
  ],
  [
   "Aerospace, space & defense",
   "Curtiss-Wright",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site ValueError"
  ],
  [
   "Aerospace, space & defense",
   "Firefly Aerospace",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "GE Aerospace",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "ok",
+  "phenom",
+  607,
+  13,
+  "found on careers page"
  ],
  [
   "Aerospace, space & defense",
   "Moog",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site ValueError"
  ],
  [
   "Aerospace, space & defense",
   "Northrop Grumman",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
  ],
  [
   "Aerospace, space & defense",
   "RTX (Collins, Pratt & Whitney, Raytheon)",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
  ],
  [
   "Aerospace, space & defense",
   "Sierra Nevada Corporation",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site ValueError"
  ],
  [
   "Aerospace, space & defense",
   "Sierra Space",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site ValueError; workday:https://snc.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site ValueError"
  ],
  [
   "Aerospace, space & defense",
   "Wisk Aero",
-  "blocked",
+  "ok",
   "workday",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Woodward",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://woodward.wd5.myworkdayjobs.com/woodward ValueError"
  ],
  [
   "Aerospace, space & defense",
@@ -3440,245 +3440,245 @@
  [
   "Aerospace, space & defense",
   "Lanteris Space Systems",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  12,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Leidos",
-  "blocked",
-  "workday",
+  "ok",
+  "radancy",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "found on careers page"
  ],
  [
   "Aerospace, space & defense",
   "KBR",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "ok",
+  "phenom",
+  598,
+  4,
+  "found on careers page"
  ],
  [
   "Aerospace, space & defense",
   "Vantor",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://maxar.wd1.myworkdayjobs.com/Vantor ValueError"
  ],
  [
   "Aerospace, space & defense",
   "Draper",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://draper.wd5.myworkdayjobs.com/Draper_Careers ValueError"
  ],
  [
   "Aerospace, space & defense",
   "Cubic",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cubic.wd1.myworkdayjobs.com/cubic_USA_careers ValueError; workday:https://cubic.wd1.myworkdayjobs.com/cubic_global_careers ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Boston Dynamics",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Stryker",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://stryker.wd1.myworkdayjobs.com/StrykerCareers ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Medtronic",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: URLError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Globus Medical",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "PROCEPT BioRobotics",
-  "blocked",
+  "ok",
   "workday",
+  53,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Abbott",
-  "blocked",
-  "workday",
+  "ok",
+  "phenom",
+  596,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "found on careers page"
  ],
  [
   "Robotics & autonomous vehicles",
   "Edwards Lifesciences",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
  ],
  [
   "Robotics & autonomous vehicles",
   "BD",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "ok",
+  "radancy",
+  60,
+  1,
+  "found on careers page"
  ],
  [
   "Robotics & autonomous vehicles",
   "Baxter",
-  "blocked",
-  "workday",
+  "ok",
+  "radancy",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "found on careers page"
  ],
  [
   "Robotics & autonomous vehicles",
   "GE HealthCare",
-  "blocked",
-  "workday",
+  "ok",
+  "phenom",
+  600,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "found on careers page"
  ],
  [
   "Robotics & autonomous vehicles",
   "Thermo Fisher",
-  "blocked",
-  "workday",
+  "ok",
+  "phenom",
+  778,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "found on careers page"
  ],
  [
   "Robotics & autonomous vehicles",
   "Illumina",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://illumina.wd1.myworkdayjobs.com/illumina-careers ValueError; workday:https://illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://tel.wd3.myworkdayjobs.com/TET_Career WorkdayBlocked; workday:https://tel.wd3.myworkdayjobs.com/TES_Career ValueError; workday:https://tel.wd3.myworkdayjobs.com/TEE_Careers WorkdayBlock"
  ],
  [
   "Robotics & autonomous vehicles",
   "Silicon Labs",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError"
  ],
  [
   "Robotics & autonomous vehicles",
   "HP",
-  "blocked",
-  "workday",
+  "ok",
+  "greenhouse",
+  26,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "guessed from company name - verify"
  ],
  [
   "Robotics & autonomous vehicles",
   "Sonos",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | careers page: HTTPError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Trek Bicycle",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://trekbikes.wd1.myworkdayjobs.com/TREK ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Fox Factory",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | workday:https://foxfactory.wd1.myworkdayjobs.com/FOX ValueError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Cognex",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>) | careers page: HTTPError"
  ],
  [
   "Robotics & autonomous vehicles",
   "Zebra Technologies",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  1,
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Caterpillar",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (TimeoutError: The read operation timed out) | no job system found on careers page"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3692,11 +3692,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Daimler Truck",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://dtna.wd5.myworkdayjobs.com/DTNA_external ValueError"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3818,11 +3818,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Slate Auto",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3899,11 +3899,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "BorgWarner",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3944,11 +3944,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Allison Transmission",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://allisontransmission.wd1.myworkdayjobs.com/ATI-External WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3971,11 +3971,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Bridgestone Americas",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://bridgestone.wd5.myworkdayjobs.com/external WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3998,11 +3998,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Terex",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://terex.wd1.myworkdayjobs.com/terexcareers WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4115,11 +4115,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Gentex",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://gentex.wd5.myworkdayjobs.com/Gentex WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4268,20 +4268,20 @@
  [
   "Automotive, trucks & heavy equipment",
   "Multimatic",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Vermeer",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://vermeer.wd5.myworkdayjobs.com/externalcareersite WorkdayBlocked"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4313,11 +4313,11 @@
  [
   "Industrial equipment & manufacturing",
   "Allegion",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://allegion.wd5.myworkdayjobs.com/careers WorkdayBlocked"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4403,11 +4403,11 @@
  [
   "Industrial equipment & manufacturing",
   "Flowserve",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://flowserve.wd1.myworkdayjobs.com/applied WorkdayBlocked"
  ],
  [
   "Industrial equipment & manufacturing",
