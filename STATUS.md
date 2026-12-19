@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 389 of 571 companies
+Working: 384 of 571 companies (5 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -264,40 +264,18 @@ Working: 389 of 571 companies
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Bombardier | ✅ ok | successfactors | 18 | config |
-| Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
-
-## Automotive, trucks & heavy equipment
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| BMW | ✅ ok | successfactors | 29 | config |
-| PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 32 | config |
-| Lear | ✅ ok | successfactors | 0 | cache |
-| ZF | ✅ ok | successfactors | 9 | cache |
-| Volvo Cars | ✅ ok | successfactors | 0 | config |
-| Schaeffler | ✅ ok | successfactors | 11 | config |
-| Jaguar Land Rover North America | ✅ ok | successfactors | 0 | cache |
-
-## Industrial equipment & manufacturing
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| Baker Hughes | ✅ ok | phenom | 8 | cache |
-| Celestica | ✅ ok | successfactors | 2 | config |
-| Mitsubishi Power Americas | ✅ ok | successfactors | 1 | cache |
-
-## Aerospace, space & defense
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| Airbus | ✅ ok | workday | 1 | config |
+| AeroVironment | ✅ ok | workday | 1 | cache |
+| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Anduril | ✅ ok | greenhouse | 20 | config |
+| Archer Aviation | ✅ ok | greenhouse | 0 | config |
+| Astranis | ✅ ok | greenhouse | 19 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
-| Axiom Space | ✅ ok | workday | 0 | cache |
-| BAE Systems | ✅ ok | phenom | 15 | config |
+| Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BAE Systems | ✅ ok | phenom | 14 | config |
 | Bell Flight | ✅ ok | taleo | 2 | config |
-| Blue Origin | ✅ ok | workday | 0 | config |
+| Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Boeing | ✅ ok | workday | 0 | config |
+| Bombardier | ✅ ok | successfactors | 18 | config |
 | Castelion | ✅ ok | html | 10 | config |
 | CesiumAstro | ✅ ok | lever | 10 | cache |
 | Crane Aerospace & Electronics | ✅ ok | workday | 3 | cache |
@@ -313,38 +291,63 @@ Working: 389 of 571 companies
 | Loft Orbital | ✅ ok | lever | 0 | config |
 | Moog | ✅ ok | workday | 4 | cache |
 | Northrop Grumman | ✅ ok | workday | 2 | config |
-| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
+| Relativity Space | ✅ ok | greenhouse | 0 | cache |
+| Rocket Lab | ✅ ok | greenhouse | 20 | cache |
+| RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Shield AI | ✅ ok | ashby | 15 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 2 | cache |
-| Sierra Space | ✅ ok | workday | 0 | config |
+| Sierra Space | ✅ ok | workday | 6 | config |
 | Skydio | ✅ ok | ashby | 12 | cache |
+| SpaceX | ✅ ok | greenhouse | 8 | config |
+| Stoke Space | ✅ ok | greenhouse | 1 | config |
+| Stratolaunch | ✅ ok | greenhouse | 3 | cache |
 | Textron (Textron Aviation, Bell, university hiring) | ✅ ok | taleo | 5 | config |
 | Triumph Group | ✅ ok | successfactors | 0 | cache |
+| True Anomaly | ✅ ok | greenhouse | 0 | config |
 | United Launch Alliance | ✅ ok | successfactors | 1 | config |
+| Vast Space | ✅ ok | greenhouse | 2 | cache |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
+| Zipline | ✅ ok | greenhouse | 3 | config |
 | Boom Supersonic | ✅ ok | rippling | 1 | config |
+| BETA Technologies | ✅ ok | greenhouse | 0 | cache |
+| Varda Space | ✅ ok | greenhouse | 9 | cache |
 | Apex Space | ✅ ok | ashby | 3 | cache |
+| K2 Space | ✅ ok | greenhouse | 0 | config |
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
+| Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 12 | cache |
 | Rolls-Royce | ✅ ok | workday | 0 | config |
+| Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
+| Planet Labs | ✅ ok | greenhouse | 2 | cache |
+| Spire Global | ✅ ok | greenhouse | 0 | cache |
+| Muon Space | ✅ ok | greenhouse | 6 | cache |
+| Albedo | ✅ ok | greenhouse | 0 | cache |
 | Starfish Space | ✅ ok | ashby | 4 | cache |
+| Inversion Space | ✅ ok | greenhouse | 4 | cache |
 | Northwood Space | ✅ ok | ashby | 0 | cache |
+| Portal Space Systems | ✅ ok | greenhouse | 0 | cache |
 | Outpost Space | ✅ ok | ashby | 0 | cache |
+| Electra.aero | ✅ ok | greenhouse | 0 | cache |
 | Natilus | ✅ ok | workable | 0 | config |
+| Momentus | ✅ ok | greenhouse | 0 | cache |
 | Southwest Airlines | ✅ ok | phenom | 0 | cache |
 | United Airlines | ✅ ok | phenom | 0 | cache |
 | Amazon Project Kuiper | ✅ ok | amazon | 0 | config |
 | Amazon Prime Air | ✅ ok | amazon | 1 | config |
 | Lanteris Space Systems | ✅ ok | workday | 11 | config |
+| Terran Orbital | ✅ ok | greenhouse | 0 | cache |
 | Lunar Outpost | ✅ ok | bamboohr | 1 | cache |
+| Voyager Technologies | ✅ ok | greenhouse | 3 | cache |
 | Benchmark Space Systems | ✅ ok | breezy | 0 | config |
 | Astra | ✅ ok | rippling | 0 | config |
+| Skyryse | ✅ ok | greenhouse | 0 | cache |
 | Merlin Labs | ✅ ok | lever | 0 | cache |
 | Pyka | ✅ ok | lever | 1 | cache |
 | Elroy Air | ✅ ok | lever | 0 | cache |
+| Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 3 | cache |
-| Leidos | ✅ ok | workday | 0 | config |
+| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | KBR | ✅ ok | workday | 0 | config |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
@@ -352,18 +355,32 @@ Working: 389 of 571 companies
 | Vantor | ✅ ok | workday | 0 | cache |
 | Reflect Orbital | ✅ ok | ashby | 1 | cache |
 | Draper | ✅ ok | workday | 1 | config |
+| AST SpaceMobile | ✅ ok | greenhouse | 0 | cache |
+| Capella Space | ✅ ok | greenhouse | 0 | cache |
+| BlackSky | ✅ ok | greenhouse | 0 | cache |
+| HawkEye 360 | ✅ ok | greenhouse | 0 | cache |
 | Astroscale US | ✅ ok | ashby | 0 | cache |
+| Gravitics | ✅ ok | greenhouse | 1 | cache |
 | Orbit Fab | ✅ ok | rippling | 0 | cache |
 | Interlune | ✅ ok | breezy | 0 | cache |
+| Karman Space & Defense | ✅ ok | greenhouse | 0 | cache |
+| Quantum Space | ✅ ok | greenhouse | 1 | cache |
 | Regent Craft | ✅ ok | ashby | 12 | cache |
-| ATI | ✅ ok | phenom | 21 | cache |
+| Whisper Aero | ✅ ok | greenhouse | 0 | cache |
+| Heart Aerospace | ✅ ok | greenhouse | 0 | cache |
+| Astronics | ✅ ok | greenhouse | 1 | cache |
+| ATI | ✅ ok | phenom | 19 | cache |
 | Carpenter Technology | ✅ ok | workday | 9 | cache |
 | Williams International | ✅ ok | ukg | 1 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 | ThinkOrbital | ✅ ok | ashby | 0 | cache |
 | Skyways | ✅ ok | lever | 0 | config |
 | Pivotal | ✅ ok | lever | 6 | config |
+| Rendezvous Robotics | ✅ ok | greenhouse | 4 | config |
+| General Galactic | ✅ ok | greenhouse | 1 | config |
+| Mach Industries | ✅ ok | greenhouse | 5 | config |
 | Cowboy Space (formerly Aetherflux) | ✅ ok | ashby | 1 | config |
+| Samara Aerospace | ✅ ok | greenhouse | 0 | config |
 | Antares | ✅ ok | ashby | 1 | config |
 
 ## Robotics & autonomous vehicles
@@ -373,15 +390,22 @@ Working: 389 of 571 companies
 | 1X | ✅ ok | ashby | 0 | cache |
 | ABB | ✅ ok | phenom | 14 | config |
 | Aeva | ✅ ok | lever | 0 | cache |
+| Agility Robotics | ✅ ok | greenhouse | 0 | config |
 | Amazon Robotics | ✅ ok | amazon | 7 | config |
+| Apptronik | ✅ ok | greenhouse | 0 | config |
 | Boston Dynamics | ✅ ok | workday | 8 | cache |
+| Figure | ✅ ok | greenhouse | 4 | config |
 | Intuitive Surgical | ✅ ok | smartrecruiters | 3 | config |
+| Nuro | ✅ ok | greenhouse | 0 | cache |
 | Symbotic | ✅ ok | html | 0 | config |
 | Teradyne | ✅ ok | successfactors | 8 | config |
 | Dexterity | ✅ ok | lever | 0 | cache |
+| Path Robotics | ✅ ok | greenhouse | 1 | cache |
+| Locus Robotics | ✅ ok | greenhouse | 0 | cache |
 | Carbon Robotics | ✅ ok | ashby | 0 | cache |
 | Machina Labs | ✅ ok | ashby | 1 | cache |
 | Hadrian | ✅ ok | ashby | 1 | cache |
+| Neuralink | ✅ ok | greenhouse | 8 | cache |
 | Stryker | ✅ ok | workday | 1 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
 | Boston Scientific | ✅ ok | successfactors | 5 | cache |
@@ -389,6 +413,7 @@ Working: 389 of 571 companies
 | Globus Medical | ✅ ok | workday | 2 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Gecko Robotics | ✅ ok | ashby | 1 | cache |
+| Formic | ✅ ok | greenhouse | 0 | cache |
 | Bright Machines | ✅ ok | lever | 1 | cache |
 | Dusty Robotics | ✅ ok | rippling | 0 | cache |
 | Serve Robotics | ✅ ok | ashby | 0 | cache |
@@ -399,8 +424,10 @@ Working: 389 of 571 companies
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 16 | config |
 | NVIDIA | ✅ ok | workday | 30 | config |
+| Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
 | Pickle Robot | ✅ ok | lever | 0 | cache |
 | Plus One Robotics | ✅ ok | bamboohr | 0 | config |
+| Outrider | ✅ ok | greenhouse | 0 | cache |
 | Applied Intuition | ✅ ok | ashby | 0 | cache |
 | Physical Intelligence | ✅ ok | ashby | 1 | cache |
 | Berkshire Grey | ✅ ok | bamboohr | 1 | config |
@@ -413,19 +440,22 @@ Working: 389 of 571 companies
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
+| Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
 | Tokyo Electron | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 0 | config |
+| Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
 | HP | ✅ ok | workday | 1 | config |
 | Sonos | ✅ ok | workday | 0 | config |
+| Peloton | ✅ ok | greenhouse | 0 | cache |
 | SharkNinja | ✅ ok | radancy | 2 | cache |
+| Oura | ✅ ok | greenhouse | 0 | cache |
 | Whoop | ✅ ok | ashby | 0 | cache |
 | YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
-| Logitech | ✅ ok | workday | 0 | cache |
 | Toyota Research Institute | ✅ ok | lever | 22 | config |
 | RAI Institute | ✅ ok | lever | 0 | cache |
 | Blue River Technology | ✅ ok | greenhouse | 0 | cache |
@@ -463,6 +493,7 @@ Working: 389 of 571 companies
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AGCO | ✅ ok | successfactors | 3 | config |
+| BMW | ✅ ok | successfactors | 29 | config |
 | Bosch | ✅ ok | smartrecruiters | 13 | config |
 | Caterpillar | ✅ ok | workday | 0 | config |
 | CNH | ✅ ok | successfactors | 40 | config |
@@ -475,6 +506,7 @@ Working: 389 of 571 companies
 | Lucid Motors | ✅ ok | greenhouse | 10 | config |
 | Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 29 | cache |
+| PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 32 | config |
 | Toyota | ✅ ok | phenom | 0 | cache |
 | Volvo Group | ✅ ok | successfactors | 2 | config |
 | Zoox | ✅ ok | lever | 6 | cache |
@@ -492,6 +524,8 @@ Working: 389 of 571 companies
 | BorgWarner | ✅ ok | workday | 0 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
+| Lear | ✅ ok | successfactors | 0 | cache |
+| ZF | ✅ ok | successfactors | 9 | cache |
 | Allison Transmission | ✅ ok | workday | 1 | cache |
 | Dana | ✅ ok | successfactors | 7 | config |
 | American Axle | ✅ ok | radancy | 2 | cache |
@@ -504,16 +538,17 @@ Working: 389 of 571 companies
 | Manitowoc | ✅ ok | oracle | 3 | cache |
 | Wabtec | ✅ ok | smartrecruiters | 4 | config |
 | Hyliion | ✅ ok | greenhouse | 0 | cache |
+| Volvo Cars | ✅ ok | successfactors | 0 | config |
 | Our Next Energy | ✅ ok | ukg | 0 | config |
 | Sila Nanotechnologies | ✅ ok | greenhouse | 0 | cache |
 | Solid Power | ✅ ok | greenhouse | 0 | cache |
 | Group14 | ✅ ok | greenhouse | 0 | cache |
 | ChargePoint | ✅ ok | greenhouse | 1 | cache |
 | Blue Bird | ✅ ok | ukg | 1 | config |
-| Brunswick | ✅ ok | workday | 0 | config |
 | BRP | ✅ ok | phenom | 0 | cache |
 | Gentex | ✅ ok | workday | 0 | cache |
 | Tenneco | ✅ ok | successfactors | 0 | cache |
+| Schaeffler | ✅ ok | successfactors | 11 | config |
 | Valeo | ✅ ok | workday | 0 | cache |
 | Nexteer | ✅ ok | successfactors | 6 | cache |
 | Garrett Motion | ✅ ok | oracle | 0 | cache |
@@ -523,6 +558,7 @@ Working: 389 of 571 companies
 | Waabi | ✅ ok | lever | 0 | cache |
 | Plus | ✅ ok | lever | 0 | cache |
 | Textron Specialized Vehicles | ✅ ok | taleo | 6 | config |
+| Jaguar Land Rover North America | ✅ ok | successfactors | 0 | cache |
 | Faraday Future | ✅ ok | greenhouse | 0 | cache |
 | Marelli | ✅ ok | successfactors | 0 | cache |
 | Gentherm | ✅ ok | successfactors | 6 | cache |
@@ -542,6 +578,8 @@ Working: 389 of 571 companies
 |---|---|---|---|---|
 | Allegion | ✅ ok | workday | 2 | cache |
 | AMETEK | ✅ ok | successfactors | 15 | config |
+| Baker Hughes | ✅ ok | phenom | 8 | cache |
+| Celestica | ✅ ok | successfactors | 2 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 8 | cache |
 | Corning | ✅ ok | successfactors | 12 | config |
 | Eaton | ✅ ok | eightfold | 23 | config |
@@ -564,7 +602,6 @@ Working: 389 of 571 companies
 | Xylem | ✅ ok | workday | 0 | cache |
 | ExxonMobil | ✅ ok | successfactors | 3 | config |
 | Chevron | ✅ ok | radancy | 0 | cache |
-| Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Phillips 66 | ✅ ok | successfactors | 2 | cache |
 | Halliburton | ✅ ok | radancy | 0 | cache |
@@ -589,6 +626,7 @@ Working: 389 of 571 companies
 | Generac | ✅ ok | workday | 2 | config |
 | Bloom Energy | ✅ ok | workday | 4 | config |
 | Daikin Comfort Technologies | ✅ ok | ukg | 0 | config |
+| Mitsubishi Power Americas | ✅ ok | successfactors | 1 | cache |
 | Toro | ✅ ok | workday | 1 | cache |
 | Graco | ✅ ok | workday | 3 | cache |
 | Ingersoll Rand | ✅ ok | successfactors | 4 | config |
@@ -633,73 +671,20 @@ Working: 389 of 571 companies
 | Lightmatter | ✅ ok | greenhouse | 13 | config |
 | Amazon Annapurna Labs | ✅ ok | amazon | 1 | config |
 
-## Aerospace, space & defense
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| Anduril | ✅ ok | greenhouse | 20 | config |
-| Archer Aviation | ✅ ok | greenhouse | 0 | config |
-| Astranis | ✅ ok | greenhouse | 19 | cache |
-| Relativity Space | ✅ ok | greenhouse | 0 | cache |
-| Rocket Lab | ✅ ok | greenhouse | 20 | cache |
-| SpaceX | ✅ ok | greenhouse | 8 | config |
-| Stoke Space | ✅ ok | greenhouse | 1 | config |
-| Stratolaunch | ✅ ok | greenhouse | 3 | cache |
-| True Anomaly | ✅ ok | greenhouse | 0 | config |
-| Vast Space | ✅ ok | greenhouse | 2 | cache |
-| Zipline | ✅ ok | greenhouse | 3 | config |
-| BETA Technologies | ✅ ok | greenhouse | 0 | cache |
-| Varda Space | ✅ ok | greenhouse | 9 | cache |
-| K2 Space | ✅ ok | greenhouse | 0 | config |
-| Ursa Major | ✅ ok | greenhouse | 1 | cache |
-| Planet Labs | ✅ ok | greenhouse | 2 | cache |
-| Spire Global | ✅ ok | greenhouse | 0 | cache |
-| Muon Space | ✅ ok | greenhouse | 6 | cache |
-| Albedo | ✅ ok | greenhouse | 0 | cache |
-| Inversion Space | ✅ ok | greenhouse | 4 | cache |
-| Portal Space Systems | ✅ ok | greenhouse | 0 | cache |
-| Electra.aero | ✅ ok | greenhouse | 0 | cache |
-| Momentus | ✅ ok | greenhouse | 0 | cache |
-| Terran Orbital | ✅ ok | greenhouse | 0 | cache |
-| Voyager Technologies | ✅ ok | greenhouse | 3 | cache |
-| Skyryse | ✅ ok | greenhouse | 0 | cache |
-| Wing | ✅ ok | greenhouse | 1 | cache |
-| AST SpaceMobile | ✅ ok | greenhouse | 0 | cache |
-| Capella Space | ✅ ok | greenhouse | 0 | cache |
-| BlackSky | ✅ ok | greenhouse | 0 | cache |
-| HawkEye 360 | ✅ ok | greenhouse | 0 | cache |
-| Gravitics | ✅ ok | greenhouse | 1 | cache |
-| Karman Space & Defense | ✅ ok | greenhouse | 0 | cache |
-| Quantum Space | ✅ ok | greenhouse | 1 | cache |
-| Whisper Aero | ✅ ok | greenhouse | 0 | cache |
-| Heart Aerospace | ✅ ok | greenhouse | 0 | cache |
-| Astronics | ✅ ok | greenhouse | 1 | cache |
-| Rendezvous Robotics | ✅ ok | greenhouse | 4 | config |
-| General Galactic | ✅ ok | greenhouse | 1 | config |
-| Mach Industries | ✅ ok | greenhouse | 5 | config |
-| Samara Aerospace | ✅ ok | greenhouse | 0 | config |
-
 ## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Agility Robotics | ✅ ok | greenhouse | 0 | config |
-| Apptronik | ✅ ok | greenhouse | 0 | config |
-| Figure | ✅ ok | greenhouse | 4 | config |
-| Nuro | ✅ ok | greenhouse | 0 | cache |
-| Path Robotics | ✅ ok | greenhouse | 1 | cache |
-| Locus Robotics | ✅ ok | greenhouse | 0 | cache |
-| Neuralink | ✅ ok | greenhouse | 8 | cache |
-| Formic | ✅ ok | greenhouse | 0 | cache |
-| Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
-| Outrider | ✅ ok | greenhouse | 0 | cache |
-| Thermo Fisher | ✅ ok | workday | 0 | config |
-| Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
-| Peloton | ✅ ok | greenhouse | 0 | cache |
-| Oura | ✅ ok | greenhouse | 0 | cache |
+| Logitech | ✅ ok | workday | 0 | cache |
 
-## Aerospace, space & defense
+## Automotive, trucks & heavy equipment
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| AeroVironment | ✅ ok | workday | 1 | cache |
+| Brunswick | ✅ ok | workday | 0 | config |
+
+## Industrial equipment & manufacturing
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| Shell USA | ✅ ok | workday | 0 | config |
