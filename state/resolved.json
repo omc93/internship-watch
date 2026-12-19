@@ -840,9 +840,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252522,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -1006,9 +1006,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797664875.514141,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1254,9 +1254,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.991036,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1366,
@@ -1467,9 +1467,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1797683714,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [
@@ -1478,9 +1478,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242682,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1342,
@@ -1695,9 +1695,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.994351,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 1356,
@@ -2537,9 +2537,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423251,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -3298,9 +3298,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888954,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3646,9 +3646,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284275,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -4012,9 +4012,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1797683913,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4350,9 +4350,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1719947,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4477,9 +4477,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4232817,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
@@ -5031,9 +5031,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4258823,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -5316,9 +5316,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4263518,
-  "last_ok": 1797683714,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797686371,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
