@@ -129,9 +129,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9911084,
-  "last_ok": 1797681688,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797683913,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1341,
@@ -432,9 +432,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252548,
-  "last_ok": 1797681688,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797683913,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -4012,9 +4012,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1797681840,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797683913,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
