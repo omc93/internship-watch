@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 386 of 571 companies (1 more waiting out a rate limit)
+Working: 387 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -624,7 +624,7 @@ Working: 386 of 571 companies (1 more waiting out a rate limit)
 | Ingersoll Rand | ✅ ok | successfactors | 4 | config |
 | Pentair | ✅ ok | phenom | 1 | cache |
 | Chart Industries | ✅ ok | successfactors | 0 | cache |
-| Plug Power | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Plug Power | ✅ ok | workday | 0 | cache |
 | First Solar | ✅ ok | oracle | 12 | cache |
 | Oklo | ✅ ok | greenhouse | 0 | cache |
 | TerraPower | ✅ ok | greenhouse | 5 | cache |

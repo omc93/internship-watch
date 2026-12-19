@@ -3646,9 +3646,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284275,
-  "last_ok": 1797673084,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797675371,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
