@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 373 of 571 companies (16 more waiting out a rate limit)
+Working: 378 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -277,7 +277,7 @@ Working: 373 of 571 companies (16 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 2 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 20 | config |
 | Archer Aviation | ✅ ok | greenhouse | 0 | config |
 | Astranis | ✅ ok | greenhouse | 19 | cache |
@@ -614,9 +614,9 @@ Working: 373 of 571 companies (16 more waiting out a rate limit)
 | Medtronic | ✅ ok | workday | 0 | config |
 | Globus Medical | ✅ ok | workday | 2 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| NVIDIA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
+| NVIDIA | ❌ error |  |  | workday failed (TimeoutError: The read operation timed out) / workday failed (TimeoutError: The read operation timed out |
+| Johnson & Johnson | ❌ error |  |  | workday failed (TimeoutError: The read operation timed out) / workday failed (HTTPError: HTTP Error 503: Service Unavail |
 | Abbott | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 2 | config |
@@ -624,11 +624,11 @@ Working: 373 of 571 companies (16 more waiting out a rate limit)
 | Tokyo Electron | ✅ ok | workday | 0 | config |
 | HP | ✅ ok | workday | 1 | config |
 | Sonos | ✅ ok | workday | 0 | config |
-| YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| YETI | ❌ error |  |  | workday failed (HTTPError: HTTP Error 503: Service Unavailable) / workday failed (HTTPError: HTTP Error 503: Service Una |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ✅ ok | workday | 1 | cache |
-| Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Specialized | ❌ error |  |  | workday failed (HTTPError: HTTP Error 503: Service Unavailable) / workday:https://specialized.wd5.myworkdayjobs.com/Spec |
+| Logitech | ❌ error |  |  | workday failed (TimeoutError: The read operation timed out) / workday:https://logitech.wd5.myworkdayjobs.com/Logitech Va |
 | Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 1 | cache |
 
@@ -637,7 +637,7 @@ Working: 373 of 571 companies (16 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Daimler Truck | ✅ ok | workday | 0 | cache |
-| General Motors | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| General Motors | ❌ error |  |  | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) / workday failed (ValueError: Work |
 | Nissan | ✅ ok | workday | 0 | config |
 | Slate Auto | ✅ ok | workday | 0 | config |
 | BorgWarner | ✅ ok | workday | 3 | config |
@@ -645,10 +645,10 @@ Working: 373 of 571 companies (16 more waiting out a rate limit)
 | Magna | ✅ ok | workday | 0 | config |
 | Allison Transmission | ✅ ok | workday | 1 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ❌ error |  |  | workday failed (TimeoutError: The read operation timed out) / workday failed (ValueError: Workday did not return job dat |
 | Brunswick | ✅ ok | workday | 0 | config |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Stoneridge | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
+| Stoneridge | ❌ error |  |  | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) / workday:https://stoneridge.wd5.m |
 | Multimatic | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
@@ -661,10 +661,10 @@ Working: 373 of 571 companies (16 more waiting out a rate limit)
 | Jabil | ✅ ok | workday | 2 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
 | Xylem | ✅ ok | workday | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ❌ error |  |  | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) / workday failed (ValueError: Work |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
-| Carrier | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carrier | ✅ ok | radancy | 0 | found on careers page |
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 4 | config |
 | Dow | ✅ ok | workday | 1 | config |
@@ -698,7 +698,7 @@ Working: 373 of 571 companies (16 more waiting out a rate limit)
 | Moog | ✅ ok | workday | 5 | cache |
 | Northrop Grumman | ✅ ok | workday | 2 | config |
 | Draper | ✅ ok | workday | 1 | config |
-| Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carpenter Technology | ❌ error |  |  | workday failed (HTTPError: HTTP Error 503: Service Unavailable) / workday:https://cartech.wd5.myworkdayjobs.com/CTCExter |
 
 ## Robotics & autonomous vehicles
 
@@ -715,11 +715,11 @@ Working: 373 of 571 companies (16 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Caterpillar | ✅ ok | workday | 0 | config |
-| Goodyear | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Goodyear | ❌ error |  |  | workday failed (HTTPError: HTTP Error 503: Service Unavailable) / workday:https://goodyear.wd1.myworkdayjobs.com/Goodyea |
 | Terex | ✅ ok | workday | 1 | cache |
 | Gentex | ✅ ok | workday | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 2 | config |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 | Vermeer | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing

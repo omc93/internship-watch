@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302872,
-  "last_ok": 1797662632,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797664875,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8283892,
-  "last_ok": 1797661034,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797664875,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1332,
@@ -993,22 +993,22 @@
    "workday",
    "https://cartech.wd5.myworkdayjobs.com/CTCExternal"
   ],
-  "fails": 0,
-  "last_discovery": 1797068973.8289523,
+  "fails": 1,
+  "last_discovery": 1797664875.514223,
   "last_ok": 1797662632,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (HTTPError: HTTP Error 503: Service Unavailable) | workday:https://cartech.wd5.myworkdayjobs.com/CTCExternal ValueError",
+  "status": "error"
  },
  "Carrier": {
   "ats": [
-   "workday",
-   "https://carrier.wd5.myworkdayjobs.com/jobs"
+   "radancy",
+   "https://jobs.carrier.com"
   ],
   "fails": 0,
-  "last_discovery": 1797067346.2664974,
-  "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1797664875.514141,
+  "last_ok": 1797664875,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1449,9 +1449,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8290617,
-  "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797664875,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1332,
@@ -1967,11 +1967,11 @@
    "workday",
    "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM"
   ],
-  "fails": 0,
-  "last_discovery": 1797066406.5573614,
+  "fails": 1,
+  "last_discovery": 1797664875.513775,
   "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page",
+  "status": "error"
  },
  "Gentex": {
   "ats": [
@@ -2034,11 +2034,11 @@
    "workday",
    "https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers"
   ],
-  "fails": 0,
-  "last_discovery": 1797068973.8300772,
+  "fails": 1,
+  "last_discovery": 1797664875.5142262,
   "last_ok": 1797662632,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (HTTPError: HTTP Error 503: Service Unavailable) | workday:https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers HTTPError",
+  "status": "error"
  },
  "Graco": {
   "ats": [
@@ -2535,11 +2535,11 @@
    "workday",
    "https://jj.wd5.myworkdayjobs.com/JJ"
   ],
-  "fails": 0,
-  "last_discovery": 1797068973.8290653,
+  "fails": 1,
+  "last_discovery": 1797664875.5137608,
   "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (TimeoutError: The read operation timed out) | workday failed (HTTPError: HTTP Error 503: Service Unavailable) | workday:https://jj.wd5.myworkdayjobs.com/JJ TimeoutError",
+  "status": "error"
  },
  "Johnson Controls": {
   "ats": [
@@ -2822,11 +2822,11 @@
    "workday",
    "https://logitech.wd5.myworkdayjobs.com/Logitech"
   ],
-  "fails": 0,
-  "last_discovery": 1797066406.5573509,
+  "fails": 1,
+  "last_discovery": 1797664875.5137725,
   "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (TimeoutError: The read operation timed out) | workday:https://logitech.wd5.myworkdayjobs.com/Logitech ValueError",
+  "status": "error"
  },
  "Los Alamos National Lab": {
   "fails": 1346,
@@ -3023,11 +3023,11 @@
    "workday",
    "https://michelinhr.wd3.myworkdayjobs.com/Michelin"
   ],
-  "fails": 0,
-  "last_discovery": 1797068973.828366,
+  "fails": 1,
+  "last_discovery": 1797664875.5137782,
   "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (TimeoutError: The read operation timed out) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: URLError",
+  "status": "error"
  },
  "Micron": {
   "ats": [
@@ -3175,11 +3175,11 @@
    "workday",
    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
   ],
-  "fails": 0,
-  "last_discovery": 1797068973.8283768,
+  "fails": 1,
+  "last_discovery": 1797664875.5137548,
   "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (TimeoutError: The read operation timed out) | workday failed (TimeoutError: The read operation timed out) | workday:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite ValueError",
+  "status": "error"
  },
  "NXP": {
   "fails": 1346,
@@ -4134,11 +4134,11 @@
    "workday",
    "https://shell.wd3.myworkdayjobs.com/ShellCareers"
   ],
-  "fails": 0,
-  "last_discovery": 1797068973.8311856,
+  "fails": 1,
+  "last_discovery": 1797664875.514136,
   "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page",
+  "status": "error"
  },
  "Shield AI": {
   "ats": [
@@ -4348,11 +4348,11 @@
    "workday",
    "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site"
   ],
-  "fails": 0,
-  "last_discovery": 1797066406.5573483,
+  "fails": 1,
+  "last_discovery": 1797664875.513769,
   "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (HTTPError: HTTP Error 503: Service Unavailable) | workday:https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site ValueError",
+  "status": "error"
  },
  "Spire Global": {
   "ats": [
@@ -4475,11 +4475,11 @@
    "workday",
    "https://stoneridge.wd5.myworkdayjobs.com/Careers"
   ],
-  "fails": 0,
-  "last_discovery": 1797066406.5573893,
+  "fails": 1,
+  "last_discovery": 1797664875.5141304,
   "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://stoneridge.wd5.myworkdayjobs.com/Careers ValueError",
+  "status": "error"
  },
  "Stratolaunch": {
   "ats": [
@@ -4960,9 +4960,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302667,
-  "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797664875,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -5325,11 +5325,11 @@
    "workday",
    "https://yeticoolers.wd5.myworkdayjobs.com/YETI"
   ],
-  "fails": 0,
-  "last_discovery": 1797066406.55734,
+  "fails": 1,
+  "last_discovery": 1797664875.5137653,
   "last_ok": 1797662151,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (HTTPError: HTTP Error 503: Service Unavailable) | workday failed (HTTPError: HTTP Error 503: Service Unavailable) | careers page: HTTPError",
+  "status": "error"
  },
  "Yamaha Motor USA": {
   "fails": 1346,
