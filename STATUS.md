@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 386 of 571 companies (3 more waiting out a rate limit)
+Working: 389 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -259,7 +259,7 @@ Working: 386 of 571 companies (3 more waiting out a rate limit)
 |---|---|---|---|---|
 | Schneider Electric | ❌ error |  |  | jibe failed (TimeoutError: The read operation timed out) / jibe failed (TimeoutError: The read operation timed out) / ca |
 | Johns Hopkins APL | ❌ error |  |  | jibe failed (URLError: <urlopen error timed out>) / no job system found on careers page |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 3 | config |
 
 ## Aerospace, space & defense
 
@@ -572,7 +572,7 @@ Working: 386 of 571 companies (3 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Applied Materials | ✅ ok | radancy | 0 | config |
-| Lam Research | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Lam Research | ✅ ok | eightfold | 5 | config |
 | Lightmatter | ✅ ok | greenhouse | 13 | config |
 | Amazon Annapurna Labs | ✅ ok | amazon | 1 | config |
 
@@ -705,7 +705,7 @@ Working: 386 of 571 companies (3 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Terex | ✅ ok | workday | 1 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |

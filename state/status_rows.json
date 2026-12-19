@@ -1640,11 +1640,11 @@
  [
   "Industrial equipment & manufacturing",
   "Samsung (US)",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  159,
+  3,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -4232,11 +4232,11 @@
  [
   "Semiconductor equipment",
   "Lam Research",
-  "blocked",
+  "ok",
   "eightfold",
-  0,
-  0,
-  "eightfold is rate-limiting this run; will retry from a fresh machine"
+  34,
+  5,
+  "config"
  ],
  [
   "Semiconductor equipment",
@@ -5069,11 +5069,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Nissan",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
