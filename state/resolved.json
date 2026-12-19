@@ -591,9 +591,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8322046,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -751,9 +751,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317533,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -922,9 +922,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621565,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -1421,9 +1421,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5573037,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1343,
@@ -1844,9 +1844,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.264915,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1855,9 +1855,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574024,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1343,
@@ -2036,9 +2036,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300772,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2991,9 +2991,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2572515,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1353,
@@ -3281,9 +3281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8300111,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1343,
@@ -3646,9 +3646,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574467,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -4623,9 +4623,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8301442,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -5316,9 +5316,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574107,
-  "last_ok": 1797655275,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797657992,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
