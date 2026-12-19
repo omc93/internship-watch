@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 304 of 571 companies (38 more waiting out a rate limit)
+Working: 305 of 571 companies (37 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -656,7 +656,7 @@ Working: 304 of 571 companies (38 more waiting out a rate limit)
 | Fervo Energy | ✅ ok | greenhouse | 0 | cache |
 | Kairos Power | ✅ ok | greenhouse | 5 | cache |
 | Radiant Industries | ✅ ok | ashby | 0 | cache |
-| Trane Technologies | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Trane Technologies | ✅ ok | workday | 0 | config |
 | Whirlpool | ✅ ok | eightfold | 4 | config |
 | GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | 3M | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |

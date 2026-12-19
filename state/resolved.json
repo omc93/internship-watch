@@ -4844,9 +4844,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795883083.0757804,
-  "last_ok": 1797663927,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797667398,
+  "note": "config",
+  "status": "ok"
  },
  "Trek Bicycle": {
   "ats": [
