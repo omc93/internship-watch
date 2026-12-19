@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 386 of 571 companies (2 more waiting out a rate limit)
+Working: 387 of 571 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -514,7 +514,7 @@ Working: 386 of 571 companies (2 more waiting out a rate limit)
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
 | Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
-| BD | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
