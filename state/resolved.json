@@ -2352,9 +2352,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8293464,
-  "last_ok": 1797648171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797650664,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [

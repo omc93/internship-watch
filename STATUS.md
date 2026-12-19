@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 368 of 571 companies (5 more waiting out a rate limit)
+Working: 369 of 571 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -445,7 +445,7 @@ Working: 368 of 571 companies (5 more waiting out a rate limit)
 | Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
-| Illumina | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Illumina | ✅ ok | workday | 0 | config |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
 | Silicon Labs | ✅ ok | workday | 1 | config |
 | Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
