@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 375 of 571 companies (14 more waiting out a rate limit)
+Working: 389 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -626,13 +626,13 @@ Working: 375 of 571 companies (14 more waiting out a rate limit)
 | Abbott | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 5 | config |
 | Baxter | ✅ ok | workday | 0 | config |
-| Illumina | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Illumina | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ✅ ok | workday | 0 | config |
 | Sonos | ✅ ok | workday | 0 | config |
-| Trek Bicycle | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Fox Factory | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Trek Bicycle | ✅ ok | workday | 0 | cache |
+| Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 | Zebra Technologies | ✅ ok | workday | 1 | cache |
 
 ## Automotive, trucks & heavy equipment
@@ -651,7 +651,7 @@ Working: 375 of 571 companies (14 more waiting out a rate limit)
 | Terex | ✅ ok | workday | 1 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Valeo | ✅ ok | workday | 0 | cache |
-| Stoneridge | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stoneridge | ✅ ok | workday | 0 | cache |
 | Adient | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 0 | cache |
 | Vermeer | ✅ ok | workday | 0 | cache |
@@ -667,7 +667,7 @@ Working: 375 of 571 companies (14 more waiting out a rate limit)
 | Xylem | ✅ ok | workday | 0 | cache |
 | Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
-| X-energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| X-energy | ✅ ok | workday | 3 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
@@ -677,7 +677,7 @@ Working: 375 of 571 companies (14 more waiting out a rate limit)
 | Generac | ✅ ok | workday | 2 | config |
 | Toro | ✅ ok | workday | 1 | cache |
 | Graco | ✅ ok | workday | 3 | cache |
-| Plug Power | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Plug Power | ✅ ok | workday | 0 | cache |
 | Vistra | ✅ ok | workday | 3 | cache |
 | Hexcel | ✅ ok | workday | 1 | cache |
 | Nextpower (formerly Nextracker) | ✅ ok | workday | 0 | config |
@@ -705,10 +705,10 @@ Working: 375 of 571 companies (14 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Globus Medical | ✅ ok | workday | 2 | cache |
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
-| Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| GE HealthCare | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Edwards Lifesciences | ✅ ok | workday | 0 | config |
+| GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 0 | config |
 | HP | ✅ ok | workday | 1 | config |
@@ -727,9 +727,9 @@ Working: 375 of 571 companies (14 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| GE Vernova | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Vernova | ✅ ok | workday | 0 | config |
 | Carrier | ✅ ok | workday | 0 | config |
 | Samsung (US) | ✅ ok | workday | 0 | config |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Otis | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Bloom Energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson Controls | ✅ ok | workday | 0 | config |
+| Otis | ✅ ok | workday | 1 | found on careers page |
+| Bloom Energy | ✅ ok | workday | 4 | config |
