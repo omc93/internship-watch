@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 382 of 571 companies (7 more waiting out a rate limit)
+Working: 384 of 571 companies (5 more waiting out a rate limit)
 
-
-## New this run
-
-- **L3Harris**: [Material Process Engineering Intern](https://careers.l3harris.com/en/job/huntsville/material-process-engineering-intern/4832/104787211264) Huntsville, AL
 
 ## Aerospace, space & defense
 
@@ -354,7 +350,7 @@ Working: 382 of 571 companies (7 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 12 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Planet Labs | ✅ ok | greenhouse | 2 | cache |
 | Spire Global | ✅ ok | greenhouse | 0 | cache |
 | Muon Space | ✅ ok | greenhouse | 6 | cache |
@@ -639,7 +635,7 @@ Working: 382 of 571 companies (7 more waiting out a rate limit)
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 1 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 3 | config |
 | Micron | ✅ ok | workday | 2 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
