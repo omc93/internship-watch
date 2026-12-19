@@ -2019,9 +2019,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242635,
-  "last_ok": 1797704835,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797707201,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1366,
@@ -4855,9 +4855,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4249513,
-  "last_ok": 1797704835,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797707201,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
