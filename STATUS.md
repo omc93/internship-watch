@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 335 of 571 companies (42 more waiting out a rate limit)
+Working: 336 of 571 companies (41 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -270,7 +270,7 @@ Working: 335 of 571 companies (42 more waiting out a rate limit)
 | Archer Aviation | ✅ ok | greenhouse | 0 | config |
 | Astranis | ✅ ok | greenhouse | 19 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
-| Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Axiom Space | ✅ ok | workday | 0 | cache |
 | BAE Systems | ✅ ok | phenom | 15 | config |
 | Bell Flight | ✅ ok | taleo | 2 | config |
 | Blue Origin | ✅ ok | workday | 21 | config |
