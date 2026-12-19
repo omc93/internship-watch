@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 321 of 571 companies (58 more waiting out a rate limit)
+Working: 376 of 571 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -211,13 +211,13 @@ Working: 321 of 571 companies (58 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| JetZero | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| JetZero | ❌ error |  |  | greenhouse failed (HTTPError: HTTP Error 404: Not Found) / careers page: HTTPError |
 
 ## Automotive, trucks & heavy equipment
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Gillig | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Gillig | ❌ error |  |  | greenhouse failed (HTTPError: HTTP Error 404: Not Found) / greenhouse:gillig HTTPError |
 
 ## Robotics & autonomous vehicles
 
@@ -288,9 +288,9 @@ Working: 321 of 571 companies (58 more waiting out a rate limit)
 | Rolls-Royce | ✅ ok | workday | 0 | config |
 | AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Airbus | ✅ ok | workday | 0 | config |
-| Anduril | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Archer Aviation | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Astranis | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Anduril | ✅ ok | greenhouse | 20 | config |
+| Archer Aviation | ✅ ok | greenhouse | 0 | config |
+| Astranis | ✅ ok | greenhouse | 19 | cache |
 | Astro Mechanica | ✅ ok | ashby | 5 | cache |
 | Axiom Space | ✅ ok | workday | 0 | cache |
 | BAE Systems | ✅ ok | phenom | 15 | config |
@@ -306,83 +306,83 @@ Working: 321 of 571 companies (58 more waiting out a rate limit)
 | Impulse Space | ✅ ok | pinpoint | 6 | config |
 | L3Harris | ✅ ok | radancy | 0 | config |
 | Loft Orbital | ✅ ok | lever | 0 | config |
-| Relativity Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Rocket Lab | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Relativity Space | ✅ ok | greenhouse | 0 | cache |
+| Rocket Lab | ✅ ok | greenhouse | 20 | cache |
 | Shield AI | ✅ ok | ashby | 15 | config |
 | Skydio | ✅ ok | ashby | 12 | cache |
-| SpaceX | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Stoke Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Stratolaunch | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| SpaceX | ✅ ok | greenhouse | 8 | config |
+| Stoke Space | ✅ ok | greenhouse | 1 | config |
+| Stratolaunch | ✅ ok | greenhouse | 3 | cache |
 | Textron (Textron Aviation, Bell, university hiring) | ✅ ok | taleo | 5 | config |
 | Triumph Group | ✅ ok | successfactors | 0 | cache |
-| True Anomaly | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| True Anomaly | ✅ ok | greenhouse | 0 | config |
 | United Launch Alliance | ✅ ok | successfactors | 1 | config |
-| Vast Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Zipline | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Vast Space | ✅ ok | greenhouse | 2 | cache |
+| Zipline | ✅ ok | greenhouse | 3 | config |
 | Boom Supersonic | ✅ ok | rippling | 1 | config |
-| BETA Technologies | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Varda Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| BETA Technologies | ✅ ok | greenhouse | 0 | cache |
+| Varda Space | ✅ ok | greenhouse | 9 | cache |
 | Apex Space | ✅ ok | ashby | 3 | cache |
-| K2 Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| K2 Space | ✅ ok | greenhouse | 0 | config |
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
-| Ursa Major | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 12 | cache |
 | Dassault Falcon Jet | ❌ error |  |  | ukg failed (HTTPError: HTTP Error 403: Forbidden) / ukg failed (HTTPError: HTTP Error 403: Forbidden) / no job system fo |
-| Planet Labs | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Spire Global | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Muon Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Albedo | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Planet Labs | ✅ ok | greenhouse | 2 | cache |
+| Spire Global | ✅ ok | greenhouse | 0 | cache |
+| Muon Space | ✅ ok | greenhouse | 6 | cache |
+| Albedo | ✅ ok | greenhouse | 0 | cache |
 | Starfish Space | ✅ ok | ashby | 4 | cache |
-| Inversion Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Inversion Space | ✅ ok | greenhouse | 4 | cache |
 | Northwood Space | ✅ ok | ashby | 0 | cache |
-| Portal Space Systems | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Portal Space Systems | ✅ ok | greenhouse | 0 | cache |
 | Outpost Space | ✅ ok | ashby | 0 | cache |
-| Electra.aero | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Electra.aero | ✅ ok | greenhouse | 0 | cache |
 | Natilus | ✅ ok | workable | 0 | config |
-| Momentus | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Momentus | ✅ ok | greenhouse | 0 | cache |
 | Southwest Airlines | ✅ ok | phenom | 0 | cache |
 | United Airlines | ✅ ok | phenom | 0 | cache |
 | Amazon Project Kuiper | ✅ ok | amazon | 0 | config |
 | Amazon Prime Air | ✅ ok | amazon | 1 | config |
-| Terran Orbital | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Terran Orbital | ✅ ok | greenhouse | 0 | cache |
 | Lunar Outpost | ✅ ok | bamboohr | 1 | cache |
-| Voyager Technologies | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Voyager Technologies | ✅ ok | greenhouse | 3 | cache |
 | Benchmark Space Systems | ✅ ok | breezy | 0 | config |
 | Astra | ✅ ok | rippling | 0 | config |
-| Skyryse | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Skyryse | ✅ ok | greenhouse | 0 | cache |
 | Merlin Labs | ✅ ok | lever | 0 | cache |
 | Pyka | ✅ ok | lever | 1 | cache |
 | Elroy Air | ✅ ok | lever | 0 | cache |
-| Wing | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 3 | cache |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
 | Atomos Space | ✅ ok | ashby | 0 | config |
 | Reflect Orbital | ✅ ok | ashby | 1 | cache |
-| AST SpaceMobile | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Capella Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| BlackSky | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| HawkEye 360 | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| AST SpaceMobile | ✅ ok | greenhouse | 0 | cache |
+| Capella Space | ✅ ok | greenhouse | 0 | cache |
+| BlackSky | ✅ ok | greenhouse | 0 | cache |
+| HawkEye 360 | ✅ ok | greenhouse | 0 | cache |
 | Astroscale US | ✅ ok | ashby | 0 | cache |
-| Gravitics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Gravitics | ✅ ok | greenhouse | 1 | cache |
 | Orbit Fab | ✅ ok | rippling | 0 | cache |
 | Interlune | ✅ ok | breezy | 0 | cache |
-| Karman Space & Defense | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Quantum Space | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Karman Space & Defense | ✅ ok | greenhouse | 0 | cache |
+| Quantum Space | ✅ ok | greenhouse | 1 | cache |
 | Regent Craft | ✅ ok | ashby | 12 | cache |
-| Whisper Aero | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Heart Aerospace | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Astronics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Whisper Aero | ✅ ok | greenhouse | 0 | cache |
+| Heart Aerospace | ✅ ok | greenhouse | 0 | cache |
+| Astronics | ✅ ok | greenhouse | 1 | cache |
 | ATI | ✅ ok | phenom | 21 | cache |
 | Williams International | ✅ ok | ukg | 1 | cache |
 | ThinkOrbital | ✅ ok | ashby | 0 | cache |
 | Skyways | ✅ ok | lever | 0 | config |
 | Pivotal | ✅ ok | lever | 6 | config |
-| Rendezvous Robotics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| General Galactic | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Mach Industries | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Rendezvous Robotics | ✅ ok | greenhouse | 4 | config |
+| General Galactic | ✅ ok | greenhouse | 1 | config |
+| Mach Industries | ✅ ok | greenhouse | 5 | config |
 | Cowboy Space (formerly Aetherflux) | ✅ ok | ashby | 1 | config |
-| Samara Aerospace | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Samara Aerospace | ✅ ok | greenhouse | 0 | config |
 | Antares | ✅ ok | ashby | 1 | config |
 
 ## Robotics & autonomous vehicles
@@ -392,25 +392,25 @@ Working: 321 of 571 companies (58 more waiting out a rate limit)
 | 1X | ✅ ok | ashby | 0 | cache |
 | ABB | ✅ ok | phenom | 8 | config |
 | Aeva | ✅ ok | lever | 0 | cache |
-| Agility Robotics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Agility Robotics | ✅ ok | greenhouse | 0 | config |
 | Amazon Robotics | ✅ ok | amazon | 7 | config |
-| Apptronik | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Figure | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Apptronik | ✅ ok | greenhouse | 0 | config |
+| Figure | ✅ ok | greenhouse | 4 | config |
 | Intuitive Surgical | ✅ ok | smartrecruiters | 3 | config |
-| Nuro | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Nuro | ✅ ok | greenhouse | 0 | cache |
 | Symbotic | ✅ ok | html | 0 | config |
 | Teradyne | ✅ ok | successfactors | 8 | config |
 | Dexterity | ✅ ok | lever | 0 | cache |
-| Path Robotics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Locus Robotics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Path Robotics | ✅ ok | greenhouse | 1 | cache |
+| Locus Robotics | ✅ ok | greenhouse | 0 | cache |
 | Carbon Robotics | ✅ ok | ashby | 0 | cache |
 | Machina Labs | ✅ ok | ashby | 1 | cache |
 | Hadrian | ✅ ok | ashby | 1 | cache |
-| Neuralink | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Neuralink | ✅ ok | greenhouse | 8 | cache |
 | Boston Scientific | ✅ ok | successfactors | 5 | cache |
 | Zimmer Biomet | ✅ ok | phenom | 2 | cache |
 | Gecko Robotics | ✅ ok | ashby | 1 | cache |
-| Formic | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Formic | ✅ ok | greenhouse | 0 | cache |
 | Bright Machines | ✅ ok | lever | 1 | cache |
 | Dusty Robotics | ✅ ok | rippling | 0 | cache |
 | Serve Robotics | ✅ ok | ashby | 0 | cache |
@@ -420,10 +420,10 @@ Working: 321 of 571 companies (58 more waiting out a rate limit)
 | Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 16 | config |
-| Diligent Robotics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
 | Pickle Robot | ✅ ok | lever | 0 | cache |
 | Plus One Robotics | ✅ ok | bamboohr | 0 | config |
-| Outrider | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Outrider | ✅ ok | greenhouse | 0 | cache |
 | Applied Intuition | ✅ ok | ashby | 0 | cache |
 | Physical Intelligence | ✅ ok | ashby | 1 | cache |
 | Berkshire Grey | ✅ ok | bamboohr | 1 | config |
@@ -431,10 +431,10 @@ Working: 321 of 571 companies (58 more waiting out a rate limit)
 | Brinc | ✅ ok | ashby | 0 | cache |
 | Flock Safety | ✅ ok | ashby | 0 | config |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
-| Cirrus Logic | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| Peloton | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
+| Peloton | ✅ ok | greenhouse | 0 | cache |
 | SharkNinja | ✅ ok | radancy | 2 | cache |
-| Oura | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Oura | ✅ ok | greenhouse | 0 | cache |
 | Whoop | ✅ ok | ashby | 0 | cache |
 | Toyota Research Institute | ✅ ok | lever | 22 | config |
 | RAI Institute | ✅ ok | lever | 0 | cache |
@@ -638,7 +638,7 @@ Working: 321 of 571 companies (58 more waiting out a rate limit)
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
-| Thermo Fisher | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 0 | config |
 | HP | ✅ ok | workday | 1 | config |

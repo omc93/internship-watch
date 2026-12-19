@@ -1523,20 +1523,20 @@
  [
   "Aerospace, space & defense",
   "JetZero",
-  "blocked",
-  "greenhouse",
+  "error",
+  "",
   0,
   0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "greenhouse failed (HTTPError: HTTP Error 404: Not Found) | careers page: HTTPError"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Gillig",
-  "blocked",
-  "greenhouse",
+  "error",
+  "",
   0,
   0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "greenhouse failed (HTTPError: HTTP Error 404: Not Found) | greenhouse:gillig HTTPError"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -1721,29 +1721,29 @@
  [
   "Aerospace, space & defense",
   "Anduril",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  2643,
+  20,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Archer Aviation",
-  "blocked",
+  "ok",
   "greenhouse",
+  74,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Astranis",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  142,
+  19,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1883,20 +1883,20 @@
  [
   "Aerospace, space & defense",
   "Relativity Space",
-  "blocked",
+  "ok",
   "greenhouse",
+  346,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Rocket Lab",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  560,
+  20,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1919,29 +1919,29 @@
  [
   "Aerospace, space & defense",
   "SpaceX",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  3584,
+  8,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Stoke Space",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  73,
+  1,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Stratolaunch",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  87,
+  3,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1964,11 +1964,11 @@
  [
   "Aerospace, space & defense",
   "True Anomaly",
-  "blocked",
+  "ok",
   "greenhouse",
+  198,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -1982,20 +1982,20 @@
  [
   "Aerospace, space & defense",
   "Vast Space",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  204,
+  2,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Zipline",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  263,
+  3,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2009,20 +2009,20 @@
  [
   "Aerospace, space & defense",
   "BETA Technologies",
-  "blocked",
+  "ok",
   "greenhouse",
+  127,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Varda Space",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  116,
+  9,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2036,11 +2036,11 @@
  [
   "Aerospace, space & defense",
   "K2 Space",
-  "blocked",
+  "ok",
   "greenhouse",
+  249,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2054,11 +2054,11 @@
  [
   "Aerospace, space & defense",
   "Ursa Major",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  123,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2081,38 +2081,38 @@
  [
   "Aerospace, space & defense",
   "Planet Labs",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  128,
+  2,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Spire Global",
-  "blocked",
+  "ok",
   "greenhouse",
+  18,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Muon Space",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  116,
+  6,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Albedo",
-  "blocked",
+  "ok",
   "greenhouse",
+  13,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2126,11 +2126,11 @@
  [
   "Aerospace, space & defense",
   "Inversion Space",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  49,
+  4,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2144,11 +2144,11 @@
  [
   "Aerospace, space & defense",
   "Portal Space Systems",
-  "blocked",
+  "ok",
   "greenhouse",
+  23,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2162,11 +2162,11 @@
  [
   "Aerospace, space & defense",
   "Electra.aero",
-  "blocked",
+  "ok",
   "greenhouse",
+  28,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2180,11 +2180,11 @@
  [
   "Aerospace, space & defense",
   "Momentus",
-  "blocked",
+  "ok",
   "greenhouse",
+  14,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2225,11 +2225,11 @@
  [
   "Aerospace, space & defense",
   "Terran Orbital",
-  "blocked",
+  "ok",
   "greenhouse",
+  19,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2243,11 +2243,11 @@
  [
   "Aerospace, space & defense",
   "Voyager Technologies",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  212,
+  3,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2270,11 +2270,11 @@
  [
   "Aerospace, space & defense",
   "Skyryse",
-  "blocked",
+  "ok",
   "greenhouse",
+  26,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2306,11 +2306,11 @@
  [
   "Aerospace, space & defense",
   "Wing",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  41,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2360,38 +2360,38 @@
  [
   "Aerospace, space & defense",
   "AST SpaceMobile",
-  "blocked",
+  "ok",
   "greenhouse",
+  252,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Capella Space",
-  "blocked",
+  "ok",
   "greenhouse",
+  14,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "BlackSky",
-  "blocked",
+  "ok",
   "greenhouse",
+  33,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "HawkEye 360",
-  "blocked",
+  "ok",
   "greenhouse",
+  33,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2405,11 +2405,11 @@
  [
   "Aerospace, space & defense",
   "Gravitics",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  19,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2432,20 +2432,20 @@
  [
   "Aerospace, space & defense",
   "Karman Space & Defense",
-  "blocked",
+  "ok",
   "greenhouse",
+  286,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Quantum Space",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  60,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2459,29 +2459,29 @@
  [
   "Aerospace, space & defense",
   "Whisper Aero",
-  "blocked",
+  "ok",
   "greenhouse",
+  14,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Heart Aerospace",
-  "blocked",
+  "ok",
   "greenhouse",
   0,
   0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
   "Astronics",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  89,
+  1,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2531,29 +2531,29 @@
  [
   "Aerospace, space & defense",
   "Rendezvous Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  19,
+  4,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "General Galactic",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  19,
+  1,
+  "config"
  ],
  [
   "Aerospace, space & defense",
   "Mach Industries",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  198,
+  5,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2567,11 +2567,11 @@
  [
   "Aerospace, space & defense",
   "Samara Aerospace",
-  "blocked",
+  "ok",
   "greenhouse",
+  7,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2612,11 +2612,11 @@
  [
   "Robotics & autonomous vehicles",
   "Agility Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
+  58,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2630,20 +2630,20 @@
  [
   "Robotics & autonomous vehicles",
   "Apptronik",
-  "blocked",
+  "ok",
   "greenhouse",
+  82,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Figure",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  116,
+  4,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2657,11 +2657,11 @@
  [
   "Robotics & autonomous vehicles",
   "Nuro",
-  "blocked",
+  "ok",
   "greenhouse",
+  92,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2693,20 +2693,20 @@
  [
   "Robotics & autonomous vehicles",
   "Path Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  78,
+  1,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Locus Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
+  10,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2738,11 +2738,11 @@
  [
   "Robotics & autonomous vehicles",
   "Neuralink",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  78,
+  8,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2774,11 +2774,11 @@
  [
   "Robotics & autonomous vehicles",
   "Formic",
-  "blocked",
+  "ok",
   "greenhouse",
+  74,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2864,11 +2864,11 @@
  [
   "Robotics & autonomous vehicles",
   "Diligent Robotics",
-  "blocked",
+  "ok",
   "greenhouse",
+  2,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2891,11 +2891,11 @@
  [
   "Robotics & autonomous vehicles",
   "Outrider",
-  "blocked",
+  "ok",
   "greenhouse",
+  16,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2963,20 +2963,20 @@
  [
   "Robotics & autonomous vehicles",
   "Cirrus Logic",
-  "blocked",
+  "ok",
   "greenhouse",
+  8,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Peloton",
-  "blocked",
+  "ok",
   "greenhouse",
+  50,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2990,11 +2990,11 @@
  [
   "Robotics & autonomous vehicles",
   "Oura",
-  "blocked",
+  "ok",
   "greenhouse",
+  98,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4601,11 +4601,11 @@
  [
   "Robotics & autonomous vehicles",
   "Thermo Fisher",
-  "blocked",
+  "ok",
   "workday",
+  160,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
