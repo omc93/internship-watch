@@ -27,9 +27,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574255,
-  "last_ok": 1797704835,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797707295,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -2824,9 +2824,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172059,
-  "last_ok": 1797704835,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797707295,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1366,
