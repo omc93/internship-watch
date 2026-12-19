@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 383 of 571 companies (4 more waiting out a rate limit)
+Working: 387 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -279,7 +279,7 @@ Working: 383 of 571 companies (4 more waiting out a rate limit)
 | Castelion | ✅ ok | html | 10 | config |
 | CesiumAstro | ✅ ok | lever | 10 | cache |
 | Crane Aerospace & Electronics | ✅ ok | workday | 3 | cache |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
 | Hermeus | ✅ ok | lever | 14 | cache |
@@ -315,7 +315,7 @@ Working: 383 of 571 companies (4 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 12 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Dassault Falcon Jet | ❌ error |  |  | ukg failed (HTTPError: HTTP Error 403: Forbidden) / ukg failed (HTTPError: HTTP Error 403: Forbidden) / no job system fo |
 | Planet Labs | ✅ ok | greenhouse | 2 | cache |
 | Spire Global | ✅ ok | greenhouse | 0 | cache |
@@ -401,7 +401,7 @@ Working: 383 of 571 companies (4 more waiting out a rate limit)
 | Hadrian | ✅ ok | ashby | 1 | cache |
 | Neuralink | ✅ ok | greenhouse | 8 | cache |
 | Stryker | ✅ ok | workday | 1 | config |
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Medtronic | ✅ ok | workday | 0 | config |
 | Boston Scientific | ✅ ok | successfactors | 5 | cache |
 | Zimmer Biomet | ✅ ok | phenom | 2 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
@@ -651,7 +651,7 @@ Working: 383 of 571 companies (4 more waiting out a rate limit)
 | Woodward | ✅ ok | workday | 0 | cache |
 | Leidos | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
-| Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carpenter Technology | ✅ ok | workday | 15 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles

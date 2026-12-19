@@ -1775,11 +1775,11 @@
  [
   "Aerospace, space & defense",
   "Curtiss-Wright",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2099,11 +2099,11 @@
  [
   "Aerospace, space & defense",
   "Rolls-Royce",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2828,11 +2828,11 @@
  [
   "Robotics & autonomous vehicles",
   "Medtronic",
-  "blocked",
+  "ok",
   "workday",
+  100,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4898,11 +4898,11 @@
  [
   "Aerospace, space & defense",
   "Carpenter Technology",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  90,
+  15,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
