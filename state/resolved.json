@@ -1243,9 +1243,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233005,
-  "last_ok": 1797739006,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797741389,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
