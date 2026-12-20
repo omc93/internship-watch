@@ -840,9 +840,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252522,
-  "last_ok": 1797770985,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797773470,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -1969,9 +1969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1721938,
-  "last_ok": 1797770985,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797773470,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2019,9 +2019,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242635,
-  "last_ok": 1797770985,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797773470,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1397,
@@ -5316,9 +5316,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4263518,
-  "last_ok": 1797770985,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797773470,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
