@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 300 of 571 companies (89 more waiting out a rate limit)
+Working: 301 of 571 companies (88 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -409,7 +409,7 @@ Working: 300 of 571 companies (89 more waiting out a rate limit)
 | Boston Scientific | ✅ ok | successfactors | 5 | cache |
 | Zimmer Biomet | ✅ ok | phenom | 2 | cache |
 | Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| PROCEPT BioRobotics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Gecko Robotics | ✅ ok | ashby | 1 | cache |
 | Formic | ✅ ok | greenhouse | 0 | cache |
 | Bright Machines | ✅ ok | lever | 1 | cache |
