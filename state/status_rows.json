@@ -1705,7 +1705,7 @@
   "BAE Systems",
   "ok",
   "phenom",
-  823,
+  798,
   15,
   "config"
  ],
@@ -2116,15 +2116,6 @@
  ],
  [
   "Aerospace, space & defense",
-  "Rolls-Royce",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
   "Dassault Falcon Jet",
   "ok",
   "ukg",
@@ -2387,11 +2378,11 @@
  [
   "Aerospace, space & defense",
   "Leidos",
-  "ok",
+  "blocked",
   "workday",
-  20,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Aerospace, space & defense",
@@ -2431,15 +2422,6 @@
  ],
  [
   "Aerospace, space & defense",
-  "Vantor",
-  "ok",
-  "workday",
-  20,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
   "Reflect Orbital",
   "ok",
   "ashby",
@@ -2450,11 +2432,11 @@
  [
   "Aerospace, space & defense",
   "Draper",
-  "ok",
+  "blocked",
   "workday",
-  20,
-  1,
-  "config"
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Aerospace, space & defense",
@@ -2713,8 +2695,8 @@
   "ABB",
   "ok",
   "phenom",
-  617,
-  7,
+  600,
+  14,
   "config"
  ],
  [
@@ -2758,8 +2740,8 @@
   "Boston Dynamics",
   "ok",
   "workday",
-  20,
-  0,
+  97,
+  8,
   "cache"
  ],
  [
@@ -2872,15 +2854,6 @@
  ],
  [
   "Robotics & autonomous vehicles",
-  "Stryker",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
   "Medtronic",
   "ok",
   "workday",
@@ -2902,7 +2875,16 @@
   "Zimmer Biomet",
   "ok",
   "phenom",
-  385,
+  388,
+  2,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Globus Medical",
+  "ok",
+  "workday",
+  20,
   2,
   "cache"
  ],
@@ -2989,6 +2971,15 @@
  ],
  [
   "Robotics & autonomous vehicles",
+  "Dyson",
+  "ok",
+  "workday",
+  20,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
   "Dell Technologies",
   "ok",
   "oracle",
@@ -3008,11 +2999,11 @@
  [
   "Robotics & autonomous vehicles",
   "NVIDIA",
-  "ok",
+  "blocked",
   "workday",
-  40,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3118,7 +3109,7 @@
   "Abbott",
   "ok",
   "workday",
-  40,
+  20,
   0,
   "config"
  ],
@@ -3136,8 +3127,8 @@
   "BD",
   "ok",
   "workday",
-  20,
-  0,
+  467,
+  5,
   "config"
  ],
  [
@@ -3182,6 +3173,15 @@
   "ok",
   "amazon",
   0,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Tokyo Electron",
+  "ok",
+  "workday",
+  20,
   0,
   "config"
  ],
@@ -3298,7 +3298,7 @@
   "Logitech",
   "ok",
   "workday",
-  20,
+  103,
   0,
   "cache"
  ],
@@ -3610,15 +3610,6 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Caterpillar",
-  "ok",
-  "workday",
-  60,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
   "CNH",
   "ok",
   "successfactors",
@@ -3629,11 +3620,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Daimler Truck",
-  "ok",
+  "blocked",
   "workday",
-  20,
   0,
-  "cache"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3646,10 +3637,19 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
+  "General Motors",
+  "blocked",
+  "workday",
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
   "Honda",
   "ok",
   "phenom",
-  316,
+  319,
   0,
   "cache"
  ],
@@ -3682,19 +3682,10 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Nissan",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
   "Oshkosh",
   "ok",
   "phenom",
-  507,
+  497,
   27,
   "cache"
  ],
@@ -3835,6 +3826,15 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
+  "BorgWarner",
+  "ok",
+  "workday",
+  40,
+  0,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
   "Aptiv",
   "ok",
   "workday",
@@ -3913,6 +3913,15 @@
   40,
   0,
   "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Michelin North America",
+  "ok",
+  "workday",
+  20,
+  0,
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4045,7 +4054,7 @@
   "BRP",
   "ok",
   "phenom",
-  49,
+  52,
   0,
   "cache"
  ],
@@ -4195,6 +4204,24 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
+  "Stoneridge",
+  "ok",
+  "workday",
+  9,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Adient",
+  "ok",
+  "workday",
+  40,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
   "Factorial Energy",
   "ok",
   "greenhouse",
@@ -4214,6 +4241,15 @@
  [
   "Automotive, trucks & heavy equipment",
   "Multimatic",
+  "ok",
+  "workday",
+  20,
+  0,
+  "cache"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Vermeer",
   "ok",
   "workday",
   20,
@@ -4270,7 +4306,7 @@
   "Baker Hughes",
   "ok",
   "phenom",
-  604,
+  607,
   8,
   "cache"
  ],
@@ -4378,8 +4414,8 @@
   "Hubbell",
   "ok",
   "successfactors",
-  55,
-  5,
+  170,
+  10,
   "config"
  ],
  [
@@ -4396,8 +4432,8 @@
   "ITW",
   "ok",
   "phenom",
-  602,
-  23,
+  600,
+  25,
   "cache"
  ],
  [
@@ -4453,6 +4489,15 @@
   130,
   4,
   "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Xylem",
+  "ok",
+  "workday",
+  20,
+  0,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4627,6 +4672,15 @@
  ],
  [
   "Industrial equipment & manufacturing",
+  "Samsung (US)",
+  "ok",
+  "workday",
+  20,
+  0,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
   "Intel",
   "ok",
   "workday",
@@ -4729,81 +4783,9 @@
   "Pentair",
   "ok",
   "phenom",
-  121,
+  124,
   1,
   "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Globus Medical",
-  "ok",
-  "workday",
-  20,
-  2,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Dyson",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "General Motors",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "BorgWarner",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Michelin North America",
-  "ok",
-  "workday",
-  82,
-  2,
-  "config"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Adient",
-  "ok",
-  "workday",
-  40,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Xylem",
-  "ok",
-  "workday",
-  20,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Samsung (US)",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4909,7 +4891,7 @@
   "Bechtel",
   "ok",
   "phenom",
-  604,
+  598,
   0,
   "cache"
  ],
@@ -4990,7 +4972,7 @@
   "Nextpower (formerly Nextracker)",
   "ok",
   "workday",
-  290,
+  20,
   0,
   "config"
  ],
@@ -5112,17 +5094,17 @@
   "config"
  ],
  [
-  "Automotive, trucks & heavy equipment",
-  "Stoneridge",
+  "Aerospace, space & defense",
+  "Rolls-Royce",
   "ok",
   "workday",
-  9,
+  20,
   0,
-  "cache"
+  "config"
  ],
  [
-  "Automotive, trucks & heavy equipment",
-  "Vermeer",
+  "Aerospace, space & defense",
+  "Vantor",
   "ok",
   "workday",
   20,
@@ -5131,7 +5113,25 @@
  ],
  [
   "Robotics & autonomous vehicles",
-  "Tokyo Electron",
+  "Stryker",
+  "ok",
+  "workday",
+  20,
+  0,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Caterpillar",
+  "ok",
+  "workday",
+  60,
+  0,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Nissan",
   "ok",
   "workday",
   20,
