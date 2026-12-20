@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 381 of 571 companies (8 more waiting out a rate limit)
+Working: 382 of 571 companies (7 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -607,7 +607,7 @@ Working: 381 of 571 companies (8 more waiting out a rate limit)
 | Xylem | ✅ ok | workday | 0 | cache |
 | ExxonMobil | ✅ ok | successfactors | 3 | config |
 | Chevron | ✅ ok | radancy | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Phillips 66 | ✅ ok | successfactors | 2 | cache |
 | Halliburton | ✅ ok | radancy | 0 | cache |
