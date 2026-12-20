@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1797800608,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797804981,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1449,9 +1449,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1797800696,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797804981,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1397,
@@ -3025,9 +3025,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1797800696,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797804981,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4405,9 +4405,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574083,
-  "last_ok": 1797800608,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797804981,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
