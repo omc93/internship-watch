@@ -2464,9 +2464,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.426223,
-  "last_ok": 1797768873,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797771405,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1396,
@@ -4971,9 +4971,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910288,
-  "last_ok": 1797768873,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797771405,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
