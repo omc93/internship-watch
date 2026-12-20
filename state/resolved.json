@@ -1293,9 +1293,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252453,
-  "last_ok": 1797778054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797779498,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1421,9 +1421,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233825,
-  "last_ok": 1797778054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797779498,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1400,
@@ -1969,9 +1969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1721938,
-  "last_ok": 1797778054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797779498,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2745,9 +2745,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9896612,
-  "last_ok": 1797778054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797779498,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1407,
@@ -3177,9 +3177,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.170949,
-  "last_ok": 1797778054,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797779498,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1400,
