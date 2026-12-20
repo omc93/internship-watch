@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 376 of 571 companies (12 more waiting out a rate limit)
+Working: 380 of 571 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -606,7 +606,7 @@ Working: 376 of 571 companies (12 more waiting out a rate limit)
 | Lanteris Space Systems | ✅ ok | workday | 11 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
-| Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Draper | ✅ ok | workday | 1 | config |
 | Carpenter Technology | ✅ ok | workday | 9 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 
@@ -615,7 +615,7 @@ Working: 376 of 571 companies (12 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stryker | ✅ ok | workday | 0 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
 | Globus Medical | ✅ ok | workday | 2 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
@@ -628,7 +628,7 @@ Working: 376 of 571 companies (12 more waiting out a rate limit)
 | Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
-| Illumina | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Illumina | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 0 | config |
 | HP | ✅ ok | workday | 1 | config |
 | Sonos | ✅ ok | workday | 0 | config |
@@ -662,7 +662,7 @@ Working: 376 of 571 companies (12 more waiting out a rate limit)
 | Valeo | ✅ ok | workday | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 2 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 0 | cache |
 | Vermeer | ✅ ok | workday | 0 | cache |
 
