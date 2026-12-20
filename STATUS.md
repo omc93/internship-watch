@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 380 of 571 companies (8 more waiting out a rate limit)
+Working: 385 of 571 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -592,12 +592,12 @@ Working: 380 of 571 companies (8 more waiting out a rate limit)
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 1 | cache |
 | Axiom Space | ✅ ok | workday | 0 | cache |
-| Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Blue Origin | ✅ ok | workday | 0 | config |
 | Crane Aerospace & Electronics | ✅ ok | workday | 3 | cache |
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | GE Aerospace | ✅ ok | workday | 1 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 4 | cache |
+| Northrop Grumman | ✅ ok | workday | 0 | config |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 2 | cache |
 | Sierra Space | ✅ ok | workday | 6 | config |
@@ -676,7 +676,7 @@ Working: 380 of 571 companies (8 more waiting out a rate limit)
 | GE Vernova | ✅ ok | workday | 4 | config |
 | Jabil | ✅ ok | workday | 0 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
-| Xylem | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Xylem | ✅ ok | workday | 0 | cache |
 | Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | X-energy | ✅ ok | workday | 1 | cache |
@@ -694,7 +694,7 @@ Working: 380 of 571 companies (8 more waiting out a rate limit)
 | Toro | ✅ ok | workday | 1 | cache |
 | Graco | ✅ ok | workday | 3 | cache |
 | Plug Power | ✅ ok | workday | 0 | cache |
-| Vistra | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vistra | ✅ ok | workday | 2 | cache |
 | Hexcel | ✅ ok | workday | 1 | cache |
 | Nextpower (formerly Nextracker) | ✅ ok | workday | 0 | config |
 

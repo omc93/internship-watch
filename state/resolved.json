@@ -773,9 +773,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233124,
-  "last_ok": 1797737099,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797739204,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -3088,9 +3088,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888904,
-  "last_ok": 1797737099,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797739204,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1381,
@@ -3298,9 +3298,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888954,
-  "last_ok": 1797737099,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797739204,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -5088,9 +5088,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284322,
-  "last_ok": 1797737099,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797739204,
+  "note": "cache",
+  "status": "ok"
  },
  "Volkswagen": {
   "fails": 1391,
@@ -5316,9 +5316,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4263518,
-  "last_ok": 1797737099,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797739204,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
