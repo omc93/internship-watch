@@ -5,7 +5,7 @@
    "https://www.10xgenomics.com/careers/jobs",
    "/careers/jobs/\\d+"
   ],
-  "fails": 116,
+  "fails": 117,
   "note": "its site refuses automated checks",
   "status": "skipped"
  },
@@ -16,7 +16,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1282945,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -27,7 +27,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574255,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -37,7 +37,7 @@
    "https://careers.abb/global/en"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -48,7 +48,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795326039.4049351,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -58,7 +58,7 @@
    "ridealso"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -67,8 +67,8 @@
    "jibe",
    "https://careers.amd.com"
   ],
-  "fails": 94,
-  "last_discovery": 1797728314.8484333,
+  "fails": 95,
+  "last_discovery": 1797730367.9402297,
   "last_ok": 1797523131,
   "note": "jibe failed (URLError: <urlopen error timed out>) | jibe failed (URLError: <urlopen error timed out>) | careers page: URLError",
   "status": "error"
@@ -80,7 +80,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.136937,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -90,12 +90,12 @@
    "ampsortation"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "ASML": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7391176,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -107,7 +107,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.506914,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -118,7 +118,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796735256.6665168,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -129,12 +129,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9911084,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Accelera by Cummins": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979952,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -146,7 +146,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -157,12 +157,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423297,
-  "last_ok": 1797728335,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Aerospace Corporation": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9796808,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -174,12 +174,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.2843266,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Agile Space Industries": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053073,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -191,7 +191,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.128702,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -202,7 +202,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.299452,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -213,12 +213,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "Aisin": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979894,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -230,7 +230,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9784698,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -241,7 +241,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4258866,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -252,7 +252,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9942904,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -263,7 +263,7 @@
    "annapurna"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -274,7 +274,7 @@
    "lab126"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -285,7 +285,7 @@
    "prime air"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -296,7 +296,7 @@
    "kuiper"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -306,12 +306,12 @@
    "Amazon Robotics intern"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "American Airlines": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7387412,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -323,12 +323,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0147772,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Amphenol": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799144,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -340,7 +340,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.224447,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -351,7 +351,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796317842.9453204,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -361,7 +361,7 @@
    "antares"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -372,12 +372,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.8193045,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Anyware Robotics": {
-  "fails": 117,
+  "fails": 118,
   "last_discovery": 1797476830.7760925,
   "note": "uses Gusto, which blocks automated checks",
   "status": "skipped"
@@ -389,7 +389,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4161015,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -400,7 +400,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6662571,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -410,7 +410,7 @@
    "https://jobs.appliedmaterials.com"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -421,7 +421,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1291492,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -432,7 +432,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252548,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -443,24 +443,24 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.10856,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "Arconic": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797127,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Argo Space": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531113,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Ascend Elements": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799328,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -472,7 +472,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6277537,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -483,7 +483,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1085668,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -494,25 +494,25 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1094394,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "AstroForge": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979696,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Astrobotic": {
-  "fails": 1088,
+  "fails": 1089,
   "last_discovery": 1797689897.9477649,
   "last_ok": 1795295959,
   "note": "careers page led to Voyager Technologies's job site, not Astrobotic's",
   "status": "unresolved"
  },
  "Astrolab": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053068,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -524,7 +524,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5091245,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -535,7 +535,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5073297,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -546,18 +546,18 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.632206,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "Aurora": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7388258,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Autoliv": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053289,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -569,7 +569,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9869065,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -580,7 +580,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796735256.602799,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -591,7 +591,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9920862,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -602,7 +602,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795058013.9002178,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -613,7 +613,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.783037,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -624,7 +624,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.6859715,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -635,7 +635,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795272589.880389,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -646,7 +646,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.8025155,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -656,7 +656,7 @@
    "base-power"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -668,8 +668,8 @@
   "fails": 0,
   "last_discovery": 1797667347.9922876,
   "last_ok": 1797728315,
-  "note": "config",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "Bechtel": {
   "ats": [
@@ -678,7 +678,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.8193595,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -689,7 +689,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.541411,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -701,12 +701,12 @@
   ],
   "fails": 0,
   "last_discovery": 1796285421.9043875,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "Benchmark Electronics": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7390366,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -718,7 +718,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6277483,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -729,7 +729,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.66706,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -740,7 +740,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5072093,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -751,7 +751,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317533,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -762,7 +762,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796249411.189252,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -773,7 +773,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233124,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -784,12 +784,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.541392,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "BlueOval SK": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979927,
   "note": "careers page: URLError",
   "status": "unresolved"
@@ -801,12 +801,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.986783,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "Bollinger Motors": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0533004,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -818,7 +818,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.7447612,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -829,7 +829,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.415642,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -840,7 +840,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252522,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -850,12 +850,12 @@
    "BoschGroup"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Bose": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0532038,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -868,8 +868,8 @@
   "fails": 0,
   "last_discovery": 1797669893.4233906,
   "last_ok": 1797728315,
-  "note": "cache",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "Boston Scientific": {
   "ats": [
@@ -878,7 +878,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796069726.7224956,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -889,7 +889,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.425367,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -900,7 +900,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.2904246,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -911,7 +911,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.66707,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -922,7 +922,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621565,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -933,18 +933,18 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9904501,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Burns & McDonnell": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534527,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Burro": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797933,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -956,12 +956,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797035935.5487192,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Canvas": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797962,
   "note": "careers page: URLError",
   "status": "unresolved"
@@ -973,7 +973,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795202198.7946439,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -984,7 +984,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4183283,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -995,7 +995,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867718,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1006,7 +1006,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797664875.514141,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1018,7 +1018,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1128,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -1029,7 +1029,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252405,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1040,7 +1040,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.8025188,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1051,7 +1051,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795272589.8824716,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1062,7 +1062,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.247211,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -1072,7 +1072,7 @@
    "charge-robotics"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1083,7 +1083,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7389545,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1094,12 +1094,12 @@
   ],
   "fails": 0,
   "last_discovery": 1795272589.8787754,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Chef Robotics": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979782,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1111,12 +1111,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0365958,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Cirrus Aircraft": {
-  "fails": 1385,
+  "fails": 1386,
   "last_discovery": 1794327236.4166949,
   "note": "uses iCIMS, which blocks automated checks",
   "status": "skipped"
@@ -1128,12 +1128,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797264717.9268289,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Club Car": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799461,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -1145,7 +1145,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9941206,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1156,7 +1156,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9904447,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1167,7 +1167,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.3292077,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1178,12 +1178,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311887,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Continental": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7389357,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1194,7 +1194,7 @@
    "contoro"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1205,7 +1205,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302703,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1216,12 +1216,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1392295,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Covariant": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797852,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -1232,7 +1232,7 @@
    "cowboyspace"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -1243,7 +1243,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233005,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -1254,12 +1254,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.991036,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Cummins": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.131589,
   "note": "job site not found",
   "status": "skipped"
@@ -1271,7 +1271,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233158,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -1282,7 +1282,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796073628.388046,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1293,7 +1293,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252453,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1304,12 +1304,12 @@
   ],
   "fails": 0,
   "last_discovery": 1795276687.502229,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Danfoss": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7390416,
   "note": "phenom?:https://jobs.danfoss.com/search/ ValueError; successfactors?:https://jobs.danfoss.com/search/ ValueError",
   "status": "unresolved"
@@ -1321,7 +1321,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.7581575,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -1331,7 +1331,7 @@
    "deft-ai"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1342,18 +1342,18 @@
   ],
   "fails": 0,
   "last_discovery": 1797143083.3482544,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Delta Air Lines": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.738745,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Denso": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.738938,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -1365,7 +1365,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.2871394,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -1376,7 +1376,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.666185,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1387,18 +1387,18 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4263847,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Doosan Bobcat": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.738945,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Dover": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534332,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -1410,7 +1410,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831401,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1421,12 +1421,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233825,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Ducommun": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0530834,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1438,7 +1438,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797003318.5425236,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1449,12 +1449,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "EVgo": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979935,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -1467,7 +1467,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1478,12 +1478,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242682,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Elbit America": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797223,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1495,7 +1495,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.978919,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -1506,12 +1506,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.2733917,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Embraer": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.1143343,
   "note": "no US job site found",
   "status": "skipped"
@@ -1523,12 +1523,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797650513.7852082,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Enphase": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053441,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1540,12 +1540,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319235,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Eve Air Mobility": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979702,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1557,7 +1557,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.1850536,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1568,12 +1568,12 @@
   ],
   "fails": 0,
   "last_discovery": 1795273622.5352895,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "FANUC": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7388282,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1585,7 +1585,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.597818,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1596,7 +1596,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5968938,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1607,7 +1607,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0373452,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1618,7 +1618,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1402838,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1629,7 +1629,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.2992117,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1640,7 +1640,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1294398,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -1651,7 +1651,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1662,7 +1662,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797650513.7996078,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1673,7 +1673,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794627981.823611,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1684,7 +1684,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.667105,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1695,24 +1695,24 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.994351,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Fluence": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053444,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Fluor": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053451,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Flytrex": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797285,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1724,7 +1724,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1318643,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1735,7 +1735,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0372028,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1746,7 +1746,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9902725,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1757,12 +1757,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.141643,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Forterra": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979779,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1774,12 +1774,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797679329.5671437,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Forvia": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0532916,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -1790,7 +1790,7 @@
    "foundation-robotics"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1801,7 +1801,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4250472,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1811,7 +1811,7 @@
    "freeformfuturecorp"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1822,7 +1822,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9869773,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1834,8 +1834,8 @@
   "fails": 0,
   "last_discovery": 1797671527.1763968,
   "last_ok": 1797728315,
-  "note": "cache",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "GE HealthCare": {
   "ats": [
@@ -1844,7 +1844,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.992491,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1855,18 +1855,18 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4262187,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "GKN Aerospace": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0530963,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Garmin": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531025,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1878,7 +1878,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797650513.7792091,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1889,12 +1889,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7444274,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Gatik": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531743,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -1906,7 +1906,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9901824,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1917,7 +1917,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574384,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1926,7 +1926,7 @@
    "greenhouse",
    "general"
   ],
-  "fails": 1385,
+  "fails": 1386,
   "last_discovery": 1794326242.1156275,
   "note": "defense; uses BrassRing, dropped",
   "status": "skipped"
@@ -1936,8 +1936,8 @@
    "jibe",
    "https://join.gdmissionsystems.com"
   ],
-  "fails": 94,
-  "last_discovery": 1797728314.8484275,
+  "fails": 95,
+  "last_discovery": 1797730367.9402237,
   "last_ok": 1797523131,
   "note": "jibe failed (URLError: <urlopen error timed out>) | no job system found on careers page",
   "status": "error"
@@ -1948,7 +1948,7 @@
    "generalgalactic"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -1958,7 +1958,7 @@
    "generalmatter"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1969,7 +1969,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1721938,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -1980,7 +1980,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.42566,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -1991,12 +1991,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5971966,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Ghost Robotics": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797883,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2006,8 +2006,8 @@
    "greenhouse",
    "gillig"
   ],
-  "fails": 275,
-  "last_discovery": 1797728314.8484163,
+  "fails": 276,
+  "last_discovery": 1797730367.9402113,
   "last_ok": 1797139970,
   "note": "greenhouse failed (HTTPError: HTTP Error 404: Not Found) | greenhouse:gillig HTTPError",
   "status": "error"
@@ -2019,12 +2019,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242635,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "GoPro": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531976,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2036,7 +2036,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423293,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -2047,7 +2047,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6978798,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -2058,7 +2058,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5073378,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -2069,12 +2069,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7389383,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Grundfos": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7390442,
   "note": "careers page: TimeoutError",
   "status": "unresolved"
@@ -2087,12 +2087,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797643943.5124624,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "HEICO": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0530868,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2104,12 +2104,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9940636,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Haas Automation": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7389405,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2121,7 +2121,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4183664,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -2132,12 +2132,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0368755,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Hankook Tire America": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799576,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2149,7 +2149,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0111191,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -2160,12 +2160,12 @@
   ],
   "fails": 0,
   "last_discovery": 1795276687.5005853,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Hartzell Propeller": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797158,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2177,7 +2177,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.507261,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -2188,7 +2188,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.50904,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -2199,12 +2199,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0370247,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Hendrick Motorsports": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799397,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2216,7 +2216,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.247848,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -2227,18 +2227,18 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284358,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Hitachi Astemo Americas": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979902,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Hitachi Construction Machinery": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7389078,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2250,24 +2250,24 @@
   ],
   "fails": 0,
   "last_discovery": 1796735256.7149208,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Honda Aircraft": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7387192,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Honda Research Institute": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798064,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Honeybee Robotics": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9796846,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2279,7 +2279,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797661034.9007306,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -2290,7 +2290,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797673084.109893,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -2301,7 +2301,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795272589.8668404,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2312,24 +2312,24 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7387974,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Hyundai Mobis": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799068,
   "note": "careers page: URLError",
   "status": "unresolved"
  },
  "Hyundai Motor Group (US)": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7389245,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "IDEX": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534358,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2341,7 +2341,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796735256.7613037,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -2352,7 +2352,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.424273,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2363,12 +2363,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.116501,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "Infineon": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531948,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2380,7 +2380,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1433408,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -2391,7 +2391,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.8139968,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2402,7 +2402,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831404,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2413,12 +2413,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5074117,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Intuitive Machines": {
-  "fails": 1385,
+  "fails": 1386,
   "last_discovery": 1797714054.738706,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2430,7 +2430,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.129465,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -2441,18 +2441,18 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9785075,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Iridium": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979705,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "JTEKT North America": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798996,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2464,12 +2464,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.426223,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Jacobs": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053105,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2481,7 +2481,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.8005667,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -2490,20 +2490,20 @@
    "greenhouse",
    "jetzero"
   ],
-  "fails": 560,
-  "last_discovery": 1797728314.8484118,
+  "fails": 561,
+  "last_discovery": 1797730367.940207,
   "last_ok": 1796536044,
   "note": "greenhouse failed (HTTPError: HTTP Error 404: Not Found) | careers page: HTTPError",
   "status": "error"
  },
  "Joby Aviation": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.116524,
   "note": "uses iCIMS, which blocks automated checks",
   "status": "skipped"
  },
  "Joe Gibbs Racing": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799442,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2515,7 +2515,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795273622.5921056,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2524,8 +2524,8 @@
    "jibe",
    "https://careers.jhuapl.edu"
   ],
-  "fails": 94,
-  "last_discovery": 1797728314.848446,
+  "fails": 95,
+  "last_discovery": 1797730367.9402442,
   "last_ok": 1797523131,
   "note": "jibe failed (URLError: <urlopen error timed out>) | no job system found on careers page",
   "status": "error"
@@ -2537,7 +2537,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423251,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2548,7 +2548,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.427221,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2559,7 +2559,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.41628,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -2570,7 +2570,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9899652,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2581,12 +2581,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.257857,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "KUKA": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.738831,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2598,12 +2598,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0377913,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Kaman": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0530899,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2615,18 +2615,18 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5074224,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Kawasaki Motors Manufacturing": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798877,
   "note": "careers page: URLError",
   "status": "unresolved"
  },
  "Kennametal": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534277,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2638,12 +2638,12 @@
   ],
   "fails": 0,
   "last_discovery": 1795326039.4049313,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Kia Georgia": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7389278,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2655,12 +2655,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4259002,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Kohler": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053417,
   "note": "careers page: URLError",
   "status": "unresolved"
@@ -2672,18 +2672,18 @@
   ],
   "fails": 0,
   "last_discovery": 1797056396.0954235,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Kratos": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0530927,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Kubota": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7389426,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2694,12 +2694,12 @@
    "https://careers.l3harris.com/en"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "LG Energy Solution Michigan": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799223,
   "note": "careers page: URLError",
   "status": "unresolved"
@@ -2712,7 +2712,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795820116.04403,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2724,8 +2724,8 @@
   "fails": 0,
   "last_discovery": 1797491547.5462213,
   "last_ok": 1797728315,
-  "note": "config",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "Lear": {
   "ats": [
@@ -2734,7 +2734,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.7967963,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -2745,12 +2745,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9896612,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Lennox": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.739067,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2761,36 +2761,36 @@
    "lightmatter"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Linamar": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799173,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Lincoln Electric": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534256,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Littelfuse": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799123,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "LiveWire": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979885,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Lockheed Martin": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.1166177,
   "note": "defense; site blocks automated checks",
   "status": "skipped"
@@ -2802,7 +2802,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.418319,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -2813,7 +2813,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794913627.9575775,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -2824,12 +2824,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172059,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Los Alamos National Lab": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534654,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2841,7 +2841,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1346471,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2852,18 +2852,18 @@
   ],
   "fails": 0,
   "last_discovery": 1794474008.2591698,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Lyten": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799297,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "MAHLE": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799044,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2875,12 +2875,12 @@
   ],
   "fails": 0,
   "last_discovery": 1795273622.5365872,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "MTU Aero Engines North America": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797192,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -2891,7 +2891,7 @@
    "machindustries"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -2902,12 +2902,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4183333,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Mack Trucks": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0532975,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2919,7 +2919,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175702,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -2930,7 +2930,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797683714.2448225,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -2941,12 +2941,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5971727,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Martinrea": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799194,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2957,12 +2957,12 @@
    "MaticRobots"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Matternet": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9797254,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2974,12 +2974,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0110013,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Mazda Toyota Manufacturing": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7389333,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -2992,17 +2992,17 @@
   "fails": 0,
   "last_discovery": 1797667347.9910433,
   "last_ok": 1797728315,
-  "note": "config",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "Mercedes-Benz": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.1351204,
   "note": "global site; US co-ops not separately listed",
   "status": "skipped"
  },
  "Mercury Systems": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979709,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3014,7 +3014,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.2733834,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3026,8 +3026,8 @@
   "fails": 0,
   "last_discovery": 1797671527.172198,
   "last_ok": 1797728315,
-  "note": "config",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "Micron": {
   "ats": [
@@ -3036,7 +3036,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8314066,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3047,19 +3047,19 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.8169067,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Modine": {
-  "fails": 1088,
+  "fails": 1089,
   "last_discovery": 1797689897.9477699,
   "last_ok": 1795295959,
   "note": "careers page led to Gentherm's job site, not Modine's",
   "status": "unresolved"
  },
  "Molex": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7390468,
   "note": "careers page: TimeoutError",
   "status": "unresolved"
@@ -3071,12 +3071,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9791317,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Monarch Tractor": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979791,
   "note": "careers page: URLError",
   "status": "unresolved"
@@ -3088,12 +3088,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888904,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Moon Surgical": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531878,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3105,7 +3105,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0108995,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3116,7 +3116,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6729078,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3127,7 +3127,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9779842,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3138,7 +3138,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5429146,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3149,7 +3149,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794613930.4498854,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3160,12 +3160,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797652416.1121054,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "NRG": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053458,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3177,12 +3177,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.170949,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "NXP": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053191,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3194,7 +3194,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795428725.161981,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -3203,8 +3203,8 @@
    "jibe",
    "https://careers.navistar.com"
   ],
-  "fails": 94,
-  "last_discovery": 1797728314.8484385,
+  "fails": 95,
+  "last_discovery": 1797730367.940236,
   "last_ok": 1797523131,
   "note": "jibe failed (URLError: <urlopen error timed out>) | careers page: URLError",
   "status": "error"
@@ -3216,7 +3216,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9827197,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3227,7 +3227,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796086334.5319335,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3238,7 +3238,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795272589.8824744,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3249,7 +3249,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7435174,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3259,7 +3259,7 @@
    "https://nextracker.wd5.myworkdayjobs.com/nextpower_careers"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -3270,7 +3270,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.543101,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3281,12 +3281,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Nordson": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.05343,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3298,7 +3298,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888954,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -3309,12 +3309,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9787397,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "NuScale": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053446,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3326,7 +3326,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1294684,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3337,7 +3337,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797679329.5803242,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -3348,12 +3348,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.8171258,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Omron": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798014,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3365,7 +3365,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.8204885,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -3375,7 +3375,7 @@
    "https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -3386,7 +3386,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5074034,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3397,7 +3397,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796735256.7186046,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3408,7 +3408,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797726920.9486523,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3419,7 +3419,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7388403,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -3430,7 +3430,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6829672,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3441,7 +3441,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9789,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3452,7 +3452,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6662364,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3463,7 +3463,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5422795,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3474,7 +3474,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.7938142,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -3485,7 +3485,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796449359.6765459,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3496,7 +3496,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.8189206,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3505,14 +3505,14 @@
    "jibe",
    "https://careers.na.panasonic.com"
   ],
-  "fails": 94,
-  "last_discovery": 1797728314.8484411,
+  "fails": 95,
+  "last_discovery": 1797730367.9402382,
   "last_ok": 1797523131,
   "note": "jibe failed (URLError: <urlopen error timed out>) | no job system found on careers page",
   "status": "error"
  },
  "Parker Hannifin": {
-  "fails": 1385,
+  "fails": 1386,
   "last_discovery": 1794327236.4346004,
   "note": "job site blocks automated checks",
   "status": "skipped"
@@ -3524,7 +3524,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4182515,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3535,7 +3535,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.680977,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3546,7 +3546,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.8140001,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3557,18 +3557,18 @@
   ],
   "fails": 0,
   "last_discovery": 1797411606.4773784,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Phantom Space": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9796991,
   "note": "careers page: URLError",
   "status": "unresolved"
  },
  "Phase Four": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531082,
   "note": "careers page: URLError",
   "status": "unresolved"
@@ -3580,7 +3580,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795272589.8735447,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3591,7 +3591,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6669497,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3602,18 +3602,18 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.2947385,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Piper Aircraft": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0530999,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Pirelli North America": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979955,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3624,7 +3624,7 @@
    "pivotal"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -3635,7 +3635,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.977825,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3646,7 +3646,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284275,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3657,7 +3657,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.3244452,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3668,24 +3668,24 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6662326,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Polaris": {
-  "fails": 1385,
+  "fails": 1386,
   "last_discovery": 1797714054.7389216,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Polestar": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798772,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Porsche Cars North America": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798794,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3697,7 +3697,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.978871,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3708,7 +3708,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5433543,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3719,12 +3719,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.273389,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Quanta Services": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534554,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -3736,7 +3736,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.507648,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3747,7 +3747,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795276687.5027077,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3758,12 +3758,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797354219.3735263,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "REV Group": {
-  "fails": 1088,
+  "fails": 1089,
   "last_discovery": 1797689897.947773,
   "last_ok": 1795295959,
   "note": "workday:https://terex.wd1.myworkdayjobs.com/terexcareers WorkdayBlocked",
@@ -3776,12 +3776,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423327,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Radian Aerospace": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7387369,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3793,7 +3793,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0380447,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3804,12 +3804,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1444414,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Redwire": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.1182232,
   "note": "defense; job site not found, dropped",
   "status": "skipped"
@@ -3821,7 +3821,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0158126,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3832,12 +3832,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6324341,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Regal Rexnord": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534387,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3849,7 +3849,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5077221,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3860,7 +3860,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.118225,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3871,7 +3871,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4166484,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -3881,12 +3881,12 @@
    "rendezvousrobotics"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "Rheem": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.05342,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -3898,7 +3898,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5431435,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -3907,8 +3907,8 @@
    "jibe",
    "https://careers.rivian.com"
   ],
-  "fails": 94,
-  "last_discovery": 1797728314.8484356,
+  "fails": 95,
+  "last_discovery": 1797730367.9402328,
   "last_ok": 1797523131,
   "note": "jibe failed (URLError: <urlopen error timed out>) | jibe failed (URLError: <urlopen error timed out>) | careers page: URLError",
   "status": "error"
@@ -3919,7 +3919,7 @@
    "rivianvw.tech"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -3929,7 +3929,7 @@
    "roboforce"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -3940,12 +3940,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1186109,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Rockwell Automation": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.1295981,
   "note": "site blocks automated checks",
   "status": "skipped"
@@ -3957,12 +3957,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Roush": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979937,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -3973,24 +3973,24 @@
    "ruggedrobotics"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "SLB": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7390642,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "SRAM": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0532007,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Safran": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.1222994,
   "note": "site blocks automated checks",
   "status": "skipped"
@@ -4001,7 +4001,7 @@
    "samaraaerospace"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -4013,8 +4013,8 @@
   "fails": 0,
   "last_discovery": 1797671527.1764002,
   "last_ok": 1797728315,
-  "note": "config",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4027,26 +4027,26 @@
    "ashby",
    "sanctuary"
   ],
-  "fails": 116,
+  "fails": 117,
   "last_discovery": 1794371540.667045,
   "last_ok": 1797476830,
   "note": "uses Kula, not supported yet; mostly Canadian roles",
   "status": "skipped"
  },
  "Sandia National Labs": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534627,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Sanmina": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7390525,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Sarcos / Palladyne AI": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798088,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -4058,7 +4058,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6287737,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4069,7 +4069,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.7993338,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4078,8 +4078,8 @@
    "jibe",
    "https://careers.se.com"
   ],
-  "fails": 94,
-  "last_discovery": 1797728314.8484435,
+  "fails": 95,
+  "last_discovery": 1797730367.9402413,
   "last_ok": 1797523131,
   "note": "jibe failed (TimeoutError: The read operation timed out) | jibe failed (TimeoutError: The read operation timed out) | careers page: TimeoutError",
   "status": "error"
@@ -4091,18 +4091,18 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4259677,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Seegrid": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531774,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Sensata": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799097,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -4114,7 +4114,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.990392,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4125,7 +4125,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6810384,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4137,8 +4137,8 @@
   "fails": 0,
   "last_discovery": 1797671527.17222,
   "last_ok": 1797728315,
-  "note": "config",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "Shield AI": {
   "ats": [
@@ -4147,18 +4147,18 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1223013,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "Siemens": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7390554,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Siemens Energy": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534227,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -4170,7 +4170,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233308,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4181,7 +4181,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233344,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4192,7 +4192,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7388437,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4203,7 +4203,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9940605,
-  "last_ok": 1797728335,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4213,12 +4213,12 @@
    "SimbeRobotics"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Skild AI": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.73884,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -4230,7 +4230,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.123687,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4241,7 +4241,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6277657,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4251,7 +4251,7 @@
    "skyways"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -4262,7 +4262,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794785438.2008958,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4273,12 +4273,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6321735,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Solar Turbines": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.05346,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -4290,7 +4290,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7388854,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4301,7 +4301,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9941099,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4312,12 +4312,12 @@
   ],
   "fails": 0,
   "last_discovery": 1796735256.6555321,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Southwest Research Institute": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053468,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -4329,7 +4329,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796323684.773396,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -4339,7 +4339,7 @@
    "span"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4350,7 +4350,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1719947,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4361,7 +4361,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9779446,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4370,8 +4370,8 @@
    "jibe",
    "https://careers.spiritaero.com"
   ],
-  "fails": 94,
-  "last_discovery": 1797728314.848425,
+  "fails": 95,
+  "last_discovery": 1797730367.9402206,
   "last_ok": 1797523131,
   "note": "jibe failed (URLError: <urlopen error timed out>) | careers page: URLError",
   "status": "error"
@@ -4383,7 +4383,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0110989,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4394,7 +4394,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5430083,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4405,7 +4405,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574083,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4416,24 +4416,24 @@
   ],
   "fails": 0,
   "last_discovery": 1794328485.9784799,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Starlab Space": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9796925,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Starpath": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979731,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Starship Technologies": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.738837,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -4445,7 +4445,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797698815.536459,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4454,7 +4454,7 @@
    "ashby",
    "stellar"
   ],
-  "fails": 1385,
+  "fails": 1386,
   "last_discovery": 1794326242.1358125,
   "note": "uses Paylocity, not supported yet",
   "status": "skipped"
@@ -4466,7 +4466,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1274064,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -4477,7 +4477,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4232817,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4488,7 +4488,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1274092,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4500,17 +4500,17 @@
   "fails": 0,
   "last_discovery": 1797667347.9910407,
   "last_ok": 1797728315,
-  "note": "config",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "Subaru of Indiana": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.7389307,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Sulzer": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7390583,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -4521,12 +4521,12 @@
    "sunday"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Supernal": {
-  "fails": 1385,
+  "fails": 1386,
   "last_discovery": 1797714054.7387114,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -4539,12 +4539,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1296,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
  "Synchron": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979799,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -4556,7 +4556,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0371916,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4567,12 +4567,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797056396.0967898,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Team Penske": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799416,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -4584,12 +4584,12 @@
   ],
   "fails": 0,
   "last_discovery": 1795273622.5352874,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Teledyne": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.127607,
   "note": "defense; job site not found, dropped",
   "status": "skipped"
@@ -4601,7 +4601,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7414067,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4612,7 +4612,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795326039.3885126,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -4623,7 +4623,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.994296,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4633,7 +4633,7 @@
    "TerraFirma-Inc"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4644,7 +4644,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.8172424,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4655,7 +4655,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.627261,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4665,12 +4665,12 @@
    "Terranova"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Tesla": {
-  "fails": 1386,
+  "fails": 1387,
   "note": "Tesla's site blocks automated checks",
   "status": "skipped"
  },
@@ -4681,7 +4681,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797650513.7478533,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4693,7 +4693,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796285421.9043934,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -4711,7 +4711,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797391831.7089474,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4722,7 +4722,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5428905,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4731,7 +4731,7 @@
    "greenhouse",
    "thea"
   ],
-  "fails": 116,
+  "fails": 117,
   "last_discovery": 1794371540.8189135,
   "last_ok": 1797476830,
   "note": "careers page has no job board to read",
@@ -4744,7 +4744,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9931345,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4755,12 +4755,12 @@
   ],
   "fails": 0,
   "last_discovery": 1796177942.8641648,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Thor Industries": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.05328,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -4772,7 +4772,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.7443082,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4783,7 +4783,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4794,7 +4794,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0110433,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4805,7 +4805,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317568,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4816,12 +4816,12 @@
   ],
   "fails": 0,
   "last_discovery": 1796735256.7262495,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Toyota Boshoku America": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.979897,
   "note": "careers page: URLError",
   "status": "unresolved"
@@ -4833,7 +4833,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.2983873,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4844,7 +4844,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795883083.0757804,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4855,7 +4855,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4249513,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4866,7 +4866,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796069726.6933017,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4877,7 +4877,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1276124,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -4888,24 +4888,24 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6321802,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Type One Energy": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0534487,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Ultium Cells": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799247,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Umbra": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9796886,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -4917,7 +4917,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797192941.0129948,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4928,7 +4928,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796069726.6935816,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -4939,7 +4939,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.416312,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4949,7 +4949,7 @@
    "valaratomics"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -4961,8 +4961,8 @@
   "fails": 0,
   "last_discovery": 1797671527.177214,
   "last_ok": 1797728315,
-  "note": "cache",
-  "status": "ok"
+  "note": "Workday is rate-limiting this run; will retry next run",
+  "status": "blocked"
  },
  "Vantor": {
   "ats": [
@@ -4971,7 +4971,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910288,
-  "last_ok": 1797728335,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -4982,7 +4982,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794327236.4156468,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -4993,12 +4993,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1278393,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Vecna Robotics": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531807,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -5010,7 +5010,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.2691398,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -5020,7 +5020,7 @@
    "verkada"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -5031,7 +5031,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4258823,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -5042,7 +5042,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5430572,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -5051,32 +5051,32 @@
    "jibe",
    "https://careers.viasat.com"
   ],
-  "fails": 94,
-  "last_discovery": 1797728314.8484306,
+  "fails": 95,
+  "last_discovery": 1797730367.9402266,
   "last_ok": 1797523131,
   "note": "jibe failed (URLError: <urlopen error timed out>) | careers page: URLError",
   "status": "error"
  },
  "Vicarious Surgical": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0531845,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "VinFast US": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798906,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Virgin Galactic": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.738723,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "Visteon": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0532944,
   "note": "ukg:https://recruiting.ultipro.com/VIS1004VIST/JobBoard/6ea71e1c-667f-4ddc-9024-5966baaa3256 HTTPError",
   "status": "unresolved"
@@ -5088,12 +5088,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284322,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Volkswagen": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.738919,
   "note": "careers page: URLError",
   "status": "unresolved"
@@ -5105,7 +5105,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.798767,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -5116,7 +5116,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794613930.3810544,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -5127,7 +5127,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6273003,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -5138,12 +5138,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.3243287,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Wabash": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9799485,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -5155,7 +5155,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0180883,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -5166,7 +5166,7 @@
    "/job/"
   ],
   "fails": 0,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -5176,7 +5176,7 @@
    "waymo"
   ],
   "fails": 0,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -5187,12 +5187,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5431705,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Weatherford": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1797714054.7390606,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -5204,7 +5204,7 @@
   ],
   "fails": 0,
   "last_discovery": 1795273622.5358639,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -5216,7 +5216,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794328486.0401995,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -5227,7 +5227,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794669809.5090232,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -5238,7 +5238,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.6830826,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -5249,7 +5249,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797455832.8834236,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
@@ -5260,12 +5260,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.62799,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "cache",
   "status": "ok"
  },
  "Winnebago Industries": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0532832,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -5277,7 +5277,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -5288,12 +5288,12 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233708,
-  "last_ok": 1797728335,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "X-Bow Systems": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.053077,
   "note": "no job system found on careers page",
   "status": "unresolved"
@@ -5305,7 +5305,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233038,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -5316,7 +5316,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4263518,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -5327,24 +5327,24 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867353,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
  "Yamaha Motor USA": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.0532863,
   "note": "no job system found on careers page",
   "status": "unresolved"
  },
  "Yaskawa Motoman": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798043,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "York Space Systems": {
-  "fails": 1386,
+  "fails": 1387,
   "last_discovery": 1794326242.1282907,
   "note": "defense; uses Paycor, dropped",
   "status": "skipped"
@@ -5356,7 +5356,7 @@
   ],
   "fails": 0,
   "last_discovery": 1797714054.7968,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -5367,7 +5367,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794371540.818908,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "config",
   "status": "ok"
  },
@@ -5378,18 +5378,18 @@
   ],
   "fails": 0,
   "last_discovery": 1795911327.4672785,
-  "last_ok": 1797728315,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "Zero Motorcycles": {
-  "fails": 1362,
+  "fails": 1363,
   "last_discovery": 1797675233.9798825,
   "note": "careers page: HTTPError",
   "status": "unresolved"
  },
  "ZeroAvia": {
-  "fails": 1376,
+  "fails": 1377,
   "last_discovery": 1797668331.05308,
   "note": "careers page: HTTPError",
   "status": "unresolved"
@@ -5401,7 +5401,7 @@
   ],
   "fails": 0,
   "last_discovery": 1796735256.679339,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
@@ -5412,7 +5412,7 @@
   ],
   "fails": 0,
   "last_discovery": 1794326242.1282926,
-  "last_ok": 1797728314,
+  "last_ok": 1797730367,
   "note": "config",
   "status": "ok"
  },
@@ -5423,12 +5423,12 @@
   ],
   "fails": 0,
   "last_discovery": 1794916926.3155327,
-  "last_ok": 1797728314,
+  "last_ok": 1797730368,
   "note": "cache",
   "status": "ok"
  },
  "iRobot": {
-  "fails": 1383,
+  "fails": 1384,
   "last_discovery": 1797714054.738843,
   "note": "careers page: HTTPError",
   "status": "unresolved"
