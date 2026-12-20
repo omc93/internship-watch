@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1797746060,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1371,
@@ -241,9 +241,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4258866,
-  "last_ok": 1797745832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -1178,9 +1178,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311887,
-  "last_ok": 1797745832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 1392,
@@ -1205,9 +1205,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302703,
-  "last_ok": 1797745832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "config",
+  "status": "ok"
  },
  "Corning": {
   "ats": [
@@ -1293,9 +1293,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252453,
-  "last_ok": 1797745832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1449,9 +1449,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1797743639,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1371,
@@ -1478,9 +1478,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242682,
-  "last_ok": 1797745832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1371,
@@ -1801,9 +1801,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4250472,
-  "last_ok": 1797745832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "cache",
+  "status": "ok"
  },
  "Freeform": {
   "ats": [
@@ -2537,9 +2537,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423251,
-  "last_ok": 1797745832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -5088,9 +5088,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284322,
-  "last_ok": 1797745832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "cache",
+  "status": "ok"
  },
  "Volkswagen": {
   "fails": 1395,
@@ -5305,9 +5305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233038,
-  "last_ok": 1797745832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797748858,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
