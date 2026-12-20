@@ -801,9 +801,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.986783,
-  "last_ok": 1797741066,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797743739,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1383,
@@ -1917,9 +1917,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574384,
-  "last_ok": 1797741067,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797743739,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -3025,9 +3025,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1797741067,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797743739,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4012,9 +4012,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1797741251,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797743739,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
