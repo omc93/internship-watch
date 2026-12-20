@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 383 of 571 companies (6 more waiting out a rate limit)
+Working: 389 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -591,7 +591,7 @@ Working: 383 of 571 companies (6 more waiting out a rate limit)
 | Sierra Space | ✅ ok | workday | 0 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ✅ ok | workday | 0 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Lanteris Space Systems | ✅ ok | workday | 7 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
@@ -604,7 +604,7 @@ Working: 383 of 571 companies (6 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Boston Dynamics | ✅ ok | workday | 0 | cache |
-| Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stryker | ✅ ok | workday | 0 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
 | Globus Medical | ✅ ok | workday | 2 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
@@ -614,11 +614,11 @@ Working: 383 of 571 companies (6 more waiting out a rate limit)
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
-| GE HealthCare | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ✅ ok | workday | 0 | config |
-| Silicon Labs | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Silicon Labs | ✅ ok | workday | 0 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
@@ -641,7 +641,7 @@ Working: 383 of 571 companies (6 more waiting out a rate limit)
 | Magna | ✅ ok | workday | 0 | config |
 | Allison Transmission | ✅ ok | workday | 1 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
-| Bridgestone Americas | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Bridgestone Americas | ✅ ok | workday | 0 | cache |
 | Michelin North America | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
@@ -667,7 +667,7 @@ Working: 383 of 571 companies (6 more waiting out a rate limit)
 | X-energy | ✅ ok | workday | 1 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
 | Carrier | ✅ ok | workday | 0 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Samsung (US) | ✅ ok | workday | 0 | config |
