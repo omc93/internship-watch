@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1797750308,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797752311,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1797750308,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797752311,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1373,
@@ -432,9 +432,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252548,
-  "last_ok": 1797750308,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797752311,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -1293,9 +1293,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252453,
-  "last_ok": 1797750492,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797752311,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -3281,9 +3281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1797750632,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797752311,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1387,
@@ -4783,9 +4783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1797747682,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797752311,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
