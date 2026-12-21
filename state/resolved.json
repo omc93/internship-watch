@@ -1843,9 +1843,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1763968,
-  "last_ok": 1797890088,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797892611,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -3291,9 +3291,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1797890425,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797892611,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1451,
