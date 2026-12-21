@@ -1449,9 +1449,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1797836143,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797837480,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1411,
@@ -4783,9 +4783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1797835728,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797837480,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
