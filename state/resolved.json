@@ -3088,9 +3088,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888904,
-  "last_ok": 1797839637,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797842000,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1427,
@@ -3281,9 +3281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1797837098,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797842000,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1427,
@@ -4350,9 +4350,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1719947,
-  "last_ok": 1797839637,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797842000,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
