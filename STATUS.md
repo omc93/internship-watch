@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 384 of 572 companies (7 more waiting out a rate limit)
+Working: 385 of 572 companies (6 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -422,7 +422,7 @@ Working: 384 of 572 companies (7 more waiting out a rate limit)
 | TerraFirma Robotics | ✅ ok | ashby | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 15 | config |
-| NVIDIA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| NVIDIA | ✅ ok | workday | 0 | config |
 | Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
 | Pickle Robot | ✅ ok | lever | 0 | cache |
 | Plus One Robotics | ✅ ok | bamboohr | 0 | config |
