@@ -7410,7 +7410,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -7458,10 +7458,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -7469,10 +7469,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -7480,10 +7480,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -7532,10 +7532,10 @@
      "/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057"
     ],
     "first_seen": "2026-12-18 15:14 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "USA NE - Columbus (East)",
     "posted_first": "2026-12-17",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Staked Engineering Intern"
    },
    "https://jobs.bd.com/en/job/columbus/controls-tech-intern/159/102302041376": {
@@ -10795,7 +10795,8 @@
     "last_seen": "2026-12-21",
     "loc": "Macon, GA",
     "posted_first": "2026-10-13",
-    "posted_raw": "2026-10-13T13:28:17.129Z",
+    "posted_raw": "2026-12-21T14:58:16.387Z",
+    "redated_seen": "2026-12-21",
     "title": "Intern, Data Analytics"
    },
    "12d46e6f-4a30-4ec0-b96e-48a31af3a751": {
@@ -10803,7 +10804,8 @@
     "last_seen": "2026-12-21",
     "loc": "Macon, GA",
     "posted_first": "2026-10-13",
-    "posted_raw": "2026-10-13T17:46:26.157Z",
+    "posted_raw": "2026-12-21T15:00:43.526Z",
+    "redated_seen": "2026-12-21",
     "title": "Intern, Sales and Marketing"
    },
    "12e8cb8a-f323-4f62-8f28-1f1330b897a7": {
@@ -10931,7 +10933,8 @@
     "last_seen": "2026-12-21",
     "loc": "Fort Valley, GA",
     "posted_first": "2026-10-13",
-    "posted_raw": "2026-10-13T13:27:22.683Z",
+    "posted_raw": "2026-12-21T14:57:57.529Z",
+    "redated_seen": "2026-12-21",
     "title": "Intern, Content Developer"
    }
   },
@@ -16471,6 +16474,16 @@
     "posted_first": "2026-12-21",
     "posted_raw": "Posted Today",
     "title": "Quality Engineer Intern - Summer"
+   },
+   "30224911": {
+    "aliases": [
+     "/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/General-Finance-Intern---Summer_30224911"
+    ],
+    "first_seen": "2026-12-21 15:25 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "2 Locations",
+    "posted_raw": "Posted Today",
+    "title": "General Finance Intern - Summer"
    },
    "https://jobs.carrier.com/en/job/east-syracuse/chemical-materials-engineering-intern-summer/29289/102293059680": {
     "first_seen": "2026-11-21 07:50 UTC",
@@ -30691,7 +30704,7 @@
     "last_seen": "2026-12-21",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-21",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -50404,6 +50417,11 @@
     "last_seen": "2026-12-18",
     "posted_first": "2026-12-18",
     "title": "Summer 2027 - Advanced Manufacturing Engineer Intern 2"
+   },
+   "1468318033": {
+    "first_seen": "2026-12-21 15:25 UTC",
+    "last_seen": "2026-12-21",
+    "title": "Pricing & Sales Analytics Intern - Summer 2027"
    }
   },
   "seeded": true
@@ -58531,6 +58549,12 @@
     "last_seen": "2026-12-11",
     "title": "Summer 2027: Mechanical Engineering Intern, Ninja (May to August)"
    },
+   "https://careers.sharkninja.com/job/needham/summer-2027-product-development-intern-ninja-may-to-august/47204/104886539104": {
+    "first_seen": "2026-12-21 15:25 UTC",
+    "last_seen": "2026-12-21",
+    "posted_first": "2026-12-21",
+    "title": "Summer 2027: Product Development Intern, Ninja (May to August)"
+   },
    "https://careers.sharkninja.com/job/needham/summer-2027-software-development-test-engineering-co-op-may-to-august/47204/103709142448": {
     "first_seen": "2026-11-24 01:32 UTC",
     "last_seen": "2026-12-16",
@@ -62898,6 +62922,11 @@
     "last_seen": "2026-12-21",
     "posted_first": "2026-12-17",
     "title": "Analog and Mixed Signal ASIC Design Intern, Summer 2027, (Teradyne, Agoura Hills, CA)"
+   },
+   "1460298500": {
+    "first_seen": "2026-12-21 15:25 UTC",
+    "last_seen": "2026-12-21",
+    "title": "Logic Design Intern, Summer 2027 (North Reading, MA)"
    }
   },
   "seeded": true
@@ -65219,9 +65248,9 @@
      "/job/Bloomington-MN/Logistics-and-Order-Services-Intern---The-Toro-Company_JR18051"
     ],
     "first_seen": "2026-12-09 21:40 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Bloomington, MN",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Logistics and Order Services Intern - The Toro Company"
    },
    "JR18069": {
@@ -65229,9 +65258,9 @@
      "/job/Lake-Mills-WI/Digital-Marketing-Intern---HammerHead_JR18069"
     ],
     "first_seen": "2026-12-11 18:46 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Lake Mills, WI",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "Digital Marketing Intern - HammerHead"
    }
   },
@@ -70357,6 +70386,11 @@
     "last_seen": "2026-12-21",
     "posted_first": "2026-12-15",
     "title": "Summer Intern - Electrical Engineering"
+   },
+   "1460299200": {
+    "first_seen": "2026-12-21 15:25 UTC",
+    "last_seen": "2026-12-21",
+    "title": "Summer Intern - NCBE"
    }
   },
   "seeded": true
