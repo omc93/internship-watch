@@ -1917,9 +1917,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574384,
-  "last_ok": 1797858251,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797861005,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [

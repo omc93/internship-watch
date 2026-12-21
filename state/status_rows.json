@@ -4709,11 +4709,11 @@
  [
   "Industrial equipment & manufacturing",
   "Generac",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  441,
+  6,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
