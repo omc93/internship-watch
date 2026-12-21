@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 381 of 571 companies (8 more waiting out a rate limit)
+Working: 382 of 571 companies (7 more waiting out a rate limit)
 
-
-## New this run
-
-- **GE HealthCare**: [Advanced Manufacturing Engineering Intern/Co-op](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Florence-SC-USA/Advanced-Manufacturing-Engineering-Intern-Co-op_R4051481-1) Florence SC USA
 
 ## Aerospace, space & defense
 
@@ -585,7 +581,7 @@ Working: 381 of 571 companies (8 more waiting out a rate limit)
 | Blue Bird | ✅ ok | ukg | 1 | config |
 | Brunswick | ✅ ok | workday | 0 | config |
 | BRP | ✅ ok | phenom | 0 | cache |
-| Gentex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Gentex | ✅ ok | workday | 0 | cache |
 | Tenneco | ✅ ok | successfactors | 0 | cache |
 | Valeo | ✅ ok | workday | 0 | cache |
 | Nexteer | ✅ ok | successfactors | 6 | cache |

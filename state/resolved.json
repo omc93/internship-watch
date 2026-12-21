@@ -1980,9 +1980,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.42566,
-  "last_ok": 1797866725,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797869146,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
