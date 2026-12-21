@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 380 of 571 companies (9 more waiting out a rate limit)
+Working: 384 of 571 companies (5 more waiting out a rate limit)
 
-
-## New this run
-
-- **SharkNinja**: [Summer 2027: Product Development Intern, Ninja (May to August)](https://careers.sharkninja.com/job/needham/summer-2027-product-development-intern-ninja-may-to-august/47204/104886539104) Needham, MA
 
 ## Aerospace, space & defense
 
@@ -289,7 +285,7 @@ Working: 380 of 571 companies (9 more waiting out a rate limit)
 |---|---|---|---|---|
 | Baker Hughes | ✅ ok | phenom | 8 | cache |
 | Celestica | ✅ ok | successfactors | 2 | config |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | Mitsubishi Power Americas | ✅ ok | successfactors | 1 | cache |
 
 ## Aerospace, space & defense
@@ -335,7 +331,7 @@ Working: 380 of 571 companies (9 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 12 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Planet Labs | ✅ ok | greenhouse | 2 | cache |
 | Spire Global | ✅ ok | greenhouse | 0 | cache |
 | Muon Space | ✅ ok | greenhouse | 6 | cache |
@@ -539,7 +535,7 @@ Working: 380 of 571 companies (9 more waiting out a rate limit)
 | AMETEK | ✅ ok | successfactors | 17 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 7 | cache |
 | Corning | ✅ ok | successfactors | 13 | config |
-| Eaton | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Eaton | ✅ ok | eightfold | 23 | config |
 | Emerson / National Instruments | ✅ ok | oracle | 5 | cache |
 | Fictiv | ✅ ok | greenhouse | 0 | config |
 | Formlabs | ✅ ok | greenhouse | 10 | cache |
@@ -646,7 +642,7 @@ Working: 380 of 571 companies (9 more waiting out a rate limit)
 | Sonos | ✅ ok | workday | 0 | config |
 | Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 | Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 1 | cache |
 
