@@ -42909,7 +42909,26 @@
    "greenhouse",
    "motional"
   ],
-  "ids": {},
+  "ids": {
+   "8238532003": {
+    "first_seen": "2026-12-21 14:50 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T09:31:20-05:00",
+    "title": "2027 Research Engineering Intern – PhD – Behaviors",
+    "updated_raw": "2026-12-21T09:31:20-05:00"
+   },
+   "8238599003": {
+    "first_seen": "2026-12-21 14:50 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Pittsburgh, Pennsylvania, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T09:32:37-05:00",
+    "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)",
+    "updated_raw": "2026-12-21T09:32:37-05:00"
+   }
+  },
   "seeded": true
  },
  "Multimatic": {
