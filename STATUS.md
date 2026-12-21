@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 382 of 571 companies (5 more waiting out a rate limit)
+Working: 386 of 571 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -588,7 +588,7 @@ Working: 382 of 571 companies (5 more waiting out a rate limit)
 | AeroVironment | ✅ ok | workday | 1 | cache |
 | Airbus | ✅ ok | workday | 1 | config |
 | Axiom Space | ✅ ok | workday | 0 | cache |
-| Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Blue Origin | ✅ ok | workday | 0 | config |
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Sierra Space | ✅ ok | workday | 0 | config |
 | Lanteris Space Systems | ✅ ok | workday | 11 | config |
@@ -614,7 +614,7 @@ Working: 382 of 571 companies (5 more waiting out a rate limit)
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 1 | config |
-| HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| HP | ✅ ok | workday | 0 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
@@ -644,7 +644,7 @@ Working: 382 of 571 companies (5 more waiting out a rate limit)
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Adient | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 0 | cache |
-| Vermeer | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vermeer | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
@@ -715,7 +715,7 @@ Working: 382 of 571 companies (5 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Stanley Black & Decker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stanley Black & Decker | ✅ ok | workday | 0 | config |
 | Carrier | ✅ ok | workday | 0 | config |
 
 ## Semiconductor equipment
