@@ -5502,7 +5502,7 @@
      "/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000693018"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "CAN Kanata (2), ON - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -5542,7 +5542,7 @@
      "/job/Troy-MI---USA/Production-Control-and-Logistics-Intern_J000702907"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Troy, MI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Production Control and Logistics Intern"
@@ -5552,7 +5552,7 @@
      "/job/Troy-MI---USA/Quality-Engineering-Intern_J000702994"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Troy, MI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Quality Engineering Intern"
@@ -5628,7 +5628,7 @@
      "/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704362"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "CAN Kanata (2), ON - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -5757,7 +5757,7 @@
      "/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704378"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "CAN Kanata (2), ON - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "HVP/Cert Engineer Intern"
@@ -5767,7 +5767,7 @@
      "/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704379"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "CAN Kanata (2), ON - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "HVP/Cert Engineer Intern"
@@ -5847,7 +5847,7 @@
      "/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704398"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "USA Home Office - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Linux Software Development Intern (Hybrid - San Antonio, TX)"
@@ -5857,7 +5857,7 @@
      "/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704399"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "USA Home Office - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Linux Software Development Intern (Hybrid San Antonio, TX)"
@@ -5915,7 +5915,7 @@
      "/job/Warren-OH---USA/Manufacturing-Engineering-Intern---Metal-Technology_J000704863"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Warren, OH - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineering Intern – Metal Technology"
@@ -5925,7 +5925,7 @@
      "/job/Warren-OH---USA/Mechanical-Engineering-Intern---Tooling_J000704864"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Warren, OH - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechanical Engineering Intern - Tooling"
@@ -9429,7 +9429,7 @@
     "first_seen": "2026-12-17 22:40 UTC",
     "last_seen": "2026-12-21",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Intern - R&D Project Management"
    },
    "JR-214296": {
@@ -9463,6 +9463,28 @@
     "posted_first": "2026-12-08",
     "posted_raw": "Posted 12 Days Ago",
     "title": "Intern, Pharma R&D"
+   },
+   "JR-214487": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern---R-D_JR-214487-1"
+    ],
+    "first_seen": "2026-12-21 17:51 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Round Lake, Illinois",
+    "posted_first": "2026-12-21",
+    "posted_raw": "Posted Today",
+    "title": "Intern - R&D"
+   },
+   "JR-214560": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1"
+    ],
+    "first_seen": "2026-12-21 17:51 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Round Lake, Illinois",
+    "posted_first": "2026-12-21",
+    "posted_raw": "Posted Today",
+    "title": "Intern - R&D - Electrical Engineering"
    },
    "JR-214561": {
     "aliases": [
@@ -9544,6 +9566,26 @@
     "posted_raw": "Posted 6 Days Ago",
     "title": "Intern - Commercial Analytics"
    },
+   "JR-214615": {
+    "aliases": [
+     "/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1"
+    ],
+    "first_seen": "2026-12-21 17:51 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Raleigh, North Carolina",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Embedded Software - R&D"
+   },
+   "JR-214617": {
+    "aliases": [
+     "/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1"
+    ],
+    "first_seen": "2026-12-21 17:51 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Round Lake, Illinois",
+    "posted_raw": "Posted Today",
+    "title": "Intern - R&D - Embedded Software"
+   },
    "JR-214618": {
     "aliases": [
      "/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1"
@@ -9616,6 +9658,17 @@
     "posted_first": "2026-12-15",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Intern - Advanced Surgery In-Market Innovations R&D"
+   },
+   "JR-215374": {
+    "aliases": [
+     "/job/Batesville-Indiana/Intern---Manufacturing_JR-215374-1"
+    ],
+    "first_seen": "2026-12-21 17:51 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Batesville, Indiana",
+    "posted_first": "2026-12-21",
+    "posted_raw": "Posted Today",
+    "title": "Intern - Manufacturing"
    },
    "https://jobs.baxter.com/en/job/batesville/research-and-development-co-op/152/104477134048": {
     "first_seen": "2026-12-12 09:22 UTC",
@@ -29117,7 +29170,7 @@
     "last_seen": "2026-12-21",
     "loc": "Methuen, MA",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Electrical Engineering Co-op"
    },
    "JR108269": {
@@ -29128,7 +29181,7 @@
     "last_seen": "2026-12-21",
     "loc": "Methuen, MA",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Mechanical Engineering Co-op"
    }
   },
@@ -43147,6 +43200,15 @@
     "posted_raw": "2026-12-21T11:54:57-05:00",
     "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System)",
     "updated_raw": "2026-12-21T11:54:57-05:00"
+   },
+   "8240747003": {
+    "first_seen": "2026-12-21 17:51 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T12:40:28-05:00",
+    "title": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
+    "updated_raw": "2026-12-21T12:40:28-05:00"
    }
   },
   "seeded": true
@@ -46346,7 +46408,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/R-D-Tax-Credit-Intern---Summer-2027---Franklin--TN_R00214236"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "R&D Tax Credit Intern - Summer 2027 - Franklin, TN"
@@ -46745,7 +46807,7 @@
      "/job/Farmington-Hills-Michigan---United-States-of-America/Exterior-Trim-Purchasing-Intern---Summer-2027---Farmington-Hills--MI_R00214280"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Farmington Hills, Michigan - United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Exterior Trim Purchasing Intern - Summer 2027 - Farmington Hills, MI"
@@ -60325,6 +60387,17 @@
     "posted_first": "2026-12-21",
     "posted_raw": "Posted Today",
     "title": "EV Thermal Systems Engineer Intern"
+   },
+   "JR101952": {
+    "aliases": [
+     "/job/The-Center/Intern--Interiors-Engineering_JR101952"
+    ],
+    "first_seen": "2026-12-21 17:51 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "The Center",
+    "posted_first": "2026-12-21",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Interiors Engineering"
    }
   },
   "seeded": true
