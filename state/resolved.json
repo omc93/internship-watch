@@ -252,9 +252,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9942904,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -432,9 +432,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252548,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -1855,9 +1855,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4262187,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1438,
@@ -1969,9 +1969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1721938,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2019,9 +2019,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242635,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1438,
@@ -2036,9 +2036,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423293,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2227,9 +2227,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284358,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 1424,
@@ -2402,9 +2402,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831404,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -2464,9 +2464,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.426223,
-  "last_ok": 1797862686,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1438,
@@ -3025,9 +3025,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3281,9 +3281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1797860604,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1438,
@@ -4203,9 +4203,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9940605,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "config",
+  "status": "ok"
  },
  "Simbe Robotics": {
   "ats": [
@@ -4855,9 +4855,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4249513,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
@@ -5327,9 +5327,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867353,
-  "last_ok": 1797862543,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797865532,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1438,
