@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 387 of 571 companies (2 more waiting out a rate limit)
+Working: 389 of 571 companies
 
 
 ## Aerospace, space & defense
@@ -286,7 +286,7 @@ Working: 387 of 571 companies (2 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Adient | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
@@ -636,7 +636,7 @@ Working: 387 of 571 companies (2 more waiting out a rate limit)
 |---|---|---|---|---|
 | Boston Dynamics | ✅ ok | workday | 7 | cache |
 | Stryker | ✅ ok | workday | 1 | config |
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Medtronic | ✅ ok | workday | 0 | config |
 | Globus Medical | ✅ ok | workday | 2 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Dyson | ✅ ok | workday | 0 | config |
