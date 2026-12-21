@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 374 of 571 companies (4 more waiting out a rate limit)
+Working: 375 of 571 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -272,7 +272,7 @@ Working: 374 of 571 companies (4 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Stellantis | ✅ ok | cws | 3 | config |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
