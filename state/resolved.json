@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1797875955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1006,9 +1006,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797664875.514141,
-  "last_ok": 1797877947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1449,9 +1449,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1797877947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1431,
@@ -1844,9 +1844,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.992491,
-  "last_ok": 1797877947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -2464,9 +2464,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.426223,
-  "last_ok": 1797877947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1445,
@@ -3259,9 +3259,9 @@
    "https://nextracker.wd5.myworkdayjobs.com/nextpower_careers"
   ],
   "fails": 0,
-  "last_ok": 1797877947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "config",
+  "status": "ok"
  },
  "Nimble Robotics": {
   "ats": [
@@ -3281,9 +3281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1797875519,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1445,
@@ -3957,9 +3957,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1797877350,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1431,
@@ -4136,9 +4136,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1797875519,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4170,9 +4170,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233308,
-  "last_ok": 1797877947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797879692,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
