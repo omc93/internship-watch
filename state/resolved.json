@@ -773,9 +773,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233124,
-  "last_ok": 1797843468,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797845693,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -5327,9 +5327,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867353,
-  "last_ok": 1797843468,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797845693,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1429,
