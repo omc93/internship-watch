@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 376 of 572 companies (15 more waiting out a rate limit)
+Working: 378 of 572 companies (13 more waiting out a rate limit)
 
-
-## New this run
-
-- **Airbus**: [Long-Term Internship - A320 Liaison Engineering](https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Long-Term-Internship---A320-Liaison-Engineering_JR10467799) Mobile Area, AL
 
 ## Aerospace, space & defense
 
@@ -632,14 +628,14 @@ Working: 376 of 572 companies (15 more waiting out a rate limit)
 | Kairos Power | ✅ ok | greenhouse | 5 | cache |
 | Radiant Industries | ✅ ok | ashby | 0 | cache |
 | Trane Technologies | ✅ ok | workday | 1 | config |
-| Carrier | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carrier | ✅ ok | workday | 1 | config |
 | Whirlpool | ✅ ok | eightfold | 4 | config |
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Intel | ✅ ok | workday | 0 | config |
-| Micron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Micron | ✅ ok | workday | 5 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 0 | cache |
 | Generac | ✅ ok | workday | 1 | config |

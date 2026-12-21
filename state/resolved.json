@@ -1016,9 +1016,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797664875.514141,
-  "last_ok": 1797894214,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797896753,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -3046,9 +3046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8314066,
-  "last_ok": 1797894214,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797896753,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
