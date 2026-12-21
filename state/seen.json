@@ -1195,6 +1195,18 @@
     "first_seen": "2026-12-21 23:03 UTC",
     "last_seen": "2026-12-21",
     "title": "Intern- Integrated Production Services Design"
+   },
+   "1460551600": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "posted_first": "2026-12-21",
+    "title": "Electrical Engineer Intern, Power Electronics"
+   },
+   "1460552700": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "posted_first": "2026-12-21",
+    "title": "QA Engineer Intern"
    }
   },
   "seeded": true
@@ -18712,6 +18724,14 @@
    "cowboyspace"
   ],
   "ids": {
+   "06f14785-8e1d-48fe-b4ca-4885801bb90b": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Kent, Washington",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T23:28:11.651+00:00",
+    "title": "Finance Manager Intern"
+   },
    "56d1d7e4-fa7e-4c25-aa8b-6828447fc64a": {
     "first_seen": "2026-12-17 03:07 UTC",
     "last_seen": "2026-12-21",
@@ -24959,10 +24979,10 @@
      "/job/Evendale/US-Communications-Intern---Summer-2027_R5039319-1"
     ],
     "first_seen": "2026-11-30 17:14 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Evendale",
     "posted_first": "2026-11-30",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "US Communications Intern - Summer 2027"
    },
    "R5040302": {
@@ -24996,7 +25016,7 @@
      "/job/Hooksett/Environmental-Health-Safety-Intern---Hooksett--NH---Summer-2027_R5041385-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Hooksett",
     "posted_first": "2026-10-13",
     "posted_raw": "Posted 30+ Days Ago",
@@ -25007,10 +25027,10 @@
      "/job/Hooksett/Manufacturing-Supply-Chain-Intern---Hooksett--NH---Summer-2027_R5041386-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-19",
-    "loc": "Hooksett, New Hampshire, United States of America",
+    "last_seen": "2026-12-21",
+    "loc": "Hooksett",
     "posted_first": "2026-10-13",
-    "posted_raw": "2026-10-13T00:00:00.000+0000",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing/Supply Chain Intern – Hooksett, NH – Summer 2027"
    },
    "R5041531": {
@@ -25087,9 +25107,9 @@
      "/job/Subang/Intern---Quality-Control_R5042513-2"
     ],
     "first_seen": "2026-11-20 05:14 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Subang",
-    "posted_raw": "Posted 30 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Quality Control"
    },
    "R5042754": {
@@ -25097,10 +25117,10 @@
      "/job/Bohemia/Propulsion-Performance-Engineering-Intern---Bohemia--NY---Summer-2027_R5042754-2"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-19",
-    "loc": "Bohemia, New York, United States of America",
+    "last_seen": "2026-12-21",
+    "loc": "Bohemia",
     "posted_first": "2026-11-05",
-    "posted_raw": "2026-11-05T00:00:00.000+0000",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Propulsion Performance Engineering Intern - Bohemia, NY - Summer 2027"
    },
    "R5042864": {
@@ -25108,10 +25128,10 @@
      "/job/Bohemia/Digital-Systems-Intern---Bohemia--NY---Summer-2027_R5042864-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-19",
-    "loc": "Bohemia, New York, United States of America",
+    "last_seen": "2026-12-21",
+    "loc": "Bohemia",
     "posted_first": "2026-11-10",
-    "posted_raw": "2026-11-10T00:00:00.000+0000",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Design Engineering Intern - Bohemia, NY - Summer 2027",
     "updated_seen": "2026-11-11"
    },
@@ -25139,10 +25159,10 @@
      "/job/Bohemia/Test-and-Manufacturing-Operations-Intern---Bohemia--NY---Summer-2027_R5042960-1"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-19",
-    "loc": "Bohemia, New York, United States of America",
+    "last_seen": "2026-12-21",
+    "loc": "Bohemia",
     "posted_first": "2026-11-12",
-    "posted_raw": "2026-11-12T00:00:00.000+0000",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Test and Manufacturing Operations Intern - Bohemia, NY - Summer 2027"
    },
    "R5042961": {
@@ -25150,7 +25170,7 @@
      "/job/Bohemia/Digital-Systems-Engineering-Intern---Bohemia--NY---Summer-2027_R5042961-1"
     ],
     "first_seen": "2026-11-13 18:27 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Bohemia",
     "posted_first": "2026-11-13",
     "posted_raw": "Posted 30+ Days Ago",
@@ -25161,7 +25181,7 @@
      "/job/Niskayuna/GE-Aerospace-Research---Controls---Optimization-Internship--2027_R5043004-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Niskayuna",
     "posted_first": "2026-11-17",
     "posted_raw": "Posted 30+ Days Ago",
@@ -25182,7 +25202,7 @@
      "/job/Niskayuna/GE-Aerospace-Research---Composites-Internship--2027_R5043408"
     ],
     "first_seen": "2026-11-17 20:54 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Niskayuna",
     "posted_first": "2026-11-17",
     "posted_raw": "Posted 30+ Days Ago",
@@ -25235,10 +25255,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1"
     ],
     "first_seen": "2026-12-01 17:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Niskayuna",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 19 Days Ago",
+    "posted_raw": "Posted 20 Days Ago",
     "title": "GE Aerospace Research - 2027 Internship: Enterprise Optimization"
    },
    "R5044049": {
@@ -25246,10 +25266,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1"
     ],
     "first_seen": "2026-12-02 14:32 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Niskayuna",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "redated_seen": "2026-12-19",
     "title": "GE Aerospace Research - 2027 Internship: Electric Machines and Systems"
    },
@@ -25258,9 +25278,9 @@
      "/job/Subang/Human-Resources--HR--Intern_R5044259-1"
     ],
     "first_seen": "2026-12-15 04:00 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Subang",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Human Resources (HR) Intern"
    },
    "R5044307": {
@@ -25268,10 +25288,10 @@
      "/job/Subang/Internship---Facilities-Management_R5044307-1"
     ],
     "first_seen": "2026-12-14 02:22 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Subang",
     "posted_first": "2026-12-14",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Internship - Facilities Management"
    },
    "R5044534": {
@@ -25279,10 +25299,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1"
     ],
     "first_seen": "2026-12-11 17:39 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Niskayuna",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 9 Days Ago",
+    "posted_raw": "Posted 10 Days Ago",
     "title": "GE Aerospace Research - 2027 Internship: Power Controls & Systems"
    },
    "R5044741": {
@@ -25290,10 +25310,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Mechanical-Components-and-Systems-Internship--2027_R5044741-2"
     ],
     "first_seen": "2026-12-16 13:00 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Niskayuna",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "GE Aerospace Research - Mechanical Components and Systems Internship, 2027"
    },
    "R5044764": {
@@ -25301,10 +25321,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Inspection-Technologies--2027-Internship_R5044764-1"
     ],
     "first_seen": "2026-12-16 17:12 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Niskayuna",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship"
    },
    "R5044766": {
@@ -25312,10 +25332,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Ultrasonic-Inspection-and-Signal-Processing--2027-Internship_R5044766-1"
     ],
     "first_seen": "2026-12-16 17:12 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Niskayuna",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "GE Aerospace Research - Advanced Manufacturing Lab - Ultrasonic Inspection and Signal Processing, 2027 Internship"
    },
    "R5044911": {
@@ -31811,6 +31831,62 @@
     "posted_first": "2026-12-16",
     "posted_raw": "2026-12-16",
     "title": "Engineer Intern"
+   },
+   "121280": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "LaPorte, IN, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21",
+    "title": "Finance Intern - Summer 2027"
+   },
+   "121282": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "LaPorte, IN, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21",
+    "title": "Procurement Intern - Summer 2027"
+   },
+   "121283": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "LaPorte, IN, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21",
+    "title": "Continuous Improvement Internship - Summer 2027"
+   },
+   "121285": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "LaPorte, IN, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21",
+    "title": "Operations Management Internship - Summer 2027"
+   },
+   "121288": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "LaPorte, IN, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21",
+    "title": "Quality Engineer Internship - Summer 2027"
+   },
+   "121289": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "LaPorte, IN, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21",
+    "title": "Human Resources Internship - Summer 2027"
+   },
+   "121290": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "LaPorte, IN, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21",
+    "title": "Facilities Engineer Internship - Summer 2027"
    }
   },
   "seeded": true
@@ -34064,6 +34140,14 @@
     "posted_first": "2026-12-19",
     "posted_raw": "2026-12-19T19:51:59.225Z",
     "title": "Brand and Creative Studio Editor Intern"
+   },
+   "744000168325879": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T23:27:03.217Z",
+    "title": "Brand and Content Strategy Intern"
    }
   },
   "seeded": true
@@ -57874,7 +57958,7 @@
    },
    "1463107933": {
     "first_seen": "2026-12-03 16:24 UTC",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-21",
     "title": "Intern - Sales Office Kazakhstan"
    },
    "1463180633": {
@@ -61016,7 +61100,7 @@
      "/job/New-Britain-CT-United-States/Stanley-Black---Decker-Intern---Finance---Hybrid_REQ-1000051905"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Stanley Black & Decker Intern – Finance – Hybrid"
@@ -61066,7 +61150,7 @@
      "/job/Towson-MD-United-States/Design-To-Value-Engineering-Intern---Summer-2027_REQ-1000052535"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Design-To-Value Engineering Intern - Summer 2027"
@@ -61076,10 +61160,10 @@
      "/job/Towson-MD-United-States/Engineering-Intern--CAE-and-Materials---Summer-2027_REQ-1000052586"
     ],
     "first_seen": "2026-12-03 21:26 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Towson, MD, United States",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 9 Days Ago",
     "title": "Engineering Intern, Materials – Summer 2027",
     "updated_seen": "2026-12-12"
    },
@@ -61088,7 +61172,7 @@
      "/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern--3D-Surfacing---Summer-2027_REQ-1000052665"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Industrial Design Engineering Intern, 3D Surfacing - Summer 2027"
@@ -61098,7 +61182,7 @@
      "/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern---Summer-2027_REQ-1000052666"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Industrial Design Engineering Intern - Summer 2027"
@@ -61119,7 +61203,7 @@
      "/job/Towson-MD-United-States/PMO-Engineering-Intern---Summer-2027_REQ-1000052705"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "PMO Engineering Intern – Summer 2027"
@@ -61129,7 +61213,7 @@
      "/job/Valley-City-OH-United-States/Engineering-Intern--Industrial-Design-3D-Surfacing---Summer-2027_REQ-1000052712"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Valley City, OH, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern, Industrial Design 3D Surfacing - Summer 2027"
@@ -61149,7 +61233,7 @@
      "/job/Towson-MD-United-States/Packaging-Science-Engineering-Intern--Graphics-Graphic-Design---Summer-2027_REQ-1000052821"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Packaging Science Engineering Intern, Graphics/Graphic Design - Summer 2027"
@@ -61159,7 +61243,7 @@
      "/job/Towson-MD-United-States/Packaging-Engineering-Intern---Summer-2027_REQ-1000052823"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Packaging Engineering Intern - Summer 2027"
@@ -61170,7 +61254,7 @@
      "/job/Valley-City-OH-United-States/UX-UI-Design-Intern---Summer-2027_REQ-1000052835"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "UX/UI Design Intern - Summer 2027"
@@ -61180,7 +61264,7 @@
      "/job/Valley-City-OH-United-States/Engineering-Intern--Manuals-Tech-Writer-Team---Summer-2027_REQ-1000052836"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Valley City, OH, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manuals Tech Writer Intern - Summer 2027",
@@ -61191,7 +61275,7 @@
      "/job/Valley-City-OH-United-States/Engineering-Co-Op--Summer-and-Fall-2027_REQ-1000052850"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Valley City, OH, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Co-Op; Summer and Fall 2027"
@@ -61201,7 +61285,7 @@
      "/job/Towson-MD-United-States/Engineering-Intern--Prototyping---Summer-2027_REQ-1000052890"
     ],
     "first_seen": "2026-11-12 22:58 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Towson, MD, United States",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern, Prototyping - Summer 2027"
@@ -61211,7 +61295,7 @@
      "/job/Nova-Scotia-Canada---Remote/Field-Marketing-Coordinator-Intern---Halifax_REQ-1000052988"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "Nova Scotia Canada - Remote",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Field Marketing Coordinator Intern - Halifax"
@@ -63524,7 +63608,7 @@
      "/job/US-SD-Watertown/Manufacturing-Engineer-Intern_REQ-14323"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "US-SD Watertown",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineer Intern"
@@ -63534,7 +63618,7 @@
      "/job/US-SD-Watertown/Design-Engineer-Intern_REQ-14324"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "US-SD Watertown",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Design Engineer Intern"
@@ -63544,7 +63628,7 @@
      "/job/USA-SD-Watertown/ME-Intern--Training--Part-time_REQ-14433"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "loc": "USA, SD, Watertown",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "ME Intern, Training, Part-time"
@@ -69116,6 +69200,15 @@
     "posted_raw": "2026-12-18T12:34:01-05:00",
     "title": "Product Design Mechanical Engineer (Summer Co-op)",
     "updated_raw": "2026-12-18T12:34:01-05:00"
+   },
+   "5331186007": {
+    "first_seen": "2026-12-21 23:43 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "San Mateo, CA United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T18:28:34-05:00",
+    "title": "Hardware Engineer (Summer Co-Op 2027)",
+    "updated_raw": "2026-12-21T18:28:34-05:00"
    }
   },
   "seeded": true
