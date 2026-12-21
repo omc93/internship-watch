@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 381 of 571 companies (8 more waiting out a rate limit)
+Working: 385 of 571 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -270,7 +270,7 @@ Working: 381 of 571 companies (8 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
@@ -514,7 +514,7 @@ Working: 381 of 571 companies (8 more waiting out a rate limit)
 | John Deere | ✅ ok | successfactors | 1 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
 | Lucid Motors | ✅ ok | greenhouse | 10 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 27 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 32 | config |
 | Toyota | ✅ ok | phenom | 0 | cache |
@@ -589,7 +589,7 @@ Working: 381 of 571 companies (8 more waiting out a rate limit)
 | Celestica | ✅ ok | successfactors | 2 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 8 | cache |
 | Corning | ✅ ok | successfactors | 13 | config |
-| Eaton | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Eaton | ✅ ok | eightfold | 22 | config |
 | Emerson / National Instruments | ✅ ok | oracle | 5 | cache |
 | Fictiv | ✅ ok | greenhouse | 0 | config |
 | Flex | ✅ ok | workday | 2 | config |
@@ -606,7 +606,7 @@ Working: 381 of 571 companies (8 more waiting out a rate limit)
 | Xylem | ✅ ok | workday | 0 | cache |
 | ExxonMobil | ✅ ok | successfactors | 3 | config |
 | Chevron | ✅ ok | radancy | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Phillips 66 | ✅ ok | successfactors | 2 | cache |
 | Halliburton | ✅ ok | radancy | 0 | cache |
