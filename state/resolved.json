@@ -801,9 +801,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.986783,
-  "last_ok": 1797813954,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797817988,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1416,
@@ -1145,9 +1145,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9941206,
-  "last_ok": 1797813954,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797817988,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1540,9 +1540,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319235,
-  "last_ok": 1797813954,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797817988,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 1402,
@@ -2352,9 +2352,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.424273,
-  "last_ok": 1797813954,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797817988,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -4012,9 +4012,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1797811820,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797817988,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4499,9 +4499,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910407,
-  "last_ok": 1797813954,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797817988,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1423,
@@ -4805,9 +4805,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317568,
-  "last_ok": 1797813954,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797817988,
+  "note": "cache",
+  "status": "ok"
  },
  "Toyota": {
   "ats": [
