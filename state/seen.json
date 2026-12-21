@@ -34884,7 +34884,23 @@
    "https://www.jaguarlandrovercareers.com",
    "v2"
   ],
-  "ids": {},
+  "ids": {
+   "1468414633": {
+    "first_seen": "2026-12-21 20:42 UTC",
+    "last_seen": "2026-12-21",
+    "title": "Growth Intern (Summer)"
+   },
+   "1468415333": {
+    "first_seen": "2026-12-21 20:42 UTC",
+    "last_seen": "2026-12-21",
+    "title": "Finance Intern"
+   },
+   "1468415933": {
+    "first_seen": "2026-12-21 20:42 UTC",
+    "last_seen": "2026-12-21",
+    "title": "IDT Intern"
+   }
+  },
   "seeded": true
  },
  "JetZero": {
@@ -37486,6 +37502,24 @@
     "posted_raw": "2026-10-02T12:53:39-04:00",
     "title": "Winter 2027 Intern, Security",
     "updated_raw": "2026-11-13T18:01:28-05:00"
+   },
+   "4560162009": {
+    "first_seen": "2026-12-21 20:42 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T15:20:51-05:00",
+    "title": "Software Internships - General Application",
+    "updated_raw": "2026-12-21T15:20:51-05:00"
+   },
+   "4562504009": {
+    "first_seen": "2026-12-21 20:42 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Mountain View, CA",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T15:18:54-05:00",
+    "title": "Hardware Internships - General Application",
+    "updated_raw": "2026-12-21T15:18:54-05:00"
    }
   },
   "seeded": true
@@ -39605,7 +39639,7 @@
     "posted_first": "2026-12-18",
     "posted_raw": "2026-12-18T13:00:00-05:00",
     "title": "AME Intern - Vehicle ExT",
-    "updated_raw": "2026-12-18T13:00:00-05:00"
+    "updated_raw": "2026-12-21T15:23:10-05:00"
    },
    "5290822007": {
     "first_seen": "2026-12-18 16:58 UTC",
@@ -39973,7 +40007,8 @@
     "first_seen": "2026-12-03 15:49 UTC",
     "last_seen": "2026-12-21",
     "posted_first": "2026-08-14",
-    "title": "CAD Design Specialist CO-OP | Group 07-71 | June - November 2026"
+    "title": "CAD Design Specialist CO-OP | Group 07-71 | June - November 2027",
+    "updated_seen": "2026-12-21"
    },
    "1421248300": {
     "first_seen": "2026-11-14 11:05 UTC",
