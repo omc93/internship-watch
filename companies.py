@@ -649,7 +649,7 @@ AEROSPACE += [
     dict(name="AST SpaceMobile", careers="https://ast-science.com/company/careers/"),
     dict(name="Honeybee Robotics", careers="https://www.honeybeerobotics.com/careers/"),
     dict(name="Capella Space", careers="https://www.capellaspace.com/careers"),
-    dict(name="Umbra", careers="https://umbra.space/careers"),
+    dict(name="Umbra", careers="https://umbra.space/careers", ats=("workable","umbra-1")),
     dict(name="BlackSky", careers="https://www.blacksky.com/careers/"),
     dict(name="HawkEye 360", careers="https://www.he360.com/careers/"),
     dict(name="Astroscale US", careers="https://astroscale-us.com/careers/"),
@@ -856,6 +856,9 @@ INDUSTRIAL += [
     dict(name="Valar Atomics", careers="https://job-boards.greenhouse.io/valaratomics",
          ats=("greenhouse", "valaratomics")),
 ]
+
+# batch 7: boards found by hand Dec 21
+AEROSPACE += [ dict(name="Amca", careers="https://jobs.ashbyhq.com/Amca", ats=("ashby","Amca")) ]
 
 GROUPS = {
     "Aerospace, space & defense": AEROSPACE,

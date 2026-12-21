@@ -63,7 +63,7 @@ Nextpower (formerly Nextracker), Charge Robotics, Nuro, Figure, Apptronik, Antor
 Sunday Robotics, 1X, Lucid Motors, Walt Disney Imagineering, Boeing, Archer Aviation, Persona AI,
 Contoro Robotics, Physical Intelligence, Skyways, Terran Orbital, Span, Dusty Robotics, ALSO,
 Turion Space, AST SpaceMobile, Onto Innovation, Astroscale US, RoboForce, AMP Robotics,
-Waymo, Samara Aerospace, Antares, Deft AI, Valar Atomics"""
+Waymo, Samara Aerospace, Antares, Deft AI, Valar Atomics, Umbra, Amca, Kodiak Robotics, Slate Auto, Astro Mechanica"""
 TOP_COMPANIES = {c.strip() for c in (ALWAYS_TOP + "," + (os.environ.get("TOP_COMPANIES") or "")).split(",")
                  if c.strip()}
 ALERT_EMAIL = (os.environ.get("ALERT_EMAIL") or "").strip()
