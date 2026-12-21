@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 387 of 571 companies (2 more waiting out a rate limit)
+Working: 388 of 571 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -682,7 +682,7 @@ Working: 387 of 571 companies (2 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 
 ## Robotics & autonomous vehicles
