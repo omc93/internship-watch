@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423297,
-  "last_ok": 1797854395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797856682,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1420,
@@ -801,9 +801,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.986783,
-  "last_ok": 1797854395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797856682,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1434,
@@ -867,9 +867,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233906,
-  "last_ok": 1797854395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797856682,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -3957,9 +3957,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1797854395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797856682,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1420,
@@ -4170,9 +4170,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233308,
-  "last_ok": 1797854395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797856682,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -4744,9 +4744,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9931345,
-  "last_ok": 1797854395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797856682,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -5316,9 +5316,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4263518,
-  "last_ok": 1797854395,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797856682,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
