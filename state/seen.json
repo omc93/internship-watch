@@ -30831,7 +30831,7 @@
     "last_seen": "2026-12-21",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-18T00:00:00.000+0000",
+    "posted_raw": "2026-06-17T00:00:00.000+0000",
     "redated_seen": "2026-12-21",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -30842,6 +30842,46 @@
     "posted_first": "2026-09-16",
     "posted_raw": "2026-09-16T00:00:00.000+0000",
     "title": "Equipment Service Co-op/Intern - Summer 2027"
+   },
+   "13667": {
+    "first_seen": "2026-12-21 20:07 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Marysville, Ohio, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T00:00:00.000+0000",
+    "title": "Engineering Co-op/Intern - Fall 2027"
+   },
+   "13757": {
+    "first_seen": "2026-12-21 20:07 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Lincoln, Alabama, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T00:00:00.000+0000",
+    "title": "Business Co-op/Intern - Fall 2027"
+   },
+   "13758": {
+    "first_seen": "2026-12-21 20:07 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Marysville, Ohio, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T00:00:00.000+0000",
+    "title": "Information Technology/Data Analytics Co-op/Intern - Fall 2027 1"
+   },
+   "13759": {
+    "first_seen": "2026-12-21 20:07 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "East Liberty, Ohio, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T00:00:00.000+0000",
+    "title": "Environmental/Safety/Sustainability Co-op/Intern - Fall 2027"
+   },
+   "13760": {
+    "first_seen": "2026-12-21 20:07 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Torrance, California, United States",
+    "posted_first": "2026-12-21",
+    "posted_raw": "2026-12-21T00:00:00.000+0000",
+    "title": "Creative Design and Research Co-op/Intern - Fall 2027"
    }
   },
   "seeded": true
@@ -37532,6 +37572,14 @@
     "posted_raw": "10/21/26",
     "title": "Support Intern MTS BR"
    },
+   "37505": {
+    "first_seen": "2026-12-21 20:07 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Franklin, Pennsylvania, USA, 16323",
+    "posted_first": "2026-12-21",
+    "posted_raw": "12/21/26",
+    "title": "PDTC Intern"
+   },
    "37510": {
     "first_seen": "2026-12-07 16:58 UTC",
     "last_seen": "2026-12-21",
@@ -42654,6 +42702,16 @@
     "loc": "Salt Lake City, UT",
     "posted_raw": "Posted 10 Days Ago",
     "title": "Intern, Manufacturing Engineering"
+   },
+   "R-26-19819": {
+    "aliases": [
+     "/job/Torrance-CA/Intern--Computer-Science_R-26-19819"
+    ],
+    "first_seen": "2026-12-21 20:07 UTC",
+    "last_seen": "2026-12-21",
+    "loc": "Torrance, CA",
+    "posted_raw": "Posted Today",
+    "title": "Intern, Computer Science"
    },
    "R-26-19822": {
     "aliases": [
