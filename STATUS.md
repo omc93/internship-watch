@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 377 of 572 companies (13 more waiting out a rate limit)
+Working: 379 of 572 companies (11 more waiting out a rate limit)
 
-
-## New this run
-
-- **ABB**: [Project Mechanical Engineering Intern- Summer 2026](https://careers.abb/global/en/job/JR00057534/Project-Mechanical-Engineering-Intern-Summer-2026) Mebane, North Carolina, United States of America
-- **TechnipFMC**: [Manufacturing Engineering Intern](https://careers.technipfmc.com/job/Stephenville-Manufacturing-Engineering-Intern-TX-76401/1460890900/) Stephenville, TX
 
 ## Aerospace, space & defense
 
@@ -456,7 +451,7 @@ Working: 377 of 572 companies (13 more waiting out a rate limit)
 | Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 13 | config |
-| NVIDIA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| NVIDIA | ✅ ok | workday | 0 | config |
 | Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
 | Pickle Robot | ✅ ok | lever | 0 | cache |
 | Plus One Robotics | ✅ ok | bamboohr | 0 | config |
@@ -484,7 +479,7 @@ Working: 377 of 572 companies (13 more waiting out a rate limit)
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 | Toyota Research Institute | ✅ ok | lever | 22 | config |
 | RAI Institute | ✅ ok | lever | 0 | cache |
 | Blue River Technology | ✅ ok | greenhouse | 0 | cache |
