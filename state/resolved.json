@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423297,
-  "last_ok": 1797976307,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797978293,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1477,
@@ -442,9 +442,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252548,
-  "last_ok": 1797974767,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797978293,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -1303,9 +1303,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252453,
-  "last_ok": 1797974767,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797978293,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1865,9 +1865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4262187,
-  "last_ok": 1797974767,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797978293,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1491,
@@ -3291,9 +3291,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1797974767,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797978293,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1491,
@@ -4793,9 +4793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1797974767,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797978293,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
