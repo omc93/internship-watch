@@ -850,9 +850,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252522,
-  "last_ok": 1797937983,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797940545,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -2046,9 +2046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423293,
-  "last_ok": 1797937983,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797940545,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -3046,9 +3046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8314066,
-  "last_ok": 1797937983,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797940545,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -4509,9 +4509,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910407,
-  "last_ok": 1797938032,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797940545,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1480,
