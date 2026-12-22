@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423297,
-  "last_ok": 1797900654,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797903090,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1442,
@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1797900654,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797903090,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1442,
@@ -811,9 +811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.986783,
-  "last_ok": 1797900654,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797903090,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1456,
@@ -1811,9 +1811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4250472,
-  "last_ok": 1797900654,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797903090,
+  "note": "cache",
+  "status": "ok"
  },
  "Freeform": {
   "ats": [
@@ -1843,9 +1843,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1763968,
-  "last_ok": 1797900654,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797903090,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -4311,9 +4311,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9941099,
-  "last_ok": 1797900654,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797903090,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
