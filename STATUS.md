@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 384 of 572 companies (7 more waiting out a rate limit)
+Working: 386 of 572 companies (5 more waiting out a rate limit)
 
-
-## New this run
-
-- **Eaton**: [Electronics Hardware Engineer Intern](https://eaton.eightfold.ai/careers/job/687240985494) Moon Township, Pennsylvania, USA, 15108
 
 ## Aerospace, space & defense
 
@@ -749,7 +745,7 @@ Working: 384 of 572 companies (7 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
@@ -762,4 +758,4 @@ Working: 384 of 572 companies (7 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
