@@ -783,9 +783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233124,
-  "last_ok": 1797963986,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797966276,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1797963394,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797966276,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1471,
@@ -1488,9 +1488,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242682,
-  "last_ok": 1797963986,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797966276,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1471,
@@ -1854,9 +1854,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.992491,
-  "last_ok": 1797963986,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797966276,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -4360,9 +4360,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1719947,
-  "last_ok": 1797963986,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797966276,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
