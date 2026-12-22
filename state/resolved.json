@@ -677,9 +677,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9922876,
-  "last_ok": 1797972111,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797974912,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -2362,9 +2362,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.424273,
-  "last_ok": 1797972111,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797974912,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
