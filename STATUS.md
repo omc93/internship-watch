@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 372 of 572 companies (19 more waiting out a rate limit)
+Working: 373 of 572 companies (18 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -515,7 +515,7 @@ Working: 372 of 572 companies (19 more waiting out a rate limit)
 | Torc Robotics | ✅ ok | greenhouse | 0 | cache |
 | Stack AV | ✅ ok | greenhouse | 0 | cache |
 | Harbinger Motors | ✅ ok | greenhouse | 0 | cache |
-| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BorgWarner | ✅ ok | workday | 0 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Lear | ✅ ok | successfactors | 0 | cache |
