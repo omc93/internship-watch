@@ -7517,7 +7517,7 @@
      "/job/USA-UT---Sandy/Engineering-Intern_R-553921-1"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "USA UT - Sandy",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -7565,10 +7565,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560832"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560840": {
@@ -7576,10 +7576,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027_R-560840"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "R&D Co-op - Spring 2027"
    },
    "R-560841": {
@@ -7587,10 +7587,10 @@
      "/job/USA-GA---Covington-BMD/R-D-Co-op---Spring-2027--new_R-560841"
     ],
     "first_seen": "2026-12-01 22:51 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "USA GA - Covington BMD",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "R&D Co-op - Spring 2027, new"
    },
    "R-560842": {
@@ -7619,9 +7619,9 @@
      "/job/USA-NJ---Franklin-Lakes/R-D-Project-Management-Office-Intern--Biomedical-or-Mechanical-Engineering-_R-562490-1"
     ],
     "first_seen": "2026-12-17 16:54 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "USA NJ - Franklin Lakes",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "R&D Project Management Office Intern (Biomedical or Mechanical Engineering)"
    },
    "R-563055": {
@@ -7639,10 +7639,10 @@
      "/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057"
     ],
     "first_seen": "2026-12-18 15:14 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "USA NE - Columbus (East)",
     "posted_first": "2026-12-17",
-    "posted_raw": "Posted 4 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Staked Engineering Intern"
    },
    "https://jobs.bd.com/en/job/columbus/controls-tech-intern/159/102302041376": {
@@ -14211,6 +14211,16 @@
     "last_seen": "2026-12-22",
     "loc": "Waltham Office (POST)",
     "title": "Software Intern, Controls — Logistics Robotics, Stretch Team"
+   },
+   "R3555": {
+    "aliases": [
+     "/job/Waltham-Office-POST/Quality-Management-System-Intern_R3555"
+    ],
+    "first_seen": "2026-12-22 15:28 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Waltham Office (POST)",
+    "posted_first": "2026-12-22",
+    "title": "Quality Management System Intern"
    }
   },
   "seeded": true
@@ -17303,6 +17313,16 @@
     "loc": "Xuzhou, Jiangsu",
     "posted_raw": "Posted 6 Days Ago",
     "title": "Procurement Intern"
+   },
+   "R0000410468": {
+    "aliases": [
+     "/job/USA---TX---Seguin---Engine-Assembly-Plant-Bldg-2/Intern---Part-Time-Commercial_R0000410468"
+    ],
+    "first_seen": "2026-12-22 15:28 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "USA - TX - Seguin - Engine Assembly Plant Bldg 2",
+    "posted_raw": "Posted Today",
+    "title": "Intern – Part-Time Commercial"
    }
   },
   "seeded": true
@@ -28414,6 +28434,17 @@
     "loc": "20 Locations",
     "posted_raw": "Posted 16 Days Ago",
     "title": "2027 Summer Manufacturing Intern - Mechanical Engineer"
+   },
+   "JR-202619456": {
+    "aliases": [
+     "/job/Spring-Hill-Tennessee-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Industrial-Engineer-_JR-202619456"
+    ],
+    "first_seen": "2026-12-22 15:28 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Spring Hill, Tennessee, United States of America",
+    "posted_first": "2026-12-22",
+    "posted_raw": "Posted Today",
+    "title": "2027 Summer Intern – Manufacturing Industrial Engineer"
    },
    "JR-202619464": {
     "aliases": [
@@ -41299,9 +41330,9 @@
      "/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-22",
     "loc": "50 Locations",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Associate Clinical Experience (ACE) Intern – Summer 2027"
    },
    "R78587": {
@@ -53679,6 +53710,17 @@
     "last_seen": "2026-11-11",
     "posted_raw": "Posted 19 Days Ago",
     "title": "Software Engineering Intern (Summer 2027)"
+   },
+   "01881651": {
+    "aliases": [
+     "/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Electrical-Engineer-Intern--Summer-2027--Onsite-_01881651"
+    ],
+    "first_seen": "2026-12-22 15:28 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "US-IA-CEDAR RAPIDS-112 ~ 400 Collins Rd NE ~ BLDG 112",
+    "posted_first": "2026-12-22",
+    "posted_raw": "Posted Today",
+    "title": "Electrical Engineer Intern (Summer 2027)(Onsite)"
    },
    "01881739": {
     "aliases": [
