@@ -129,9 +129,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9911084,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1450,
@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423297,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1450,
@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1450,
@@ -252,9 +252,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9942904,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -932,9 +932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.2621565,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -1188,9 +1188,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311887,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 1471,
@@ -1431,9 +1431,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233825,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1464,
@@ -3291,9 +3291,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1464,
@@ -4509,9 +4509,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910407,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1471,
@@ -5342,9 +5342,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867353,
-  "last_ok": 1797918184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797921414,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1464,
