@@ -16377,6 +16377,17 @@
     "loc": "Reading, PA",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Health & Safety Intern"
+   },
+   "27137": {
+    "aliases": [
+     "/job/Tanner-AL/EH-S-Engineering-Intern_27137"
+    ],
+    "first_seen": "2026-12-22 20:41 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Tanner, AL",
+    "posted_first": "2026-12-22",
+    "posted_raw": "Posted Today",
+    "title": "EH&S Engineering Intern"
    }
   },
   "seeded": true
@@ -20712,10 +20723,10 @@
      "/job/Cambridge-MA/Electro-Mechanical-Instrument-Co-op--Spring-2027-_JR002883-1"
     ],
     "first_seen": "2026-12-10 22:37 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_first": "2026-12-10",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Electro-Mechanical Instrument Co-op (Spring 2027)"
    },
    "JR002884": {
@@ -20723,7 +20734,7 @@
      "/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Co-op--Spring-2027-_JR002884"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Optics-Physics Sensor Engineering Co-op (Spring 2027)"
@@ -20733,7 +20744,7 @@
      "/job/Cambridge-MA/Sensor-Electrical-Engineering-Co-op--Spring-2027-_JR002885"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Sensor Electrical Engineering Co-op (Spring 2027)"
@@ -20790,7 +20801,7 @@
      "/job/Cambridge-MA/Microsystems-Integration-Intern_JR003002-1"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Microsystems Integration Intern"
@@ -20800,7 +20811,7 @@
      "/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Acoustic and Vibration Technologies Intern (Summer 2027)"
@@ -20810,7 +20821,7 @@
      "/job/Cambridge-MA/Analog-ASIC-Design-Intern--Summer-2027-_JR003085"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Analog ASIC Design Intern (Summer 2027)"
@@ -20820,7 +20831,7 @@
      "/job/Cambridge-MA/Electro-Mechanical-Instrument-Intern--Summer-2027-_JR003093"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Electro-Mechanical Instrument Intern (Summer 2027)"
@@ -20830,7 +20841,7 @@
      "/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Optics-Physics Sensor Engineering Intern (Summer 2027)"
@@ -20850,10 +20861,10 @@
      "/job/Houston-TX/Space-GNC-Intern--Summer-2027-_JR003127"
     ],
     "first_seen": "2026-11-23 20:45 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Houston, TX",
     "posted_first": "2026-11-23",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Space GNC Intern (Summer 2027)"
    },
    "JR003129": {
@@ -20901,10 +20912,10 @@
      "/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156"
     ],
     "first_seen": "2026-12-07 18:48 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_first": "2026-12-07",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Systems Integration & Test Intern (Summer 2027)"
    },
    "JR003160": {
@@ -20933,10 +20944,10 @@
      "/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181"
     ],
     "first_seen": "2026-11-24 17:38 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_first": "2026-11-24",
-    "posted_raw": "Posted 26 Days Ago",
+    "posted_raw": "Posted 28 Days Ago",
     "title": "Simulation Engineering Intern (Summer 2027)"
    },
    "JR003182": {
@@ -20964,9 +20975,9 @@
      "/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189"
     ],
     "first_seen": "2026-11-25 19:51 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Cyber Effects Engineering Intern (Summer 2027)"
    },
    "JR003202": {
@@ -20995,10 +21006,10 @@
      "/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210"
     ],
     "first_seen": "2026-12-03 23:09 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Systems Concepts & Design Intern (Summer 2027)"
    },
    "JR003212": {
@@ -21017,9 +21028,9 @@
      "/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"
     ],
     "first_seen": "2026-12-10 16:16 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Software Engineering Intern (Summer 2027)"
    },
    "JR003219": {
@@ -21027,10 +21038,10 @@
      "/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219"
     ],
     "first_seen": "2026-12-08 16:04 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Cambridge, MA",
     "posted_first": "2026-12-08",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Systems Concepts and Design Intern (Summer 2027)"
    },
    "JR003269": {
@@ -65993,6 +66004,17 @@
     "loc": "Fremont, California, USA",
     "posted_raw": "Posted Yesterday",
     "title": "Research & Development Co-op"
+   },
+   "R-01380393": {
+    "aliases": [
+     "/job/Marietta-Ohio-USA/Manufacturing-Engineer-Co-Op_R-01380393-1"
+    ],
+    "first_seen": "2026-12-22 20:41 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "5 Locations",
+    "posted_first": "2026-12-22",
+    "posted_raw": "Posted Today",
+    "title": "Manufacturing Engineer Co-Op"
    }
   },
   "seeded": true
@@ -70608,6 +70630,11 @@
     "last_seen": "2026-12-17",
     "title": "Finance Intern, Summer 2027"
    },
+   "https://www.disneycareers.com/en/job/san-francisco/ux-design-intern-san-francisco-ca-summer-2027/391/104937374656": {
+    "first_seen": "2026-12-22 20:41 UTC",
+    "last_seen": "2026-12-22",
+    "title": "UX Design Intern, San Francisco CA, Summer 2027"
+   },
    "https://www.disneycareers.com/en/job/shanghai/bpm-intern/391/104325457600": {
     "first_seen": "2026-12-17 03:07 UTC",
     "last_seen": "2026-12-22",
@@ -72081,7 +72108,7 @@
     "first_seen": "2026-12-03 21:11 UTC",
     "last_seen": "2026-12-22",
     "loc": "Gaithersburg, MD",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Systems Engineering Intern"
    },
    "R101488": {
