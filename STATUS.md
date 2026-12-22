@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 386 of 572 companies (5 more waiting out a rate limit)
+Working: 387 of 572 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -579,7 +579,7 @@ Working: 386 of 572 companies (5 more waiting out a rate limit)
 | Allison Transmission | ✅ ok | workday | 1 | cache |
 | Dana | ✅ ok | successfactors | 7 | config |
 | American Axle | ✅ ok | radancy | 2 | cache |
-| Goodyear | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Goodyear | ✅ ok | workday | 0 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
 | Michelin North America | ✅ ok | workday | 0 | config |
 | Redwood Materials | ✅ ok | greenhouse | 1 | cache |

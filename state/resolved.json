@@ -2046,9 +2046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423293,
-  "last_ok": 1797896639,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797899113,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
