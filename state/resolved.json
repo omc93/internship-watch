@@ -1683,9 +1683,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794627981.823611,
-  "last_ok": 1797966185,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797967970,
+  "note": "config",
+  "status": "ok"
  },
  "Flock Safety": {
   "ats": [
@@ -4509,9 +4509,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910407,
-  "last_ok": 1797966184,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797967970,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1493,
@@ -4793,9 +4793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1797963986,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797967970,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
