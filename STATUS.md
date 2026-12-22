@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 377 of 572 companies (14 more waiting out a rate limit)
+Working: 378 of 572 companies (13 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -666,7 +666,7 @@ Working: 377 of 572 companies (14 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Allegion | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Allegion | ✅ ok | workday | 2 | cache |
 | Flex | ✅ ok | workday | 2 | config |
 | Flowserve | ✅ ok | workday | 0 | cache |
 | GE Vernova | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |

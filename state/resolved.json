@@ -241,9 +241,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4258866,
-  "last_ok": 1797974767,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797976408,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
