@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423297,
-  "last_ok": 1797948549,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797950537,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1464,
@@ -811,9 +811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.986783,
-  "last_ok": 1797948549,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797950537,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1478,
@@ -1661,9 +1661,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1797948549,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797950537,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -2733,9 +2733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797491547.5462213,
-  "last_ok": 1797948549,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797950537,
+  "note": "config",
+  "status": "ok"
  },
  "Lear": {
   "ats": [
