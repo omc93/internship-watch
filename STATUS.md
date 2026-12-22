@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 289 of 572 companies (100 more waiting out a rate limit)
+Working: 290 of 572 companies (99 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -288,7 +288,7 @@ Working: 289 of 572 companies (100 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | GE Vernova | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Carrier | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carrier | ✅ ok | workday | 0 | config |
 | Generac | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Nextpower (formerly Nextracker) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 

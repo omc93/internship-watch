@@ -1016,9 +1016,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797664875.514141,
-  "last_ok": 1797974767,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797978244,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
