@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 378 of 572 companies (13 more waiting out a rate limit)
+Working: 384 of 572 companies (7 more waiting out a rate limit)
 
-
-## New this run
-
-- **Carpenter Technology**: [EH&S Engineering Intern](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/EH-S-Engineering-Intern_27137) Tanner, AL
-- **Thermo Fisher**: [Manufacturing Engineer Co-Op](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Marietta-Ohio-USA/Manufacturing-Engineer-Co-Op_R-01380393-1) Marietta, Ohio, USA; Cincinnati, Ohio, USA; Rochester, New York, USA; West Lafayette, Indiana, USA; Lexington, Kentucky, USA
 
 ## Aerospace, space & defense
 
@@ -617,9 +612,9 @@ Working: 378 of 572 companies (13 more waiting out a rate limit)
 | AeroVironment | ✅ ok | workday | 15 | cache |
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ✅ ok | workday | 0 | config |
-| Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Crane Aerospace & Electronics | ✅ ok | workday | 0 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
-| GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Aerospace | ✅ ok | workday | 1 | config |
 | Moog | ✅ ok | workday | 6 | cache |
 | Northrop Grumman | ✅ ok | workday | 1 | config |
 | Sierra Space | ✅ ok | workday | 4 | config |
@@ -628,7 +623,7 @@ Working: 378 of 572 companies (13 more waiting out a rate limit)
 | Lanteris Space Systems | ✅ ok | workday | 12 | config |
 | Leidos | ✅ ok | workday | 7 | config |
 | KBR | ✅ ok | workday | 0 | config |
-| Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vantor | ✅ ok | workday | 0 | cache |
 | Carpenter Technology | ✅ ok | workday | 9 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 
@@ -664,9 +659,9 @@ Working: 378 of 572 companies (13 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Caterpillar | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Caterpillar | ✅ ok | workday | 0 | config |
 | Daimler Truck | ✅ ok | workday | 0 | cache |
-| General Motors | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| General Motors | ✅ ok | workday | 5 | config |
 | Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Slate Auto | ✅ ok | workday | 2 | config |
 | BorgWarner | ✅ ok | workday | 0 | config |
@@ -731,7 +726,7 @@ Working: 378 of 572 companies (13 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 
