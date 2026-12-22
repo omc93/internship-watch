@@ -27,9 +27,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574255,
-  "last_ok": 1797913469,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797916424,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1797913469,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797916424,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1797913468,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797916424,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1448,
@@ -3001,9 +3001,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910433,
-  "last_ok": 1797913469,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797916424,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1472,
@@ -3291,9 +3291,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1797913766,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797916424,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1462,
@@ -4793,9 +4793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1797913469,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797916424,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4975,9 +4975,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177214,
-  "last_ok": 1797913766,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797916424,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
