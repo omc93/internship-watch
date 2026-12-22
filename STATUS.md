@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 390 of 572 companies (1 more waiting out a rate limit)
+Working: 391 of 572 companies
 
 
 ## Aerospace, space & defense
@@ -269,7 +269,7 @@ Working: 390 of 572 companies (1 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | AeroVironment | ✅ ok | workday | 0 | cache |
 | Airbus | ✅ ok | workday | 4 | config |
 | Anduril | ✅ ok | greenhouse | 20 | config |
