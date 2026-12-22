@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 390 of 572 companies (1 more waiting out a rate limit)
+Working: 391 of 572 companies
 
 
 ## Aerospace, space & defense
@@ -635,7 +635,7 @@ Working: 390 of 572 companies (1 more waiting out a rate limit)
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 5 | config |
 | Micron | ✅ ok | workday | 6 | cache |
 | Johnson Controls | ✅ ok | workday | 1 | config |
