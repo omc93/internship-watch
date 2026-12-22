@@ -2219,6 +2219,16 @@
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Washington Operations Intern"
    },
+   "8883": {
+    "aliases": [
+     "/job/Germantown-MD/Digital-Business-Technology-Infrastructure--DBT--Intern_8883"
+    ],
+    "first_seen": "2026-12-22 18:16 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Germantown, MD",
+    "posted_raw": "Posted Today",
+    "title": "Digital Business Technology Infrastructure (DBT) Intern"
+   },
    "8885": {
     "aliases": [
      "/job/Simi-Valley-CA/XMLNAME--Digital-Business-Technology-Infrastructure--DBT--Intern_8885"
@@ -2226,7 +2236,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Simi Valley, CA",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Digital Business Technology Infrastructure (DBT) Intern"
    },
    "8887": {
@@ -2286,7 +2296,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Germantown, MD",
-    "posted_raw": "Posted Yesterday",
+    "posted_raw": "Posted Today",
     "title": "Hypersonic RF Software Engineering Intern"
    },
    "9037": {
@@ -2346,7 +2356,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "San Diego, CA",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Electrical Engineering Intern"
    },
    "9185": {
@@ -2367,7 +2377,7 @@
     "last_seen": "2026-12-22",
     "loc": "San Diego, CA",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Mechanical Engineering Intern -Titan"
    },
    "9217": {
@@ -2397,7 +2407,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Albuquerque, NM",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Mechanical Engineering Intern - Space Technologies"
    },
    "9250": {
@@ -2407,7 +2417,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Albuquerque, NM",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Systems Engineering Intern - Space Technologies"
    },
    "9253": {
@@ -2417,7 +2427,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Albuquerque, NM",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Test Engineering Intern - Space Technologies"
    },
    "9256": {
@@ -2427,7 +2437,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Albuquerque, NM",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Electrical Engineering Intern - Space Technologies"
    },
    "9262": {
@@ -2497,7 +2507,7 @@
     "first_seen": "2026-12-07 22:21 UTC",
     "last_seen": "2026-12-22",
     "loc": "Simi Valley, CA",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Data Analytics and GenAI Intern"
    },
    "9515": {
@@ -2507,7 +2517,7 @@
     "first_seen": "2026-12-07 22:21 UTC",
     "last_seen": "2026-12-22",
     "loc": "Albuquerque, NM",
-    "posted_raw": "Posted 15 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Data Analytics and GenAI Intern"
    },
    "9586": {
@@ -2537,7 +2547,7 @@
     "first_seen": "2026-12-14 20:45 UTC",
     "last_seen": "2026-12-22",
     "loc": "Simi Valley, CA",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Finance Intern"
    },
    "9633": {
@@ -4561,6 +4571,12 @@
     "last_seen": "2026-12-22",
     "posted_first": "2026-12-15",
     "title": "Kettering Controls Engineering Co-Op"
+   },
+   "https://careers.dauch.com/en/job/auburn-hills/quality-engineering-college-co-op/44944/104933430960": {
+    "first_seen": "2026-12-22 18:16 UTC",
+    "last_seen": "2026-12-22",
+    "posted_first": "2026-12-22",
+    "title": "Quality Engineering College Co-op"
    },
    "https://careers.dauch.com/en/job/detroit/controls-engineering-college-co-op/44944/104390603904": {
     "first_seen": "2026-12-09 18:27 UTC",
@@ -17970,6 +17986,14 @@
     "posted_first": "2026-12-15",
     "posted_raw": "2026-12-15T23:55:28.848+00:00",
     "title": "Mechanical Engineer Intern — Rising Senior"
+   },
+   "cf799e53-ad85-46df-b1cd-8ff47b3b0bfa": {
+    "first_seen": "2026-12-22 18:16 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Santa Clara",
+    "posted_first": "2026-12-22",
+    "posted_raw": "2026-12-22T18:03:19.584+00:00",
+    "title": "Robotics Integration Engineering Intern"
    },
    "dccda7eb-ecb0-4b68-ad18-cc974c6904a5": {
     "first_seen": "2026-12-16 01:01 UTC",
@@ -63874,6 +63898,12 @@
     "first_seen": "2026-12-21 15:25 UTC",
     "last_seen": "2026-12-22",
     "title": "Logic Design Intern, Summer 2027 (North Reading, MA)"
+   },
+   "1460747200": {
+    "first_seen": "2026-12-22 18:16 UTC",
+    "last_seen": "2026-12-22",
+    "posted_first": "2026-12-22",
+    "title": "Hardware Engineering Intern, (Teradyne, Agoura Hills, CA)"
    }
   },
   "seeded": true
