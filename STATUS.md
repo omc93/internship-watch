@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 378 of 572 companies (13 more waiting out a rate limit)
+Working: 387 of 572 companies (4 more waiting out a rate limit)
 
-
-## New this run
-
-- **Northrop Grumman**: [2027 Quality Engineering Intern - Rolling Meadows IL](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939) United States-Illinois-Rolling Meadows
-- **Generac**: [Emerging Talent Program - Manufacturing Fabrication Intern](https://generac.wd5.myworkdayjobs.com/External/job/Eagle-WI---USA/Emerging-Talent-Program---Manufacturing-Fabrication-Intern_JR19465) Eagle, WI - USA
 
 ## Aerospace, space & defense
 
@@ -424,11 +419,11 @@ Working: 378 of 572 companies (13 more waiting out a rate limit)
 | Machina Labs | ✅ ok | ashby | 1 | cache |
 | Hadrian | ✅ ok | ashby | 1 | cache |
 | Neuralink | ✅ ok | greenhouse | 8 | cache |
-| Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stryker | ✅ ok | workday | 1 | config |
+| Medtronic | ✅ ok | workday | 0 | config |
 | Boston Scientific | ✅ ok | successfactors | 4 | cache |
 | Zimmer Biomet | ✅ ok | phenom | 2 | cache |
-| Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Globus Medical | ✅ ok | workday | 2 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Gecko Robotics | ✅ ok | ashby | 1 | cache |
 | Formic | ✅ ok | greenhouse | 0 | cache |
@@ -455,7 +450,7 @@ Working: 378 of 572 companies (13 more waiting out a rate limit)
 | Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
-| Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Baxter | ✅ ok | workday | 4 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
@@ -513,16 +508,16 @@ Working: 378 of 572 companies (13 more waiting out a rate limit)
 | AGCO | ✅ ok | successfactors | 4 | config |
 | BMW | ✅ ok | successfactors | 29 | config |
 | Bosch | ✅ ok | smartrecruiters | 13 | config |
-| Caterpillar | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Caterpillar | ✅ ok | workday | 0 | config |
 | CNH | ✅ ok | successfactors | 39 | config |
-| Daimler Truck | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Daimler Truck | ✅ ok | workday | 0 | cache |
 | Ford | ✅ ok | radancy | 0 | config |
 | General Motors | ✅ ok | workday | 2 | config |
 | Honda | ✅ ok | phenom | 2 | cache |
 | John Deere | ✅ ok | successfactors | 1 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
 | Lucid Motors | ✅ ok | greenhouse | 10 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 26 | config |
 | Oshkosh | ✅ ok | phenom | 25 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 30 | config |
 | Toyota | ✅ ok | phenom | 0 | cache |
@@ -540,7 +535,7 @@ Working: 378 of 572 companies (13 more waiting out a rate limit)
 | Stack AV | ✅ ok | greenhouse | 0 | cache |
 | Harbinger Motors | ✅ ok | greenhouse | 0 | cache |
 | BorgWarner | ✅ ok | workday | 0 | config |
-| Aptiv | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Aptiv | ✅ ok | workday | 14 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Lear | ✅ ok | successfactors | 0 | cache |
 | ZF | ✅ ok | successfactors | 7 | cache |
@@ -701,7 +696,7 @@ Working: 378 of 572 companies (13 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson & Johnson | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 
