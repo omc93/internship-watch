@@ -1005,9 +1005,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867718,
-  "last_ok": 1797898704,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797901545,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1854,9 +1854,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.992491,
-  "last_ok": 1797898704,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797901545,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
