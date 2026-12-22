@@ -31193,7 +31193,7 @@
     "last_seen": "2026-12-22",
     "loc": "Lincoln, Alabama, United States",
     "posted_first": "2026-06-17",
-    "posted_raw": "2026-06-17T00:00:00.000+0000",
+    "posted_raw": "2026-06-18T00:00:00.000+0000",
     "redated_seen": "2026-12-22",
     "title": "Equipment Service Co-op/Intern - Spring 2027"
    },
@@ -38071,6 +38071,14 @@
     "posted_first": "2026-10-21",
     "posted_raw": "10/21/26",
     "title": "Support Intern MTS BR"
+   },
+   "37466": {
+    "first_seen": "2026-12-22 20:01 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Franklin, Pennsylvania, USA, 16323",
+    "posted_first": "2026-12-22",
+    "posted_raw": "12/22/26",
+    "title": "Mechanical Design Team Intern"
    },
    "37505": {
     "first_seen": "2026-12-21 20:07 UTC",
@@ -70964,6 +70972,15 @@
     "posted_raw": "2026-12-10T17:06:38-05:00",
     "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
     "updated_raw": "2026-12-10T17:06:38-05:00"
+   },
+   "8508232": {
+    "first_seen": "2026-12-22 20:01 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Mountain View, California",
+    "posted_first": "2026-12-22",
+    "posted_raw": "2026-12-22T14:26:38-05:00",
+    "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
+    "updated_raw": "2026-12-22T14:26:38-05:00"
    }
   },
   "seeded": true
