@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 372 of 572 companies (8 more waiting out a rate limit)
+Working: 378 of 572 companies (2 more waiting out a rate limit)
 
-
-## New this run
-
-- **Bloom Energy**: [Stack Engineering Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866) San Jose, California
 
 ## Aerospace, space & defense
 
@@ -274,7 +270,7 @@ Working: 372 of 572 companies (8 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Vermeer | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vermeer | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
@@ -287,12 +283,12 @@ Working: 372 of 572 companies (8 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 1 | config |
 | Axiom Space | ✅ ok | workday | 0 | cache |
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ✅ ok | workday | 0 | config |
 | Crane Aerospace & Electronics | ✅ ok | workday | 0 | cache |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | GE Aerospace | ✅ ok | workday | 0 | config |
 | Moog | ✅ ok | workday | 3 | cache |
@@ -346,7 +342,7 @@ Working: 372 of 572 companies (8 more waiting out a rate limit)
 | Magna | ✅ ok | workday | 0 | config |
 | Allison Transmission | ✅ ok | workday | 1 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
@@ -371,7 +367,7 @@ Working: 372 of 572 companies (8 more waiting out a rate limit)
 | Trane Technologies | ✅ ok | workday | 1 | config |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 6 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
@@ -410,7 +406,7 @@ Working: 372 of 572 companies (8 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Flowserve | ✅ ok | workday | 0 | cache |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | Allegion | ✅ ok | workday | 2 | cache |
 
 ## Aerospace, space & defense
