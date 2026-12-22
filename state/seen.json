@@ -2026,8 +2026,19 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Melbourne, FL",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Summer 2027 Software Engineering Intern"
+   },
+   "8551": {
+    "aliases": [
+     "/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551"
+    ],
+    "first_seen": "2026-12-22 20:13 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Moorpark, CA",
+    "posted_first": "2026-12-22",
+    "posted_raw": "Posted Today",
+    "title": "Summer 2027 Autonomy & Robotics Engineering Intern"
    },
    "8556": {
     "aliases": [
@@ -2075,7 +2086,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Centreville, VA",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Software Engineering Intern"
    },
    "8608": {
@@ -2138,6 +2149,16 @@
     "posted_raw": "Posted Today",
     "title": "Software Engineering Intern"
    },
+   "8626": {
+    "aliases": [
+     "/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626"
+    ],
+    "first_seen": "2026-12-22 20:13 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Pottstown, PA",
+    "posted_raw": "Posted Today",
+    "title": "Software Engineering Intern - Underwater Robotics"
+   },
    "8627": {
     "aliases": [
      "/job/Pottstown-PA/Mechanical-Engineering-Intern_8627"
@@ -2167,6 +2188,17 @@
     "loc": "Huntsville, AL",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Aeromechanical Engineering Intern"
+   },
+   "8788": {
+    "aliases": [
+     "/job/Simi-Valley-CA/Electrical-Engineering-Intern_8788"
+    ],
+    "first_seen": "2026-12-22 20:13 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Simi Valley, CA",
+    "posted_first": "2026-12-22",
+    "posted_raw": "Posted Today",
+    "title": "Electrical Engineering Intern"
    },
    "8792": {
     "aliases": [
@@ -2307,7 +2339,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Centreville, VA",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Machine Learning Engineering Intern"
    },
    "8993": {
@@ -2418,7 +2450,7 @@
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-22",
     "loc": "Simi Valley, CA",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "Posted Today",
     "title": "GNC / Autonomy Engineering Intern"
    },
    "9247": {
@@ -2578,7 +2610,7 @@
     "first_seen": "2026-12-15 22:42 UTC",
     "last_seen": "2026-12-22",
     "loc": "Moorpark, CA",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Electrical Engineering Intern"
    },
    "9639": {
@@ -9439,9 +9471,9 @@
      "/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1"
     ],
     "first_seen": "2026-12-04 17:26 UTC",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-22",
     "loc": "Skaneateles, NY",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted Today",
     "title": "Associate Data Scientist Co-op"
    },
    "JR-211010": {
@@ -16476,9 +16508,9 @@
      "/job/CAN01-Carrier-Syracuse-6304-Carrier-Parkway-East-Syracuse-NY-13057-USA/Quality-Engineering-Intern---Summer_30220256-1"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "CAN01: Carrier-Syracuse, 6304 Carrier Parkway, East Syracuse, NY, 13057 USA",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Quality Engineering Intern - Summer"
    },
    "30220341": {
@@ -16534,9 +16566,9 @@
      "/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Lab-Assistant-Engineering---Co-Op_30220677"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "CAI19: UTEC-Huntington, 111 East Wayne Street, Fort Wayne, IN, 46802 USA",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Lab Assistant Engineering - Co-Op"
    },
    "30220757": {
@@ -16602,9 +16634,9 @@
      "/job/CAN03-Carrier-Charlotte-9701-Old-Statesville-Road-Charlotte-NC-28269-USA/Logistics-Intern---Spring_30221113-2"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "CAN03: Carrier-Charlotte, 9701 Old Statesville Road, Charlotte, NC, 28269 USA",
-    "posted_raw": "Posted 18 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Logistics Intern - Spring"
    },
    "30221268": {
@@ -16622,9 +16654,9 @@
      "/job/CATX3-1218-Arion-Parkway-San-Antonio-TX-78216-USA/Inside-Sales-Intern---Summer_30221537"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "CATX3: 1218 Arion Parkway, San Antonio, TX, 78216 USA",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Inside Sales Intern - Summer"
    },
    "30221656": {
@@ -16632,9 +16664,9 @@
      "/job/OH07-3868-Congress-Parkway-Richfield-OH-44286-USA/General-Engineering-Intern---Summer_30221656"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "OH07: 3868 Congress Parkway, Richfield, OH, 44286 USA",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "General Engineering Intern - Summer"
    },
    "30221778": {
@@ -16652,9 +16684,9 @@
      "/job/CAA11-ALC-West-AZ-4615-South-33rd-Place-Phoenix-AZ-85040-USA/Field-Sales-Intern---Summer_30221782-2"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "CAA11: ALC West AZ, 4615 South 33rd Place, Phoenix, AZ, 85040 USA",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Field Sales Intern - Summer"
    },
    "30222053": {
@@ -16672,9 +16704,9 @@
      "/job/CAI26-ALC---Chicago-2400-Ogden-Avenue-Lisle-IL-60532-USA/Building-Automation-Systems-Engineer-Intern---Summer_30222065"
     ],
     "first_seen": "2026-12-11 19:27 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "CAI26: ALC - Chicago, 2400 Ogden Avenue, Lisle, IL, 60532 USA",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Building Automation Systems Engineer Intern - Summer"
    },
    "30222631": {
@@ -16702,10 +16734,10 @@
      "/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Mechanical-Engineering---Co-op_30223795"
     ],
     "first_seen": "2026-12-10 21:33 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "CAV20: ALC - Virginia, 4948 Dominion Boulevard, Glen Allen, VA, 23060 USA",
     "posted_first": "2026-12-10",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 11 Days Ago",
     "title": "Mechanical Engineering – Co-op"
    },
    "30224385": {
@@ -36199,7 +36231,7 @@
      "/job/Raritan-New-Jersey-United-States-of-America/MLDP-Internship_R-095504"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "6 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Summer 2027 MBA Internship- MedTech Marketing Leadership Development Program (MLDP)"
@@ -36228,7 +36260,7 @@
      "/job/Titusville-New-Jersey-United-States-of-America/XMLNAME-2027-Innovative-Medicine-Commercial-Leadership-Development-Program--CLDP---Summer-Internship_R-096662"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "2027 Innovative Medicine Commercial Leadership Development Program (CLDP)- Summer Internship"
@@ -36389,9 +36421,9 @@
      "/job/North-Dakota-Any-City/Assoc-Clinical-Account-Specialist-Intern--North-Dakota-and-South-Dakota-_R-104326"
     ],
     "first_seen": "2026-12-04 19:33 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "2 Locations",
-    "posted_raw": "Posted 17 Days Ago",
+    "posted_raw": "Posted 18 Days Ago",
     "title": "Assoc Clinical Account Specialist Intern (North Dakota and South Dakota)"
    },
    "R-104405": {
@@ -36476,9 +36508,9 @@
      "/job/Burlington-Massachusetts-United-States-of-America/Manufacturing-Engineering-Co-Op_EB00075406"
     ],
     "first_seen": "2026-12-01 21:50 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Burlington-Massachusetts-United States of America",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Manufacturing Engineering Co-Op"
    },
    "EB00075408": {
@@ -36486,7 +36518,7 @@
      "/job/Burlington-Massachusetts-United-States-of-America/Software-Engineering-Co-Op_EB00075408"
     ],
     "first_seen": "2026-11-11 19:52 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Burlington-Massachusetts-United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Software Engineering Co-Op"
@@ -36506,7 +36538,7 @@
      "/job/Milwaukee-Wisconsin-United-States-of-America/Accounting---Finance-Intern_WD30278457"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Milwaukee-Wisconsin-United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Accounting & Finance Intern"
@@ -36526,7 +36558,7 @@
      "/job/Lubbock-Texas-United-States-of-America/Supply-Chain-Intern_WD30278671"
     ],
     "first_seen": "2026-11-11 04:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Lubbock-Texas-United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Supply Chain & Operations Intern"
@@ -36574,9 +36606,9 @@
      "/job/Milwaukee-Wisconsin-United-States-of-America/Legal-Intern_WD30283961"
     ],
     "first_seen": "2026-12-08 13:07 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Milwaukee-Wisconsin-United States of America",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Legal Intern"
    },
    "WD30285034": {
@@ -36614,9 +36646,9 @@
      "/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140"
     ],
     "first_seen": "2026-11-18 15:17 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "York-Pennsylvania-United States of America",
-    "posted_raw": "Posted 6 Days Ago",
+    "posted_raw": "Posted 7 Days Ago",
     "title": "Air Handling Product Management & Engineering Intern",
     "updated_seen": "2026-11-18"
    },
@@ -36645,7 +36677,7 @@
      "/job/Irving-Texas-United-States-of-America/BEST-Sales-Intern---HVAC_WD30285253"
     ],
     "first_seen": "2026-11-17 16:59 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Irving-Texas-United States of America",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "BEST Sales Intern - HVAC"
@@ -36695,10 +36727,10 @@
      "/job/Charlotte-North-Carolina-United-States-of-America/Controls-Tech-Intern_WD30285952-1"
     ],
     "first_seen": "2026-12-01 16:00 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Charlotte-North Carolina-United States of America",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 20 Days Ago",
+    "posted_raw": "Posted 21 Days Ago",
     "title": "Controls Tech Intern"
    },
    "WD30286070": {
@@ -36717,10 +36749,10 @@
      "/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512"
     ],
     "first_seen": "2026-12-03 15:23 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "New Freedom-Pennsylvania-United States of America",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Digital Engineering Intern"
    },
    "WD30286676": {
@@ -36750,9 +36782,9 @@
      "/job/Roswell-Georgia-United-States-of-America/Life-Safety-Fire-Systems-Sales-Representative-Intern_WD30287048"
     ],
     "first_seen": "2026-12-10 18:07 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Roswell-Georgia-United States of America",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 12 Days Ago",
     "title": "Life Safety Fire Systems Sales Representative Intern"
    },
    "WD30287196": {
@@ -36770,9 +36802,9 @@
      "/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314"
     ],
     "first_seen": "2026-12-14 18:41 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "New Freedom-Pennsylvania-United States of America",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Air Cooled Chiller Engineering Intern"
    },
    "WD30287524": {
@@ -36780,9 +36812,9 @@
      "/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1"
     ],
     "first_seen": "2026-12-18 14:49 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Linthicum-Maryland-United States of America",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "BEST Sales Intern - Security Systems"
    },
    "WD30287752": {
@@ -36801,10 +36833,10 @@
      "/job/Marinette-Wisconsin-United-States-of-America/Mechanical-Engineering-Intern_WD30287910"
     ],
     "first_seen": "2026-12-16 15:28 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "loc": "Marinette-Wisconsin-United States of America",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Mechanical Engineering Intern"
    },
    "WD30287969": {
@@ -39344,9 +39376,9 @@
      "/job/Odenton-MD/IT-COOP-Disaster-Recovery-Specialist_R-00197776"
     ],
     "first_seen": "2026-12-01 20:20 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Odenton, MD",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "IT COOP/Disaster Recovery Specialist"
    },
    "R-00197802": {
@@ -39374,9 +39406,9 @@
      "/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198247"
     ],
     "first_seen": "2026-12-04 20:24 UTC",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-22",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Technical Intern"
    },
    "R-00198282": {
@@ -39384,10 +39416,10 @@
      "/job/Durham-NC/Power-Delivery-Engineering-Intern_R-00198282"
     ],
     "first_seen": "2026-12-04 20:24 UTC",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-22",
     "loc": "Durham, NC",
     "posted_first": "2026-12-03",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Power Delivery Engineering Intern"
    },
    "R-00198293": {
@@ -39395,10 +39427,10 @@
      "/job/Richmond-VA/Power-Delivery-Engineering-Intern_R-00198293"
     ],
     "first_seen": "2026-12-09 20:55 UTC",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-22",
     "loc": "Richmond, VA",
     "posted_first": "2026-12-09",
-    "posted_raw": "Posted 10 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Power Delivery Engineering Intern"
    },
    "R-00198340": {
@@ -39448,9 +39480,9 @@
      "/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198550"
     ],
     "first_seen": "2026-12-08 20:40 UTC",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-22",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 11 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Technical Intern"
    },
    "R-00198612": {
@@ -39458,9 +39490,9 @@
      "/job/Huntsville-AL/Finance-and-Business-Operations-Intern_R-00198612-1"
     ],
     "first_seen": "2026-12-08 20:40 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Huntsville, AL",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Finance and Business Operations Intern"
    },
    "R-00198704": {
@@ -39488,9 +39520,9 @@
      "/job/6314-RemoteTeleworker-US/Migration-Project-Management-Intern_R-00198786"
     ],
     "first_seen": "2026-12-18 20:32 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Migration Project Management Intern"
    },
    "R-00198788": {
@@ -39498,9 +39530,9 @@
      "/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788"
     ],
     "first_seen": "2026-12-19 20:30 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Network Orchestration and Analytics Engineering Intern"
    },
    "R-00198791": {
@@ -39508,9 +39540,9 @@
      "/job/6314-RemoteTeleworker-US/Technical-Writing-and-Knowledge-Management-Intern_R-00198791"
     ],
     "first_seen": "2026-12-18 20:32 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "6314 Remote/Teleworker US",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Technical Writing and Knowledge Management Intern"
    },
    "R-00198836": {
@@ -39650,9 +39682,9 @@
      "/job/Camp-Springs-MD/Project-Management-Intern_R-00199442"
     ],
     "first_seen": "2026-12-17 20:27 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Camp Springs, MD",
-    "posted_raw": "Posted 3 Days Ago",
+    "posted_raw": "Posted 5 Days Ago",
     "title": "Project Management Intern"
    },
    "R-00199531": {
@@ -39660,11 +39692,32 @@
      "/job/Odenton-MD/Systems-Engineering-Intern_R-00199531"
     ],
     "first_seen": "2026-12-18 20:32 UTC",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "loc": "Odenton, MD",
     "posted_first": "2026-12-18",
-    "posted_raw": "Posted 2 Days Ago",
+    "posted_raw": "Posted 4 Days Ago",
     "title": "Systems Engineering Intern"
+   },
+   "R-00199701": {
+    "aliases": [
+     "/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701"
+    ],
+    "first_seen": "2026-12-22 20:13 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "Huntsville, AL",
+    "posted_first": "2026-12-21",
+    "posted_raw": "Posted Yesterday",
+    "title": "Missile Systems Engineer Intern"
+   },
+   "R-00199781": {
+    "aliases": [
+     "/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781"
+    ],
+    "first_seen": "2026-12-22 20:13 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "6314 Remote/Teleworker US",
+    "posted_raw": "Posted Today",
+    "title": "AI/Automation Development Intern - Assessment & Authorization"
    },
    "https://careers.leidos.com/job/huntsville/finance-and-business-operations-intern/46819/104349247744": {
     "first_seen": "2026-12-19 08:02 UTC",
@@ -46066,6 +46119,16 @@
     "loc": "2 Locations",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027"
+   },
+   "JR2031675": {
+    "aliases": [
+     "/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675"
+    ],
+    "first_seen": "2026-12-22 20:13 UTC",
+    "last_seen": "2026-12-22",
+    "loc": "US, CA, Santa Clara",
+    "posted_raw": "Posted Today",
+    "title": "Technical Marketing Engineer Intern, Physical AI - Summer 2027"
    },
    "JR2031797": {
     "aliases": [
