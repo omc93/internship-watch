@@ -4625,6 +4625,12 @@
     "posted_first": "2026-12-15",
     "title": "Kettering Controls Engineering Co-Op"
    },
+   "https://careers.dauch.com/en/job/auburn-hills/mechanical-engineering-college-co-op/44944/104941584864": {
+    "first_seen": "2026-12-22 21:51 UTC",
+    "last_seen": "2026-12-22",
+    "posted_first": "2026-12-22",
+    "title": "Mechanical Engineering College Co-Op"
+   },
    "https://careers.dauch.com/en/job/auburn-hills/quality-engineering-college-co-op/44944/104933430960": {
     "first_seen": "2026-12-22 18:16 UTC",
     "last_seen": "2026-12-22",
@@ -51441,7 +51447,7 @@
    },
    "1467470033": {
     "first_seen": "2026-12-17 20:27 UTC",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-22",
     "title": "Summer 2027 - Mechanical Design Engineer Intern Chassis"
    },
    "1467947533": {
@@ -72901,7 +72907,8 @@
     "last_seen": "2026-12-22",
     "loc": "Grand Rapids, Michigan, United States",
     "posted_first": "2026-11-10",
-    "posted_raw": "2026-11-10T00:00:00.000+0000",
+    "posted_raw": "2026-12-22T00:00:00.000+0000",
+    "redated_seen": "2026-12-22",
     "title": "mymobility Clinical Content Intern",
     "updated_seen": "2026-12-22"
    },
