@@ -618,5 +618,38 @@ class JobBoardsAndTitles(unittest.TestCase):
         self.assertEqual(triage.classify(p, "today", NOW)[0], "alert")
 
 
+class PublicListFallback(unittest.TestCase):
+    def setUp(self):
+        self.http, self.rows = watch.http, watch._PUBLIC_LIST["rows"]
+        watch._PUBLIC_LIST["rows"] = None
+
+    def tearDown(self):
+        watch.http, watch._PUBLIC_LIST["rows"] = self.http, self.rows
+
+    def check(self, fake):
+        watch.http = fake
+        return watch.check({"name": "Rivian", "careers": "https://rivian.com/careers",
+                            "ats": ("jibe", "https://careers.rivian.com")}, {})
+
+    def test_blocked_jibe_site_is_read_from_the_public_list(self):
+        def fake(url, *a, **k):
+            if url != watch.PUBLIC_LIST_URL:
+                raise TimeoutError("timed out")
+            row = {"company_name": "Rivian", "active": True, "title": "Mechanical Engineering Intern",
+                   "url": "https://careers.rivian.com/jobs/41266?icims=1", "locations": ["Irvine, CA"],
+                   "date_posted": 1797983976}
+            return [row, dict(row, active=False, url="https://careers.rivian.com/jobs/1"),
+                    dict(row, company_name="Rivian and Volkswagen Group Technologies")]
+        r = self.check(fake)
+        self.assertEqual((r["status"], r["ats"][0]), ("ok", "jibe"))    # same system: no re-seeding
+        self.assertEqual([j["id"] for j in r["jobs"]], ["41266"])
+        self.assertEqual(r["jobs"][0]["date_source"], "public_list")
+
+    def test_working_jibe_site_is_preferred(self):
+        def fake(url, *a, **k):
+            self.assertNotEqual(url, watch.PUBLIC_LIST_URL)
+            return {"jobs": [{"data": {"req_id": "7", "slug": "7", "title": "Test Intern"}}], "totalCount": 1}
+        self.assertEqual([j["id"] for j in self.check(fake)["jobs"]], ["7"])
+
 if __name__ == "__main__":
     unittest.main()

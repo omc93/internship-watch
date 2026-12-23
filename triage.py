@@ -136,7 +136,8 @@ def describe_date(posted_raw, source, now=None):
     p = parse_posted(posted_raw, now)
     if p["day"] is None:
         return "date unknown"
-    label = {"first_published": "employer first_published"}.get(source, "employer-reported")
+    label = {"first_published": "employer first_published",
+             "public_list": "added to the public list"}.get(source, "employer-reported")
     if p["when"] is not None:
         return f"{label} {p['when'].astimezone(LOCAL_TZ).strftime('%b %d %I:%M %p CT')}"
     return f"{label} {p['day'].strftime('%b %d')}"

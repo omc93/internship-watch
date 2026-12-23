@@ -548,6 +548,42 @@ def fetch_jibe(base):
                 break
     return list(out.values())
 
+# Jibe has dropped every connection from GitHub's servers since Dec 17, 2026. When one of
+# these sites cannot be read, its roles come from the public Simplify list instead. The job
+# numbers in the list's links are Jibe's own, so known roles stay known when the source
+# changes. The real site is still tried first on every check.
+PUBLIC_LIST_URL = ("https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/"
+                   "dev/.github/scripts/listings.json")
+PUBLIC_LIST_NAMES = {
+    "AMD": "AMD", "Rivian": "Rivian", "Viasat": "ViaSat", "Spirit AeroSystems": "Spirit AeroSystems",
+    "Schneider Electric": "Schneider Electric", "Navistar (International)": "International",
+    "Panasonic Energy of North America": "Panasonic Holdings",
+    "Johns Hopkins APL": "Johns Hopkins Applied Physics Laboratory",
+    "General Dynamics Mission Systems": "General Dynamics Mission Systems",
+}
+_PUBLIC_LIST = {"rows": None}
+_PUBLIC_LIST_LOCK = threading.Lock()
+
+
+def public_list_jobs(name):
+    """Open roles at one company from the public list. Dates are when the list added them."""
+    with _PUBLIC_LIST_LOCK:          # one download per run
+        if _PUBLIC_LIST["rows"] is None:
+            _PUBLIC_LIST["rows"] = http(PUBLIC_LIST_URL)
+    out = []
+    for x in _PUBLIC_LIST["rows"]:
+        if x.get("company_name") != PUBLIC_LIST_NAMES[name] or not x.get("active"):
+            continue
+        m = re.search(r"/jobs/(\d+)", x.get("url", ""))
+        if not m:
+            continue
+        added = x.get("date_posted")
+        day = datetime.fromtimestamp(added, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if added else ""
+        out.append(posting(m.group(1), x.get("title", ""), x["url"],
+                           "; ".join(x.get("locations") or []), day, date_source="public_list"))
+    return out
+
+
 def fetch_eightfold(host, domain):
     host = host.rstrip("/")
     out = {}
@@ -1098,6 +1134,12 @@ def check(company, resolved):
             errors.append(f"{cand[0]} failed (HTTPError: {str(e)[:80]})")
         except Exception as e:
             errors.append(f"{cand[0]} failed ({type(e).__name__}: {str(e)[:80]})")
+    if errors and name in PUBLIC_LIST_NAMES:
+        try:
+            return {"status": "ok", "ats": list(ats or cached), "jobs": public_list_jobs(name),
+                    "note": "its own site refuses this checker; read from the public Simplify list"}
+        except Exception as e:
+            errors.append(f"public list failed ({type(e).__name__}: {str(e)[:80]})")
     last = resolved.get(name, {}).get("last_discovery", 0)
     if not errors and time.time() - last < REDISCOVER_HOURS * 3600:
         return {"status": "unresolved", "note": resolved[name].get("note", ""), "jobs": []}
