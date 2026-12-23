@@ -129,9 +129,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9911084,
-  "last_ok": 1798005901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798008247,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1491,
@@ -442,9 +442,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252548,
-  "last_ok": 1798005901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798008247,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -1016,9 +1016,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797664875.514141,
-  "last_ok": 1798005901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798008247,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798005901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798008247,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1491,
@@ -1927,9 +1927,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574384,
-  "last_ok": 1798005901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798008247,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -1990,9 +1990,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.42566,
-  "last_ok": 1798005901,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798008247,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
