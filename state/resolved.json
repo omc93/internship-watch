@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798001831,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1488,
@@ -761,9 +761,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317533,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798001831,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
