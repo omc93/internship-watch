@@ -9632,9 +9632,9 @@
      "/job/Round-Lake-Illinois/Intern--Pharma-R-D_JR-214282-1"
     ],
     "first_seen": "2026-12-08 22:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Intern, Pharma R&D"
    },
    "JR-214290": {
@@ -9642,9 +9642,9 @@
      "/job/Round-Lake-Illinois/Intern---R-D-Project-Management_JR-214290-1"
     ],
     "first_seen": "2026-12-17 22:40 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 5 Days Ago",
+    "posted_raw": "Posted 6 Days Ago",
     "title": "Intern - R&D Project Management"
    },
    "JR-214296": {
@@ -9673,10 +9673,10 @@
      "/job/Round-Lake-Illinois/Intern--Pharma-R-D_JR-214460-1"
     ],
     "first_seen": "2026-12-08 16:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "loc": "Round Lake, Illinois",
     "posted_first": "2026-12-08",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Intern, Pharma R&D"
    },
    "JR-214487": {
@@ -9716,9 +9716,9 @@
      "/job/Round-Lake-Illinois/Intern--R-D_JR-214562-1"
     ],
     "first_seen": "2026-12-08 22:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Intern, R&D"
    },
    "JR-214575": {
@@ -9726,9 +9726,9 @@
      "/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1"
     ],
     "first_seen": "2026-12-09 22:12 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "loc": "Raleigh, North Carolina",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Intern, Digital Applications SW-Systems"
    },
    "JR-214576": {
@@ -9736,9 +9736,9 @@
      "/job/Round-Lake-Illinois/Intern--R-D_JR-214576-1"
     ],
     "first_seen": "2026-12-08 22:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Intern, R&D"
    },
    "JR-214585": {
@@ -9746,9 +9746,9 @@
      "/job/Round-Lake-Illinois/Intern---Product-Development-Engineering_JR-214585-1"
     ],
     "first_seen": "2026-12-09 19:36 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "loc": "Round Lake, Illinois",
-    "posted_raw": "Posted 12 Days Ago",
+    "posted_raw": "Posted 14 Days Ago",
     "title": "Intern - Product Development Engineering"
    },
    "JR-214588": {
@@ -9826,9 +9826,9 @@
      "/job/Deerfield-Illinois/Advanced-Surgery-R-D-Intern---NMI_JR-214804-1"
     ],
     "first_seen": "2026-12-08 22:32 UTC",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "loc": "Deerfield, Illinois",
-    "posted_raw": "Posted 13 Days Ago",
+    "posted_raw": "Posted 15 Days Ago",
     "title": "Advanced Surgery R&D Intern - NMI"
    },
    "JR-214871": {
@@ -43328,6 +43328,17 @@
     "loc": "Boise, ID - Main Site",
     "posted_raw": "Posted 9 Days Ago",
     "title": "Intern - DRAM Customer Enablement Engineering"
+   },
+   "JR117333": {
+    "aliases": [
+     "/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333"
+    ],
+    "first_seen": "2026-12-23 22:32 UTC",
+    "last_seen": "2026-12-23",
+    "loc": "Boise, ID - Main Site",
+    "posted_first": "2026-12-23",
+    "posted_raw": "Posted Today",
+    "title": "Intern - DRAM and Emerging Memory Test Development Engineer"
    },
    "JR117336": {
     "aliases": [
