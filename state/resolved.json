@@ -1488,9 +1488,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242682,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797984740,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1480,
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9899652,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797984740,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
