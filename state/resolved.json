@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423297,
-  "last_ok": 1798058923,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798060332,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1516,
@@ -811,9 +811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.986783,
-  "last_ok": 1798058923,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798060332,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1530,
@@ -1253,9 +1253,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233005,
-  "last_ok": 1798058923,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798060332,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1281,9 +1281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233158,
-  "last_ok": 1798058923,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798060332,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1661,9 +1661,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1798058923,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798060332,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -2733,9 +2733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797491547.5462213,
-  "last_ok": 1798058923,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798060332,
+  "note": "config",
+  "status": "ok"
  },
  "Lear": {
   "ats": [
@@ -3786,9 +3786,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423327,
-  "last_ok": 1798058923,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798060332,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1537,
@@ -4191,9 +4191,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233344,
-  "last_ok": 1798058923,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798060332,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -5292,9 +5292,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1798058923,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798060332,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
