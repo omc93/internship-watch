@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1798039799,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798042434,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798039799,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798042434,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3187,9 +3187,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.170949,
-  "last_ok": 1798039799,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798042434,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1521,
@@ -3291,9 +3291,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798039799,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798042434,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1521,
@@ -4975,9 +4975,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177214,
-  "last_ok": 1798039125,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798042434,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
