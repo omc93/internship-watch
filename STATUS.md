@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 386 of 572 companies (12 more waiting out a rate limit)
+Working: 389 of 572 companies (9 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -645,8 +645,8 @@ Working: 386 of 572 companies (12 more waiting out a rate limit)
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 2 | config |
-| Stoneridge | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stoneridge | ✅ ok | workday | 0 | cache |
+| Adient | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 0 | cache |
 | Vermeer | ✅ ok | workday | 0 | cache |
 
@@ -671,7 +671,7 @@ Working: 386 of 572 companies (12 more waiting out a rate limit)
 | Otis | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Generac | ✅ ok | workday | 4 | config |
 | Bloom Energy | ✅ ok | workday | 4 | config |
-| Toro | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Toro | ✅ ok | workday | 0 | cache |
 | Graco | ✅ ok | workday | 2 | cache |
 | Hexcel | ✅ ok | workday | 1 | cache |
 
