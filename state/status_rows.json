@@ -4880,11 +4880,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Vernova",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  160,
+  3,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",

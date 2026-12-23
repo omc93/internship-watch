@@ -1865,9 +1865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4262187,
-  "last_ok": 1798052393,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798054506,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1527,
