@@ -601,9 +601,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9920862,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -1188,9 +1188,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8311887,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 1509,
@@ -2114,9 +2114,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9940636,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1509,
@@ -2474,9 +2474,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.426223,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1502,
@@ -2547,9 +2547,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423251,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3187,9 +3187,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.170949,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1502,
@@ -4146,9 +4146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4754,9 +4754,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9931345,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4986,9 +4986,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910288,
-  "last_ok": 1797999260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798002425,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
