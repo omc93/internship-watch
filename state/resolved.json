@@ -1039,9 +1039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252405,
-  "last_ok": 1798048726,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798050148,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -4180,9 +4180,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233308,
-  "last_ok": 1798048726,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798050148,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
