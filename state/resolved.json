@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1480,
@@ -677,9 +677,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9922876,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -811,9 +811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.986783,
-  "last_ok": 1797982985,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1494,
@@ -899,9 +899,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.425367,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1155,9 +1155,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9941206,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1303,9 +1303,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252453,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1683,9 +1683,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794627981.823611,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "Flock Safety": {
   "ats": [
@@ -1854,9 +1854,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.992491,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1865,9 +1865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4262187,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1494,
@@ -1927,9 +1927,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574384,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -2114,9 +2114,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9940636,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1501,
@@ -2474,9 +2474,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.426223,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1494,
@@ -4754,9 +4754,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9931345,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4815,9 +4815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317568,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "cache",
+  "status": "ok"
  },
  "Toyota": {
   "ats": [
@@ -5320,9 +5320,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233038,
-  "last_ok": 1797982780,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1797985378,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
