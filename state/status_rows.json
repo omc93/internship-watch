@@ -3368,11 +3368,11 @@
  [
   "Aerospace, space & defense",
   "Lanteris Space Systems",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  12,
+  "config"
  ],
  [
   "Aerospace, space & defense",

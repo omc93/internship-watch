@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 303 of 572 companies (97 more waiting out a rate limit)
+Working: 304 of 572 companies (96 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -456,7 +456,7 @@ Working: 303 of 572 companies (97 more waiting out a rate limit)
 | Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Woodward | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Lanteris Space Systems | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Lanteris Space Systems | ✅ ok | workday | 12 | config |
 | Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
