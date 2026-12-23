@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 381 of 572 companies (17 more waiting out a rate limit)
+Working: 386 of 572 companies (12 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -646,14 +646,14 @@ Working: 381 of 572 companies (17 more waiting out a rate limit)
 | NASA JPL | ✅ ok | phenom | 0 | cache |
 | Johns Hopkins APL | ✅ ok | jibe | 6 | its own site refuses this checker; read from the public Simplify list |
 | MIT Lincoln Laboratory | ✅ ok | successfactors | 29 | cache |
-| Verkada | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Verkada | ✅ ok | greenhouse | 3 | config |
 | Nextpower (formerly Nextracker) | ✅ ok | workday | 0 | config |
 | Span | ✅ ok | ashby | 0 | config |
 | Base Power | ✅ ok | ashby | 14 | config |
-| Freeform | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
-| General Matter | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Freeform | ✅ ok | greenhouse | 12 | config |
+| General Matter | ✅ ok | greenhouse | 5 | config |
 | Walt Disney Imagineering | ✅ ok | html | 1 | config |
-| Valar Atomics | ⏳ blocked | greenhouse |  | greenhouse is rate-limiting this run; will retry from a fresh machine |
+| Valar Atomics | ✅ ok | greenhouse | 0 | config |
 
 ## Semiconductor equipment
 
@@ -701,7 +701,7 @@ Working: 381 of 572 companies (17 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 

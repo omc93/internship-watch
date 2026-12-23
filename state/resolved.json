@@ -1821,9 +1821,9 @@
    "freeformfuturecorp"
   ],
   "fails": 0,
-  "last_ok": 1798035423,
-  "note": "greenhouse is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1798037737,
+  "note": "config",
+  "status": "ok"
  },
  "GE Aerospace": {
   "ats": [
@@ -1968,9 +1968,9 @@
    "generalmatter"
   ],
   "fails": 0,
-  "last_ok": 1798035423,
-  "note": "greenhouse is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1798037737,
+  "note": "config",
+  "status": "ok"
  },
  "General Motors": {
   "ats": [
@@ -4793,9 +4793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1798035839,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798037737,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4964,9 +4964,9 @@
    "valaratomics"
   ],
   "fails": 0,
-  "last_ok": 1798035423,
-  "note": "greenhouse is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1798037737,
+  "note": "config",
+  "status": "ok"
  },
  "Valeo": {
   "ats": [
@@ -5035,9 +5035,9 @@
    "verkada"
   ],
   "fails": 0,
-  "last_ok": 1798035423,
-  "note": "greenhouse is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1798037737,
+  "note": "config",
+  "status": "ok"
  },
  "Vermeer": {
   "ats": [

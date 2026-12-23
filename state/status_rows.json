@@ -4898,11 +4898,11 @@
  [
   "Industrial equipment & manufacturing",
   "Verkada",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  362,
+  3,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4934,20 +4934,20 @@
  [
   "Industrial equipment & manufacturing",
   "Freeform",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  80,
+  12,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
   "General Matter",
-  "blocked",
+  "ok",
   "greenhouse",
-  0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  149,
+  5,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4961,11 +4961,11 @@
  [
   "Industrial equipment & manufacturing",
   "Valar Atomics",
-  "blocked",
+  "ok",
   "greenhouse",
+  148,
   0,
-  0,
-  "greenhouse is rate-limiting this run; will retry from a fresh machine"
+  "config"
  ],
  [
   "Semiconductor equipment",
@@ -5123,11 +5123,11 @@
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
