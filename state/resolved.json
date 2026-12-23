@@ -1431,9 +1431,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233825,
-  "last_ok": 1798001776,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798004305,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1503,
@@ -1990,9 +1990,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.42566,
-  "last_ok": 1798001776,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798004305,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2029,9 +2029,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242635,
-  "last_ok": 1798001776,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798004305,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1503,
