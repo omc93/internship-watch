@@ -1488,9 +1488,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242682,
-  "last_ok": 1798027236,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798030712,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1502,
@@ -1979,9 +1979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1721938,
-  "last_ok": 1798027236,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798030712,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2114,9 +2114,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9940636,
-  "last_ok": 1798027236,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798030712,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1523,
@@ -4975,9 +4975,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177214,
-  "last_ok": 1798027236,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798030712,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -5303,9 +5303,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233708,
-  "last_ok": 1798027236,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798030712,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1516,
