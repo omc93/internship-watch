@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 393 of 572 companies (7 more waiting out a rate limit)
+Working: 398 of 572 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -261,14 +261,14 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Carrier | ✅ ok | workday | 0 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | Micron | ✅ ok | workday | 6 | cache |
 
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | Moog | ✅ ok | workday | 3 | cache |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
@@ -353,7 +353,7 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 | Trane Technologies | ✅ ok | workday | 0 | config |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 1 | config |
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 0 | found on careers page |
@@ -511,7 +511,7 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 | Collaborative Robotics | ✅ ok | ashby | 7 | config |
 | Built Robotics | ✅ ok | ashby | 0 | cache |
 | TerraFirma Robotics | ✅ ok | ashby | 0 | config |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 13 | config |
 | Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
@@ -576,7 +576,7 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 | John Deere | ✅ ok | successfactors | 1 | config |
 | Komatsu | ✅ ok | successfactors | 6 | config |
 | Lucid Motors | ✅ ok | greenhouse | 10 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 25 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 29 | config |
 | Rivian | ✅ ok | jibe | 6 | its own site refuses this checker; read from the public Simplify list |
