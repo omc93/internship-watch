@@ -5708,7 +5708,7 @@
      "/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000693018"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "CAN Kanata (2), ON - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -5748,7 +5748,7 @@
      "/job/Troy-MI---USA/Production-Control-and-Logistics-Intern_J000702907"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "Troy, MI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Production Control and Logistics Intern"
@@ -5758,7 +5758,7 @@
      "/job/Troy-MI---USA/Quality-Engineering-Intern_J000702994"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "Troy, MI - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Quality Engineering Intern"
@@ -5834,7 +5834,7 @@
      "/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704362"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "CAN Kanata (2), ON - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Intern"
@@ -5963,7 +5963,7 @@
      "/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704378"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "CAN Kanata (2), ON - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "HVP/Cert Engineer Intern"
@@ -5973,7 +5973,7 @@
      "/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704379"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "CAN Kanata (2), ON - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "HVP/Cert Engineer Intern"
@@ -6053,7 +6053,7 @@
      "/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704398"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "USA Home Office - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Linux Software Development Intern (Hybrid - San Antonio, TX)"
@@ -6063,7 +6063,7 @@
      "/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704399"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "USA Home Office - WR",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Linux Software Development Intern (Hybrid San Antonio, TX)"
@@ -6121,7 +6121,7 @@
      "/job/Warren-OH---USA/Manufacturing-Engineering-Intern---Metal-Technology_J000704863"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "Warren, OH - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Manufacturing Engineering Intern – Metal Technology"
@@ -6131,7 +6131,7 @@
      "/job/Warren-OH---USA/Mechanical-Engineering-Intern---Tooling_J000704864"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "loc": "Warren, OH - USA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Mechanical Engineering Intern - Tooling"
@@ -42560,6 +42560,16 @@
     "loc": "2 Locations",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Intern - Technician, Fab Equipment"
+   },
+   "JR111017": {
+    "aliases": [
+     "/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017"
+    ],
+    "first_seen": "2026-12-23 17:58 UTC",
+    "last_seen": "2026-12-23",
+    "loc": "Folsom, CA",
+    "posted_raw": "Posted Today",
+    "title": "Intern - AI Hardware and Memory Systems"
    },
    "JR111582": {
     "aliases": [
