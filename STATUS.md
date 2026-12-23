@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 386 of 572 companies (13 more waiting out a rate limit)
+Working: 388 of 572 companies (11 more waiting out a rate limit)
 
-
-## New this run
-
-- **Micron**: [Intern - DRAM and Emerging Memory Test Development Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333) Boise, ID - Main Site
 
 ## Aerospace, space & defense
 
@@ -291,7 +287,7 @@ Working: 386 of 572 companies (13 more waiting out a rate limit)
 | GE Vernova | ✅ ok | workday | 1 | config |
 | Jabil | ✅ ok | workday | 0 | cache |
 | Stanley Black & Decker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Xylem | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Xylem | ✅ ok | workday | 0 | cache |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | X-energy | ✅ ok | workday | 3 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
@@ -371,7 +367,7 @@ Working: 386 of 572 companies (13 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
