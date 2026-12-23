@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 385 of 572 companies (15 more waiting out a rate limit)
+Working: 393 of 572 companies (7 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -284,14 +284,14 @@ Working: 385 of 572 companies (15 more waiting out a rate limit)
 | Impulse Space | ✅ ok | pinpoint | 5 | config |
 | L3Harris | ✅ ok | radancy | 0 | config |
 | Loft Orbital | ✅ ok | lever | 0 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 2 | cache |
 | Northrop Grumman | ✅ ok | workday | 1 | config |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 20 | cache |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 1 | config |
 | Shield AI | ✅ ok | ashby | 15 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 2 | cache |
-| Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Space | ✅ ok | workday | 5 | config |
 | Skydio | ✅ ok | ashby | 11 | cache |
 | SpaceX | ✅ ok | greenhouse | 8 | config |
 | Stoke Space | ✅ ok | greenhouse | 1 | config |
@@ -347,7 +347,7 @@ Working: 385 of 572 companies (15 more waiting out a rate limit)
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
 | Atomos Space | ✅ ok | ashby | 0 | config |
-| Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vantor | ✅ ok | workday | 0 | cache |
 | Reflect Orbital | ✅ ok | ashby | 1 | cache |
 | General Dynamics Mission Systems | ✅ ok | jibe | 15 | its own site refuses this checker; read from the public Simplify list |
 | AST SpaceMobile | ✅ ok | greenhouse | 0 | cache |
@@ -367,7 +367,7 @@ Working: 385 of 572 companies (15 more waiting out a rate limit)
 | Viasat | ✅ ok | jibe | 0 | its own site refuses this checker; read from the public Simplify list |
 | Astronics | ✅ ok | greenhouse | 1 | cache |
 | ATI | ✅ ok | phenom | 20 | cache |
-| Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carpenter Technology | ✅ ok | workday | 9 | cache |
 | Williams International | ✅ ok | ukg | 1 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 | ThinkOrbital | ✅ ok | ashby | 0 | cache |
@@ -418,7 +418,7 @@ Working: 385 of 572 companies (15 more waiting out a rate limit)
 | Collaborative Robotics | ✅ ok | ashby | 7 | config |
 | Built Robotics | ✅ ok | ashby | 0 | cache |
 | TerraFirma Robotics | ✅ ok | ashby | 0 | config |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 13 | config |
 | NVIDIA | ✅ ok | workday | 0 | config |
@@ -432,7 +432,7 @@ Working: 385 of 572 companies (15 more waiting out a rate limit)
 | Exotec | ✅ ok | workable | 0 | config |
 | Brinc | ✅ ok | ashby | 0 | cache |
 | Flock Safety | ✅ ok | ashby | 0 | config |
-| Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson & Johnson | ✅ ok | workday | 0 | config |
 | Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 5 | config |
@@ -645,7 +645,7 @@ Working: 385 of 572 companies (15 more waiting out a rate limit)
 | NASA JPL | ✅ ok | phenom | 0 | cache |
 | Johns Hopkins APL | ✅ ok | jibe | 6 | its own site refuses this checker; read from the public Simplify list |
 | MIT Lincoln Laboratory | ✅ ok | successfactors | 29 | cache |
-| Nextpower (formerly Nextracker) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nextpower (formerly Nextracker) | ✅ ok | workday | 0 | config |
 | Span | ✅ ok | ashby | 0 | config |
 | Base Power | ✅ ok | ashby | 14 | config |
 | Walt Disney Imagineering | ✅ ok | html | 1 | config |
@@ -681,7 +681,7 @@ Working: 385 of 572 companies (15 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Draper | ✅ ok | workday | 0 | config |
 
 ## Robotics & autonomous vehicles
 
