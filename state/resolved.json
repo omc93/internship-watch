@@ -850,9 +850,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252522,
-  "last_ok": 1798079905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -877,9 +877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233906,
-  "last_ok": 1798079905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1005,9 +1005,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867718,
-  "last_ok": 1798080244,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1039,9 +1039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252405,
-  "last_ok": 1798080244,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -2237,9 +2237,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284358,
-  "last_ok": 1798079905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 1526,
@@ -2362,9 +2362,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.424273,
-  "last_ok": 1798079905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2591,9 +2591,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797067346.257857,
-  "last_ok": 1798079905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 1550,
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798079905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3098,9 +3098,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888904,
-  "last_ok": 1798079959,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1540,
@@ -4311,9 +4311,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9941099,
-  "last_ok": 1798080244,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4986,9 +4986,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910288,
-  "last_ok": 1798079905,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798082160,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
