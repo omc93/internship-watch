@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 387 of 572 companies (12 more waiting out a rate limit)
+Working: 391 of 572 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -229,7 +229,7 @@ Working: 387 of 572 companies (12 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Thea Energy | ⏭️ skipped |  |  | careers page has no job board to read |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
@@ -418,7 +418,7 @@ Working: 387 of 572 companies (12 more waiting out a rate limit)
 | Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Silicon Labs | ✅ ok | workday | 1 | config |
 | Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
-| HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| HP | ✅ ok | workday | 0 | config |
 | Sonos | ✅ ok | workday | 0 | config |
 | Peloton | ✅ ok | greenhouse | 0 | cache |
 | SharkNinja | ✅ ok | radancy | 2 | cache |
@@ -646,7 +646,7 @@ Working: 387 of 572 companies (12 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
@@ -662,7 +662,7 @@ Working: 387 of 572 companies (12 more waiting out a rate limit)
 | NVIDIA | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
-| YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| YETI | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 
