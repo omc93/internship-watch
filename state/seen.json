@@ -736,7 +736,7 @@
    },
    "JR00052828": {
     "first_seen": "2026-12-14 21:37 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Phoenix, Arizona, United States of America",
     "posted_first": "2026-12-14",
     "posted_raw": "2026-12-14T00:00:00.000+0000",
@@ -760,7 +760,7 @@
    },
    "JR00054786": {
     "first_seen": "2026-12-01 19:05 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Arecibo, Puerto Rico",
     "posted_first": "2026-12-01",
     "posted_raw": "2026-12-01T00:00:00.000+0000",
@@ -7021,7 +7021,7 @@
   "ids": {
    "127189BR": {
     "first_seen": "2026-12-09 21:24 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Nashua, New Hampshire, United States",
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02T13:05:50.227+0000",
@@ -7130,11 +7130,11 @@
    },
    "129771BR": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Cedar Rapids, Iowa, United States",
     "posted_first": "2026-11-10",
     "posted_raw": "2026-12-02T13:05:50.227+0000",
-    "redated_seen": "2026-12-23",
+    "redated_seen": "2026-12-24",
     "title": "Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems"
    },
    "129772BR": {
@@ -7431,7 +7431,7 @@
    },
    "131846BR": {
     "first_seen": "2026-12-09 09:30 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Austin, Texas, United States",
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02T13:05:50.227+0000",
@@ -7474,20 +7474,20 @@
    },
    "131955BR": {
     "first_seen": "2026-11-23 21:36 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Wayne, New Jersey, United States",
     "posted_first": "2026-11-10",
     "posted_raw": "2026-12-02T13:05:50.227+0000",
-    "redated_seen": "2026-12-23",
+    "redated_seen": "2026-12-24",
     "title": "Supply Chain Intern III (Summer 2027) - Wayne, NJ"
    },
    "131991BR": {
     "first_seen": "2026-11-17 22:46 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Endicott, New York, United States",
     "posted_first": "2026-11-10",
     "posted_raw": "2026-12-02T13:05:50.227+0000",
-    "redated_seen": "2026-12-23",
+    "redated_seen": "2026-12-24",
     "title": "Contracts Intern, Summer 2027 - Endicott, NY (Hybrid)"
    },
    "132094BR": {
@@ -33543,7 +33543,7 @@
    },
    "JR11020": {
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Sacramento, California, United States of America",
     "posted_first": "2026-11-05",
     "posted_raw": "2026-11-05T00:00:00.000+0000",
@@ -34939,6 +34939,14 @@
     "posted_first": "2026-12-22",
     "posted_raw": "2026-12-22T16:22:57.698Z",
     "title": "Computer Vision Software Engineering Intern"
+   },
+   "744000168821019": {
+    "first_seen": "2026-12-24 00:56 UTC",
+    "last_seen": "2026-12-24",
+    "loc": "Sunnyvale, CA, us",
+    "posted_first": "2026-12-23",
+    "posted_raw": "2026-12-24T00:34:05.827Z",
+    "title": "AI Research Intern"
    }
   },
   "seeded": true
@@ -50532,7 +50540,7 @@
    },
    "R49756": {
     "first_seen": "2026-12-16 20:50 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Appleton, Wisconsin, United States of America",
     "posted_first": "2026-12-16",
     "posted_raw": "2026-12-16T00:00:00.000+0000",
@@ -50770,7 +50778,7 @@
    },
    "R50186": {
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Appleton, Wisconsin, United States of America",
     "posted_first": "2026-09-09",
     "posted_raw": "2026-09-09T00:00:00.000+0000",
@@ -60387,7 +60395,7 @@
      "/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813"
     ],
     "first_seen": "2026-12-18 12:57 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "loc": "Texas - Houston - Woodcreek",
     "posted_raw": "Posted 5 Days Ago",
     "title": "Digital Technology Intern"
