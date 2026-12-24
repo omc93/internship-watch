@@ -27,9 +27,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574255,
-  "last_ok": 1798097604,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "config",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -442,9 +442,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252548,
-  "last_ok": 1798097454,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798095962,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1534,
@@ -1488,9 +1488,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242682,
-  "last_ok": 1798097454,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1534,
@@ -2029,9 +2029,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242635,
-  "last_ok": 1798097454,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1548,
@@ -2237,9 +2237,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4284358,
-  "last_ok": 1798097454,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 1534,
@@ -3001,9 +3001,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910433,
-  "last_ok": 1798097454,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1558,
@@ -3967,9 +3967,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798095962,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1534,
@@ -4360,9 +4360,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1719947,
-  "last_ok": 1798097454,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4509,9 +4509,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910407,
-  "last_ok": 1798097454,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1555,
@@ -4793,9 +4793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1798097763,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798099557,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
