@@ -783,9 +783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233124,
-  "last_ok": 1798098585,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798102925,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -850,9 +850,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252522,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798102925,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -899,9 +899,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.425367,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798102925,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1832,9 +1832,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9869773,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798102925,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -3098,9 +3098,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888904,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798102925,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1550,
@@ -3291,9 +3291,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798102925,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1550,
@@ -3786,9 +3786,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423327,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798102925,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1557,
@@ -4754,9 +4754,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9931345,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798102925,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
