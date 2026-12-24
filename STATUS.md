@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 385 of 572 companies (13 more waiting out a rate limit)
+Working: 387 of 572 companies (11 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -272,7 +272,7 @@ Working: 385 of 572 companies (13 more waiting out a rate limit)
 | Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 2 | cache |
-| Bloom Energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Bloom Energy | ✅ ok | workday | 2 | config |
 | Toro | ✅ ok | workday | 1 | cache |
 | Vistra | ✅ ok | workday | 2 | cache |
 
@@ -633,7 +633,7 @@ Working: 385 of 572 companies (13 more waiting out a rate limit)
 | Crane Aerospace & Electronics | ✅ ok | workday | 4 | cache |
 | GE Aerospace | ✅ ok | workday | 1 | config |
 | Northrop Grumman | ✅ ok | workday | 1 | config |
-| Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Space | ✅ ok | workday | 4 | config |
 | Woodward | ✅ ok | workday | 0 | cache |
 | Leidos | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
