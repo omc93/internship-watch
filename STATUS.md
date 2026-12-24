@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 395 of 572 companies (5 more waiting out a rate limit)
+Working: 399 of 572 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -254,7 +254,7 @@ Working: 395 of 572 companies (5 more waiting out a rate limit)
 |---|---|---|---|---|
 | Baker Hughes | ✅ ok | phenom | 8 | cache |
 | X-energy | ✅ ok | workday | 3 | cache |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 
 ## Robotics & autonomous vehicles
 
@@ -303,7 +303,7 @@ Working: 395 of 572 companies (5 more waiting out a rate limit)
 | Northrop Grumman | ✅ ok | workday | 1 | config |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 21 | cache |
-| RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Shield AI | ✅ ok | ashby | 14 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 0 | cache |
 | Skydio | ✅ ok | ashby | 11 | cache |
@@ -453,7 +453,7 @@ Working: 395 of 572 companies (5 more waiting out a rate limit)
 | Illumina | ✅ ok | workday | 0 | config |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
 | AMD | ✅ ok | jibe | 0 | its own site refuses this checker; read from the public Simplify list |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 1 | config |
 | Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
 | Sonos | ✅ ok | workday | 0 | config |
@@ -512,7 +512,7 @@ Working: 395 of 572 companies (5 more waiting out a rate limit)
 | John Deere | ✅ ok | successfactors | 1 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
 | Lucid Motors | ✅ ok | greenhouse | 10 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 24 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 29 | config |
 | Rivian | ✅ ok | jibe | 6 | its own site refuses this checker; read from the public Simplify list |
