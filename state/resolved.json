@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798118482,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798120520,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1544,
@@ -4975,9 +4975,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177214,
-  "last_ok": 1798118080,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798120520,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -5320,9 +5320,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233038,
-  "last_ok": 1798118080,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798120520,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
