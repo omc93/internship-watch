@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 386 of 572 companies (14 more waiting out a rate limit)
+Working: 394 of 572 companies (6 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -246,7 +246,7 @@ Working: 386 of 572 companies (14 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
@@ -272,7 +272,7 @@ Working: 386 of 572 companies (14 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
 ## Aerospace, space & defense
@@ -285,7 +285,7 @@ Working: 386 of 572 companies (14 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
@@ -442,8 +442,8 @@ Working: 386 of 572 companies (14 more waiting out a rate limit)
 | Machina Labs | ✅ ok | ashby | 1 | cache |
 | Hadrian | ✅ ok | ashby | 1 | cache |
 | Neuralink | ✅ ok | greenhouse | 8 | cache |
-| Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stryker | ✅ ok | workday | 0 | config |
+| Medtronic | ✅ ok | workday | 0 | config |
 | Boston Scientific | ✅ ok | successfactors | 3 | cache |
 | Zimmer Biomet | ✅ ok | phenom | 2 | cache |
 | Globus Medical | ✅ ok | workday | 2 | cache |
@@ -505,7 +505,7 @@ Working: 386 of 572 companies (14 more waiting out a rate limit)
 | Agtonomy | ✅ ok | lever | 0 | cache |
 | Wayve | ✅ ok | ashby | 0 | cache |
 | Pronto | ✅ ok | greenhouse | 0 | cache |
-| Cognex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 0 | cache |
 | Keyence | ✅ ok | successfactors | 0 | cache |
 | Charge Robotics | ✅ ok | ashby | 0 | config |
@@ -651,7 +651,7 @@ Working: 386 of 572 companies (14 more waiting out a rate limit)
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 23 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
-| Otis | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Otis | ✅ ok | workday | 1 | found on careers page |
 | Generac | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 3 | config |
 | Daikin Comfort Technologies | ✅ ok | ukg | 0 | config |
@@ -717,7 +717,7 @@ Working: 386 of 572 companies (14 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 
