@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798078048,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798079959,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1525,
@@ -1488,9 +1488,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242682,
-  "last_ok": 1798078048,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798079959,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1525,
@@ -1832,9 +1832,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9869773,
-  "last_ok": 1798077223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798079959,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -3098,9 +3098,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888904,
-  "last_ok": 1798077223,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798079959,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1539,
