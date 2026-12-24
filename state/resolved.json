@@ -2722,9 +2722,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795820116.04403,
-  "last_ok": 1798098585,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1798100745,
+  "note": "config",
+  "status": "ok"
  },
  "Lanteris Space Systems": {
   "ats": [
@@ -2733,9 +2733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797491547.5462213,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798100745,
+  "note": "config",
+  "status": "ok"
  },
  "Lear": {
   "ats": [
@@ -2755,9 +2755,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9896612,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798100745,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1556,
@@ -5292,9 +5292,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1798099333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798100745,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
