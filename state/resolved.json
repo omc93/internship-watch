@@ -850,9 +850,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252522,
-  "last_ok": 1798149712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798154388,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -899,9 +899,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.425367,
-  "last_ok": 1798149712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798154388,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1488,9 +1488,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242682,
-  "last_ok": 1798149712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798154388,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1560,
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9899652,
-  "last_ok": 1798149712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798154388,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -4633,9 +4633,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.994296,
-  "last_ok": 1798149712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798154388,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4793,9 +4793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1798149872,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798154388,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
