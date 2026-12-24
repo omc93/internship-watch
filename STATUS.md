@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 392 of 572 companies (7 more waiting out a rate limit)
+Working: 394 of 572 companies (5 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -354,7 +354,7 @@ Working: 392 of 572 companies (7 more waiting out a rate limit)
 | Viasat | ✅ ok | jibe | 0 | its own site refuses this checker; read from the public Simplify list |
 | Astronics | ✅ ok | greenhouse | 1 | cache |
 | ATI | ✅ ok | phenom | 21 | cache |
-| Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carpenter Technology | ✅ ok | workday | 4 | cache |
 | Williams International | ✅ ok | ukg | 2 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 | ThinkOrbital | ✅ ok | ashby | 0 | cache |
@@ -602,7 +602,7 @@ Working: 392 of 572 companies (7 more waiting out a rate limit)
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
-| Micron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Micron | ✅ ok | workday | 2 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Generac | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 15 | config |

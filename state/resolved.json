@@ -1005,9 +1005,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867718,
-  "last_ok": 1798134972,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798137290,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -3046,9 +3046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8314066,
-  "last_ok": 1798134972,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798137290,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
