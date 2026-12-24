@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798105741,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798108016,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1538,
@@ -252,9 +252,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9942904,
-  "last_ok": 1798105741,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798108016,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9899652,
-  "last_ok": 1798105741,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798108016,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -4415,9 +4415,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574083,
-  "last_ok": 1798105741,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798108016,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -5331,9 +5331,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4263518,
-  "last_ok": 1798105741,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798108016,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
