@@ -877,9 +877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233906,
-  "last_ok": 1798149712,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798151608,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [

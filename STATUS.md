@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 308 of 572 companies (92 more waiting out a rate limit)
+Working: 309 of 572 companies (91 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -367,7 +367,7 @@ Working: 308 of 572 companies (92 more waiting out a rate limit)
 | Agility Robotics | ✅ ok | greenhouse | 0 | config |
 | Amazon Robotics | ✅ ok | amazon | 7 | config |
 | Apptronik | ✅ ok | greenhouse | 0 | config |
-| Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Boston Dynamics | ✅ ok | workday | 1 | cache |
 | Figure | ✅ ok | greenhouse | 4 | config |
 | Intuitive Surgical | ✅ ok | smartrecruiters | 2 | config |
 | Nuro | ✅ ok | greenhouse | 0 | cache |
