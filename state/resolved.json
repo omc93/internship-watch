@@ -579,9 +579,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9869065,
-  "last_ok": 1798203130,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798206723,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -783,9 +783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233124,
-  "last_ok": 1798204824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798206723,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -1431,9 +1431,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233825,
-  "last_ok": 1798203130,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798206723,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1599,
@@ -3291,9 +3291,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798203130,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798206723,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1599,
@@ -4191,9 +4191,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233344,
-  "last_ok": 1798204824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798206723,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
