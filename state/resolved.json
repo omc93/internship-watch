@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798196912,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798205070,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1584,
@@ -3308,9 +3308,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888954,
-  "last_ok": 1798203130,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798205070,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
