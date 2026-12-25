@@ -3662,6 +3662,16 @@
     "loc": "Gdansk",
     "posted_raw": "Posted Yesterday",
     "title": "Intern System Integration Developer"
+   },
+   "JR10468577": {
+    "aliases": [
+     "/job/Tianjin---FAL-TJ-WC/Flowline-Intern_JR10468577"
+    ],
+    "first_seen": "2026-12-25 00:31 UTC",
+    "last_seen": "2026-12-25",
+    "loc": "Tianjin - FAL TJ WC",
+    "posted_raw": "Posted Today",
+    "title": "Flowline Intern"
    }
   },
   "seeded": true
@@ -48461,7 +48471,7 @@
      "/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433"
     ],
     "first_seen": "2026-12-21 20:58 UTC",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "loc": "Franklin, Tennessee - United States of America",
     "posted_raw": "Posted 3 Days Ago",
     "title": "Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027"
