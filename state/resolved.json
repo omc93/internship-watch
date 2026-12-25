@@ -761,9 +761,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317533,
-  "last_ok": 1798194591,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798196638,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -3187,9 +3187,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.170949,
-  "last_ok": 1798194591,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798196638,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1594,
@@ -4509,9 +4509,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910407,
-  "last_ok": 1798194591,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798196638,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1601,
