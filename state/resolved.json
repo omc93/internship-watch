@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423297,
-  "last_ok": 1798204824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798206670,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1585,
@@ -1661,9 +1661,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1798204824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798206670,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -5292,9 +5292,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1798204824,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798206670,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
