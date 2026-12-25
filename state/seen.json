@@ -14724,9 +14724,9 @@
      "/job/Warren/Health---Safety-Intern_2026_23972"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "loc": "Warren",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Health & Safety Intern"
    },
    "2026_25546": {
@@ -14753,7 +14753,7 @@
      "/job/Bridgestone-Tower/Environmental-Intern_2026_26552"
     ],
     "first_seen": "2026-11-10 16:34 UTC",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "loc": "Bridgestone Tower",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Environmental Intern"
@@ -14783,10 +14783,10 @@
      "/job/Lake-Charles/Chemical-Engineering-Intern_2026_30582"
     ],
     "first_seen": "2026-12-17 05:44 UTC",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "loc": "Lake Charles",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 7 Days Ago",
+    "posted_raw": "Posted 8 Days Ago",
     "title": "Chemical Engineering Intern"
    }
   },
@@ -73376,6 +73376,11 @@
     "first_seen": "2026-12-18 20:32 UTC",
     "last_seen": "2026-12-25",
     "title": "Program Buyer Intern"
+   },
+   "1469313033": {
+    "first_seen": "2026-12-25 05:05 UTC",
+    "last_seen": "2026-12-25",
+    "title": "Intern SCNI ELSA Support"
    }
   },
   "seeded": true
