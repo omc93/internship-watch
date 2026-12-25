@@ -2755,9 +2755,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9896612,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798241120,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1622,
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798241120,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
