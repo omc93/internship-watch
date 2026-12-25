@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798194591,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798196912,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1580,
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798194591,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798196912,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1580,
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798194591,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798196912,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3291,9 +3291,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798194591,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798196912,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1594,
@@ -3967,9 +3967,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798194591,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798196912,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1580,
@@ -4865,9 +4865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4249513,
-  "last_ok": 1798194591,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798196912,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
