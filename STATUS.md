@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 382 of 572 companies (18 more waiting out a rate limit)
+Working: 383 of 572 companies (17 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -654,7 +654,7 @@ Working: 382 of 572 companies (18 more waiting out a rate limit)
 | Flowserve | ✅ ok | workday | 0 | cache |
 | GE Vernova | ✅ ok | workday | 3 | config |
 | Jabil | ✅ ok | workday | 0 | cache |
-| Stanley Black & Decker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stanley Black & Decker | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | X-energy | ✅ ok | workday | 3 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
