@@ -850,9 +850,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252522,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -1431,9 +1431,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233825,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1615,
@@ -1843,9 +1843,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1763968,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1979,9 +1979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1721938,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9899652,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2834,9 +2834,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172059,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1615,
@@ -3187,9 +3187,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.170949,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1615,
@@ -3291,9 +3291,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798239028,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1615,
@@ -3967,9 +3967,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1601,
@@ -4146,9 +4146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798239174,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4754,9 +4754,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9931345,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4793,9 +4793,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175331,
-  "last_ok": 1798239028,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4815,9 +4815,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317568,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "cache",
+  "status": "ok"
  },
  "Toyota": {
   "ats": [
@@ -4986,9 +4986,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910288,
-  "last_ok": 1798238892,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798240978,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
