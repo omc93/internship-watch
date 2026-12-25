@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1798223883,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798226348,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -783,9 +783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233124,
-  "last_ok": 1798224207,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798226348,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
