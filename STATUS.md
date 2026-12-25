@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 390 of 572 companies (10 more waiting out a rate limit)
+Working: 396 of 572 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -431,7 +431,7 @@ Working: 390 of 572 companies (10 more waiting out a rate limit)
 | Flock Safety | ✅ ok | ashby | 0 | config |
 | Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
-| BD | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
@@ -610,9 +610,9 @@ Working: 390 of 572 companies (10 more waiting out a rate limit)
 | Trane Technologies | ✅ ok | workday | 0 | config |
 | Carrier | ✅ ok | workday | 0 | config |
 | Whirlpool | ✅ ok | eightfold | 4 | config |
-| Dow | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dow | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
-| Micron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Micron | ✅ ok | workday | 0 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Generac | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 3 | config |
@@ -673,7 +673,7 @@ Working: 390 of 572 companies (10 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson & Johnson | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
@@ -681,7 +681,7 @@ Working: 390 of 572 companies (10 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Caterpillar | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Caterpillar | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
@@ -690,7 +690,7 @@ Working: 390 of 572 companies (10 more waiting out a rate limit)
 |---|---|---|---|---|
 | Shell USA | ✅ ok | workday | 1 | config |
 | 3M | ✅ ok | workday | 0 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 1 | cache |
 | Hexcel | ✅ ok | workday | 0 | cache |
 | Nextpower (formerly Nextracker) | ✅ ok | workday | 0 | config |

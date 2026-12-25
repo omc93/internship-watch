@@ -601,9 +601,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9920862,
-  "last_ok": 1798198707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798200948,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -1039,9 +1039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252405,
-  "last_ok": 1798199453,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798200948,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1420,9 +1420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831401,
-  "last_ok": 1798198707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798200948,
+  "note": "config",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
@@ -2547,9 +2547,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423251,
-  "last_ok": 1798199453,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798200948,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -3046,9 +3046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8314066,
-  "last_ok": 1798198707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798200948,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -4022,9 +4022,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1798199453,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798200948,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
