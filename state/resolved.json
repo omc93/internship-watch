@@ -129,9 +129,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9911084,
-  "last_ok": 1798162463,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798164797,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1565,
@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1798162552,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798164797,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798162552,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798164797,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1565,
@@ -1005,9 +1005,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867718,
-  "last_ok": 1798162463,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798164797,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1843,9 +1843,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1763968,
-  "last_ok": 1798162552,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798164797,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -2412,9 +2412,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.831404,
-  "last_ok": 1798162463,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798164797,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -3187,9 +3187,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.170949,
-  "last_ok": 1798162463,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798164797,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1579,
@@ -3967,9 +3967,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798162552,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798164797,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1565,
@@ -4415,9 +4415,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797066406.5574083,
-  "last_ok": 1798162463,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798164797,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
