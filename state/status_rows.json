@@ -1568,11 +1568,11 @@
  [
   "Aerospace, space & defense",
   "Rolls-Royce",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -3116,11 +3116,11 @@
  [
   "Robotics & autonomous vehicles",
   "Edwards Lifesciences",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3134,11 +3134,11 @@
  [
   "Robotics & autonomous vehicles",
   "GE HealthCare",
-  "blocked",
+  "ok",
   "workday",
+  60,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3584,11 +3584,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Daimler Truck",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3818,11 +3818,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Aptiv",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3899,11 +3899,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Michelin North America",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4214,11 +4214,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Adient",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4637,11 +4637,11 @@
  [
   "Industrial equipment & manufacturing",
   "3M",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -5105,11 +5105,11 @@
  [
   "Robotics & autonomous vehicles",
   "BD",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -5132,11 +5132,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Appliances",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
