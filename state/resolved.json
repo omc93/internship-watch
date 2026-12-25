@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798229897,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798232478,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1597,
@@ -677,9 +677,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9922876,
-  "last_ok": 1798230518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798232478,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -761,9 +761,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8317533,
-  "last_ok": 1798230518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798232478,
+  "note": "config",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -1431,9 +1431,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233825,
-  "last_ok": 1798230518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798232478,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1611,
@@ -2029,9 +2029,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4242635,
-  "last_ok": 1798230518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798232478,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1611,
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798230518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798232478,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3269,9 +3269,9 @@
    "https://nextracker.wd5.myworkdayjobs.com/nextpower_careers"
   ],
   "fails": 0,
-  "last_ok": 1798230518,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798232478,
+  "note": "config",
+  "status": "ok"
  },
  "Nimble Robotics": {
   "ats": [
