@@ -252,9 +252,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9942904,
-  "last_ok": 1798209585,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798213359,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -1155,9 +1155,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9941206,
-  "last_ok": 1798209585,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798213359,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1303,9 +1303,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4252453,
-  "last_ok": 1798211633,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798213359,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -4633,9 +4633,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.994296,
-  "last_ok": 1798209585,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798213359,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4986,9 +4986,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910288,
-  "last_ok": 1798211633,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798213359,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
