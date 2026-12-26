@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 391 of 572 companies (8 more waiting out a rate limit)
+Working: 398 of 572 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -413,7 +413,7 @@ Working: 391 of 572 companies (8 more waiting out a rate limit)
 | GE HealthCare | ✅ ok | workday | 1 | config |
 | Amazon Lab126 | ✅ ok | amazon | 0 | config |
 | AMD | ✅ ok | jibe | 0 | its own site refuses this checker; read from the public Simplify list |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Cirrus Logic | ✅ ok | greenhouse | 0 | cache |
 | HP | ✅ ok | workday | 0 | config |
 | Peloton | ✅ ok | greenhouse | 0 | cache |
@@ -627,10 +627,10 @@ Working: 391 of 572 companies (8 more waiting out a rate limit)
 | Sierra Nevada Corporation | ✅ ok | workday | 0 | cache |
 | Sierra Space | ✅ ok | workday | 0 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Lanteris Space Systems | ✅ ok | workday | 4 | config |
-| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Leidos | ✅ ok | workday | 0 | config |
+| Vantor | ✅ ok | workday | 0 | cache |
 | Carpenter Technology | ✅ ok | workday | 4 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 
@@ -655,7 +655,7 @@ Working: 391 of 572 companies (8 more waiting out a rate limit)
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 | Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 0 | cache |
 
@@ -670,7 +670,7 @@ Working: 391 of 572 companies (8 more waiting out a rate limit)
 | BorgWarner | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Goodyear | ✅ ok | workday | 0 | cache |
-| Bridgestone Americas | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Bridgestone Americas | ✅ ok | workday | 0 | cache |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
@@ -698,7 +698,7 @@ Working: 391 of 572 companies (8 more waiting out a rate limit)
 | Dow | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 0 | cache |
-| Otis | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Otis | ✅ ok | workday | 1 | found on careers page |
 | Bloom Energy | ✅ ok | workday | 3 | config |
 | Toro | ✅ ok | workday | 1 | cache |
 | Graco | ✅ ok | workday | 0 | cache |
