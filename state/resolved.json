@@ -1431,9 +1431,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0732732,
-  "last_ok": 1798294760,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798296854,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1641,
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798292746,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798296854,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4024,9 +4024,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1798294812,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798296854,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4148,9 +4148,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798294760,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798296854,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
