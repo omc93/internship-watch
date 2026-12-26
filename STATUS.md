@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 395 of 572 companies (5 more waiting out a rate limit)
+Working: 397 of 572 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -261,7 +261,7 @@ Working: 395 of 572 companies (5 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Stellantis | ✅ ok | cws | 3 | config |
 
 ## Aerospace, space & defense
@@ -696,7 +696,7 @@ Working: 395 of 572 companies (5 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Shell USA | ✅ ok | workday | 1 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
