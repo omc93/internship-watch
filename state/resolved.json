@@ -5305,9 +5305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846258,
-  "last_ok": 1798298600,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798301095,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1643,
