@@ -39260,7 +39260,7 @@
      "/job/Palo-Alto-CA/Intern--Legal_R24547"
     ],
     "first_seen": "2026-12-17 17:57 UTC",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "loc": "Palo Alto, CA",
     "posted_raw": "Posted 16 Days Ago",
     "title": "Intern, Legal"
@@ -39270,7 +39270,7 @@
      "/job/Palo-Alto-CA/Intern--Propulsion-Production_R24563"
     ],
     "first_seen": "2026-12-17 17:57 UTC",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "loc": "Palo Alto, CA",
     "posted_raw": "Posted 16 Days Ago",
     "title": "Intern, Propulsion Production"
@@ -39290,7 +39290,7 @@
      "/job/Palo-Alto-CA/Intern--GNC-Engineer_R24585"
     ],
     "first_seen": "2026-12-17 17:16 UTC",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "loc": "Palo Alto, CA",
     "posted_raw": "Posted 14 Days Ago",
     "title": "Intern, GNC Engineer"
@@ -39311,7 +39311,7 @@
      "/job/Palo-Alto-CA/Intern--Electrical-Test-Engineering_R24593"
     ],
     "first_seen": "2026-12-17 17:16 UTC",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "loc": "Palo Alto, CA",
     "posted_raw": "Posted 11 Days Ago",
     "title": "Intern, Electrical Test Engineering"
@@ -39372,7 +39372,7 @@
      "/job/Palo-Alto-CA/Intern--Spacecraft-Systems-Integration-and-Test-Development_R24620"
     ],
     "first_seen": "2026-12-17 17:57 UTC",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "loc": "Palo Alto, CA",
     "posted_raw": "Posted 16 Days Ago",
     "title": "Intern, Spacecraft Systems Integration and Test Development"
@@ -39382,7 +39382,7 @@
      "/job/Palo-Alto-CA/Intern--EGSE--Electrical-Ground-Support-Equipment--Engineer_R24624"
     ],
     "first_seen": "2026-12-17 17:16 UTC",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "loc": "Palo Alto, CA",
     "posted_raw": "Posted 14 Days Ago",
     "title": "Intern, EGSE (Electrical Ground Support Equipment) Engineering"
@@ -39392,7 +39392,7 @@
      "/job/Palo-Alto-CA/Intern--Data-Analytics-and-Automation_R24625"
     ],
     "first_seen": "2026-12-17 17:57 UTC",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "loc": "Palo Alto, CA",
     "posted_raw": "Posted 15 Days Ago",
     "title": "Intern, Data Analytics and Automation"
@@ -39422,7 +39422,7 @@
      "/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631"
     ],
     "first_seen": "2026-12-17 17:57 UTC",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "loc": "Palo Alto, CA",
     "posted_raw": "Posted 16 Days Ago",
     "title": "Intern, Flight Software Integrated Computer Unit (ICU)"
@@ -39435,6 +39435,17 @@
     "last_seen": "2026-12-18",
     "loc": "San Jose, CA",
     "posted_raw": "Posted 2 Days Ago",
+    "title": "Intern, Mechanical Engineering"
+   },
+   "R24637": {
+    "aliases": [
+     "/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637"
+    ],
+    "first_seen": "2026-12-26 06:54 UTC",
+    "last_seen": "2026-12-26",
+    "loc": "San Jose, CA",
+    "posted_first": "2026-12-25",
+    "posted_raw": "Posted Today",
     "title": "Intern, Mechanical Engineering"
    },
    "R24639": {
