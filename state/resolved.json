@@ -25,11 +25,11 @@
    "workday",
    "https://3m.wd1.myworkdayjobs.com/Search"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.789334,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "ABB": {
   "ats": [
@@ -129,9 +129,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860885,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1617,
@@ -146,20 +146,20 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1798274248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
    "workday",
    "https://avav.wd1.myworkdayjobs.com/AVAV"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7822523,
+  "fails": 2,
+  "last_discovery": 1798276273.173357,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://avav.wd1.myworkdayjobs.com/AVAV WorkdayBlocked",
+  "status": "error"
  },
  "Aerospace Corporation": {
   "fails": 1617,
@@ -239,22 +239,22 @@
    "workday",
    "https://allegion.wd5.myworkdayjobs.com/careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.789133,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
    "workday",
    "https://allisontransmission.wd1.myworkdayjobs.com/ATI-External"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7889853,
+  "fails": 2,
+  "last_discovery": 1798276273.1757767,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://allisontransmission.wd1.myworkdayjobs.com/ATI-External ValueError",
+  "status": "error"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -440,11 +440,11 @@
    "workday",
    "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7889504,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
@@ -601,9 +601,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7869215,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -677,9 +677,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274717.267305,
-  "last_ok": 1798274717,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -759,11 +759,11 @@
    "workday",
    "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0736895,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Blue Bird": {
   "ats": [
@@ -781,11 +781,11 @@
    "workday",
    "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0714955,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -811,9 +811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7822638,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1631,
@@ -848,11 +848,11 @@
    "workday",
    "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.788947,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -875,11 +875,11 @@
    "workday",
    "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7860422,
+  "fails": 2,
+  "last_discovery": 1798276273.1746988,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics ValueError",
+  "status": "error"
  },
  "Boston Scientific": {
   "ats": [
@@ -897,11 +897,11 @@
    "workday",
    "https://bridgestone.wd5.myworkdayjobs.com/external"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.78899,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -932,9 +932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7890356,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -1003,11 +1003,11 @@
    "workday",
    "https://cartech.wd5.myworkdayjobs.com/CTCExternal"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7860374,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1016,9 +1016,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789258,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1037,11 +1037,11 @@
    "workday",
    "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7887447,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1153,11 +1153,11 @@
    "workday",
    "https://cognex.wd1.myworkdayjobs.com/External_Career_Site"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7887042,
+  "fails": 2,
+  "last_discovery": 1798276273.1754546,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError",
+  "status": "error"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1186,11 +1186,11 @@
    "workday",
    "https://conocophillips.wd1.myworkdayjobs.com/External"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7892046,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "fails": 0,
+  "last_discovery": 1798276273.176452,
+  "last_ok": 1798276273,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Continental": {
   "fails": 1638,
@@ -1213,11 +1213,11 @@
    "workday",
    "https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7891014,
+  "fails": 2,
+  "last_discovery": 1798276273.1760604,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError",
+  "status": "error"
  },
  "Corning": {
   "ats": [
@@ -1251,22 +1251,22 @@
    "workday",
    "https://cranecompany.wd5.myworkdayjobs.com/Careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7824135,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
    "workday",
    "https://cubic.wd1.myworkdayjobs.com/cubic_global_careers"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.78604,
+  "fails": 2,
+  "last_discovery": 1798276273.1746938,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://cubic.wd1.myworkdayjobs.com/cubic_USA_careers WorkdayBlocked; workday:https://cubic.wd1.myworkdayjobs.com/cubic_global_careers ValueError",
+  "status": "error"
  },
  "Cummins": {
   "fails": 1641,
@@ -1279,11 +1279,11 @@
    "workday",
    "https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7824173,
+  "fails": 2,
+  "last_discovery": 1798276273.1735244,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site ValueError",
+  "status": "error"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1301,11 +1301,11 @@
    "workday",
    "https://dtna.wd5.myworkdayjobs.com/DTNA_external"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7887475,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1418,22 +1418,22 @@
    "workday",
    "https://dow.wd1.myworkdayjobs.com/ExternalCareers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7893362,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
    "workday",
    "https://draper.wd5.myworkdayjobs.com/Draper_Careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0732732,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1631,
@@ -1486,11 +1486,11 @@
    "workday",
    "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.786917,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1617,
@@ -1548,11 +1548,11 @@
    "workday",
    "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0736988,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 1617,
@@ -1661,9 +1661,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1798274248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -1683,9 +1683,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891366,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Flock Safety": {
   "ats": [
@@ -1703,11 +1703,11 @@
    "workday",
    "https://flowserve.wd1.myworkdayjobs.com/applied"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7891903,
+  "fails": 2,
+  "last_discovery": 1798276273.1761856,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://flowserve.wd1.myworkdayjobs.com/applied ValueError",
+  "status": "error"
  },
  "Fluence": {
   "fails": 1631,
@@ -1832,9 +1832,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7824216,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -1843,9 +1843,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1763968,
-  "last_ok": 1798268446,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1854,20 +1854,20 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7870984,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
    "workday",
    "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7891927,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1631,
@@ -1925,11 +1925,11 @@
    "workday",
    "https://generac.wd5.myworkdayjobs.com/External"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0736864,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -1977,22 +1977,22 @@
    "workday",
    "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.78875,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
    "workday",
    "https://gentex.wd5.myworkdayjobs.com/Gentex"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.789058,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2027,11 +2027,11 @@
    "workday",
    "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0732794,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1631,
@@ -2044,11 +2044,11 @@
    "workday",
    "https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.788988,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "fails": 0,
+  "last_discovery": 1798276273.1757805,
+  "last_ok": 1798276273,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2057,9 +2057,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6978798,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Gravitics": {
   "ats": [
@@ -2114,9 +2114,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886431,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1638,
@@ -2235,11 +2235,11 @@
    "workday",
    "https://hexcel.wd5.myworkdayjobs.com/HexcelCareers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0736918,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 1617,
@@ -2358,13 +2358,13 @@
  "Illumina": {
   "ats": [
    "workday",
-   "https://illumina.wd1.myworkdayjobs.com/illumina-careers"
+   "https://illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7886205,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "fails": 0,
+  "last_discovery": 1798276273.175123,
+  "last_ok": 1798276273,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2410,11 +2410,11 @@
    "workday",
    "https://intel.wd1.myworkdayjobs.com/External"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0736792,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -2472,11 +2472,11 @@
    "workday",
    "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7891948,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1631,
@@ -2556,11 +2556,11 @@
    "workday",
    "https://jci.wd5.myworkdayjobs.com/JCI"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274717.2674143,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -2580,20 +2580,20 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846317,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
    "workday",
    "https://kla.wd1.myworkdayjobs.com/Search"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0737026,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 1641,
@@ -2733,9 +2733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797491547.5462213,
-  "last_ok": 1798274248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Lear": {
   "ats": [
@@ -2753,11 +2753,11 @@
    "workday",
    "https://leidos.wd5.myworkdayjobs.com/External"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7846282,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1638,
@@ -2832,11 +2832,11 @@
    "workday",
    "https://logitech.wd5.myworkdayjobs.com/Logitech"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7887022,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1631,
@@ -2929,9 +2929,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175702,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Manitowoc": {
   "ats": [
@@ -3035,20 +3035,20 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
    "workday",
    "https://micron.wd1.myworkdayjobs.com/External"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.789343,
+  "fails": 2,
+  "last_discovery": 1798276273.1769717,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://micron.wd1.myworkdayjobs.com/External WorkdayBlocked; radancy?:https://careers.micron.com/careers ValueError",
+  "status": "error"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -3096,11 +3096,11 @@
    "workday",
    "https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1631,
@@ -3126,9 +3126,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6729078,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Muon Space": {
   "ats": [
@@ -3185,11 +3185,11 @@
    "workday",
    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7860832,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1631,
@@ -3268,11 +3268,11 @@
    "workday",
    "https://nextracker.wd5.myworkdayjobs.com/nextpower_careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0736947,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Nimble Robotics": {
   "ats": [
@@ -3292,9 +3292,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798274248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1631,
@@ -3307,11 +3307,11 @@
    "workday",
    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.784613,
+  "fails": 2,
+  "last_discovery": 1798276273.1741202,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page",
+  "status": "error"
  },
  "Northwood Space": {
   "ats": [
@@ -3385,11 +3385,11 @@
    "workday",
    "https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798274248.0737062,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Orbit Fab": {
   "ats": [
@@ -3416,13 +3416,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1798273667.7893486,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1798276273.1799898,
+  "last_ok": 1798276273,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -3497,9 +3497,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796449359.6765459,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Pacific Fusion": {
   "ats": [
@@ -3656,11 +3656,11 @@
    "workday",
    "https://plugpower.wd5.myworkdayjobs.com/Plug_Power_Inc"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.790256,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -3788,9 +3788,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0715158,
-  "last_ok": 1798274248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1638,
@@ -3969,9 +3969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798268446,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1617,
@@ -4148,9 +4148,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798274248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4180,22 +4180,22 @@
    "workday",
    "https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7846203,
+  "fails": 2,
+  "last_discovery": 1798276273.1741264,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site WorkdayBlocked",
+  "status": "error"
  },
  "Sierra Space": {
   "ats": [
    "workday",
    "https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site"
   ],
-  "fails": 1,
-  "last_discovery": 1798274248.0732675,
+  "fails": 2,
+  "last_discovery": 1798276273.1741307,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site ValueError; workday:https://snc.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site ValueError",
+  "status": "error"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4274,9 +4274,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794785438.2008958,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Slingshot Aerospace": {
   "ats": [
@@ -4311,11 +4311,11 @@
    "workday",
    "https://sonos.wd1.myworkdayjobs.com/Sonos"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7886903,
+  "fails": 2,
+  "last_discovery": 1798276273.1751378,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | careers page: HTTPError",
+  "status": "error"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4360,11 +4360,11 @@
    "workday",
    "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7887,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4415,11 +4415,11 @@
    "workday",
    "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.789197,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -4487,11 +4487,11 @@
    "workday",
    "https://stoneridge.wd5.myworkdayjobs.com/Careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.789104,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
@@ -4633,11 +4633,11 @@
    "workday",
    "https://terex.wd1.myworkdayjobs.com/terexcareers"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7890317,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "fails": 0,
+  "last_discovery": 1798276273.1758482,
+  "last_ok": 1798276273,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4756,9 +4756,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7877452,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4795,9 +4795,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4856,20 +4856,20 @@
   ],
   "fails": 0,
   "last_discovery": 1795883083.0757804,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Trek Bicycle": {
   "ats": [
    "workday",
    "https://trekbikes.wd1.myworkdayjobs.com/TREK"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7886956,
+  "fails": 2,
+  "last_discovery": 1798276273.175227,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://trekbikes.wd1.myworkdayjobs.com/TREK ValueError",
+  "status": "error"
  },
  "Triumph Group": {
   "ats": [
@@ -4977,20 +4977,20 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177214,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
    "workday",
    "https://maxar.wd1.myworkdayjobs.com/Vantor"
   ],
-  "fails": 1,
-  "last_discovery": 1798273667.7860298,
+  "fails": 2,
+  "last_discovery": 1798276273.174295,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday:https://maxar.wd1.myworkdayjobs.com/Vantor WorkdayBlocked",
+  "status": "error"
  },
  "Varda Space": {
   "ats": [
@@ -5046,11 +5046,11 @@
    "workday",
    "https://vermeer.wd5.myworkdayjobs.com/externalcareersite"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7891302,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -5103,11 +5103,11 @@
    "workday",
    "https://vst.wd5.myworkdayjobs.com/vistra_careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.790259,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Volkswagen": {
   "fails": 1641,
@@ -5294,20 +5294,20 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1798274248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
    "workday",
    "https://woodward.wd5.myworkdayjobs.com/woodward"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7846258,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1631,
@@ -5320,33 +5320,33 @@
    "workday",
    "https://xenergy.wd5.myworkdayjobs.com/X-energyUS"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7892065,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
    "workday",
    "https://xylem.wd5.myworkdayjobs.com/xylem-careers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7891998,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
    "workday",
    "https://yeticoolers.wd5.myworkdayjobs.com/YETI"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.7886932,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1631,
@@ -5395,9 +5395,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795911327.4672785,
-  "last_ok": 1798273667,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798276273,
+  "note": "cache",
+  "status": "ok"
  },
  "Zero Motorcycles": {
   "fails": 1617,
