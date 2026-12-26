@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 300 of 572 companies (100 more waiting out a rate limit)
+Working: 301 of 572 companies (99 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -304,7 +304,7 @@ Working: 300 of 572 companies (100 more waiting out a rate limit)
 | United Airlines | ✅ ok | phenom | 0 | cache |
 | Amazon Project Kuiper | ✅ ok | amazon | 0 | config |
 | Amazon Prime Air | ✅ ok | amazon | 1 | config |
-| Lanteris Space Systems | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Lanteris Space Systems | ✅ ok | workday | 10 | config |
 | Terran Orbital | ✅ ok | greenhouse | 0 | cache |
 | Lunar Outpost | ✅ ok | bamboohr | 1 | cache |
 | Voyager Technologies | ✅ ok | greenhouse | 3 | cache |
