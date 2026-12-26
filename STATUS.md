@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 396 of 572 companies (3 more waiting out a rate limit)
+Working: 398 of 572 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -293,7 +293,7 @@ Working: 396 of 572 companies (3 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 12 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Spirit AeroSystems | ✅ ok | jibe | 0 | its own site refuses this checker; read from the public Simplify list |
 | Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
 | Planet Labs | ✅ ok | greenhouse | 2 | cache |
@@ -605,7 +605,7 @@ Working: 396 of 572 companies (3 more waiting out a rate limit)
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 1 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
-| Otis | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Otis | ✅ ok | workday | 2 | found on careers page |
 | Generac | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 2 | config |
 | Daikin Comfort Technologies | ✅ ok | ukg | 0 | config |
