@@ -577,11 +577,11 @@
    "workday",
    "https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798273667.782256,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798275327,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
