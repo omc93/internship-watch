@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 398 of 572 companies (2 more waiting out a rate limit)
+Working: 400 of 572 companies
 
 
 ## Aerospace, space & defense
@@ -289,7 +289,7 @@ Working: 398 of 572 companies (2 more waiting out a rate limit)
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Garrett Motion | ✅ ok | oracle | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 2 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
@@ -690,7 +690,7 @@ Working: 398 of 572 companies (2 more waiting out a rate limit)
 | Lanteris Space Systems | ✅ ok | workday | 4 | config |
 | Leidos | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Axiom Space | ✅ ok | workday | 0 | cache |
 | Moog | ✅ ok | workday | 0 | cache |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |

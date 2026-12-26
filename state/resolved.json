@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798255341,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798257975,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1609,
@@ -4975,9 +4975,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177214,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798257975,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
