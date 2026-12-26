@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 384 of 572 companies (16 more waiting out a rate limit)
+Working: 387 of 572 companies (13 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -235,7 +235,7 @@ Working: 384 of 572 companies (16 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Stellantis | ✅ ok | cws | 3 | config |
-| Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Adient | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
@@ -597,7 +597,7 @@ Working: 384 of 572 companies (16 more waiting out a rate limit)
 | Whirlpool | ✅ ok | eightfold | 4 | config |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 1 | cache |
 | Johnson Controls | ✅ ok | workday | 3 | config |
@@ -654,7 +654,7 @@ Working: 384 of 572 companies (16 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Crane Aerospace & Electronics | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
