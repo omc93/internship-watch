@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 363 of 572 companies (25 more waiting out a rate limit)
+Working: 365 of 572 companies (23 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -488,7 +488,7 @@ Working: 363 of 572 companies (25 more waiting out a rate limit)
 | Torc Robotics | ✅ ok | greenhouse | 0 | cache |
 | Stack AV | ✅ ok | greenhouse | 0 | cache |
 | Harbinger Motors | ✅ ok | greenhouse | 0 | cache |
-| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BorgWarner | ✅ ok | workday | 0 | config |
 | Aptiv | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Magna | ✅ ok | workday | 0 | config |
 | Lear | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / no job system found on careers page |
@@ -584,7 +584,7 @@ Working: 363 of 572 companies (25 more waiting out a rate limit)
 | GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Johnson Controls | ✅ ok | workday | 0 | config |
