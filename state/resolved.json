@@ -3001,9 +3001,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9910433,
-  "last_ok": 1798264477,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798267354,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1637,
@@ -3967,9 +3967,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798264690,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798267354,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1613,
@@ -4191,9 +4191,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233344,
-  "last_ok": 1798264477,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798267354,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -5046,9 +5046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4258823,
-  "last_ok": 1798264477,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798267354,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
