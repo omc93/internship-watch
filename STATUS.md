@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 365 of 572 companies (23 more waiting out a rate limit)
+Working: 366 of 572 companies (22 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -489,7 +489,7 @@ Working: 365 of 572 companies (23 more waiting out a rate limit)
 | Stack AV | ✅ ok | greenhouse | 0 | cache |
 | Harbinger Motors | ✅ ok | greenhouse | 0 | cache |
 | BorgWarner | ✅ ok | workday | 0 | config |
-| Aptiv | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Aptiv | ✅ ok | workday | 0 | config |
 | Magna | ✅ ok | workday | 0 | config |
 | Lear | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / no job system found on careers page |
 | ZF | ❌ error |  |  | successfactors failed (URLError: <urlopen error timed out>) / careers page: URLError |

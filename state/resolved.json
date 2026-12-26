@@ -442,9 +442,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7889504,
-  "last_ok": 1798292711,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798294864,
+  "note": "config",
+  "status": "ok"
  },
  "Archer Aviation": {
   "ats": [
