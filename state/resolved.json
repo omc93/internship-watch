@@ -672,14 +672,14 @@
  },
  "Baxter": {
   "ats": [
-   "workday",
-   "https://baxter.wd1.myworkdayjobs.com/baxter"
+   "radancy",
+   "https://jobs.baxter.com"
   ],
   "fails": 0,
-  "last_discovery": 1797667347.9922876,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1798274717.267305,
+  "last_ok": 1798274717,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798274717,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1616,
@@ -2556,11 +2556,11 @@
    "workday",
    "https://jci.wd5.myworkdayjobs.com/JCI"
   ],
-  "fails": 0,
-  "last_discovery": 1797669893.427221,
+  "fails": 1,
+  "last_discovery": 1798274717.2674143,
   "last_ok": 1798268082,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | workday failed (ValueError: Workday did not return job data (busy or in maintenance)) | no job system found on careers page",
+  "status": "error"
  },
  "K2 Space": {
   "ats": [
