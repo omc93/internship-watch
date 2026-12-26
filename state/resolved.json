@@ -1979,9 +1979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.78875,
-  "last_ok": 1798286262,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798288593,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2412,9 +2412,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736792,
-  "last_ok": 1798286655,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798288593,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
