@@ -1843,9 +1843,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1763968,
-  "last_ok": 1798279971,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798282054,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
