@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798305664,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798307459,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1632,
@@ -677,9 +677,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274717.267305,
-  "last_ok": 1798305664,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798307459,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -1264,9 +1264,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1746938,
-  "last_ok": 1798305664,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798307459,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1656,
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798303221,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798307459,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3969,9 +3969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798305665,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798307459,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1632,
@@ -4148,9 +4148,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798305856,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798307459,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4977,9 +4977,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177214,
-  "last_ok": 1798305664,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798307459,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -4988,9 +4988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798305664,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798307459,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
