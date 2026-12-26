@@ -2531,11 +2531,11 @@
  [
   "Aerospace, space & defense",
   "Carpenter Technology",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  4,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -2828,11 +2828,11 @@
  [
   "Robotics & autonomous vehicles",
   "Medtronic",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2855,11 +2855,11 @@
  [
   "Robotics & autonomous vehicles",
   "Globus Medical",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  2,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3602,11 +3602,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "General Motors",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3647,11 +3647,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Nissan",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3800,11 +3800,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "BorgWarner",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3881,11 +3881,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Bridgestone Americas",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4349,11 +4349,11 @@
  [
   "Industrial equipment & manufacturing",
   "Flowserve",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4376,11 +4376,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Vernova",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4412,11 +4412,11 @@
  [
   "Industrial equipment & manufacturing",
   "Jabil",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -5078,11 +5078,11 @@
  [
   "Robotics & autonomous vehicles",
   "Dyson",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -5096,11 +5096,11 @@
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -5123,11 +5123,11 @@
  [
   "Industrial equipment & manufacturing",
   "GE Appliances",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Aerospace, space & defense",
