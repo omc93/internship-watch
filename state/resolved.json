@@ -1215,9 +1215,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8302703,
-  "last_ok": 1798245545,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798247205,
+  "note": "config",
+  "status": "ok"
  },
  "Corning": {
   "ats": [
@@ -1550,9 +1550,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797068973.8319235,
-  "last_ok": 1798245545,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798247205,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 1604,
@@ -2046,9 +2046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423293,
-  "last_ok": 1798245545,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798247205,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -3786,9 +3786,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423327,
-  "last_ok": 1798245545,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798247205,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1625,
@@ -5331,9 +5331,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4263518,
-  "last_ok": 1798245545,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798247205,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
@@ -5342,9 +5342,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867353,
-  "last_ok": 1798244688,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798247205,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1618,
