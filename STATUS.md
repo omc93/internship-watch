@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 304 of 572 companies (96 more waiting out a rate limit)
+Working: 307 of 572 companies (93 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -601,14 +601,14 @@ Working: 304 of 572 companies (96 more waiting out a rate limit)
 |---|---|---|---|---|
 | AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Axiom Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Blue Origin | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Blue Origin | ✅ ok | workday | 0 | config |
 | Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Lanteris Space Systems | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Lanteris Space Systems | ✅ ok | workday | 10 | config |
 | Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KBR | ✅ ok | workday | 0 | config |
 | Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
