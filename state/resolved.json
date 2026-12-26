@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798255341,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1608,
@@ -579,9 +579,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9869065,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798255341,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -877,9 +877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4233906,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798255341,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1005,9 +1005,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9867718,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798255341,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798255341,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1608,
@@ -3098,9 +3098,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797667347.9888904,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798255341,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1622,
@@ -3495,9 +3495,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796449359.6765459,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798255341,
+  "note": "cache",
+  "status": "ok"
  },
  "Pacific Fusion": {
   "ats": [
@@ -3786,9 +3786,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.423327,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798255341,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1629,
@@ -3967,9 +3967,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798253168,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798255341,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1608,
