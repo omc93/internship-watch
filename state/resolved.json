@@ -129,9 +129,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860885,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798376790,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1665,
@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.173357,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798376790,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1665,
@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798376790,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1665,
@@ -1832,9 +1832,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7824216,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798376790,
+  "note": "config",
+  "status": "ok"
  },
  "GE Appliances": {
   "ats": [
@@ -3001,9 +3001,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860472,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798376790,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1689,
@@ -3309,9 +3309,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1741202,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798376790,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3497,9 +3497,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796449359.6765459,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798376790,
+  "note": "cache",
+  "status": "ok"
  },
  "Pacific Fusion": {
   "ats": [
@@ -4511,9 +4511,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.073277,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798376790,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1686,
@@ -4988,9 +4988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798376790,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
