@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 397 of 572 companies (1 more waiting out a rate limit)
+Working: 398 of 572 companies
 
 
 ## Aerospace, space & defense
@@ -718,4 +718,4 @@ Working: 397 of 572 companies (1 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
