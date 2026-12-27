@@ -252,9 +252,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1757767,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798378915,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -899,9 +899,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.78899,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798378915,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -932,9 +932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7890356,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798378915,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -2362,9 +2362,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.175123,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798378915,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2929,9 +2929,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.175702,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798378915,
+  "note": "config",
+  "status": "ok"
  },
  "Manitowoc": {
   "ats": [
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798378915,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3292,9 +3292,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798378915,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1680,
@@ -4274,9 +4274,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794785438.2008958,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798378915,
+  "note": "config",
+  "status": "ok"
  },
  "Slingshot Aerospace": {
   "ats": [
@@ -5395,9 +5395,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795911327.4672785,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798378915,
+  "note": "cache",
+  "status": "ok"
  },
  "Zero Motorcycles": {
   "fails": 1666,
