@@ -1548,8 +1548,8 @@
   "careers page has no job board to read"
  ],
  [
-  "Automotive, trucks & heavy equipment",
-  "Nissan",
+  "Robotics & autonomous vehicles",
+  "Thermo Fisher",
   "ok",
   "workday",
   40,
@@ -1557,58 +1557,103 @@
   "config"
  ],
  [
-  "Automotive, trucks & heavy equipment",
-  "BorgWarner",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Dassault Falcon Jet",
-  "ok",
-  "ukg",
-  45,
-  0,
-  "config"
- ],
- [
   "Industrial equipment & manufacturing",
-  "Baker Hughes",
-  "ok",
-  "phenom",
-  593,
-  8,
-  "cache"
- ],
- [
-  "Automotive, trucks & heavy equipment",
-  "Adient",
+  "Samsung (US)",
   "ok",
   "workday",
   20,
-  0,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Edwards Lifesciences",
-  "ok",
-  "workday",
-  325,
   0,
   "config"
  ],
  [
   "Aerospace, space & defense",
   "Airbus",
-  "ok",
+  "blocked",
   "workday",
-  509,
-  19,
+  0,
+  0,
+  "Workday is rate-limiting this run; will retry next run"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Anduril",
+  "ok",
+  "greenhouse",
+  2646,
+  20,
   "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Archer Aviation",
+  "ok",
+  "greenhouse",
+  68,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Astranis",
+  "ok",
+  "greenhouse",
+  143,
+  19,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Astro Mechanica",
+  "ok",
+  "ashby",
+  50,
+  5,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "BAE Systems",
+  "ok",
+  "phenom",
+  613,
+  9,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Bell Flight",
+  "ok",
+  "taleo",
+  5,
+  2,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Bombardier",
+  "error",
+  "",
+  0,
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | successfactors failed (URLError: <urlopen error timed out>) | careers page: URLError"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Castelion",
+  "ok",
+  "html",
+  267,
+  10,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "CesiumAstro",
+  "ok",
+  "lever",
+  504,
+  10,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -1639,11 +1684,38 @@
  ],
  [
   "Aerospace, space & defense",
+  "Gulfstream Aerospace",
+  "ok",
+  "sfxml",
+  334,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Hermeus",
+  "ok",
+  "lever",
+  80,
+  14,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Honeywell",
+  "ok",
+  "oracle",
+  342,
+  15,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
   "Northrop Grumman",
   "ok",
   "workday",
-  689,
-  2,
+  20,
+  0,
   "config"
  ],
  [
@@ -1678,9 +1750,18 @@
   "Woodward",
   "ok",
   "workday",
-  40,
+  169,
   0,
   "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Dassault Falcon Jet",
+  "ok",
+  "ukg",
+  45,
+  0,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -1741,7 +1822,7 @@
   "Boston Dynamics",
   "ok",
   "workday",
-  92,
+  80,
   8,
   "cache"
  ],
@@ -1759,7 +1840,7 @@
   "PROCEPT BioRobotics",
   "ok",
   "workday",
-  20,
+  51,
   0,
   "cache"
  ],
@@ -1801,6 +1882,15 @@
  ],
  [
   "Robotics & autonomous vehicles",
+  "Edwards Lifesciences",
+  "ok",
+  "workday",
+  40,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
   "BD",
   "ok",
   "workday",
@@ -1820,15 +1910,6 @@
  [
   "Robotics & autonomous vehicles",
   "GE HealthCare",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Thermo Fisher",
   "blocked",
   "workday",
   0,
@@ -1838,11 +1919,11 @@
  [
   "Robotics & autonomous vehicles",
   "Illumina",
-  "ok",
+  "blocked",
   "workday",
-  20,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -1873,15 +1954,6 @@
  ],
  [
   "Robotics & autonomous vehicles",
-  "YETI",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
   "Trek Bicycle",
   "ok",
   "workday",
@@ -1896,15 +1968,6 @@
   "workday",
   20,
   1,
-  "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Specialized",
-  "ok",
-  "workday",
-  20,
-  0,
   "cache"
  ],
  [
@@ -1954,6 +2017,15 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
+  "Nissan",
+  "ok",
+  "workday",
+  40,
+  0,
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
   "Slate Auto",
   "ok",
   "workday",
@@ -2000,20 +2072,20 @@
  [
   "Automotive, trucks & heavy equipment",
   "Michelin North America",
-  "ok",
+  "blocked",
   "workday",
-  20,
   0,
-  "config"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Terex",
-  "ok",
+  "blocked",
   "workday",
-  20,
   0,
-  "cache"
+  0,
+  "Workday is rate-limiting this run; will retry next run"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -2038,7 +2110,7 @@
   "Valeo",
   "ok",
   "workday",
-  20,
+  40,
   0,
   "cache"
  ],
@@ -2076,6 +2148,15 @@
   "workday",
   20,
   0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Baker Hughes",
+  "ok",
+  "phenom",
+  598,
+  8,
   "cache"
  ],
  [
@@ -2164,8 +2245,8 @@
   "3M",
   "ok",
   "workday",
-  564,
-  4,
+  20,
+  0,
   "config"
  ],
  [
@@ -2173,8 +2254,8 @@
   "Dow",
   "ok",
   "workday",
-  20,
-  0,
+  231,
+  3,
   "config"
  ],
  [
@@ -2211,7 +2292,7 @@
   "workday",
   20,
   1,
-  "found on careers page"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -2305,110 +2386,47 @@
  ],
  [
   "Aerospace, space & defense",
-  "Anduril",
+  "AeroVironment",
   "ok",
-  "greenhouse",
-  2646,
+  "workday",
   20,
-  "config"
+  6,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
-  "Archer Aviation",
+  "Axiom Space",
   "ok",
-  "greenhouse",
-  68,
+  "workday",
+  20,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "Blue Origin",
+  "ok",
+  "workday",
+  20,
   0,
   "config"
  ],
  [
   "Aerospace, space & defense",
-  "Astranis",
+  "Boeing",
   "ok",
-  "greenhouse",
-  143,
-  19,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Astro Mechanica",
-  "ok",
-  "ashby",
-  50,
-  5,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "BAE Systems",
-  "ok",
-  "phenom",
-  614,
-  8,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Bell Flight",
-  "ok",
-  "taleo",
-  5,
-  2,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Bombardier",
-  "ok",
-  "successfactors",
-  263,
-  14,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Castelion",
-  "ok",
-  "html",
-  267,
-  10,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "CesiumAstro",
-  "ok",
-  "lever",
-  504,
-  10,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Gulfstream Aerospace",
-  "ok",
-  "sfxml",
-  334,
+  "workday",
+  20,
   0,
   "config"
  ],
  [
   "Aerospace, space & defense",
-  "Hermeus",
+  "Firefly Aerospace",
   "ok",
-  "lever",
-  80,
-  14,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Honeywell",
-  "ok",
-  "oracle",
-  342,
-  15,
+  "workday",
+  20,
+  0,
   "config"
  ],
  [
@@ -2449,6 +2467,15 @@
  ],
  [
   "Aerospace, space & defense",
+  "Moog",
+  "ok",
+  "workday",
+  40,
+  0,
+  "cache"
+ ],
+ [
+  "Aerospace, space & defense",
   "Relativity Space",
   "ok",
   "greenhouse",
@@ -2464,6 +2491,15 @@
   583,
   21,
   "cache"
+ ],
+ [
+  "Aerospace, space & defense",
+  "RTX (Collins, Pratt & Whitney, Raytheon)",
+  "ok",
+  "workday",
+  20,
+  0,
+  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -2638,6 +2674,15 @@
  ],
  [
   "Aerospace, space & defense",
+  "Rolls-Royce",
+  "ok",
+  "workday",
+  40,
+  0,
+  "config"
+ ],
+ [
+  "Aerospace, space & defense",
   "Spirit AeroSystems",
   "ok",
   "jibe",
@@ -2767,7 +2812,7 @@
   "United Airlines",
   "ok",
   "phenom",
-  137,
+  129,
   0,
   "cache"
  ],
@@ -2887,15 +2932,6 @@
   347,
   3,
   "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "KBR",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
  ],
  [
   "Aerospace, space & defense",
@@ -3091,7 +3127,7 @@
   "ATI",
   "ok",
   "phenom",
-  218,
+  219,
   21,
   "cache"
  ],
@@ -3208,8 +3244,8 @@
   "ABB",
   "ok",
   "phenom",
-  600,
-  8,
+  597,
+  9,
   "config"
  ],
  [
@@ -3358,6 +3394,15 @@
  ],
  [
   "Robotics & autonomous vehicles",
+  "Stryker",
+  "ok",
+  "workday",
+  40,
+  0,
+  "config"
+ ],
+ [
+  "Robotics & autonomous vehicles",
   "Boston Scientific",
   "ok",
   "successfactors",
@@ -3370,7 +3415,16 @@
   "Zimmer Biomet",
   "ok",
   "phenom",
-  378,
+  377,
+  2,
+  "cache"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Globus Medical",
+  "ok",
+  "workday",
+  20,
   2,
   "cache"
  ],
@@ -3571,6 +3625,15 @@
   0,
   0,
   "its own site refuses this checker; read from the public Simplify list"
+ ],
+ [
+  "Robotics & autonomous vehicles",
+  "Tokyo Electron",
+  "ok",
+  "workday",
+  20,
+  0,
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3890,11 +3953,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "BMW",
-  "ok",
-  "successfactors",
-  188,
-  29,
-  "config"
+  "error",
+  "",
+  0,
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | successfactors failed (URLError: <urlopen error timed out>) | careers page: TimeoutError"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -3964,18 +4027,18 @@
   "Oshkosh",
   "ok",
   "phenom",
-  508,
-  24,
+  510,
+  22,
   "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "PACCAR / Peterbilt / Kenworth",
-  "ok",
-  "successfactors",
-  205,
-  29,
-  "config"
+  "error",
+  "",
+  0,
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | successfactors failed (URLError: <urlopen error timed out>) | no job system found on careers page"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4105,21 +4168,30 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Lear",
+  "Aptiv",
   "ok",
-  "successfactors",
-  88,
+  "workday",
+  20,
   0,
-  "cache"
+  "config"
+ ],
+ [
+  "Automotive, trucks & heavy equipment",
+  "Lear",
+  "error",
+  "",
+  0,
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | no job system found on careers page"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "ZF",
-  "ok",
-  "successfactors",
-  250,
-  10,
-  "cache"
+  "error",
+  "",
+  0,
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | careers page: URLError"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4205,11 +4277,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Volvo Cars",
-  "ok",
-  "successfactors",
-  25,
+  "error",
+  "",
   0,
-  "config"
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | successfactors failed (URLError: <urlopen error timed out>) | careers page: HTTPError"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4270,7 +4342,7 @@
   "BRP",
   "ok",
   "phenom",
-  55,
+  56,
   0,
   "cache"
  ],
@@ -4286,11 +4358,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Schaeffler",
-  "ok",
-  "successfactors",
-  280,
-  11,
-  "config"
+  "error",
+  "",
+  0,
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | successfactors failed (URLError: <urlopen error timed out>) | careers page: HTTPError"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4358,11 +4430,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Jaguar Land Rover North America",
-  "ok",
-  "successfactors",
-  23,
+  "error",
+  "",
   0,
-  "cache"
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | careers page: URLError"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4438,6 +4510,15 @@
  ],
  [
   "Industrial equipment & manufacturing",
+  "Allegion",
+  "ok",
+  "workday",
+  20,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
   "AMETEK",
   "ok",
   "successfactors",
@@ -4448,11 +4529,11 @@
  [
   "Industrial equipment & manufacturing",
   "Celestica",
-  "ok",
-  "successfactors",
-  250,
-  3,
-  "config"
+  "error",
+  "",
+  0,
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | successfactors failed (URLError: <urlopen error timed out>) | no job system found on careers page"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4519,6 +4600,15 @@
  ],
  [
   "Industrial equipment & manufacturing",
+  "GE Vernova",
+  "ok",
+  "workday",
+  40,
+  0,
+  "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
   "Hubbell",
   "ok",
   "successfactors",
@@ -4540,8 +4630,8 @@
   "ITW",
   "ok",
   "phenom",
-  597,
-  23,
+  600,
+  25,
   "cache"
  ],
  [
@@ -4588,6 +4678,15 @@
   130,
   6,
   "config"
+ ],
+ [
+  "Industrial equipment & manufacturing",
+  "Xylem",
+  "ok",
+  "workday",
+  20,
+  0,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4690,6 +4789,15 @@
  ],
  [
   "Industrial equipment & manufacturing",
+  "GE Appliances",
+  "ok",
+  "workday",
+  20,
+  0,
+  "cache"
+ ],
+ [
+  "Industrial equipment & manufacturing",
   "Daikin Comfort Technologies",
   "ok",
   "ukg",
@@ -4700,11 +4808,11 @@
  [
   "Industrial equipment & manufacturing",
   "Mitsubishi Power Americas",
-  "ok",
-  "successfactors",
-  179,
-  1,
-  "cache"
+  "error",
+  "",
+  0,
+  0,
+  "successfactors failed (URLError: <urlopen error timed out>) | no job system found on careers page"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4729,7 +4837,7 @@
   "Pentair",
   "ok",
   "phenom",
-  115,
+  120,
   1,
   "cache"
  ],
@@ -4828,7 +4936,7 @@
   "Bechtel",
   "ok",
   "phenom",
-  592,
+  595,
   0,
   "cache"
  ],
@@ -4986,8 +5094,8 @@
   "config"
  ],
  [
-  "Aerospace, space & defense",
-  "RTX (Collins, Pratt & Whitney, Raytheon)",
+  "Robotics & autonomous vehicles",
+  "YETI",
   "ok",
   "workday",
   20,
@@ -4996,21 +5104,12 @@
  ],
  [
   "Robotics & autonomous vehicles",
-  "Globus Medical",
+  "Specialized",
   "ok",
   "workday",
   20,
-  2,
+  0,
   "cache"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Tokyo Electron",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -5023,16 +5122,16 @@
  ],
  [
   "Automotive, trucks & heavy equipment",
-  "Aptiv",
+  "Adient",
   "ok",
   "workday",
   20,
   0,
-  "config"
+  "cache"
  ],
  [
-  "Industrial equipment & manufacturing",
-  "GE Vernova",
+  "Aerospace, space & defense",
+  "KBR",
   "ok",
   "workday",
   40,
@@ -5040,111 +5139,12 @@
   "config"
  ],
  [
-  "Industrial equipment & manufacturing",
-  "GE Appliances",
-  "ok",
-  "workday",
-  20,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "AeroVironment",
-  "ok",
-  "workday",
-  20,
-  6,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Axiom Space",
-  "ok",
-  "workday",
-  20,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Blue Origin",
+  "Automotive, trucks & heavy equipment",
+  "BorgWarner",
   "ok",
   "workday",
   20,
   0,
   "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Boeing",
-  "ok",
-  "workday",
-  612,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Firefly Aerospace",
-  "ok",
-  "workday",
-  20,
-  0,
-  "config"
- ],
- [
-  "Aerospace, space & defense",
-  "Moog",
-  "ok",
-  "workday",
-  40,
-  0,
-  "cache"
- ],
- [
-  "Aerospace, space & defense",
-  "Rolls-Royce",
-  "ok",
-  "workday",
-  228,
-  0,
-  "config"
- ],
- [
-  "Robotics & autonomous vehicles",
-  "Stryker",
-  "ok",
-  "workday",
-  40,
-  0,
-  "config"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Allegion",
-  "ok",
-  "workday",
-  20,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Xylem",
-  "ok",
-  "workday",
-  20,
-  0,
-  "cache"
- ],
- [
-  "Industrial equipment & manufacturing",
-  "Samsung (US)",
-  "blocked",
-  "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
  ]
 ]
