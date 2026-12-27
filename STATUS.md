@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 394 of 572 companies (6 more waiting out a rate limit)
+Working: 398 of 572 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -235,7 +235,7 @@ Working: 394 of 572 companies (6 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 6 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Anduril | ✅ ok | greenhouse | 20 | config |
 | Archer Aviation | ✅ ok | greenhouse | 0 | config |
 | Astranis | ✅ ok | greenhouse | 19 | cache |
@@ -390,7 +390,7 @@ Working: 394 of 572 companies (6 more waiting out a rate limit)
 | Collaborative Robotics | ✅ ok | ashby | 7 | config |
 | Built Robotics | ✅ ok | ashby | 0 | cache |
 | TerraFirma Robotics | ✅ ok | ashby | 0 | config |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Dell Technologies | ✅ ok | oracle | 1 | config |
 | Texas Instruments | ✅ ok | oracle | 13 | config |
 | Diligent Robotics | ✅ ok | greenhouse | 0 | cache |
@@ -571,7 +571,7 @@ Working: 394 of 572 companies (6 more waiting out a rate limit)
 | Xylem | ✅ ok | workday | 0 | cache |
 | ExxonMobil | ✅ ok | successfactors | 3 | config |
 | Chevron | ✅ ok | radancy | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Phillips 66 | ✅ ok | successfactors | 0 | cache |
 | Halliburton | ✅ ok | radancy | 0 | cache |
@@ -588,7 +588,7 @@ Working: 394 of 572 companies (6 more waiting out a rate limit)
 | GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
 | Micron | ✅ ok | workday | 0 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
