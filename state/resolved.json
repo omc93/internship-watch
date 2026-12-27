@@ -783,9 +783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0714955,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -811,9 +811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7822638,
-  "last_ok": 1798395747,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1689,
@@ -1155,9 +1155,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1754546,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1979,9 +1979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.78875,
-  "last_ok": 1798396313,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3098,9 +3098,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1689,
@@ -3187,9 +3187,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860832,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1689,
@@ -4313,9 +4313,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1751378,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4795,9 +4795,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4867,9 +4867,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.175227,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
@@ -4988,9 +4988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -5305,9 +5305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846258,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1689,
@@ -5395,9 +5395,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795911327.4672785,
-  "last_ok": 1798396156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798398523,
+  "note": "cache",
+  "status": "ok"
  },
  "Zero Motorcycles": {
   "fails": 1675,
