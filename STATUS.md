@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 316 of 572 companies (82 more waiting out a rate limit)
+Working: 392 of 572 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -230,43 +230,24 @@ Working: 316 of 572 companies (82 more waiting out a rate limit)
 |---|---|---|---|---|
 | Thea Energy | ⏭️ skipped |  |  | careers page has no job board to read |
 
-## Robotics & autonomous vehicles
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| Tokyo Electron | ✅ ok | workday | 0 | config |
-
 ## Automotive, trucks & heavy equipment
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| General Motors | ✅ ok | workday | 0 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Aptiv | ✅ ok | workday | 0 | config |
-
-## Industrial equipment & manufacturing
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| Allegion | ✅ ok | workday | 0 | cache |
-| GE Vernova | ✅ ok | workday | 0 | config |
-| Xylem | ✅ ok | workday | 0 | cache |
-| Samsung (US) | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Rolls-Royce | ✅ ok | workday | 0 | config |
-| KBR | ✅ ok | workday | 0 | config |
-| Dassault Falcon Jet | ❌ error |  |  | ukg failed (HTTPError: HTTP Error 403: Forbidden) / ukg failed (HTTPError: HTTP Error 403: Forbidden) / no job system fo |
+| Dassault Falcon Jet | ✅ ok | ukg | 0 | config |
 
 ## Industrial equipment & manufacturing
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Baker Hughes | ❌ error |  |  | phenom failed (ValueError: no Phenom job data on page) / no job system found on careers page |
+| Baker Hughes | ✅ ok | phenom | 8 | cache |
 
 ## Automotive, trucks & heavy equipment
 
@@ -274,17 +255,114 @@ Working: 316 of 572 companies (82 more waiting out a rate limit)
 |---|---|---|---|---|
 | Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
-## Industrial equipment & manufacturing
+## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| GE Appliances | ✅ ok | workday | 0 | cache |
+| Edwards Lifesciences | ✅ ok | workday | 0 | config |
+
+## Aerospace, space & defense
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| Airbus | ✅ ok | workday | 19 | config |
+| Crane Aerospace & Electronics | ✅ ok | workday | 0 | cache |
+| Curtiss-Wright | ✅ ok | workday | 0 | cache |
+| GE Aerospace | ✅ ok | workday | 1 | config |
+| Northrop Grumman | ✅ ok | workday | 2 | config |
+| Sierra Nevada Corporation | ✅ ok | workday | 0 | cache |
+| Sierra Space | ✅ ok | workday | 0 | config |
+| Wisk Aero | ✅ ok | workday | 0 | cache |
+| Woodward | ✅ ok | workday | 0 | cache |
+| Lanteris Space Systems | ✅ ok | workday | 10 | config |
+| Leidos | ✅ ok | workday | 0 | config |
+| Vantor | ✅ ok | workday | 0 | cache |
+| Draper | ✅ ok | workday | 0 | config |
+| Carpenter Technology | ✅ ok | workday | 4 | cache |
+| Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Globus Medical | ✅ ok | workday | 2 | cache |
+| Boston Dynamics | ✅ ok | workday | 8 | cache |
+| Medtronic | ✅ ok | workday | 0 | config |
+| PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
+| Dyson | ✅ ok | workday | 0 | config |
+| NVIDIA | ✅ ok | workday | 0 | config |
+| Johnson & Johnson | ✅ ok | workday | 0 | config |
+| Abbott | ✅ ok | workday | 0 | config |
+| BD | ✅ ok | workday | 0 | config |
+| Baxter | ✅ ok | workday | 0 | config |
+| GE HealthCare | ✅ ok | workday | 0 | config |
+| Thermo Fisher | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Illumina | ✅ ok | workday | 0 | config |
+| Silicon Labs | ✅ ok | workday | 0 | config |
+| HP | ✅ ok | workday | 0 | config |
+| Sonos | ✅ ok | workday | 0 | config |
+| YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Trek Bicycle | ✅ ok | workday | 0 | cache |
+| Fox Factory | ✅ ok | workday | 1 | cache |
+| Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
+| Cognex | ✅ ok | workday | 0 | config |
+| Zebra Technologies | ✅ ok | workday | 0 | cache |
+
+## Automotive, trucks & heavy equipment
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| Caterpillar | ✅ ok | workday | 0 | config |
+| Daimler Truck | ✅ ok | workday | 0 | cache |
+| Slate Auto | ✅ ok | workday | 2 | config |
+| Magna | ✅ ok | workday | 0 | config |
+| Allison Transmission | ✅ ok | workday | 0 | cache |
+| Goodyear | ✅ ok | workday | 0 | cache |
+| Bridgestone Americas | ✅ ok | workday | 0 | cache |
+| Michelin North America | ✅ ok | workday | 0 | config |
+| Terex | ✅ ok | workday | 0 | cache |
+| Brunswick | ✅ ok | workday | 0 | config |
+| Gentex | ✅ ok | workday | 0 | cache |
+| Valeo | ✅ ok | workday | 0 | cache |
+| Cooper Standard | ✅ ok | workday | 2 | config |
+| Stoneridge | ✅ ok | workday | 0 | cache |
+| Multimatic | ✅ ok | workday | 0 | cache |
+| Vermeer | ✅ ok | workday | 0 | cache |
+
+## Industrial equipment & manufacturing
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| Flex | ✅ ok | workday | 0 | config |
+| Flowserve | ✅ ok | workday | 0 | cache |
+| Jabil | ✅ ok | workday | 0 | cache |
+| Stanley Black & Decker | ✅ ok | workday | 0 | config |
+| Shell USA | ✅ ok | workday | 1 | config |
+| ConocoPhillips | ✅ ok | workday | 0 | cache |
+| X-energy | ✅ ok | workday | 1 | cache |
+| Trane Technologies | ✅ ok | workday | 0 | config |
+| Carrier | ✅ ok | workday | 0 | config |
+| 3M | ✅ ok | workday | 4 | config |
+| Dow | ✅ ok | workday | 0 | config |
+| Intel | ✅ ok | workday | 0 | config |
+| Micron | ✅ ok | workday | 1 | cache |
+| Johnson Controls | ✅ ok | workday | 0 | config |
+| Otis | ✅ ok | workday | 1 | found on careers page |
+| Generac | ✅ ok | workday | 0 | config |
+| Bloom Energy | ✅ ok | workday | 2 | config |
+| Graco | ✅ ok | workday | 0 | cache |
+| Plug Power | ✅ ok | workday | 0 | cache |
+| Vistra | ✅ ok | workday | 2 | cache |
+| Hexcel | ✅ ok | workday | 0 | cache |
+| Nextpower (formerly Nextracker) | ✅ ok | workday | 0 | config |
+
+## Semiconductor equipment
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| Entegris | ✅ ok | workday | 1 | config |
+| KLA | ✅ ok | workday | 0 | config |
+| Onto Innovation | ✅ ok | workday | 0 | config |
 
 ## Aerospace, space & defense
 
@@ -308,7 +386,6 @@ Working: 316 of 572 companies (82 more waiting out a rate limit)
 | Loft Orbital | ✅ ok | lever | 0 | config |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 21 | cache |
-| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Shield AI | ✅ ok | ashby | 14 | config |
 | Skydio | ✅ ok | ashby | 11 | cache |
 | SpaceX | ✅ ok | greenhouse | 8 | config |
@@ -356,6 +433,7 @@ Working: 316 of 572 companies (82 more waiting out a rate limit)
 | Elroy Air | ✅ ok | lever | 0 | cache |
 | Wing | ✅ ok | greenhouse | 1 | cache |
 | Saronic | ✅ ok | ashby | 3 | cache |
+| KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Slingshot Aerospace | ✅ ok | ashby | 0 | cache |
 | Turion Space | ✅ ok | ashby | 0 | cache |
 | Atomos Space | ✅ ok | ashby | 0 | config |
@@ -395,7 +473,7 @@ Working: 316 of 572 companies (82 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | 1X | ✅ ok | ashby | 0 | cache |
-| ABB | ✅ ok | phenom | 4 | config |
+| ABB | ✅ ok | phenom | 8 | config |
 | Aeva | ✅ ok | lever | 0 | cache |
 | Agility Robotics | ✅ ok | greenhouse | 0 | config |
 | Amazon Robotics | ✅ ok | amazon | 7 | config |
@@ -478,13 +556,13 @@ Working: 316 of 572 companies (82 more waiting out a rate limit)
 | AGCO | ✅ ok | successfactors | 4 | config |
 | BMW | ✅ ok | successfactors | 29 | config |
 | Bosch | ✅ ok | smartrecruiters | 13 | config |
-| CNH | ✅ ok | successfactors | 37 | config |
+| CNH | ✅ ok | successfactors | 39 | config |
 | Ford | ✅ ok | radancy | 0 | config |
 | Honda | ✅ ok | phenom | 2 | cache |
 | John Deere | ✅ ok | successfactors | 1 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
 | Lucid Motors | ✅ ok | greenhouse | 10 | config |
-| Oshkosh | ✅ ok | phenom | 25 | cache |
+| Oshkosh | ✅ ok | phenom | 24 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 29 | config |
 | Rivian | ✅ ok | jibe | 6 | its own site refuses this checker; read from the public Simplify list |
 | Toyota | ✅ ok | phenom | 0 | cache |
@@ -579,7 +657,7 @@ Working: 316 of 572 companies (82 more waiting out a rate limit)
 | First Solar | ✅ ok | oracle | 11 | cache |
 | Oklo | ✅ ok | greenhouse | 0 | cache |
 | TerraPower | ✅ ok | greenhouse | 5 | cache |
-| Westinghouse | ✅ ok | successfactors | 11 | cache |
+| Westinghouse | ✅ ok | successfactors | 12 | cache |
 | BWX Technologies | ✅ ok | successfactors | 12 | cache |
 | Zap Energy | ✅ ok | rippling | 0 | config |
 | Pacific Fusion | ✅ ok | greenhouse | 6 | cache |
@@ -609,118 +687,55 @@ Working: 316 of 572 companies (82 more waiting out a rate limit)
 | Lightmatter | ✅ ok | greenhouse | 12 | config |
 | Amazon Annapurna Labs | ✅ ok | amazon | 1 | config |
 
+## Aerospace, space & defense
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
+
 ## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Stryker | ✅ ok | workday | 0 | config |
-| Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Globus Medical | ✅ ok | workday | 2 | cache |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
+
+## Automotive, trucks & heavy equipment
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| General Motors | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Aptiv | ✅ ok | workday | 0 | config |
+
+## Industrial equipment & manufacturing
+
+| Company | Status | System | Open engineering internships | Note |
+|---|---|---|---|---|
+| GE Vernova | ✅ ok | workday | 0 | config |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | AeroVironment | ✅ ok | workday | 6 | cache |
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Axiom Space | ✅ ok | workday | 0 | cache |
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ✅ ok | workday | 0 | config |
-| Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
-| GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Moog | ✅ ok | workday | 0 | cache |
-| Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Wisk Aero | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Woodward | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Lanteris Space Systems | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Vantor | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 
 ## Robotics & autonomous vehicles
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Boston Dynamics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| PROCEPT BioRobotics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| NVIDIA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Abbott | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| BD | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| GE HealthCare | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Thermo Fisher | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Illumina | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Silicon Labs | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Sonos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Trek Bicycle | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Fox Factory | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Cognex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Zebra Technologies | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-
-## Automotive, trucks & heavy equipment
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| Caterpillar | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Daimler Truck | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Slate Auto | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Magna | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Allison Transmission | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Goodyear | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Bridgestone Americas | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Terex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Brunswick | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Gentex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Cooper Standard | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Stoneridge | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Multimatic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Vermeer | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stryker | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Flex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Flowserve | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Jabil | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Stanley Black & Decker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| ConocoPhillips | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| X-energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Trane Technologies | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Carrier | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| 3M | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Dow | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Intel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Micron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Johnson Controls | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Otis | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Generac | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Bloom Energy | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Graco | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Plug Power | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Vistra | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Hexcel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Nextpower (formerly Nextracker) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-
-## Semiconductor equipment
-
-| Company | Status | System | Open engineering internships | Note |
-|---|---|---|---|---|
-| Entegris | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| KLA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Onto Innovation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Allegion | ✅ ok | workday | 0 | cache |
+| Xylem | ✅ ok | workday | 0 | cache |
+| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
