@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846317,
-  "last_ok": 1798387947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798389446,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2755,9 +2755,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846282,
-  "last_ok": 1798387947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798389446,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1692,
@@ -3788,9 +3788,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0715158,
-  "last_ok": 1798387947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798389446,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1692,
@@ -5294,9 +5294,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1798387947,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798389446,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
