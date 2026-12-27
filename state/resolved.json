@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846317,
-  "last_ok": 1798343067,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798345782,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798343067,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798345782,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3969,9 +3969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798340828,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798345782,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1650,
@@ -4148,9 +4148,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798343376,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798345782,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
