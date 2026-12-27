@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 393 of 572 companies (7 more waiting out a rate limit)
+Working: 396 of 572 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -458,7 +458,7 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 | Agtonomy | ✅ ok | lever | 0 | cache |
 | Wayve | ✅ ok | ashby | 0 | cache |
 | Pronto | ✅ ok | greenhouse | 0 | cache |
-| Cognex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 0 | cache |
 | Keyence | ✅ ok | successfactors | 0 | cache |
 | Charge Robotics | ✅ ok | ashby | 0 | config |
@@ -603,7 +603,7 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 | Trane Technologies | ✅ ok | workday | 18 | config |
 | Carrier | ✅ ok | workday | 0 | config |
 | Whirlpool | ✅ ok | eightfold | 4 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | 3M | ✅ ok | workday | 0 | config |
 | Dow | ✅ ok | workday | 0 | config |
 | Intel | ✅ ok | workday | 0 | config |
@@ -682,7 +682,7 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 
 ## Industrial equipment & manufacturing
 
