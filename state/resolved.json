@@ -1303,9 +1303,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887475,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798383138,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1683,9 +1683,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891366,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798383138,
+  "note": "config",
+  "status": "ok"
  },
  "Flock Safety": {
   "ats": [
@@ -2412,9 +2412,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736792,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798383138,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -4215,9 +4215,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.788639,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798383138,
+  "note": "config",
+  "status": "ok"
  },
  "Simbe Robotics": {
   "ats": [
@@ -4417,9 +4417,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789197,
-  "last_ok": 1798374707,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798383138,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
