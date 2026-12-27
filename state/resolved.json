@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.173357,
-  "last_ok": 1798350195,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1653,
@@ -241,9 +241,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789133,
-  "last_ok": 1798345602,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -579,9 +579,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.782256,
-  "last_ok": 1798350195,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -783,9 +783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0714955,
-  "last_ok": 1798350195,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -811,9 +811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7822638,
-  "last_ok": 1798350195,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1667,
@@ -1661,9 +1661,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1798350195,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -3098,9 +3098,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798350195,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1667,
@@ -3969,9 +3969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798345782,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1653,
@@ -4024,9 +4024,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1798345602,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4511,9 +4511,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.073277,
-  "last_ok": 1798349291,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1674,
@@ -5333,9 +5333,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891998,
-  "last_ok": 1798345602,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798351474,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
