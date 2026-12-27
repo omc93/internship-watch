@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798373137,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798375256,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1664,
@@ -2474,9 +2474,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891948,
-  "last_ok": 1798372855,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798375256,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1678,
