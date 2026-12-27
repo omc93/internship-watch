@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798368281,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798370633,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1662,
