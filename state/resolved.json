@@ -1854,9 +1854,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7870984,
-  "last_ok": 1798419300,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798421390,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -2755,9 +2755,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846282,
-  "last_ok": 1798419300,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798421390,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1707,
@@ -3098,9 +3098,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798419300,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798421390,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1700,
