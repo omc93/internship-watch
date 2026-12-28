@@ -4394,11 +4394,11 @@
  [
   "Aerospace, space & defense",
   "AeroVironment",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  6,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
