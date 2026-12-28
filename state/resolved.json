@@ -1264,9 +1264,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1746938,
-  "last_ok": 1798466276,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798469821,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1733,
@@ -4182,9 +4182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1741264,
-  "last_ok": 1798466276,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798469821,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -4511,9 +4511,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.073277,
-  "last_ok": 1798465640,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798469821,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1730,
@@ -4988,9 +4988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798465640,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798469821,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
