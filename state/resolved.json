@@ -783,9 +783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0714955,
-  "last_ok": 1798495623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798498006,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -1039,9 +1039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887447,
-  "last_ok": 1798495623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798498006,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1281,9 +1281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1735244,
-  "last_ok": 1798495623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798498006,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798493693,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798498006,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1722,
@@ -1550,9 +1550,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736988,
-  "last_ok": 1798495623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798498006,
+  "note": "config",
+  "status": "ok"
  },
  "Eve Air Mobility": {
   "fails": 1722,
@@ -1705,9 +1705,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1761856,
-  "last_ok": 1798495623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798498006,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 1736,
@@ -1979,9 +1979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.78875,
-  "last_ok": 1798495623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798498006,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -2412,9 +2412,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736792,
-  "last_ok": 1798495623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798498006,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -4795,9 +4795,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798493835,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798498006,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
