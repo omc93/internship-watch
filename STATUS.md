@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 315 of 572 companies (85 more waiting out a rate limit)
+Working: 317 of 572 companies (83 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -618,7 +618,7 @@ Working: 315 of 572 companies (85 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 
 ## Semiconductor equipment
 
@@ -630,7 +630,7 @@ Working: 315 of 572 companies (85 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Boeing | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Boeing | ✅ ok | workday | 0 | config |
 | Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |

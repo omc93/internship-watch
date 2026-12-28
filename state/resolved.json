@@ -811,9 +811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7822638,
-  "last_ok": 1798466276,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798467804,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1722,
@@ -4148,9 +4148,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798465690,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798467804,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
