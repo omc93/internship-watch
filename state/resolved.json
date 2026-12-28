@@ -783,9 +783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0714955,
-  "last_ok": 1798448827,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798450820,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -1865,9 +1865,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891927,
-  "last_ok": 1798448826,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798450820,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1714,
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846317,
-  "last_ok": 1798448826,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798450820,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
