@@ -1281,9 +1281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1735244,
-  "last_ok": 1798455520,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798457731,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798455681,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798457731,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1703,
@@ -4193,9 +4193,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1741307,
-  "last_ok": 1798455520,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798457731,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4988,9 +4988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798455520,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798457731,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
