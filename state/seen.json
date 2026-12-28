@@ -37153,6 +37153,16 @@
     "loc": "2 Locations",
     "posted_raw": "Posted Today",
     "title": "JJT Intern"
+   },
+   "R-117783": {
+    "aliases": [
+     "/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783"
+    ],
+    "first_seen": "2026-12-28 15:06 UTC",
+    "last_seen": "2026-12-28",
+    "loc": "Athens, Georgia, United States of America",
+    "posted_raw": "Posted Today",
+    "title": "Athens Manufacturing, Summer 2027 Co-Op"
    }
   },
   "seeded": true
@@ -42369,7 +42379,7 @@
      "/job/Bangkok-MSG-Headquarters/Regional-Sustainability---Internship_R-2026029195"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "loc": "Bangkok MSG Headquarters",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional Sustainability - Internship"
@@ -42379,7 +42389,7 @@
      "/job/Bangkok-MSG-Headquarters/Digital-Transformation---Internship_R-2026029200"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "loc": "Bangkok MSG Headquarters",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional Digital Transformation - Internship"
@@ -42429,7 +42439,7 @@
      "/job/MICHELIN-ROH-CO-LTD/B2B-Marketing---Internship_R-2026031335"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-28",
     "loc": "MICHELIN ROH CO LTD",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional B2B Marketing - Internship"
@@ -42459,7 +42469,7 @@
      "/job/Bangkok-MSG-Headquarters/Regional-Human-Resource---Internship_R-2026034438"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "loc": "Bangkok MSG Headquarters",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional Human Resource - Internship"
@@ -42469,7 +42479,7 @@
      "/job/Bangkok-MSG-Headquarters/APAC-Regional-Michelin-Guide---Internship_R-2026037985"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "loc": "Bangkok MSG Headquarters",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional Michelin Guide - Internship"
@@ -42479,7 +42489,7 @@
      "/job/Tan-Uyen/Automation-Engineer-Internship_R-2026038912"
     ],
     "first_seen": "2026-11-10 18:53 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "loc": "Tan Uyen",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Automation Engineer Internship"
@@ -42519,7 +42529,7 @@
      "/job/Bangkok-MSG-Headquarters/APAC-Regional-Communications---Internship_R-2026042493"
     ],
     "first_seen": "2026-11-13 10:58 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "loc": "Bangkok MSG Headquarters",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "APAC Regional Communications - Internship"
@@ -42549,9 +42559,9 @@
      "/job/Laem-Chabang/Mechanical-Engineering-Internship-2027--Michelin-Talent-_R-2026045689"
     ],
     "first_seen": "2026-12-09 01:02 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "loc": "5 Locations",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "Posted 19 Days Ago",
     "title": "Mechanical Engineering Internship 2027 (Michelin Talent)"
    },
    "R-2026046324": {
@@ -42559,9 +42569,9 @@
      "/job/Laem-Chabang/Automation-Engineering-Internship-2027--Michelin-Talent-_R-2026046324"
     ],
     "first_seen": "2026-12-15 14:49 UTC",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "loc": "5 Locations",
-    "posted_raw": "Posted 8 Days Ago",
+    "posted_raw": "Posted 13 Days Ago",
     "title": "Automation Engineering Internship 2027 (Michelin Talent)"
    },
    "R-2026046649": {
@@ -71056,6 +71066,26 @@
     "loc": "Irving, Texas",
     "posted_raw": "Posted 10 Days Ago",
     "title": "Summer Intern - Sustainability & Strategy"
+   },
+   "40017212": {
+    "aliases": [
+     "/job/Glen-Rose-Texas/XMLNAME-2027-Summer-Intern---Nuclear-Major-Projects_40017212"
+    ],
+    "first_seen": "2026-12-28 15:06 UTC",
+    "last_seen": "2026-12-28",
+    "loc": "Glen Rose, Texas",
+    "posted_raw": "Posted Today",
+    "title": "2027 Summer Intern - Nuclear Major Projects"
+   },
+   "40017221": {
+    "aliases": [
+     "/job/Tatum-Texas/Intern-Undergrad-Electrical-Engineering_40017221"
+    ],
+    "first_seen": "2026-12-28 15:06 UTC",
+    "last_seen": "2026-12-28",
+    "loc": "Tatum, Texas",
+    "posted_raw": "Posted Today",
+    "title": "Intern Undergrad Electrical Engineering"
    }
   },
   "seeded": true
