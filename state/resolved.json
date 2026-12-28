@@ -1039,9 +1039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887447,
-  "last_ok": 1798491771,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798493693,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1303,9 +1303,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887475,
-  "last_ok": 1798491771,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798493693,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1420,9 +1420,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7893362,
-  "last_ok": 1798491771,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798493693,
+  "note": "config",
+  "status": "ok"
  },
  "Draper": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798491771,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798493693,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1720,
@@ -3187,9 +3187,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860832,
-  "last_ok": 1798492211,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798493693,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1734,
@@ -3658,9 +3658,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.790256,
-  "last_ok": 1798491771,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798493693,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
