@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1798470409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798472518,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798470409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798472518,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1710,
@@ -1927,9 +1927,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736864,
-  "last_ok": 1798470409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798472518,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -1990,9 +1990,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789058,
-  "last_ok": 1798470409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798472518,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -3309,9 +3309,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1741202,
-  "last_ok": 1798470409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798472518,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
@@ -3969,9 +3969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798470409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798472518,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1710,
@@ -4795,9 +4795,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798470409,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798472518,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
