@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 385 of 572 companies (15 more waiting out a rate limit)
+Working: 387 of 572 companies (13 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -287,7 +287,7 @@ Working: 385 of 572 companies (15 more waiting out a rate limit)
 | Micron | ✅ ok | workday | 1 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Generac | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Generac | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 3 | config |
 | Graco | ✅ ok | workday | 0 | cache |
 | Plug Power | ✅ ok | workday | 0 | cache |
@@ -388,7 +388,7 @@ Working: 385 of 572 companies (15 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Carpenter Technology | ✅ ok | workday | 4 | cache |
 
