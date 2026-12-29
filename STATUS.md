@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 304 of 572 companies (96 more waiting out a rate limit)
+Working: 309 of 572 companies (91 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -580,7 +580,7 @@ Working: 304 of 572 companies (96 more waiting out a rate limit)
 |---|---|---|---|---|
 | Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
@@ -588,11 +588,11 @@ Working: 304 of 572 companies (96 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| PROCEPT BioRobotics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| NVIDIA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Globus Medical | ✅ ok | workday | 1 | cache |
+| PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
+| NVIDIA | ✅ ok | workday | 0 | config |
 | Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Abbott | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Abbott | ✅ ok | workday | 0 | config |
 | BD | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
 ## Automotive, trucks & heavy equipment
