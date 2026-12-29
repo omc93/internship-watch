@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 308 of 572 companies (92 more waiting out a rate limit)
+Working: 311 of 572 companies (89 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -243,7 +243,7 @@ Working: 308 of 572 companies (92 more waiting out a rate limit)
 | Lanteris Space Systems | ✅ ok | workday | 9 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Draper | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
@@ -251,13 +251,13 @@ Working: 308 of 572 companies (92 more waiting out a rate limit)
 |---|---|---|---|---|
 | Boston Dynamics | ✅ ok | workday | 1 | cache |
 | Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Medtronic | ✅ ok | workday | 0 | config |
 | Dyson | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Baxter | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | GE HealthCare | ✅ ok | workday | 0 | config |
 | Thermo Fisher | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Illumina | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Illumina | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Silicon Labs | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |

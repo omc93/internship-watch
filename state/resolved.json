@@ -1264,9 +1264,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1746938,
-  "last_ok": 1798534360,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798538152,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1765,
@@ -2362,9 +2362,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.175123,
-  "last_ok": 1798534360,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798538152,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -3001,9 +3001,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860472,
-  "last_ok": 1798534360,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798538152,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1765,
