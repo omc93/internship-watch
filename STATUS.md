@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 391 of 572 companies (9 more waiting out a rate limit)
+Working: 392 of 572 companies (8 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -613,7 +613,7 @@ Working: 391 of 572 companies (9 more waiting out a rate limit)
 | Micron | ✅ ok | workday | 3 | cache |
 | Johnson Controls | ✅ ok | workday | 0 | config |
 | Otis | ✅ ok | workday | 1 | cache |
-| Generac | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Generac | ✅ ok | workday | 0 | config |
 | Bloom Energy | ✅ ok | workday | 15 | config |
 | Daikin Comfort Technologies | ✅ ok | ukg | 0 | config |
 | Mitsubishi Power Americas | ✅ ok | successfactors | 1 | cache |
