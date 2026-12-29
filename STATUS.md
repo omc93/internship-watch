@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 396 of 572 companies (3 more waiting out a rate limit)
+Working: 398 of 572 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -507,7 +507,7 @@ Working: 396 of 572 companies (3 more waiting out a rate limit)
 | John Deere | ✅ ok | successfactors | 1 | config |
 | Komatsu | ✅ ok | successfactors | 4 | config |
 | Lucid Motors | ✅ ok | greenhouse | 10 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Oshkosh | ✅ ok | phenom | 22 | cache |
 | PACCAR / Peterbilt / Kenworth | ✅ ok | successfactors | 28 | config |
 | Rivian | ✅ ok | jibe | 6 | its own site refuses this checker; read from the public Simplify list |
@@ -686,7 +686,7 @@ Working: 396 of 572 companies (3 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
