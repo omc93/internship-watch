@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798503670,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798508656,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1727,
@@ -579,9 +579,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.782256,
-  "last_ok": 1798506880,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798508656,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -783,9 +783,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0714955,
-  "last_ok": 1798506459,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798508656,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -4024,9 +4024,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1798506459,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798508656,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4182,9 +4182,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1741264,
-  "last_ok": 1798506880,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798508656,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
@@ -5294,9 +5294,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1798506880,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798508656,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
