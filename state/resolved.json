@@ -579,9 +579,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.782256,
-  "last_ok": 1798564176,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798566748,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -932,9 +932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7890356,
-  "last_ok": 1798564176,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798566748,
+  "note": "config",
+  "status": "ok"
  },
  "Built Robotics": {
   "ats": [
@@ -3098,9 +3098,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798564176,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798566748,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1768,
@@ -3187,9 +3187,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860832,
-  "last_ok": 1798564176,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798566748,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1768,
@@ -4635,9 +4635,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1758482,
-  "last_ok": 1798564176,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798566748,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4795,9 +4795,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798564497,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798566748,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
