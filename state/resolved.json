@@ -3270,9 +3270,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736947,
-  "last_ok": 1798568203,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798570143,
+  "note": "config",
+  "status": "ok"
  },
  "Nimble Robotics": {
   "ats": [
@@ -3969,9 +3969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798566282,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798570143,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1756,
@@ -4977,9 +4977,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177214,
-  "last_ok": 1798568407,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798570143,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
