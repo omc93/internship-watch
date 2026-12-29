@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798570056,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798572372,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1757,
@@ -2755,9 +2755,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846282,
-  "last_ok": 1798568202,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798572372,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1778,
