@@ -2711,11 +2711,11 @@
  [
   "Robotics & autonomous vehicles",
   "Boston Dynamics",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  92,
+  8,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -3080,11 +3080,11 @@
  [
   "Robotics & autonomous vehicles",
   "Baxter",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4448,11 +4448,11 @@
  [
   "Aerospace, space & defense",
   "AeroVironment",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  6,
+  "cache"
  ],
  [
   "Aerospace, space & defense",
@@ -4574,20 +4574,20 @@
  [
   "Robotics & autonomous vehicles",
   "Illumina",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "Silicon Labs",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4610,20 +4610,20 @@
  [
   "Robotics & autonomous vehicles",
   "Trek Bicycle",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
   "Fox Factory",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  40,
+  1,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4646,11 +4646,11 @@
  [
   "Robotics & autonomous vehicles",
   "Cognex",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4808,11 +4808,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Cooper Standard",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  2,
+  "config"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -5096,11 +5096,11 @@
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
