@@ -58242,7 +58242,7 @@
     "posted_first": "2026-09-16",
     "posted_raw": "2026-09-16T15:02:36-04:00",
     "title": "Manufacturing Engineering Intern Summer 2027",
-    "updated_raw": "2026-12-29T12:38:40-05:00"
+    "updated_raw": "2026-12-29T13:26:17-05:00"
    },
    "7984568003": {
     "first_seen": "2026-11-10 15:57 UTC",
@@ -62095,7 +62095,8 @@
     "loc": "San Francisco Bay Area",
     "posted_first": "2026-10-13",
     "posted_raw": "1791944911536",
-    "title": "Hardware / Mechanical Engineering Intern — Spring & Summer 2027"
+    "title": "Hardware / Mechanical Engineering Intern — Summer 2027",
+    "updated_seen": "2026-12-29"
    },
    "96ee45fb-f094-4751-a43d-3e376f32667f": {
     "first_seen": "2026-12-17 03:07 UTC",
@@ -62103,7 +62104,8 @@
     "loc": "San Francisco Bay Area",
     "posted_first": "2026-10-13",
     "posted_raw": "1791942320830",
-    "title": "Data Analytics & Data Science Intern — Spring & Summer 2027"
+    "title": "Data Analytics & Data Science Intern — Summer 2027",
+    "updated_seen": "2026-12-29"
    },
    "d8e862ca-212d-4a88-af74-de400b0c6bf8": {
     "first_seen": "2026-12-17 03:07 UTC",
@@ -62119,7 +62121,8 @@
     "loc": "San Francisco Bay Area",
     "posted_first": "2026-10-13",
     "posted_raw": "1791928714615",
-    "title": "Robot Software Engineer Intern — Spring & Summer 2027"
+    "title": "Robot Software Engineer Intern — Summer 2027",
+    "updated_seen": "2026-12-29"
    }
   },
   "seeded": true
