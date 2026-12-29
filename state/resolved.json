@@ -1253,9 +1253,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7824135,
-  "last_ok": 1798578934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798582594,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846317,
-  "last_ok": 1798578934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798582594,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2755,9 +2755,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846282,
-  "last_ok": 1798578934,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798582594,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1783,
