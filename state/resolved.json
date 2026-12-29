@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798510957,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798513070,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1729,
@@ -1843,9 +1843,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1763968,
-  "last_ok": 1798510957,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798513070,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1990,9 +1990,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789058,
-  "last_ok": 1798510957,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798513070,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846317,
-  "last_ok": 1798510957,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798513070,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798510598,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798513070,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3292,9 +3292,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798510957,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798513070,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1743,
@@ -4756,9 +4756,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7877452,
-  "last_ok": 1798510957,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798513070,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
