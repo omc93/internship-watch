@@ -1,11 +1,7 @@
 # Internship watch status
 
-Working: 395 of 572 companies (3 more waiting out a rate limit)
+Working: 397 of 572 companies (1 more waiting out a rate limit)
 
-
-## New this run
-
-- **Flowserve**: [Manufacturing Engineering Intern](https://flowserve.wd1.myworkdayjobs.com/applied/job/Hastings-Nebraska-US/Manufacturing-Engineering-Intern_R-22590) Hastings, Nebraska US
 
 ## Aerospace, space & defense
 
@@ -238,7 +234,7 @@ Working: 395 of 572 companies (3 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | AeroVironment | ✅ ok | workday | 6 | cache |
 | Anduril | ✅ ok | greenhouse | 20 | config |
 | Archer Aviation | ✅ ok | greenhouse | 0 | config |
@@ -662,7 +658,7 @@ Working: 395 of 572 companies (3 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Illumina | ✅ ok | workday | 0 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Logitech | ✅ ok | workday | 0 | cache |
 
 ## Automotive, trucks & heavy equipment
