@@ -2237,9 +2237,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736918,
-  "last_ok": 1798616935,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798619655,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 1779,
@@ -4795,9 +4795,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798616935,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798619655,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
