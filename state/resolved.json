@@ -213,9 +213,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798610748,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798613772,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1776,
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798610597,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798613772,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -5333,9 +5333,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891998,
-  "last_ok": 1798610597,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798613772,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
