@@ -53872,12 +53872,12 @@
   "ids": {
    "4551277009": {
     "first_seen": "2026-12-16 17:12 UTC",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-30",
     "loc": "Tulsa, OK",
     "posted_first": "2026-12-16",
     "posted_raw": "2026-12-16T11:49:25-05:00",
     "title": "Engineering Intern (Spring 2027)",
-    "updated_raw": "2026-12-23T14:33:05-05:00",
+    "updated_raw": "2026-12-30T12:33:57-05:00",
     "updated_seen": "2026-12-17"
    },
    "4571774009": {
@@ -65018,6 +65018,14 @@
     "title": "R&D/PRODUCT DVL INTERN",
     "updated_seen": "2026-12-07"
    },
+   "163007": {
+    "first_seen": "2026-12-30 17:39 UTC",
+    "last_seen": "2026-12-30",
+    "loc": "MIDDLETOWN, PA, USA, 17057-3172",
+    "posted_first": "2026-12-30",
+    "posted_raw": "12/30/26",
+    "title": "R&D/PRODUCT DVL ENGINEERING INTERN"
+   },
    "163047": {
     "first_seen": "2026-11-25 19:51 UTC",
     "last_seen": "2026-11-26",
@@ -73141,6 +73149,11 @@
     "first_seen": "2026-12-21 16:01 UTC",
     "last_seen": "2026-12-29",
     "title": "Summer Intern - Advanced Sensors"
+   },
+   "1461875300": {
+    "first_seen": "2026-12-30 17:39 UTC",
+    "last_seen": "2026-12-30",
+    "title": "Summer Intern - Global Environmental Health and Safety Audit"
    }
   },
   "seeded": true
