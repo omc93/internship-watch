@@ -2412,9 +2412,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736792,
-  "last_ok": 1798599903,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798607083,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -3046,9 +3046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1769717,
-  "last_ok": 1798599903,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798607083,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -4024,9 +4024,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1798601931,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798607083,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -5305,9 +5305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846258,
-  "last_ok": 1798601931,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798607083,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1787,
