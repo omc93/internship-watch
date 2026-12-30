@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 378 of 572 companies (22 more waiting out a rate limit)
+Working: 379 of 572 companies (21 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -668,7 +668,7 @@ Working: 378 of 572 companies (22 more waiting out a rate limit)
 | Flex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Flowserve | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Jabil | ✅ ok | workday | 0 | cache |
-| Stanley Black & Decker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Stanley Black & Decker | ✅ ok | workday | 0 | config |
 | Xylem | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | X-energy | ✅ ok | workday | 2 | cache |
