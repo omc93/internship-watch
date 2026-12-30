@@ -1039,9 +1039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887447,
-  "last_ok": 1798657044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798661437,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -2412,9 +2412,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736792,
-  "last_ok": 1798657044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798661437,
+  "note": "config",
+  "status": "ok"
  },
  "Interlune": {
   "ats": [
@@ -4417,9 +4417,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789197,
-  "last_ok": 1798657044,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798661437,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
