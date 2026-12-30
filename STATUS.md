@@ -3,12 +3,6 @@
 Working: 399 of 572 companies (1 more waiting out a rate limit)
 
 
-## New this run
-
-- **Hermeus**: [Structures Engineering Intern - Spring/Fall 2027](https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878) Los Angeles, CA
-- **Hermeus**: [Structures/Mechanical Engineering Intern - Fall 2027](https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761) Atlanta, GA
-- **Hermeus**: [Subsystem Test Engineering Intern - Summer 2027](https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c) Atlanta, GA
-
 ## Aerospace, space & defense
 
 | Company | Status | System | Open engineering internships | Note |
