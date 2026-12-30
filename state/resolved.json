@@ -601,9 +601,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7869215,
-  "last_ok": 1798606262,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -1016,9 +1016,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789258,
-  "last_ok": 1798606262,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798606501,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1774,
@@ -1843,9 +1843,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1763968,
-  "last_ok": 1798603878,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1927,9 +1927,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736864,
-  "last_ok": 1798606262,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -3292,9 +3292,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798606262,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1788,
@@ -4024,9 +4024,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1798607083,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4489,9 +4489,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789104,
-  "last_ok": 1798606262,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
@@ -4756,9 +4756,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7877452,
-  "last_ok": 1798606262,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4867,9 +4867,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.175227,
-  "last_ok": 1798606262,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798609300,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
