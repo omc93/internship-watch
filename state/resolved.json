@@ -241,9 +241,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789133,
-  "last_ok": 1798669955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798671729,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -1264,9 +1264,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1746938,
-  "last_ok": 1798669955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798671729,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1828,
@@ -4511,9 +4511,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.073277,
-  "last_ok": 1798669955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798671729,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1825,
@@ -5322,9 +5322,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7892065,
-  "last_ok": 1798669955,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798671729,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
