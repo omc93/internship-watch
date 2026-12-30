@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 361 of 572 companies (39 more waiting out a rate limit)
+Working: 365 of 572 companies (35 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -234,7 +234,7 @@ Working: 361 of 572 companies (39 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
@@ -271,7 +271,7 @@ Working: 361 of 572 companies (39 more waiting out a rate limit)
 | Allegion | ✅ ok | workday | 1 | cache |
 | Flex | ✅ ok | workday | 0 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | Otis | ✅ ok | workday | 1 | found on careers page |
 | Shell USA | ✅ ok | workday | 1 | config |
 
@@ -630,7 +630,7 @@ Working: 361 of 572 companies (39 more waiting out a rate limit)
 | Sierra Space | ✅ ok | workday | 0 | config |
 | Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Lanteris Space Systems | ✅ ok | workday | 9 | config |
 | Leidos | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
@@ -643,7 +643,7 @@ Working: 361 of 572 companies (39 more waiting out a rate limit)
 | Medtronic | ✅ ok | workday | 0 | config |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Abbott | ✅ ok | workday | 0 | config |
-| Edwards Lifesciences | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 2 | config |
 | Thermo Fisher | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
