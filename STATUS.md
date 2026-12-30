@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 393 of 572 companies (7 more waiting out a rate limit)
+Working: 396 of 572 companies (4 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -582,7 +582,7 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ✅ ok | workday | 0 | config |
 | Crane Aerospace & Electronics | ✅ ok | workday | 0 | cache |
@@ -609,7 +609,7 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 |---|---|---|---|---|
 | Boston Dynamics | ✅ ok | workday | 7 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Johnson & Johnson | ✅ ok | workday | 1 | config |
 | Abbott | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
@@ -628,7 +628,7 @@ Working: 393 of 572 companies (7 more waiting out a rate limit)
 |---|---|---|---|---|
 | Caterpillar | ✅ ok | workday | 0 | config |
 | General Motors | ✅ ok | workday | 3 | config |
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Slate Auto | ✅ ok | workday | 2 | config |
 | BorgWarner | ✅ ok | workday | 0 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
