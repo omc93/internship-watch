@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 391 of 572 companies (9 more waiting out a rate limit)
+Working: 393 of 572 companies (7 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -636,7 +636,7 @@ Working: 391 of 572 companies (9 more waiting out a rate limit)
 | Allison Transmission | ✅ ok | workday | 0 | cache |
 | Goodyear | ✅ ok | workday | 0 | cache |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ✅ ok | workday | 0 | cache |
 | Cooper Standard | ✅ ok | workday | 2 | config |
@@ -652,7 +652,7 @@ Working: 391 of 572 companies (9 more waiting out a rate limit)
 | Allegion | ✅ ok | workday | 1 | cache |
 | Flowserve | ✅ ok | workday | 1 | cache |
 | GE Vernova | ✅ ok | workday | 0 | config |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
 | Carrier | ✅ ok | workday | 0 | config |
