@@ -1016,9 +1016,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789258,
-  "last_ok": 1798621147,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798623312,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1039,9 +1039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887447,
-  "last_ok": 1798621147,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798623312,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -5322,9 +5322,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7892065,
-  "last_ok": 1798621147,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798623312,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
