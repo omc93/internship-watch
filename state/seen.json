@@ -18392,7 +18392,7 @@
    "51746042-0fec-4a04-844e-0eb575a42e9a": {
     "first_seen": "2026-12-23 17:14 UTC",
     "last_seen": "2026-12-30",
-    "loc": "Milpitas, CA",
+    "loc": "Milpitas, CA or Devens, MA",
     "posted_first": "2026-12-23",
     "posted_raw": "1798044478547",
     "title": "Intern - Fusion Technology Commercialization - Summer 2027"
@@ -59083,6 +59083,15 @@
     "title": "Flight Software Intern Summer 2027",
     "updated_raw": "2026-12-29T14:52:55-05:00"
    },
+   "8237280003": {
+    "first_seen": "2026-12-30 19:31 UTC",
+    "last_seen": "2026-12-30",
+    "loc": "Albuquerque, NM",
+    "posted_first": "2026-12-30",
+    "posted_raw": "2026-12-30T13:55:26-05:00",
+    "title": "Information Systems Intern Summer 2027",
+    "updated_raw": "2026-12-30T13:55:26-05:00"
+   },
    "8241098003": {
     "first_seen": "2026-12-23 20:10 UTC",
     "last_seen": "2026-12-30",
@@ -59091,6 +59100,15 @@
     "posted_raw": "2026-12-23T14:27:51-05:00",
     "title": "Spacecraft Operations Automation Intern",
     "updated_raw": "2026-12-29T14:52:55-05:00"
+   },
+   "8246878003": {
+    "first_seen": "2026-12-30 19:31 UTC",
+    "last_seen": "2026-12-30",
+    "loc": "Littleton, CO",
+    "posted_first": "2026-12-30",
+    "posted_raw": "2026-12-30T13:46:53-05:00",
+    "title": "Spacecraft Operations Intern Summer 2027",
+    "updated_raw": "2026-12-30T13:46:53-05:00"
    }
   },
   "seeded": true
@@ -62531,6 +62549,14 @@
     "posted_raw": "2026-10-13T17:51:26.463+00:00",
     "title": "Software Engineer Intern - Summer 2027"
    },
+   "8994767e-fd53-4ca2-b0ef-fe0923c1e260": {
+    "first_seen": "2026-12-30 19:31 UTC",
+    "last_seen": "2026-12-30",
+    "loc": "San Mateo, California, United States",
+    "posted_first": "2026-12-30",
+    "posted_raw": "2026-12-30T19:13:23.132+00:00",
+    "title": "Embedded Software Engineer Intern - Fall 2027"
+   },
    "89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd": {
     "first_seen": "2026-11-10 15:57 UTC",
     "last_seen": "2026-12-30",
@@ -65569,6 +65595,12 @@
     "first_seen": "2026-12-29 20:29 UTC",
     "last_seen": "2026-12-30",
     "title": "Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)"
+   },
+   "1461920800": {
+    "first_seen": "2026-12-30 19:31 UTC",
+    "last_seen": "2026-12-30",
+    "posted_first": "2026-12-30",
+    "title": "Design and Verification Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)"
    }
   },
   "seeded": true
