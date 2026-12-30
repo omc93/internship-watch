@@ -2029,9 +2029,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0732794,
-  "last_ok": 1798633635,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798636388,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1801,
@@ -2547,9 +2547,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0732853,
-  "last_ok": 1798633635,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798636388,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2580,9 +2580,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846317,
-  "last_ok": 1798633635,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798636388,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
