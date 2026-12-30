@@ -7614,7 +7614,7 @@
    },
    "132349BR": {
     "first_seen": "2026-12-26 17:48 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "loc": "Cedar Rapids, Iowa, United States",
     "posted_first": "2026-12-02",
     "posted_raw": "2026-12-02T13:05:50.643+0000",
@@ -19203,6 +19203,14 @@
     "posted_first": "2026-12-16",
     "posted_raw": "2026-12-16T23:20:02.148+00:00",
     "title": "Intern, Launch & Satellite 2027"
+   },
+   "d2b9796b-4f5d-4ab3-80dc-25480f7dd8bd": {
+    "first_seen": "2026-12-30 00:36 UTC",
+    "last_seen": "2026-12-30",
+    "loc": "San Carlos, California",
+    "posted_first": "2026-12-29",
+    "posted_raw": "2026-12-30T00:01:23.473+00:00",
+    "title": "Legal Intern"
    }
   },
   "seeded": true
