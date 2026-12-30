@@ -129,9 +129,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860885,
-  "last_ok": 1798589159,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798593124,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1767,
@@ -1281,9 +1281,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1735244,
-  "last_ok": 1798589159,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798593124,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -2722,9 +2722,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795820116.04403,
-  "last_ok": 1798591006,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1798593124,
+  "note": "config",
+  "status": "ok"
  },
  "Lanteris Space Systems": {
   "ats": [
