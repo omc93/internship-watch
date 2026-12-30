@@ -677,9 +677,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274717.267305,
-  "last_ok": 1798589159,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798593175,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -1264,9 +1264,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1746938,
-  "last_ok": 1798589159,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798593175,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1791,
