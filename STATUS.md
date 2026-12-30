@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 347 of 572 companies (51 more waiting out a rate limit)
+Working: 350 of 572 companies (48 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -607,7 +607,7 @@ Working: 347 of 572 companies (51 more waiting out a rate limit)
 | Vantor | ✅ ok | workday | 0 | cache |
 | Draper | ✅ ok | workday | 0 | config |
 | Carpenter Technology | ✅ ok | workday | 4 | cache |
-| Cubic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
@@ -615,7 +615,7 @@ Working: 347 of 572 companies (51 more waiting out a rate limit)
 |---|---|---|---|---|
 | Boston Dynamics | ✅ ok | workday | 2 | cache |
 | Stryker | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Medtronic | ✅ ok | workday | 0 | config |
 | Globus Medical | ✅ ok | workday | 1 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
 | Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
@@ -631,7 +631,7 @@ Working: 347 of 572 companies (51 more waiting out a rate limit)
 | Sonos | ✅ ok | workday | 0 | config |
 | YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Trek Bicycle | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Fox Factory | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Fox Factory | ✅ ok | workday | 1 | cache |
 | Specialized | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Cognex | ✅ ok | workday | 0 | config |
