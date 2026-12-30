@@ -3046,9 +3046,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1769717,
-  "last_ok": 1798621147,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798623456,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
