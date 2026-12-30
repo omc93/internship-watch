@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 368 of 572 companies (32 more waiting out a rate limit)
+Working: 371 of 572 companies (29 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -234,7 +234,7 @@ Working: 368 of 572 companies (32 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 | Fox Factory | ✅ ok | workday | 1 | cache |
 
 ## Automotive, trucks & heavy equipment
@@ -243,7 +243,7 @@ Working: 368 of 572 companies (32 more waiting out a rate limit)
 |---|---|---|---|---|
 | General Motors | ✅ ok | workday | 3 | config |
 | Bridgestone Americas | ✅ ok | workday | 0 | cache |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Adient | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
@@ -605,7 +605,7 @@ Working: 368 of 572 companies (32 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Applied Materials | ✅ ok | radancy | 0 | config |
-| Lam Research | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Lam Research | ✅ ok | eightfold | 4 | config |
 | Lightmatter | ✅ ok | greenhouse | 12 | config |
 | Amazon Annapurna Labs | ✅ ok | amazon | 1 | config |
 
