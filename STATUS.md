@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 300 of 572 companies (98 more waiting out a rate limit)
+Working: 305 of 572 companies (93 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -262,7 +262,7 @@ Working: 300 of 572 companies (98 more waiting out a rate limit)
 | CesiumAstro | ✅ ok | lever | 7 | cache |
 | Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
-| Firefly Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Firefly Aerospace | ✅ ok | workday | 0 | config |
 | GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
 | Hermeus | ✅ ok | lever | 13 | cache |
@@ -288,8 +288,8 @@ Working: 300 of 572 companies (98 more waiting out a rate limit)
 | True Anomaly | ✅ ok | greenhouse | 0 | config |
 | United Launch Alliance | ✅ ok | successfactors | 1 | config |
 | Vast Space | ✅ ok | greenhouse | 2 | cache |
-| Wisk Aero | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Woodward | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Wisk Aero | ✅ ok | workday | 0 | cache |
+| Woodward | ✅ ok | workday | 0 | cache |
 | Zipline | ✅ ok | greenhouse | 3 | config |
 | Boom Supersonic | ✅ ok | rippling | 1 | config |
 | BETA Technologies | ✅ ok | greenhouse | 0 | cache |
@@ -299,7 +299,7 @@ Working: 300 of 572 companies (98 more waiting out a rate limit)
 | Venus Aerospace | ✅ ok | lever | 0 | cache |
 | Ursa Major | ✅ ok | greenhouse | 1 | cache |
 | Reliable Robotics | ✅ ok | ashby | 11 | cache |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Spirit AeroSystems | ✅ ok | jibe | 0 | its own site refuses this checker; read from the public Simplify list |
 | Dassault Falcon Jet | ❌ error |  |  | ukg failed (HTTPError: HTTP Error 403: Forbidden) / ukg failed (HTTPError: HTTP Error 403: Forbidden) / no job system fo |
 | Planet Labs | ✅ ok | greenhouse | 2 | cache |
@@ -318,7 +318,7 @@ Working: 300 of 572 companies (98 more waiting out a rate limit)
 | United Airlines | ✅ ok | phenom | 0 | cache |
 | Amazon Project Kuiper | ✅ ok | amazon | 0 | config |
 | Amazon Prime Air | ✅ ok | amazon | 1 | config |
-| Lanteris Space Systems | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Lanteris Space Systems | ✅ ok | workday | 9 | config |
 | Terran Orbital | ✅ ok | greenhouse | 0 | cache |
 | Lunar Outpost | ✅ ok | bamboohr | 1 | cache |
 | Voyager Technologies | ✅ ok | greenhouse | 3 | cache |

@@ -1661,9 +1661,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1798646429,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798648209,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -2733,9 +2733,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797491547.5462213,
-  "last_ok": 1798646429,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798648209,
+  "note": "config",
+  "status": "ok"
  },
  "Lear": {
   "ats": [
@@ -3969,9 +3969,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798646429,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798648209,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1793,
@@ -5294,9 +5294,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1798646429,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798648209,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
@@ -5305,9 +5305,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846258,
-  "last_ok": 1798646429,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798648209,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1807,
