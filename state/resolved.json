@@ -2591,9 +2591,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0737026,
-  "last_ok": 1798674287,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798678953,
+  "note": "config",
+  "status": "ok"
  },
  "KUKA": {
   "fails": 1831,
@@ -4988,9 +4988,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798675787,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798678953,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
