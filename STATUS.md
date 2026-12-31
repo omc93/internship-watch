@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 400 of 572 companies (2 more waiting out a rate limit)
+Working: 401 of 572 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -653,7 +653,7 @@ Working: 400 of 572 companies (2 more waiting out a rate limit)
 | Flex | ✅ ok | workday | 0 | config |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
 | Shell USA | ✅ ok | workday | 1 | config |
-| GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE Appliances | ✅ ok | workday | 0 | cache |
 | Samsung (US) | ✅ ok | workday | 0 | config |
 | Freeform | ✅ ok | greenhouse | 12 | config |
 | General Matter | ✅ ok | greenhouse | 6 | config |
