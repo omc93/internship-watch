@@ -1308,9 +1308,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887475,
-  "last_ok": 1798750248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798754273,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -3302,9 +3302,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798750248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798754273,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1857,
