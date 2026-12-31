@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 395 of 572 companies (7 more waiting out a rate limit)
+Working: 400 of 572 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -418,7 +418,7 @@ Working: 395 of 572 companies (7 more waiting out a rate limit)
 | SharkNinja | ✅ ok | radancy | 2 | cache |
 | Oura | ✅ ok | greenhouse | 0 | cache |
 | Whoop | ✅ ok | ashby | 0 | cache |
-| YETI | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Toyota Research Institute | ✅ ok | lever | 22 | config |
 | RAI Institute | ✅ ok | lever | 0 | cache |
@@ -547,7 +547,7 @@ Working: 395 of 572 companies (7 more waiting out a rate limit)
 | Celestica | ✅ ok | successfactors | 4 | config |
 | Commonwealth Fusion Systems | ✅ ok | lever | 4 | cache |
 | Corning | ✅ ok | successfactors | 4 | config |
-| Eaton | ⏳ blocked | eightfold |  | eightfold is rate-limiting this run; will retry from a fresh machine |
+| Eaton | ✅ ok | eightfold | 25 | config |
 | Emerson / National Instruments | ✅ ok | oracle | 3 | cache |
 | Fictiv | ✅ ok | greenhouse | 0 | config |
 | Flowserve | ✅ ok | workday | 1 | cache |
@@ -563,7 +563,7 @@ Working: 395 of 572 companies (7 more waiting out a rate limit)
 | Schneider Electric | ✅ ok | jibe | 2 | its own site refuses this checker; read from the public Simplify list |
 | TE Connectivity | ✅ ok | successfactors | 9 | config |
 | TechnipFMC | ✅ ok | successfactors | 5 | config |
-| Xylem | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Xylem | ✅ ok | workday | 0 | cache |
 | ExxonMobil | ✅ ok | successfactors | 3 | config |
 | Chevron | ✅ ok | radancy | 0 | cache |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
@@ -654,7 +654,7 @@ Working: 395 of 572 companies (7 more waiting out a rate limit)
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
 | Shell USA | ✅ ok | workday | 1 | config |
 | GE Appliances | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Freeform | ✅ ok | greenhouse | 12 | config |
 | General Matter | ✅ ok | greenhouse | 6 | config |
 | Walt Disney Imagineering | ✅ ok | html | 1 | config |
@@ -676,7 +676,7 @@ Working: 395 of 572 companies (7 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Nevada Corporation | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
 
