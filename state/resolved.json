@@ -252,9 +252,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1757767,
-  "last_ok": 1798684733,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798687010,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -601,9 +601,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7869215,
-  "last_ok": 1798684733,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798687010,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
@@ -1039,9 +1039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887447,
-  "last_ok": 1798684733,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798687010,
+  "note": "config",
+  "status": "ok"
  },
  "Celestica": {
   "ats": [
@@ -1303,9 +1303,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887475,
-  "last_ok": 1798684733,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798687010,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1431,9 +1431,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0732732,
-  "last_ok": 1798684733,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798687010,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1825,
@@ -1811,9 +1811,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.788698,
-  "last_ok": 1798684733,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798687010,
+  "note": "cache",
+  "status": "ok"
  },
  "Freeform": {
   "ats": [
@@ -4635,9 +4635,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1758482,
-  "last_ok": 1798684733,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798687010,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4867,9 +4867,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.175227,
-  "last_ok": 1798684733,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798687010,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
