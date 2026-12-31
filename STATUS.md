@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 396 of 572 companies (4 more waiting out a rate limit)
+Working: 397 of 572 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -683,7 +683,7 @@ Working: 396 of 572 companies (4 more waiting out a rate limit)
 |---|---|---|---|---|
 | Eaton | ✅ ok | eightfold | 25 | config |
 | Xylem | ✅ ok | workday | 0 | cache |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 
 ## Aerospace, space & defense
 
