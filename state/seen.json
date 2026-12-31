@@ -16413,7 +16413,7 @@
      "/job/Reading-PA/Maintenance-Intern---Electrical_26884"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Electrical"
@@ -16423,7 +16423,7 @@
      "/job/Reading-PA/Maintenance-Intern---Mechanical_26885"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Mechanical"
@@ -16433,7 +16433,7 @@
      "/job/Reading-PA/Maintenance-Intern---Machinist_26886"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Machinist"
@@ -16443,7 +16443,7 @@
      "/job/Reading-PA/R-D-Materials-Characterization-Intern_26966"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "R&D Materials Characterization Intern"
@@ -16473,7 +16473,7 @@
      "/job/Reading-PA/Reliability-Engineering-Intern_26976"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Reliability Engineering Intern"
@@ -16483,9 +16483,9 @@
      "/job/Reading-PA/Technical-Writing-Intern_26977"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Reading, PA",
-    "posted_raw": "Posted 29 Days Ago",
+    "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Technical Training/Writing Intern",
     "updated_seen": "2026-11-30"
    },
@@ -16494,7 +16494,7 @@
      "/job/Reading-PA/Process-Engineering-Intern_26978"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Process Engineering Intern"
@@ -16504,7 +16504,7 @@
      "/job/Reading-PA/Maintenance-Intern---Bricklayer-Masonry_26982"
     ],
     "first_seen": "2026-11-14 15:23 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Reading, PA",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Maintenance Intern - Bricklayer/Masonry"
@@ -16514,7 +16514,7 @@
      "/job/Tanner-AL/Project-Engineering-Intern_27044"
     ],
     "first_seen": "2026-11-23 19:52 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Tanner, AL",
     "posted_first": "2026-11-23",
     "posted_raw": "Posted 30+ Days Ago",
@@ -16525,7 +16525,7 @@
      "/job/Tanner-AL/Reliability-Engineering-Intern_27045"
     ],
     "first_seen": "2026-11-23 13:36 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Tanner, AL",
     "posted_first": "2026-11-23",
     "posted_raw": "Posted 30+ Days Ago",
@@ -16536,7 +16536,7 @@
      "/job/Reading-PA/Metallurgy-Intern_27046"
     ],
     "first_seen": "2026-11-23 19:52 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Reading, PA",
     "posted_first": "2026-11-23",
     "posted_raw": "Posted 30+ Days Ago",
@@ -16571,7 +16571,7 @@
     "last_seen": "2026-12-31",
     "loc": "Reading, PA",
     "posted_first": "2026-12-04",
-    "posted_raw": "Posted 26 Days Ago",
+    "posted_raw": "Posted 27 Days Ago",
     "title": "Mechanical Engineering Intern"
    },
    "27063": {
@@ -16581,7 +16581,7 @@
     "first_seen": "2026-12-09 19:36 UTC",
     "last_seen": "2026-12-31",
     "loc": "Latrobe, PA",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "Posted 22 Days Ago",
     "title": "Design Engineer Intern"
    },
    "27098": {
@@ -30307,8 +30307,13 @@
   "seeded": true
  },
  "Ghost Robotics": {
+  "fp": [
+   3,
+   "rippling",
+   "ghost-robotics"
+  ],
   "ids": {},
-  "seeded": false
+  "seeded": true
  },
  "Gillig": {
   "fp": [
@@ -45184,7 +45189,7 @@
      "/job/Fort-Wayne-Indiana/Engineering-Internship---General-Interest_JR103710"
     ],
     "first_seen": "2026-11-18 17:58 UTC",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "loc": "Fort Wayne, Indiana",
     "posted_raw": "Posted 30+ Days Ago",
     "title": "Engineering Internship – General Interest"
