@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 302 of 572 companies (98 more waiting out a rate limit)
+Working: 305 of 572 companies (95 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -240,7 +240,7 @@ Working: 302 of 572 companies (98 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
@@ -269,7 +269,7 @@ Working: 302 of 572 companies (98 more waiting out a rate limit)
 | CesiumAstro | ✅ ok | lever | 7 | cache |
 | Crane Aerospace & Electronics | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
-| Firefly Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Firefly Aerospace | ✅ ok | workday | 0 | config |
 | GE Aerospace | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
 | Hermeus | ✅ ok | lever | 13 | cache |
@@ -295,7 +295,7 @@ Working: 302 of 572 companies (98 more waiting out a rate limit)
 | True Anomaly | ✅ ok | greenhouse | 0 | config |
 | United Launch Alliance | ✅ ok | successfactors | 1 | config |
 | Vast Space | ✅ ok | greenhouse | 2 | cache |
-| Wisk Aero | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Wisk Aero | ✅ ok | workday | 0 | cache |
 | Woodward | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Zipline | ✅ ok | greenhouse | 2 | config |
 | Boom Supersonic | ✅ ok | rippling | 1 | config |
