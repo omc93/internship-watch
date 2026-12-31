@@ -1459,9 +1459,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798718029,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798722788,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1828,
@@ -1990,9 +1990,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789058,
-  "last_ok": 1798716517,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798722788,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -3035,9 +3035,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798716517,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798722788,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
