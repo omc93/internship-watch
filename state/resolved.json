@@ -1493,9 +1493,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.786917,
-  "last_ok": 1798754124,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798756602,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1844,
@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7870984,
-  "last_ok": 1798754124,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798756602,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1984,9 +1984,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.78875,
-  "last_ok": 1798754124,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798756602,
+  "note": "config",
+  "status": "ok"
  },
  "Gentex": {
   "ats": [
@@ -3979,9 +3979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798754124,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798756602,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1844,
@@ -4225,9 +4225,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.788639,
-  "last_ok": 1798754124,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798756602,
+  "note": "config",
+  "status": "ok"
  },
  "Simbe Robotics": {
   "ats": [
@@ -4805,9 +4805,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798751908,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798756602,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
