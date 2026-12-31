@@ -2765,9 +2765,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846282,
-  "last_ok": 1798748108,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798750403,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1862,
@@ -3108,9 +3108,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798748108,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798750403,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1855,
@@ -3319,9 +3319,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1741202,
-  "last_ok": 1798748108,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798750403,
+  "note": "config",
+  "status": "ok"
  },
  "Northwood Space": {
   "ats": [
