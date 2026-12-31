@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 397 of 572 companies (4 more waiting out a rate limit)
+Working: 398 of 572 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -228,7 +228,7 @@ Working: 397 of 572 companies (4 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Thea Energy | ⏭️ skipped |  |  | careers page has no job board to read |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 | Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
 ## Aerospace, space & defense
