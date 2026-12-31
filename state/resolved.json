@@ -2743,9 +2743,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797491547.5462213,
-  "last_ok": 1798750248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798751862,
+  "note": "config",
+  "status": "ok"
  },
  "Lear": {
   "ats": [
@@ -4203,9 +4203,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1741307,
-  "last_ok": 1798750248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798751862,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -5304,9 +5304,9 @@
   ],
   "fails": 0,
   "last_discovery": 1794858418.6016479,
-  "last_ok": 1798750248,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798751862,
+  "note": "cache",
+  "status": "ok"
  },
  "Woodward": {
   "ats": [
