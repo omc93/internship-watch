@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 383 of 572 companies (19 more waiting out a rate limit)
+Working: 384 of 572 companies (18 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -276,7 +276,7 @@ Working: 383 of 572 companies (19 more waiting out a rate limit)
 | Castelion | ✅ ok | html | 10 | config |
 | CesiumAstro | ✅ ok | lever | 7 | cache |
 | Crane Aerospace & Electronics | ✅ ok | workday | 0 | cache |
-| Curtiss-Wright | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | GE Aerospace | ✅ ok | workday | 1 | config |
 | Gulfstream Aerospace | ✅ ok | sfxml | 0 | config |
