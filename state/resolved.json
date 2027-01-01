@@ -1193,9 +1193,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.176452,
-  "last_ok": 1798826657,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798829125,
+  "note": "cache",
+  "status": "ok"
  },
  "Continental": {
   "fails": 1899,
@@ -1269,9 +1269,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1746938,
-  "last_ok": 1798826657,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798829125,
+  "note": "cache",
+  "status": "ok"
  },
  "Cummins": {
   "fails": 1902,
@@ -2590,9 +2590,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846317,
-  "last_ok": 1798826657,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798829125,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -4372,9 +4372,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887,
-  "last_ok": 1798826656,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798829125,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -5343,9 +5343,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891998,
-  "last_ok": 1798826657,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798829125,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
