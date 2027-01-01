@@ -882,9 +882,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1746988,
-  "last_ok": 1798824921,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798826844,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -3011,9 +3011,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860472,
-  "last_ok": 1798824921,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798826844,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1901,
@@ -4158,9 +4158,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798824921,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798826844,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
