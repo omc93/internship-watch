@@ -218,9 +218,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798801492,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798802526,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1866,
@@ -1220,9 +1220,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1760604,
-  "last_ok": 1798799199,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798802526,
+  "note": "config",
+  "status": "ok"
  },
  "Corning": {
   "ats": [
@@ -1258,9 +1258,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7824135,
-  "last_ok": 1798801492,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798802526,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1666,9 +1666,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796451716.7123864,
-  "last_ok": 1798801492,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798802526,
+  "note": "config",
+  "status": "ok"
  },
  "First Solar": {
   "ats": [
@@ -2844,9 +2844,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887022,
-  "last_ok": 1798799200,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798802526,
+  "note": "cache",
+  "status": "ok"
  },
  "Los Alamos National Lab": {
   "fails": 1880,
@@ -3108,9 +3108,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798801492,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798802526,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1880,
@@ -4499,9 +4499,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789104,
-  "last_ok": 1798799200,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798802526,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
