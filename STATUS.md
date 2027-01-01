@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 395 of 572 companies (7 more waiting out a rate limit)
+Working: 396 of 572 companies (6 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -648,7 +648,7 @@ Working: 395 of 572 companies (7 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | General Motors | ✅ ok | workday | 2 | config |
-| BorgWarner | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| BorgWarner | ✅ ok | workday | 0 | config |
 | Terex | ✅ ok | workday | 0 | cache |
 | Brunswick | ✅ ok | workday | 0 | config |
 | Gentex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
