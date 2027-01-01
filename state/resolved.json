@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -257,9 +257,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1757767,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -1160,9 +1160,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1754546,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -1220,9 +1220,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1760604,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "Corning": {
   "ats": [
@@ -1710,9 +1710,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1761856,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Fluence": {
   "fails": 1868,
@@ -1848,9 +1848,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1763968,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -1870,9 +1870,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891927,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1868,
@@ -1932,9 +1932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736864,
-  "last_ok": 1798775756,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -1995,9 +1995,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789058,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2056,9 +2056,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1757805,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Graco": {
   "ats": [
@@ -2557,9 +2557,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0732853,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2568,9 +2568,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274717.2674143,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -2765,9 +2765,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846282,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1875,
@@ -3056,9 +3056,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1769717,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Mitsubishi Power Americas": {
   "ats": [
@@ -3426,13 +3426,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1798775623.3831453,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1798778483.2838447,
+  "last_ok": 1798778483,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -3668,9 +3668,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.790256,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Plus": {
   "ats": [
@@ -3979,9 +3979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1854,
@@ -4323,9 +4323,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1751378,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4372,9 +4372,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Spire Global": {
   "ats": [
@@ -4427,9 +4427,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789197,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "Starfish Space": {
   "ats": [
@@ -4499,9 +4499,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789104,
-  "last_ok": 1798775756,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
@@ -4766,9 +4766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7877452,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4805,9 +4805,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798775051,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -5058,9 +5058,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891302,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Viam": {
   "ats": [
@@ -5332,9 +5332,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7892065,
-  "last_ok": 1798775623,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798778483,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
