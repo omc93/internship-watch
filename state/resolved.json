@@ -1160,9 +1160,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1754546,
-  "last_ok": 1798831171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798832970,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -2124,9 +2124,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886431,
-  "last_ok": 1798831171,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798832970,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1901,

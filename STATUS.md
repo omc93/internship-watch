@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 389 of 572 companies (13 more waiting out a rate limit)
+Working: 391 of 572 companies (11 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -681,11 +681,11 @@ Working: 389 of 572 companies (13 more waiting out a rate limit)
 | GE HealthCare | ✅ ok | workday | 2 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Silicon Labs | ✅ ok | workday | 0 | config |
-| HP | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| HP | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
 | Logitech | ✅ ok | workday | 0 | cache |
-| Cognex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 0 | cache |
 
 ## Automotive, trucks & heavy equipment
