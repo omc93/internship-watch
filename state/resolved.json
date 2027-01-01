@@ -218,9 +218,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798777938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798779870,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1855,
@@ -1688,9 +1688,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891366,
-  "last_ok": 1798777938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798779870,
+  "note": "config",
+  "status": "ok"
  },
  "Flock Safety": {
   "ats": [
@@ -4034,9 +4034,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1798777937,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798779870,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4805,9 +4805,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798778483,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798779870,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
