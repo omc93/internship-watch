@@ -1,12 +1,7 @@
 # Internship watch status
 
-Working: 396 of 572 companies (6 more waiting out a rate limit)
+Working: 401 of 572 companies (1 more waiting out a rate limit)
 
-
-## New this run
-
-- **Textron (Textron Aviation, Bell, university hiring)**: [2027 Intern - Integration Test Engineer (Marine) - New Orleans, LA](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=342674&lang=en) US-Louisiana-New Orleans
-- **Textron Specialized Vehicles**: [2027 Intern - Integration Test Engineer (Marine) - New Orleans, LA](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342674&lang=en) US-Louisiana-New Orleans
 
 ## Aerospace, space & defense
 
@@ -260,7 +255,7 @@ Working: 396 of 572 companies (6 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 
 ## Automotive, trucks & heavy equipment
 
@@ -375,7 +370,7 @@ Working: 396 of 572 companies (6 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Nissan | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Nissan | ✅ ok | workday | 0 | config |
 | Stellantis | ✅ ok | cws | 3 | config |
 | Aptiv | ✅ ok | workday | 0 | config |
 
@@ -402,7 +397,7 @@ Working: 396 of 572 companies (6 more waiting out a rate limit)
 | Curtiss-Wright | ✅ ok | workday | 0 | cache |
 | Firefly Aerospace | ✅ ok | workday | 0 | config |
 | GE Aerospace | ✅ ok | workday | 1 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 5 | cache |
 | Northrop Grumman | ✅ ok | workday | 1 | config |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ✅ ok | workday | 0 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 0 | cache |
@@ -685,7 +680,7 @@ Working: 396 of 572 companies (6 more waiting out a rate limit)
 | Oncor | ✅ ok | ukg | 2 | config |
 | CenterPoint Energy | ✅ ok | successfactors | 0 | cache |
 | NextEra Energy | ✅ ok | successfactors | 14 | cache |
-| Hexcel | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Hexcel | ✅ ok | workday | 2 | cache |
 | NASA JPL | ✅ ok | phenom | 0 | cache |
 | Johns Hopkins APL | ✅ ok | jibe | 6 | its own site refuses this checker; read from the public Simplify list |
 | MIT Lincoln Laboratory | ✅ ok | successfactors | 29 | cache |
@@ -725,7 +720,7 @@ Working: 396 of 572 companies (6 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Airbus | ✅ ok | workday | 0 | config |
 
 ## Robotics & autonomous vehicles
 

@@ -218,9 +218,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798779870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798782278,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1856,
@@ -2247,9 +2247,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736918,
-  "last_ok": 1798779768,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798782278,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 1856,
@@ -3108,9 +3108,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798779768,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798782278,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1870,
@@ -3302,9 +3302,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798779767,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798782278,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1870,
@@ -4158,9 +4158,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798777938,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798782278,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
