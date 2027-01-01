@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1798765663,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798767081,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.173357,
-  "last_ok": 1798765663,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798767081,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1849,
@@ -257,9 +257,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1757767,
-  "last_ok": 1798765663,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798767081,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -2124,9 +2124,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886431,
-  "last_ok": 1798765663,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798767081,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1870,
@@ -3108,9 +3108,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798765663,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798767081,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1863,
