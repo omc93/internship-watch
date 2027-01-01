@@ -1010,9 +1010,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7860374,
-  "last_ok": 1798835070,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798837444,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1436,9 +1436,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0732732,
-  "last_ok": 1798835070,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798837444,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1896,
@@ -3979,9 +3979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798835070,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798837444,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1882,
@@ -4998,9 +4998,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798835070,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798837444,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -5354,9 +5354,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886932,
-  "last_ok": 1798835070,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798837444,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1896,
