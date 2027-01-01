@@ -3302,9 +3302,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798782278,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798784380,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1871,
@@ -4998,9 +4998,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798782073,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798784380,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
