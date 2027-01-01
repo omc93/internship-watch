@@ -1,13 +1,7 @@
 # Internship watch status
 
-Working: 304 of 572 companies (98 more waiting out a rate limit)
+Working: 308 of 572 companies (94 more waiting out a rate limit)
 
-
-## New this run
-
-- **Textron (Textron Aviation, Bell, university hiring)**: [2027 Internship - Flight Ops (Flight Instructor)](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=342074&lang=en) US-Kansas-Wichita
-- **Textron (Textron Aviation, Bell, university hiring)**: [2027 Summer Intern - Supplier Quality - Fort Worth, TX](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=342879&lang=en) US-Texas-Fort Worth
-- **Textron (Textron Aviation, Bell, university hiring)**: [Spring Co-Op - Quality Assurance Engineer](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=346837&lang=en) US-Kansas-Wichita
 
 ## Aerospace, space & defense
 
@@ -238,7 +232,7 @@ Working: 304 of 572 companies (98 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| AeroVironment | ✅ ok | workday | 5 | cache |
 | Airbus | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Anduril | ✅ ok | greenhouse | 20 | config |
 | Archer Aviation | ✅ ok | greenhouse | 0 | config |
@@ -263,13 +257,13 @@ Working: 304 of 572 companies (98 more waiting out a rate limit)
 | Impulse Space | ✅ ok | pinpoint | 3 | config |
 | L3Harris | ✅ ok | radancy | 0 | config |
 | Loft Orbital | ✅ ok | lever | 0 | config |
-| Moog | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Moog | ✅ ok | workday | 4 | cache |
 | Northrop Grumman | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Relativity Space | ✅ ok | greenhouse | 0 | cache |
 | Rocket Lab | ✅ ok | greenhouse | 19 | cache |
 | RTX (Collins, Pratt & Whitney, Raytheon) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Shield AI | ✅ ok | ashby | 14 | config |
-| Sierra Nevada Corporation | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Sierra Nevada Corporation | ✅ ok | workday | 0 | cache |
 | Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Skydio | ✅ ok | ashby | 11 | cache |
 | SpaceX | ✅ ok | greenhouse | 8 | config |
@@ -310,7 +304,7 @@ Working: 304 of 572 companies (98 more waiting out a rate limit)
 | United Airlines | ✅ ok | phenom | 0 | cache |
 | Amazon Project Kuiper | ✅ ok | amazon | 0 | config |
 | Amazon Prime Air | ✅ ok | amazon | 1 | config |
-| Lanteris Space Systems | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Lanteris Space Systems | ✅ ok | workday | 7 | config |
 | Terran Orbital | ✅ ok | greenhouse | 0 | cache |
 | Lunar Outpost | ✅ ok | bamboohr | 1 | cache |
 | Voyager Technologies | ✅ ok | greenhouse | 3 | cache |
