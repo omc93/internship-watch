@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7870984,
-  "last_ok": 1798796479,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798799246,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -1932,9 +1932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736864,
-  "last_ok": 1798796479,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798799246,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -4323,9 +4323,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1751378,
-  "last_ok": 1798794333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798799246,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
