@@ -3045,9 +3045,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798792116,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798794814,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3979,9 +3979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798790195,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798794814,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1862,
