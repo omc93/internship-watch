@@ -2124,9 +2124,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886431,
-  "last_ok": 1798794333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798796528,
+  "note": "config",
+  "status": "ok"
  },
  "Haas Automation": {
   "fails": 1884,
@@ -2557,9 +2557,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0732853,
-  "last_ok": 1798794333,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798796528,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -2765,9 +2765,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7846282,
-  "last_ok": 1798794332,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798796528,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1884,
@@ -3798,9 +3798,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0715158,
-  "last_ok": 1798794332,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798796528,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1884,
