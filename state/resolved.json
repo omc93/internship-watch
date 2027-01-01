@@ -2743,9 +2743,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797491547.5462213,
-  "last_ok": 1798760656,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798762429,
+  "note": "config",
+  "status": "ok"
  },
  "Lear": {
   "ats": [
@@ -4998,9 +4998,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798760656,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798762429,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
