@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 306 of 572 companies (96 more waiting out a rate limit)
+Working: 307 of 572 companies (95 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -242,7 +242,7 @@ Working: 306 of 572 companies (96 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 | Trek Bicycle | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
