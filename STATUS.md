@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 396 of 572 companies (6 more waiting out a rate limit)
+Working: 401 of 572 companies (1 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -254,9 +254,9 @@ Working: 396 of 572 companies (6 more waiting out a rate limit)
 | Stryker | ✅ ok | workday | 0 | config |
 | Medtronic | ✅ ok | workday | 0 | config |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | NVIDIA | ✅ ok | workday | 6 | config |
-| Johnson & Johnson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Johnson & Johnson | ✅ ok | workday | 0 | config |
 | Abbott | ✅ ok | workday | 0 | config |
 | Edwards Lifesciences | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
@@ -279,7 +279,7 @@ Working: 396 of 572 companies (6 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Caterpillar | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Caterpillar | ✅ ok | workday | 0 | config |
 | Daimler Truck | ✅ ok | workday | 0 | cache |
 | General Motors | ✅ ok | workday | 2 | config |
 | Slate Auto | ✅ ok | workday | 2 | config |
@@ -307,7 +307,7 @@ Working: 396 of 572 companies (6 more waiting out a rate limit)
 | GE Vernova | ✅ ok | workday | 31 | config |
 | Jabil | ✅ ok | workday | 0 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
-| Xylem | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Xylem | ✅ ok | workday | 0 | cache |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | X-energy | ✅ ok | workday | 4 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
@@ -352,7 +352,7 @@ Working: 396 of 572 companies (6 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Nissan | ✅ ok | workday | 0 | config |
-| Michelin North America | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Michelin North America | ✅ ok | workday | 0 | config |
 | Valeo | ✅ ok | workday | 0 | cache |
 | Adient | ✅ ok | workday | 0 | cache |
 
