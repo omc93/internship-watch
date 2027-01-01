@@ -606,9 +606,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7869215,
-  "last_ok": 1798845793,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798847755,
+  "note": "config",
+  "status": "ok"
  },
  "BETA Technologies": {
   "ats": [
