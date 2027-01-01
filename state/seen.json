@@ -1076,7 +1076,7 @@
    },
    "1449595200": {
     "first_seen": "2026-11-10 21:54 UTC",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "title": "Human Resources Intern"
    },
    "1449827400": {
@@ -14832,6 +14832,12 @@
     "first_seen": "2026-12-16 21:52 UTC",
     "last_seen": "2026-12-19",
     "title": "Urology Biostatistics Intern"
+   },
+   "1460128900": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "posted_first": "2026-12-18",
+    "title": "Supplier Quality Engineer Intern"
    },
    "1461501300": {
     "first_seen": "2026-12-31 06:42 UTC",
@@ -66771,6 +66777,30 @@
     "posted_first": "2026-12-16",
     "posted_raw": "2026-12-16",
     "title": "Magnetics Systems Engineering Intern"
+   },
+   "25020931": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "Lehi, UT, United States",
+    "posted_first": "2027-01-01",
+    "posted_raw": "2027-01-01",
+    "title": "Manufacturing Technician Intern (Lehi, UT)"
+   },
+   "25020934": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "Dallas, TX, United States",
+    "posted_first": "2027-01-01",
+    "posted_raw": "2027-01-01",
+    "title": "Manufacturing Technician Intern (Dallas/Richardson, TX)"
+   },
+   "25020936": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "South Portland, ME, United States",
+    "posted_first": "2027-01-01",
+    "posted_raw": "2027-01-01",
+    "title": "Manufacturing Technician Intern (South Portland, ME)"
    }
   },
   "seeded": true
@@ -66808,6 +66838,30 @@
     "posted_raw": "11/09/2026",
     "title": "2027 Internship - Human Resources Associate (Independence, KS)"
    },
+   "342063": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Kansas-Wichita",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Internship - Communications Associate"
+   },
+   "342074": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Kansas-Wichita",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Internship - Flight Ops (Flight Instructor)"
+   },
+   "342099": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Kansas-Wichita",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Internship - Avionics and Electrical Systems Engineer"
+   },
    "342104": {
     "first_seen": "2026-11-10 16:19 UTC",
     "last_seen": "2026-12-02",
@@ -66816,11 +66870,43 @@
     "posted_raw": "11/05/2026",
     "title": "2027 Internship - Customer Experience (Events Associate)"
    },
+   "342113": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Kansas-Wichita",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Internship - Data Analyst - Sales"
+   },
+   "342119": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Kansas-Wichita",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Internship - Sales Operations (SDP)"
+   },
    "342174": {
     "first_seen": "2026-11-11 02:02 UTC",
     "last_seen": "2026-11-17",
     "posted_raw": "11/10/2026",
     "title": "2027 Internship - System Safety Engineer"
+   },
+   "342187": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Arizona-Mesa",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Internship - Sales Operations (Able - Mesa, AZ)"
+   },
+   "342194": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Kansas-Wichita",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Internship - Procurement, Parts"
    },
    "342236": {
     "first_seen": "2026-11-19 16:31 UTC",
@@ -67035,6 +67121,22 @@
     "posted_raw": "10/01/2026",
     "title": "2027 Co-Op - Accounting - Hunt Valley, MD"
    },
+   "342779": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Texas-Fort Worth",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Summer Intern - Supply Chain Analyst - Fort Worth, TX"
+   },
+   "342788": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Texas-Amarillo",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Summer Intern - Supply Chain - Amarillo, TX"
+   },
    "342820": {
     "first_seen": "2027-01-01 05:41 UTC",
     "last_seen": "2027-01-01",
@@ -67060,6 +67162,14 @@
     "posted_raw": "12/31/2026",
     "redated_seen": "2027-01-01",
     "title": "2027 Intern - Project Controls (Scheduling/EVM) - Hunt Valley, MD"
+   },
+   "342879": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Texas-Fort Worth",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Summer Intern - Supplier Quality - Fort Worth, TX"
    },
    "342915": {
     "first_seen": "2026-11-10 16:19 UTC",
@@ -67101,6 +67211,22 @@
     "posted_raw": "10/28/2026",
     "title": "2027 Talent Development & Talent Management Internship"
    },
+   "343192": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Tennessee-Piney Flats",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Summer Intern - Engineering - Johnson City, TN"
+   },
+   "343219": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Texas-Fort Worth",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Summer Intern – Integrated Operations (Facilities & Maintenance) – Fort Worth, TX"
+   },
    "343306": {
     "first_seen": "2026-12-21 16:41 UTC",
     "last_seen": "2026-12-22",
@@ -67108,6 +67234,14 @@
     "posted_first": "2026-12-21",
     "posted_raw": "12/21/2026",
     "title": "2027 EZGO Sales Intern"
+   },
+   "343383": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Texas-Fort Worth",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Summer Intern - Facilities Design and Construction Ops – Fort Worth, TX"
    },
    "345017": {
     "first_seen": "2026-11-10 16:19 UTC",
@@ -67192,6 +67326,38 @@
     "posted_first": "2026-11-16",
     "posted_raw": "11/16/2026",
     "title": "Spring Co-Op - Customer Support Engineer (Quality Assurance)"
+   },
+   "346837": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Kansas-Wichita",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "Spring Co-Op - Quality Assurance Engineer"
+   },
+   "346872": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Texas-Fort Worth",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Summer Intern - Engineering - AVR Partnership"
+   },
+   "346885": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Kansas-Wichita",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "Spring Co-Op - Maintenance Engineer"
+   },
+   "346973": {
+    "first_seen": "2027-01-01 06:40 UTC",
+    "last_seen": "2027-01-01",
+    "loc": "US-Texas-Fort Worth",
+    "posted_first": "2027-01-01",
+    "posted_raw": "01/01/2027",
+    "title": "2027 Summer Intern - Human Resources – Fort Worth, TX"
    },
    "347017": {
     "first_seen": "2026-12-29 20:29 UTC",
@@ -73259,7 +73425,7 @@
    },
    "1443756900": {
     "first_seen": "2026-11-24 08:38 UTC",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "title": "Summer Intern - Environment Health & Safety"
    },
    "1444646300": {
