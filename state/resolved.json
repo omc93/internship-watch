@@ -1493,9 +1493,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.786917,
-  "last_ok": 1798847504,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798850156,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1888,
@@ -1932,9 +1932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736864,
-  "last_ok": 1798847504,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798850156,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -4323,9 +4323,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1751378,
-  "last_ok": 1798847504,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798850156,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -5343,9 +5343,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891998,
-  "last_ok": 1798847504,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798850156,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
