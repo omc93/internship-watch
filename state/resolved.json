@@ -218,9 +218,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.177207,
-  "last_ok": 1798910156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798912732,
+  "note": "config",
+  "status": "ok"
  },
  "Aisin": {
   "fails": 1917,
@@ -1848,9 +1848,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.851246,
-  "last_ok": 1798908261,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798912732,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -3045,9 +3045,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798908261,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798912732,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -3302,9 +3302,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798908401,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798912732,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1931,
@@ -4323,9 +4323,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.879982,
-  "last_ok": 1798910156,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798912732,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
