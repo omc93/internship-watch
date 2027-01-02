@@ -1748,11 +1748,11 @@
  [
   "Robotics & autonomous vehicles",
   "Medtronic",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -1811,20 +1811,20 @@
  [
   "Robotics & autonomous vehicles",
   "Sonos",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
   "YETI",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -2180,11 +2180,11 @@
  [
   "Industrial equipment & manufacturing",
   "Hexcel",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",

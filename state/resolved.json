@@ -2245,11 +2245,11 @@
    "workday",
    "https://hexcel.wd5.myworkdayjobs.com/HexcelCareers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798877262.8512223,
-  "last_ok": 1798873467,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798878676,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 1901,
@@ -3009,11 +3009,11 @@
    "workday",
    "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798876205.8668623,
-  "last_ok": 1798873467,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798878676,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1925,
@@ -4321,11 +4321,11 @@
    "workday",
    "https://sonos.wd1.myworkdayjobs.com/Sonos"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798876205.879982,
-  "last_ok": 1798873467,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798878676,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -5352,11 +5352,11 @@
    "workday",
    "https://yeticoolers.wd5.myworkdayjobs.com/YETI"
   ],
-  "fails": 1,
+  "fails": 0,
   "last_discovery": 1798876205.88074,
-  "last_ok": 1798873467,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798878676,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1915,
