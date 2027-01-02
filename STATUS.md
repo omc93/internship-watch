@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 401 of 572 companies (1 more waiting out a rate limit)
+Working: 402 of 572 companies
 
 
 ## Aerospace, space & defense
@@ -662,7 +662,7 @@ Working: 401 of 572 companies (1 more waiting out a rate limit)
 | NVIDIA | ✅ ok | workday | 3 | config |
 | BD | ✅ ok | workday | 0 | config |
 | GE HealthCare | ✅ ok | workday | 2 | config |
-| Tokyo Electron | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Tokyo Electron | ✅ ok | workday | 0 | config |
 
 ## Automotive, trucks & heavy equipment
 
