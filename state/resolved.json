@@ -3197,9 +3197,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.874936,
-  "last_ok": 1798899303,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798901351,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1926,
@@ -3302,9 +3302,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798899303,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798901351,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1926,
@@ -4192,9 +4192,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9404259,
-  "last_ok": 1798899303,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798901351,
+  "note": "cache",
+  "status": "ok"
  },
  "Sierra Space": {
   "ats": [
