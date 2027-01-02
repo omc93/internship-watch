@@ -3045,9 +3045,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.172198,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903499,
+  "note": "config",
+  "status": "ok"
  },
  "Micron": {
   "ats": [
@@ -4987,9 +4987,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.8512435,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903499,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
