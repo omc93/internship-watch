@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 397 of 572 companies (5 more waiting out a rate limit)
+Working: 399 of 572 companies (3 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -538,7 +538,7 @@ Working: 397 of 572 companies (5 more waiting out a rate limit)
 | Gentex | ✅ ok | workday | 0 | cache |
 | Tenneco | ✅ ok | successfactors | 0 | cache |
 | Schaeffler | ✅ ok | successfactors | 11 | config |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Nexteer | ✅ ok | successfactors | 6 | cache |
 | Garrett Motion | ✅ ok | oracle | 0 | cache |
 | Timken | ✅ ok | successfactors | 0 | cache |
@@ -670,7 +670,7 @@ Working: 397 of 572 companies (5 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Eaton | ✅ ok | eightfold | 24 | config |
-| Samsung (US) | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Samsung (US) | ✅ ok | workday | 0 | config |
 | Vistra | ✅ ok | workday | 2 | cache |
 | Nextpower (formerly Nextracker) | ✅ ok | workday | 0 | config |
 
