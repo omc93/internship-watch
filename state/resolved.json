@@ -682,9 +682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8774436,
-  "last_ok": 1798884870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798888342,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -1286,9 +1286,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9399111,
-  "last_ok": 1798884870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798888342,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8775835,
-  "last_ok": 1798884870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798888342,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
