@@ -15005,8 +15005,8 @@
  "Brunswick": {
   "fp": [
    3,
-   "workday",
-   "https://brunswick.wd1.myworkdayjobs.com/search"
+   "ashby",
+   "brunswick"
   ],
   "ids": {
    "JR-050979": {
@@ -24394,8 +24394,8 @@
  "Flex": {
   "fp": [
    3,
-   "workday",
-   "https://flextronics.wd1.myworkdayjobs.com/Careers"
+   "greenhouse",
+   "flex"
   ],
   "ids": {
    "WD225821": {
@@ -25514,8 +25514,8 @@
  "GE Aerospace": {
   "fp": [
    3,
-   "workday",
-   "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite"
+   "phenom",
+   "https://careers.geaerospace.com/global/en"
   ],
   "ids": {
    "/job/Pittsburgh/Military-DoD-SkillBridge-Internship---Maintenance-Technician_R5040995-1": {
@@ -25652,10 +25652,10 @@
      "/job/Hooksett/Environmental-Health-Safety-Intern---Hooksett--NH---Summer-2027_R5041385-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Hooksett",
+    "last_seen": "2027-01-02",
+    "loc": "Hooksett, New Hampshire, United States of America",
     "posted_first": "2026-10-13",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-10-13T00:00:00.000+0000",
     "title": "Environmental/Health/Safety Intern – Hooksett, NH – Summer 2027"
    },
    "R5041386": {
@@ -25663,10 +25663,10 @@
      "/job/Hooksett/Manufacturing-Supply-Chain-Intern---Hooksett--NH---Summer-2027_R5041386-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Hooksett",
+    "last_seen": "2027-01-02",
+    "loc": "Hooksett, New Hampshire, United States of America",
     "posted_first": "2026-10-13",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-10-13T00:00:00.000+0000",
     "title": "Manufacturing/Supply Chain Intern – Hooksett, NH – Summer 2027"
    },
    "R5041531": {
@@ -25818,10 +25818,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Controls---Optimization-Internship--2027_R5043004-1"
     ],
     "first_seen": "2026-11-10 15:57 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Niskayuna",
+    "last_seen": "2027-01-02",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-11-17",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-11-17T00:00:00.000+0000",
     "title": "GE Aerospace Research - Controls & Optimization Internship, 2027"
    },
    "R5043209": {
@@ -25839,10 +25839,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Composites-Internship--2027_R5043408"
     ],
     "first_seen": "2026-11-17 20:54 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Niskayuna",
+    "last_seen": "2027-01-02",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-11-17",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-11-17T00:00:00.000+0000",
     "title": "GE Aerospace Research - Composites Internship, 2027"
    },
    "R5043479": {
@@ -25892,10 +25892,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1"
     ],
     "first_seen": "2026-12-01 17:34 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Niskayuna",
+    "last_seen": "2027-01-02",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-01",
-    "posted_raw": "Posted 30+ Days Ago",
+    "posted_raw": "2026-12-01T00:00:00.000+0000",
     "title": "GE Aerospace Research - 2027 Internship: Enterprise Optimization"
    },
    "R5044049": {
@@ -25903,11 +25903,11 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1"
     ],
     "first_seen": "2026-12-02 14:32 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Niskayuna",
+    "last_seen": "2027-01-02",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-02",
-    "posted_raw": "Posted 21 Days Ago",
-    "redated_seen": "2026-12-26",
+    "posted_raw": "2026-12-11T00:00:00.000+0000",
+    "redated_seen": "2027-01-02",
     "title": "GE Aerospace Research - 2027 Internship: Electric Machines and Systems"
    },
    "R5044259": {
@@ -25936,10 +25936,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1"
     ],
     "first_seen": "2026-12-11 17:39 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Niskayuna",
+    "last_seen": "2027-01-02",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-11",
-    "posted_raw": "Posted 21 Days Ago",
+    "posted_raw": "2026-12-11T00:00:00.000+0000",
     "title": "GE Aerospace Research - 2027 Internship: Power Controls & Systems"
    },
    "R5044741": {
@@ -25947,10 +25947,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Mechanical-Components-and-Systems-Internship--2027_R5044741-2"
     ],
     "first_seen": "2026-12-16 13:00 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Niskayuna",
+    "last_seen": "2027-01-02",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "2026-12-16T00:00:00.000+0000",
     "title": "GE Aerospace Research - Mechanical Components and Systems Internship, 2027"
    },
    "R5044764": {
@@ -25958,10 +25958,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Inspection-Technologies--2027-Internship_R5044764-1"
     ],
     "first_seen": "2026-12-16 17:12 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Niskayuna",
+    "last_seen": "2027-01-02",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "2026-12-16T00:00:00.000+0000",
     "title": "GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship"
    },
    "R5044766": {
@@ -25969,10 +25969,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Ultrasonic-Inspection-and-Signal-Processing--2027-Internship_R5044766-1"
     ],
     "first_seen": "2026-12-16 17:12 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Niskayuna",
+    "last_seen": "2027-01-02",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-16",
-    "posted_raw": "Posted 16 Days Ago",
+    "posted_raw": "2026-12-16T00:00:00.000+0000",
     "title": "GE Aerospace Research - Advanced Manufacturing Lab - Ultrasonic Inspection and Signal Processing, 2027 Internship"
    },
    "R5044911": {
@@ -25980,10 +25980,10 @@
      "/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Laser-Manufacturing--2027-Internship_R5044911-1"
     ],
     "first_seen": "2026-12-18 17:52 UTC",
-    "last_seen": "2027-01-01",
-    "loc": "Niskayuna",
+    "last_seen": "2027-01-02",
+    "loc": "Niskayuna, New York, United States of America",
     "posted_first": "2026-12-18",
-    "posted_raw": "Posted 14 Days Ago",
+    "posted_raw": "2026-12-18T00:00:00.000+0000",
     "title": "GE Aerospace Research - Advanced Manufacturing Lab - Laser Manufacturing, 2027 Internship"
    },
    "R5044956": {
