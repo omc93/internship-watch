@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.173357,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1896,
@@ -584,9 +584,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.782256,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -682,9 +682,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274717.267305,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "Bechtel": {
   "ats": [
@@ -788,9 +788,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0714955,
-  "last_ok": 1798864937,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -855,9 +855,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.788947,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -882,9 +882,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.1746988,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1021,9 +1021,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.789258,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "Castelion": {
   "ats": [
@@ -1308,9 +1308,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7887475,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1436,9 +1436,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0732732,
-  "last_ok": 1798864937,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "Ducommun": {
   "fails": 1910,
@@ -1482,9 +1482,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1798864843,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [
@@ -1870,9 +1870,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7891927,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "GKN Aerospace": {
   "fails": 1910,
@@ -1932,9 +1932,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0736864,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "General Atomics": {
   "ats": [
@@ -2557,9 +2557,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0732853,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -3108,9 +3108,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.784608,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1910,
@@ -3426,13 +3426,13 @@
  "Otis": {
   "ats": [
    "workday",
-   "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway"
+   "https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway"
   ],
   "fails": 0,
-  "last_discovery": 1798860350.2989316,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_discovery": 1798867080.6053984,
+  "last_ok": 1798867080,
+  "note": "found on careers page",
+  "status": "ok"
  },
  "Our Next Energy": {
   "ats": [
@@ -3798,9 +3798,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798274248.0715158,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1917,
@@ -4998,9 +4998,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798276273.174295,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "cache",
+  "status": "ok"
  },
  "Varda Space": {
   "ats": [
@@ -5354,9 +5354,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886932,
-  "last_ok": 1798864843,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798867080,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1910,
