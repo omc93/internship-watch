@@ -1482,9 +1482,9 @@
   ],
   "fails": 0,
   "last_discovery": 1795851604.8306913,
-  "last_ok": 1798890973,
-  "note": "eightfold is rate-limiting this run; will retry from a fresh machine",
-  "status": "blocked"
+  "last_ok": 1798893125,
+  "note": "config",
+  "status": "ok"
  },
  "Edwards Lifesciences": {
   "ats": [
@@ -3280,9 +3280,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.8512254,
-  "last_ok": 1798890973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798893125,
+  "note": "config",
+  "status": "ok"
  },
  "Nimble Robotics": {
   "ats": [
@@ -4034,9 +4034,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1764002,
-  "last_ok": 1798890973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798893125,
+  "note": "config",
+  "status": "ok"
  },
  "Samsung Austin Semiconductor": {
   "fails": 1,
@@ -4521,9 +4521,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9406703,
-  "last_ok": 1798890973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798893125,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1929,
@@ -5115,9 +5115,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.8512185,
-  "last_ok": 1798890973,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798893125,
+  "note": "cache",
+  "status": "ok"
  },
  "Volkswagen": {
   "fails": 1932,
