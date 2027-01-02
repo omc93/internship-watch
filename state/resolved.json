@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.939745,
-  "last_ok": 1798899303,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798901496,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1912,
@@ -2590,9 +2590,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8444908,
-  "last_ok": 1798899303,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798901496,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [

@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 395 of 572 companies (7 more waiting out a rate limit)
+Working: 397 of 572 companies (5 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -585,7 +585,7 @@ Working: 395 of 572 companies (7 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| AeroVironment | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| AeroVironment | ✅ ok | workday | 5 | cache |
 | Axiom Space | ✅ ok | workday | 0 | cache |
 | Blue Origin | ✅ ok | workday | 0 | config |
 | Boeing | ✅ ok | workday | 0 | config |
@@ -603,7 +603,7 @@ Working: 395 of 572 companies (7 more waiting out a rate limit)
 | Rolls-Royce | ✅ ok | workday | 0 | config |
 | Lanteris Space Systems | ✅ ok | workday | 2 | config |
 | Leidos | ✅ ok | workday | 0 | config |
-| KBR | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| KBR | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
 | Draper | ✅ ok | workday | 0 | config |
 | Carpenter Technology | ✅ ok | workday | 2 | cache |
