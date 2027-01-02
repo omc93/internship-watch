@@ -257,9 +257,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9428635,
-  "last_ok": 1798894832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798899479,
+  "note": "cache",
+  "status": "ok"
  },
  "Amazon Annapurna Labs": {
   "ats": [
@@ -1160,9 +1160,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.941352,
-  "last_ok": 1798894832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798899479,
+  "note": "config",
+  "status": "ok"
  },
  "Collaborative Robotics": {
   "ats": [
@@ -4766,9 +4766,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8786051,
-  "last_ok": 1798894832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798899479,
+  "note": "config",
+  "status": "ok"
  },
  "ThinkOrbital": {
   "ats": [
@@ -4987,9 +4987,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.8512435,
-  "last_ok": 1798894996,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798899479,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
