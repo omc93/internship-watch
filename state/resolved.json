@@ -1464,9 +1464,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1772106,
-  "last_ok": 1798894832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798896898,
+  "note": "config",
+  "status": "ok"
  },
  "EVgo": {
   "fails": 1910,
@@ -1493,9 +1493,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8771827,
-  "last_ok": 1798894832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798896898,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1910,
@@ -2590,9 +2590,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8444908,
-  "last_ok": 1798894832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798896898,
+  "note": "config",
+  "status": "ok"
  },
  "KLA": {
   "ats": [
@@ -2765,9 +2765,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8443582,
-  "last_ok": 1798894832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798896898,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1931,
@@ -3507,9 +3507,9 @@
   ],
   "fails": 0,
   "last_discovery": 1796449359.6765459,
-  "last_ok": 1798894832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798896898,
+  "note": "cache",
+  "status": "ok"
  },
  "Pacific Fusion": {
   "ats": [
@@ -4521,9 +4521,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9406703,
-  "last_ok": 1798894832,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798896898,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1931,
