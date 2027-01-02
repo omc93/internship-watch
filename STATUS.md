@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 401 of 572 companies (1 more waiting out a rate limit)
+Working: 402 of 572 companies
 
 
 ## Aerospace, space & defense
@@ -677,7 +677,7 @@ Working: 401 of 572 companies (1 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | GE Vernova | ✅ ok | workday | 3 | config |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 
 ## Aerospace, space & defense
 
