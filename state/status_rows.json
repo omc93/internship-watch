@@ -4475,11 +4475,11 @@
  [
   "Robotics & autonomous vehicles",
   "Globus Medical",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4520,11 +4520,11 @@
  [
   "Robotics & autonomous vehicles",
   "Abbott",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4556,11 +4556,11 @@
  [
   "Robotics & autonomous vehicles",
   "GE HealthCare",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4583,11 +4583,11 @@
  [
   "Robotics & autonomous vehicles",
   "Tokyo Electron",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "config"
  ],
  [
   "Robotics & autonomous vehicles",
@@ -4682,11 +4682,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Daimler Truck",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4754,20 +4754,20 @@
  [
   "Automotive, trucks & heavy equipment",
   "Bridgestone Americas",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
   "Terex",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4790,11 +4790,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Valeo",
-  "blocked",
+  "ok",
   "workday",
+  40,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4808,11 +4808,11 @@
  [
   "Automotive, trucks & heavy equipment",
   "Stoneridge",
-  "blocked",
+  "ok",
   "workday",
+  10,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Automotive, trucks & heavy equipment",
@@ -4844,11 +4844,11 @@
  [
   "Industrial equipment & manufacturing",
   "Allegion",
-  "blocked",
+  "ok",
   "workday",
+  20,
   0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4898,11 +4898,11 @@
  [
   "Industrial equipment & manufacturing",
   "Shell USA",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "config"
  ],
  [
   "Industrial equipment & manufacturing",
@@ -4916,11 +4916,11 @@
  [
   "Industrial equipment & manufacturing",
   "X-energy",
-  "blocked",
+  "ok",
   "workday",
-  0,
-  0,
-  "Workday is rate-limiting this run; will retry next run"
+  20,
+  1,
+  "cache"
  ],
  [
   "Industrial equipment & manufacturing",

@@ -129,9 +129,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8758473,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "config",
+  "status": "ok"
  },
  "Accelera by Cummins": {
   "fails": 1919,
@@ -246,9 +246,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850688,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -904,9 +904,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.929084,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "cache",
+  "status": "ok"
  },
  "Bright Machines": {
   "ats": [
@@ -1308,9 +1308,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.9073398,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "cache",
+  "status": "ok"
  },
  "Dana": {
   "ats": [
@@ -1859,9 +1859,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8775835,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "config",
+  "status": "ok"
  },
  "GE Vernova": {
   "ats": [
@@ -2039,9 +2039,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.869424,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "cache",
+  "status": "ok"
  },
  "GoPro": {
   "fails": 1933,
@@ -4158,9 +4158,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4499,9 +4499,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.8506815,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "cache",
+  "status": "ok"
  },
  "Stratolaunch": {
   "ats": [
@@ -4645,9 +4645,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9429016,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -4805,9 +4805,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
@@ -4987,9 +4987,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.8512435,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "cache",
+  "status": "ok"
  },
  "Vantor": {
   "ats": [
@@ -5332,9 +5332,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850788,
-  "last_ok": 1798914309,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798916488,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
