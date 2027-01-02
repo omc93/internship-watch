@@ -1286,9 +1286,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9399111,
-  "last_ok": 1798888342,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891177,
+  "note": "cache",
+  "status": "ok"
  },
  "Daikin Comfort Technologies": {
   "ats": [
@@ -1493,9 +1493,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8771827,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891177,
+  "note": "config",
+  "status": "ok"
  },
  "Elbit America": {
   "fails": 1907,
@@ -2372,9 +2372,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9409862,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891177,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2484,9 +2484,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850768,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891177,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1921,
@@ -3197,9 +3197,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.874936,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891177,
+  "note": "config",
+  "status": "ok"
  },
  "NXP": {
   "fails": 1921,
@@ -4645,9 +4645,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9429016,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891177,
+  "note": "cache",
+  "status": "ok"
  },
  "TerraFirma Robotics": {
   "ats": [
@@ -5315,9 +5315,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8333058,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891177,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1921,
@@ -5354,9 +5354,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.88074,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891177,
+  "note": "config",
+  "status": "ok"
  },
  "Yamaha Motor USA": {
   "fails": 1921,
