@@ -855,9 +855,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.85063,
-  "last_ok": 1798882870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798884998,
+  "note": "config",
+  "status": "ok"
  },
  "Bosch": {
   "ats": [
@@ -1688,9 +1688,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850692,
-  "last_ok": 1798883012,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798884998,
+  "note": "config",
+  "status": "ok"
  },
  "Flock Safety": {
   "ats": [
@@ -1995,9 +1995,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.9321854,
-  "last_ok": 1798882870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798884998,
+  "note": "cache",
+  "status": "ok"
  },
  "Gentherm": {
   "ats": [
@@ -2372,9 +2372,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9409862,
-  "last_ok": 1798882870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798884998,
+  "note": "config",
+  "status": "ok"
  },
  "Impulse Space": {
   "ats": [
@@ -2568,9 +2568,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850897,
-  "last_ok": 1798883012,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798884998,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -3979,9 +3979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798882870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798884998,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1904,
@@ -4158,9 +4158,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.17222,
-  "last_ok": 1798881982,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798884998,
+  "note": "config",
+  "status": "ok"
  },
  "Shield AI": {
   "ats": [
@@ -4877,9 +4877,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9396853,
-  "last_ok": 1798882870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798884998,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
