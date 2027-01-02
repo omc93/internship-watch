@@ -157,9 +157,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.939745,
-  "last_ok": 1798884870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798886281,
+  "note": "cache",
+  "status": "ok"
  },
  "Aerospace Corporation": {
   "fails": 1905,
@@ -882,9 +882,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.940667,
-  "last_ok": 1798884870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798886281,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -2765,9 +2765,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8443582,
-  "last_ok": 1798884870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798886281,
+  "note": "config",
+  "status": "ok"
  },
  "Lennox": {
   "fails": 1926,
@@ -3011,9 +3011,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8668623,
-  "last_ok": 1798884870,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798886281,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1929,
