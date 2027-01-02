@@ -1848,9 +1848,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.851246,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891051,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -2557,9 +2557,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.875825,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891051,
+  "note": "config",
+  "status": "ok"
  },
  "Johnson Controls": {
   "ats": [
@@ -3979,9 +3979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891051,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1907,
@@ -5332,9 +5332,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850788,
-  "last_ok": 1798888963,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798891051,
+  "note": "cache",
+  "status": "ok"
  },
  "Xylem": {
   "ats": [
