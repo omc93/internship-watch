@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 385 of 572 companies (16 more waiting out a rate limit)
+Working: 399 of 572 companies (2 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -242,7 +242,7 @@ Working: 385 of 572 companies (16 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Boston Dynamics | ✅ ok | workday | 8 | cache |
-| Dyson | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Dyson | ✅ ok | workday | 0 | config |
 | Fox Factory | ✅ ok | workday | 1 | cache |
 
 ## Automotive, trucks & heavy equipment
@@ -251,7 +251,7 @@ Working: 385 of 572 companies (16 more waiting out a rate limit)
 |---|---|---|---|---|
 | Nissan | ✅ ok | workday | 0 | config |
 | Michelin North America | ✅ ok | workday | 0 | config |
-| Valeo | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Valeo | ✅ ok | workday | 0 | cache |
 | Adient | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
 
 ## Industrial equipment & manufacturing
@@ -606,7 +606,7 @@ Working: 385 of 572 companies (16 more waiting out a rate limit)
 | Leidos | ✅ ok | workday | 0 | config |
 | KBR | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
-| Carpenter Technology | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Carpenter Technology | ✅ ok | workday | 4 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 
 ## Robotics & autonomous vehicles
@@ -614,24 +614,24 @@ Working: 385 of 572 companies (16 more waiting out a rate limit)
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
 | Stryker | ✅ ok | workday | 0 | config |
-| Medtronic | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Globus Medical | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Medtronic | ✅ ok | workday | 0 | config |
+| Globus Medical | ✅ ok | workday | 1 | cache |
 | PROCEPT BioRobotics | ✅ ok | workday | 0 | cache |
-| NVIDIA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| NVIDIA | ✅ ok | workday | 3 | config |
 | Johnson & Johnson | ✅ ok | workday | 0 | config |
 | Abbott | ✅ ok | workday | 0 | config |
 | BD | ✅ ok | workday | 0 | config |
 | Baxter | ✅ ok | workday | 0 | config |
-| GE HealthCare | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| GE HealthCare | ✅ ok | workday | 2 | config |
 | Thermo Fisher | ✅ ok | workday | 0 | config |
 | Illumina | ✅ ok | workday | 0 | config |
 | Tokyo Electron | ✅ ok | workday | 0 | config |
-| Silicon Labs | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Silicon Labs | ✅ ok | workday | 0 | config |
 | HP | ✅ ok | workday | 0 | config |
 | YETI | ✅ ok | workday | 0 | config |
 | Trek Bicycle | ✅ ok | workday | 0 | cache |
 | Specialized | ✅ ok | workday | 0 | cache |
-| Logitech | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Logitech | ✅ ok | workday | 0 | cache |
 | Cognex | ✅ ok | workday | 0 | config |
 | Zebra Technologies | ✅ ok | workday | 0 | cache |
 
@@ -655,20 +655,20 @@ Working: 385 of 572 companies (16 more waiting out a rate limit)
 | Cooper Standard | ✅ ok | workday | 2 | config |
 | Stoneridge | ✅ ok | workday | 0 | cache |
 | Multimatic | ✅ ok | workday | 0 | cache |
-| Vermeer | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Vermeer | ✅ ok | workday | 0 | cache |
 
 ## Industrial equipment & manufacturing
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Allegion | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Allegion | ✅ ok | workday | 1 | cache |
 | Eaton | ✅ ok | eightfold | 24 | config |
-| Flex | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Flowserve | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Flex | ✅ ok | workday | 0 | config |
+| Flowserve | ✅ ok | workday | 1 | cache |
 | GE Vernova | ✅ ok | workday | 32 | config |
 | Jabil | ✅ ok | workday | 0 | cache |
 | Stanley Black & Decker | ✅ ok | workday | 0 | config |
-| Shell USA | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Shell USA | ✅ ok | workday | 1 | config |
 | ConocoPhillips | ✅ ok | workday | 0 | cache |
 | X-energy | ✅ ok | workday | 4 | cache |
 | Trane Technologies | ✅ ok | workday | 0 | config |
