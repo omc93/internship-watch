@@ -246,9 +246,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850688,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "cache",
+  "status": "ok"
  },
  "Allison Transmission": {
   "ats": [
@@ -788,9 +788,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.79877,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -882,9 +882,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.940667,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "cache",
+  "status": "ok"
  },
  "Boston Scientific": {
   "ats": [
@@ -1010,9 +1010,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.7857397,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -1688,9 +1688,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850692,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "config",
+  "status": "ok"
  },
  "Flock Safety": {
   "ats": [
@@ -2247,9 +2247,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.8512223,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "cache",
+  "status": "ok"
  },
  "Hitachi Astemo Americas": {
   "fails": 1903,
@@ -2484,9 +2484,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850768,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "cache",
+  "status": "ok"
  },
  "Jacobs": {
   "fails": 1917,
@@ -2568,9 +2568,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.850897,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "config",
+  "status": "ok"
  },
  "K2 Space": {
   "ats": [
@@ -3108,9 +3108,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.814376,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "cache",
+  "status": "ok"
  },
  "Moon Surgical": {
   "fails": 1917,
@@ -3302,9 +3302,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1755195,
-  "last_ok": 1798878812,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "config",
+  "status": "ok"
  },
  "Nordson": {
   "fails": 1917,
@@ -3798,9 +3798,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.817563,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1924,
@@ -4203,9 +4203,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9404304,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "config",
+  "status": "ok"
  },
  "Sila Nanotechnologies": {
   "ats": [
@@ -4521,9 +4521,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9406703,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1924,
@@ -4805,9 +4805,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798273667.7886252,
-  "last_ok": 1798880286,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798883012,
+  "note": "config",
+  "status": "ok"
  },
  "Torc Robotics": {
   "ats": [
