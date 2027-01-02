@@ -2522,11 +2522,11 @@
  [
   "Aerospace, space & defense",
   "Carpenter Technology",
-  "blocked",
-  "workday",
+  "error",
+  "",
   0,
   0,
-  "Workday is rate-limiting this run; will retry next run"
+  "workday failed (HTTPError: HTTP Error 503: Service Unavailable) | workday:https://cartech.wd5.myworkdayjobs.com/CTCExternal WorkdayBlocked"
  ],
  [
   "Aerospace, space & defense",

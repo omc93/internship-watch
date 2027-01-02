@@ -1008,11 +1008,11 @@
    "workday",
    "https://cartech.wd5.myworkdayjobs.com/CTCExternal"
   ],
-  "fails": 0,
-  "last_discovery": 1798273667.7860374,
+  "fails": 1,
+  "last_discovery": 1798873856.3132071,
   "last_ok": 1798871483,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "note": "workday failed (HTTPError: HTTP Error 503: Service Unavailable) | workday:https://cartech.wd5.myworkdayjobs.com/CTCExternal WorkdayBlocked",
+  "status": "error"
  },
  "Carrier": {
   "ats": [
