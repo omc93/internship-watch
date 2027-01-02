@@ -146,9 +146,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797669893.4287333,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903362,
+  "note": "cache",
+  "status": "ok"
  },
  "AeroVironment": {
   "ats": [
@@ -584,9 +584,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.7954369,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903362,
+  "note": "cache",
+  "status": "ok"
  },
  "BAE Systems": {
   "ats": [
@@ -788,9 +788,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.79877,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903362,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -816,9 +816,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.7987761,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903362,
+  "note": "config",
+  "status": "ok"
  },
  "Bollinger Motors": {
   "fails": 1927,
@@ -1258,9 +1258,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8054085,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903362,
+  "note": "cache",
+  "status": "ok"
  },
  "Cubic": {
   "ats": [
@@ -1848,9 +1848,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.851246,
-  "last_ok": 1798899303,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903362,
+  "note": "cache",
+  "status": "ok"
  },
  "GE HealthCare": {
   "ats": [
@@ -3011,9 +3011,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8668623,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903362,
+  "note": "config",
+  "status": "ok"
  },
  "Mercedes-Benz": {
   "fails": 1937,
@@ -3979,9 +3979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903362,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1913,
@@ -5315,9 +5315,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.8333058,
-  "last_ok": 1798901260,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798903362,
+  "note": "cache",
+  "status": "ok"
  },
  "X-Bow Systems": {
   "fails": 1927,
