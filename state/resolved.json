@@ -788,9 +788,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.79877,
-  "last_ok": 1798911939,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798914453,
+  "note": "config",
+  "status": "ok"
  },
  "Blue River Technology": {
   "ats": [
@@ -1010,9 +1010,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.7857397,
-  "last_ok": 1798912064,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798914453,
+  "note": "cache",
+  "status": "ok"
  },
  "Carrier": {
   "ats": [
@@ -3798,9 +3798,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.817563,
-  "last_ok": 1798911939,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798914453,
+  "note": "config",
+  "status": "ok"
  },
  "Radian Aerospace": {
   "fails": 1939,
@@ -4323,9 +4323,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798876205.879982,
-  "last_ok": 1798912732,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798914453,
+  "note": "config",
+  "status": "ok"
  },
  "Southwest Airlines": {
   "ats": [
@@ -4521,9 +4521,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798878590.9406703,
-  "last_ok": 1798911939,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798914453,
+  "note": "config",
+  "status": "ok"
  },
  "Subaru of Indiana": {
   "fails": 1939,
@@ -5343,9 +5343,9 @@
   ],
   "fails": 0,
   "last_discovery": 1798877262.8507767,
-  "last_ok": 1798911939,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798914453,
+  "note": "cache",
+  "status": "ok"
  },
  "YETI": {
   "ats": [
