@@ -1,6 +1,6 @@
 # Internship watch status
 
-Working: 308 of 572 companies (94 more waiting out a rate limit)
+Working: 310 of 572 companies (92 more waiting out a rate limit)
 
 
 ## Aerospace, space & defense
@@ -232,7 +232,7 @@ Working: 308 of 572 companies (94 more waiting out a rate limit)
 
 | Company | Status | System | Open engineering internships | Note |
 |---|---|---|---|---|
-| Trek Bicycle | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Trek Bicycle | ✅ ok | workday | 0 | cache |
 
 ## Aerospace, space & defense
 
@@ -243,7 +243,7 @@ Working: 308 of 572 companies (94 more waiting out a rate limit)
 | Northrop Grumman | ✅ ok | workday | 3 | config |
 | Sierra Nevada Corporation | ✅ ok | workday | 0 | cache |
 | Sierra Space | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
-| Rolls-Royce | ⏳ blocked | workday |  | Workday is rate-limiting this run; will retry next run |
+| Rolls-Royce | ✅ ok | workday | 0 | config |
 | Vantor | ✅ ok | workday | 0 | cache |
 | Cubic | ✅ ok | workday | 0 | cache |
 

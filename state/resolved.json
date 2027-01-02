@@ -3979,9 +3979,9 @@
   ],
   "fails": 0,
   "last_discovery": 1797671527.1746783,
-  "last_ok": 1798873467,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798879921,
+  "note": "config",
+  "status": "ok"
  },
  "Roush": {
   "fails": 1902,
@@ -4875,11 +4875,11 @@
    "workday",
    "https://trekbikes.wd1.myworkdayjobs.com/TREK"
   ],
-  "fails": 2,
+  "fails": 0,
   "last_discovery": 1798878590.9396853,
-  "last_ok": 1798871483,
-  "note": "Workday is rate-limiting this run; will retry next run",
-  "status": "blocked"
+  "last_ok": 1798879921,
+  "note": "cache",
+  "status": "ok"
  },
  "Triumph Group": {
   "ats": [
